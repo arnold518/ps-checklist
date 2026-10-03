@@ -41,8 +41,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Load contest data from JSON files
     await _ui.fetchContestListData();
 
-    // Load all user data from Firebase
-    await _state.fetchUserData();
+    // Wait for Firebase auth state to be ready and user data to load
+    // This ensures auth.currentUser is available before any data operations
+    await _auth.waitForAuthState();
 
     // Set home as active and load home category
     document.querySelector('.nav-item').classList.add('active');

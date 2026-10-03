@@ -77,110 +77,25 @@ export const practiceRecordsState = {
     pendingContestId: null  // Contest ID to add when navigating from main checklist
 };
 
-// ========== Contest ID Management ==========
-
-/**
- * Finds the updated contest ID based on longest common prefix
- * Used to handle contest ID changes when data is updated
- * When multiple matches exist, returns the most recent one (by timestamp)
- * @param {string} contestId - The contest ID to update
- * @returns {string} Updated contest ID or original if not found
- */
-function getUpdatedContestId(contestId) {
-    // Skip migration for Codeforces contests - they don't have timestamps
-    // and should always match exactly
-    if (contestId.startsWith('Codeforces > ')) {
-        return contestDatabase[contestId] ? contestId : contestId;
-    }
-
-    let bestMatch = null;
-    let bestTimestamp = null;
-
-    for (const key of Object.keys(contestDatabase)) {
-        let lcpIndex = 0;
-        for (let i = 0; i < Math.min(key.length, contestId.length); i++) {
-            if (key[i] === contestId[i]) {
-                lcpIndex = i + 1;
-            } else {
-                break;
-            }
-        }
-
-        const keySuffix = key.slice(lcpIndex);
-        const contestIdSuffix = contestId.slice(lcpIndex);
-
-        if (!keySuffix.includes('>') && !contestIdSuffix.includes('>')) {
-            // Extract timestamp from the key (format: YYYY-MM-DD HH:MM:SS.microseconds)
-            const timestampMatch = key.match(/(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d+)$/);
-            if (timestampMatch) {
-                const timestamp = new Date(timestampMatch[1].replace(' ', 'T'));
-                if (!bestMatch || timestamp > bestTimestamp) {
-                    bestMatch = key;
-                    bestTimestamp = timestamp;
-                }
-            } else if (!bestMatch) {
-                // Fallback if timestamp format doesn't match
-                bestMatch = key;
-            }
-        }
-    }
-
-    return bestMatch || contestId;
-}
-
 // ========== Data Fetching ==========
 
 /**
  * Fetches user problem data from Firebase
- * Updates contest IDs to handle any changes
- * Automatically cleans up orphaned keys when migrations occur
  * @returns {Promise<void>}
  */
 export async function fetchUserProblemData() {
     userProblemData = await _auth.loadData('userProblemData') || {};
-    console.log('User problem data loaded:', userProblemData);
-
-    const updatedData = {};
-    let hasUpdates = false;
-
-    Object.entries(userProblemData).forEach(([key, value]) => {
-        const parts = key.split(' >> ');
-        const updatedKey = parts.length > 1
-            ? getUpdatedContestId(parts[0]) + ' >> ' + parts.slice(1).join(' >> ')
-            : getUpdatedContestId(key);
-
-        if (updatedKey !== key) {
-            hasUpdates = true;
-            const oldContestId = parts[0];
-            const newContestId = updatedKey.split(' >> ')[0];
-            console.log(`Migrating contest ID:\n  Old: ${oldContestId}\n  New: ${newContestId}`);
-        }
-
-        updatedData[updatedKey] = value;
-    });
-
-    userProblemData = updatedData;
-
-    // Clean up orphaned keys in Firebase if any updates were made
-    if (hasUpdates) {
-        console.log('Contest IDs were updated, cleaning up orphaned keys in Firebase...');
-        _auth.saveData('userProblemData', userProblemData).then(success => {
-            if (success) {
-                console.log('Orphaned keys cleaned up successfully');
-            } else {
-                console.error('Failed to clean up orphaned keys');
-            }
-        });
-    }
+    console.log('🔍 User problem data loaded, keys:', Object.keys(userProblemData).length);
 }
 
 /**
  * Fetches user contest tree data from Firebase
- * Converts arrays to Sets and updates contest IDs
+ * Converts arrays to Sets
  * @returns {Promise<void>}
  */
 export async function fetchUserContestTree() {
     const data = await _auth.loadData('userContestTree') || {};
+    console.log('🔍 Raw userContestTree from Firebase:', JSON.stringify(data));
     userContestTree = {};
 
     Object.entries(data).forEach(([categoryName, categoryData]) => {
@@ -190,17 +105,11 @@ export async function fetchUserContestTree() {
         if (categoryData.visibleContests === undefined) categoryData.visibleContests = [];
         if (!(categoryData.visibleContests instanceof Array)) categoryData.visibleContests = [];
 
-        // Update contest IDs and convert to Sets
-        let visibleContest2 = new Set();
-        categoryData.visibleContests.forEach(visibleContest => {
-            visibleContest2.add(getUpdatedContestId(visibleContest));
-        });
-        console.log('Visible contests:', visibleContest2);
-
         userContestTree[categoryName] = {
             expandedNodes: new Set(categoryData.expandedNodes),
-            visibleContests: visibleContest2
+            visibleContests: new Set(categoryData.visibleContests)
         };
+        console.log(`🔍 Loaded ${categoryName}: ${categoryData.expandedNodes.length} expanded, ${categoryData.visibleContests.length} visible`);
     });
 
     console.log('User contest tree loaded:', userContestTree);
@@ -277,7 +186,8 @@ export async function fetchUserData() {
  * Saves user problem data to Firebase
  */
 export function saveUserProblemData() {
-    console.log('💾 Auto-saving problem data...');
+    console.log('💾 saveUserProblemData called from:', new Error().stack);
+    console.log('💾 Auto-saving problem data, keys:', Object.keys(userProblemData).length);
     _auth.saveData('userProblemData', userProblemData).then(success => {
         if (success) {
             console.log('✅ Problem data saved');
@@ -294,15 +204,18 @@ export function saveUserProblemData() {
  * Converts Sets to Arrays for storage
  */
 export function saveUserContestTree() {
+    console.log('💾 saveUserContestTree called from:', new Error().stack);
+
     let savedata = {};
     Object.entries(userContestTree).forEach(([category, data]) => {
         savedata[category] = {
             expandedNodes: Array.from(data.expandedNodes),
             visibleContests: Array.from(data.visibleContests)
         };
+        console.log(`💾 Saving ${category}: ${savedata[category].expandedNodes.length} expanded, ${savedata[category].visibleContests.length} visible`);
     });
 
-    console.log('💾 Auto-saving contest tree...');
+    console.log('💾 Auto-saving contest tree...', JSON.stringify(savedata));
     _auth.saveData('userContestTree', savedata).then(success => {
         if (success) {
             console.log('✅ Contest tree saved');
@@ -327,8 +240,17 @@ export function saveUserData() {
  */
 export function saveUserPracticeRecords() {
     console.log('💾 Saving practice records...');
+
+    // Clean up any invalid keys before saving
+    const invalidKeys = Object.keys(userPracticeRecords).filter(k =>
+        !k || k === 'undefined' || k === 'null'
+    );
+    if (invalidKeys.length > 0) {
+        console.warn('🧹 Removing invalid practice record keys:', invalidKeys);
+        invalidKeys.forEach(k => delete userPracticeRecords[k]);
+    }
+
     console.log('📊 Records to save:', Object.keys(userPracticeRecords));
-    console.log('📊 Full data:', userPracticeRecords);
     _auth.saveData('userPracticeRecords', userPracticeRecords).then(success => {
         if (success) {
             console.log('✅ Practice records saved');
@@ -341,18 +263,55 @@ export function saveUserPracticeRecords() {
 }
 
 /**
+ * Recursively remove undefined values from an object (Firestore doesn't accept undefined)
+ */
+function removeUndefinedDeep(obj) {
+    if (obj === null || obj === undefined) return null;
+    if (typeof obj !== 'object') return obj;
+    if (Array.isArray(obj)) {
+        return obj.map(item => removeUndefinedDeep(item)).filter(item => item !== undefined);
+    }
+    const cleaned = {};
+    for (const [key, value] of Object.entries(obj)) {
+        if (value !== undefined) {
+            const cleanedValue = removeUndefinedDeep(value);
+            if (cleanedValue !== undefined) {
+                cleaned[key] = cleanedValue;
+            }
+        }
+    }
+    return cleaned;
+}
+
+/**
  * Saves user Codeforces contests to Firebase
  */
 export function saveUserCodeforcesContests() {
     console.log('💾 Saving Codeforces contest data...');
-    console.log('Data to save:', Object.keys(userCodeforcesContests));
-    _auth.saveData('userCodeforcesContests', userCodeforcesContests).then(success => {
+
+    // Clean up any invalid keys before saving
+    const invalidKeys = Object.keys(userCodeforcesContests).filter(k =>
+        !k || k === 'undefined' || k === 'null'
+    );
+    if (invalidKeys.length > 0) {
+        console.warn('🧹 Removing invalid keys:', invalidKeys);
+        invalidKeys.forEach(k => delete userCodeforcesContests[k]);
+    }
+
+    // Deep clean all contests to remove any undefined values
+    const cleanedContests = {};
+    for (const [key, contest] of Object.entries(userCodeforcesContests)) {
+        cleanedContests[key] = removeUndefinedDeep(contest);
+    }
+
+    console.log('Data to save:', Object.keys(cleanedContests));
+    _auth.saveData('userCodeforcesContests', cleanedContests).then(success => {
         if (success) {
             console.log('✅ Codeforces contest saved to Firestore');
-            showStatus('Codeforces contest added to practice records', 'success');
+            showStatus('Contest added to practice records', 'success');
         } else {
             console.error('❌ FAILED to save Codeforces contest');
-            showStatus('Failed to save Codeforces contest', 'error');
+            showStatus('Failed to save contest', 'error');
         }
     });
 }

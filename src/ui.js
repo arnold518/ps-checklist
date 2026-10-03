@@ -214,9 +214,14 @@ export async function loadCategory(category) {
     sidebar.classList.remove('hidden');
 
     if (!_state.userContestTree[category]) {
+        console.log(`⚠️ Creating new empty userContestTree for category: ${category}`);
         _state.userContestTree[category] = {};
         _state.userContestTree[category].expandedNodes = new Set();
         _state.userContestTree[category].visibleContests = new Set();
+    } else {
+        console.log(`✅ Found existing userContestTree for category: ${category}`,
+            `expanded: ${_state.userContestTree[category].expandedNodes.size}`,
+            `visible: ${_state.userContestTree[category].visibleContests.size}`);
     }
 
     let category_name = '';
@@ -261,20 +266,22 @@ export async function loadCategory(category) {
     await fetchCategoryContestTreeData(category);
 }
 
+const CLOUDFLARE_BASE_URL = 'https://contest-crawler.arnoldpark03.workers.dev/obj/';
+
 export async function fetchContestListData() {
     try {
-        const response = await fetch('./problemlists/contestlist.json');
+        const response = await fetch(CLOUDFLARE_BASE_URL + 'contestlist.json');
         const contests = await response.json();
-        
+
         const fetchPromises = contests
             .filter(contest => "id" in contest && contest.id !== null && contest.id !== '')
             .map(async contest => {
                 const contestId = contest["id"];
                 const filepath = contest["filepath"];
                 console.log('Fetching Contest ID:', contestId, 'Filepath:', filepath);
-                
+
                 try {
-                    const contestResponse = await fetch('./' + filepath + 'contest.json');
+                    const contestResponse = await fetch(CLOUDFLARE_BASE_URL + filepath + 'contest.json');
                     const contestData = await contestResponse.json();
                     contestData.problems.forEach((problem, problemIdx) => {
                         const name = contestData.id + ' >> ' + problemIdx;
@@ -303,7 +310,7 @@ export async function fetchContestListData() {
 
 async function fetchCategoryContestTreeData(category) {
     try {
-        const response = await fetch(`./problemlists/${category}/contesttree.json`);
+        const response = await fetch(`${CLOUDFLARE_BASE_URL}${category}/contesttree.json`);
         const data = await response.json();
         _state.contestTrees[category] = _tree.parseContestTree(data, '');
         

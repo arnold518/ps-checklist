@@ -54,8 +54,9 @@ export function updateProgressBar(progressContainer, problemStats) {
             <div>Percentage: ${percentage}%</div>
         `;
         hoverBox.classList.add('show');
-        hoverBox.style.left = `${e.clientX + 10}px`;
-        hoverBox.style.top = `${e.clientY + 10}px`;
+        // CSS transform: translate(-50%, -120%) centers horizontally and positions above cursor
+        hoverBox.style.left = `${e.clientX}px`;
+        hoverBox.style.top = `${e.clientY}px`;
     };
 
     // Update each status segment (0: Not Attempted, 1: Attempted, 2: Solved, 3: Reviewed)

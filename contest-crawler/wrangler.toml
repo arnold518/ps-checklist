@@ -1,0 +1,24 @@
+name = "contest-crawler"
+main = "src/index.js"
+compatibility_date = "2025-12-25"
+
+[[r2_buckets]]
+binding = "CONTEST_BUCKET"
+bucket_name = "ps-checklist-data"
+
+[durable_objects]
+bindings = [
+  { name = "JOB_QUEUE", class_name = "JobQueueDO" }
+]
+
+# free-plan Durable Objects need migrations in newer wrangler
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["JobQueueDO"]
+
+[vars]
+API_TOKEN = "CHANGE_ME_LONG_RANDOM"
+
+# QOJ credentials should be set as secrets:
+# wrangler secret put QOJ_USERNAME
+# wrangler secret put QOJ_PASSWORD

@@ -259,13 +259,47 @@ function getFriendlyAuthError(errorCode) {
 
 // ========== Auth State Listener ==========
 
-firebase.auth().onAuthStateChanged(user => {
+// Promise that resolves when auth state is first determined
+let authStateResolve = null;
+const authStateReady = new Promise(resolve => {
+    authStateResolve = resolve;
+});
+
+// Track if initial auth state has been determined
+let authStateInitialized = false;
+
+/**
+ * Wait for Firebase auth state to be ready
+ * @returns {Promise} Resolves when auth state is determined
+ */
+export function waitForAuthState() {
+    return authStateReady;
+}
+
+firebase.auth().onAuthStateChanged(async user => {
+    const wasInitialized = authStateInitialized;
+    authStateInitialized = true;
+
     if (user) {
         console.log('User signed in:', user.email);
-        _state.clearUserData();
-        _state.fetchUserData();
+        // Load user data (only on initial load or mid-session login)
+        if (!wasInitialized) {
+            // Initial auth state determination - load data
+            console.log('Initial auth state ready, loading user data...');
+            await _state.fetchUserData();
+            authStateResolve(); // Signal that auth + data is ready
+        } else {
+            // Mid-session login
+            console.log('Mid-session login detected, fetching user data...');
+            _state.clearUserData();
+            await _state.fetchUserData();
+        }
     } else {
+        console.log('User signed out');
         _state.clearUserData();
+        if (!wasInitialized) {
+            authStateResolve(); // Signal ready even if not logged in
+        }
     }
 });
 

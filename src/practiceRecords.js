@@ -28,7 +28,28 @@ export function createPracticeRecordsPage() {
     mainContent.innerHTML = `
         <div class="content-header">
             <h1>Practice Records</h1>
-            <button id="add-codeforces-btn" class="add-codeforces-btn">+ Add Codeforces Contest</button>
+            <div class="add-contest-dropdown">
+                <button id="add-contest-btn" class="add-contest-btn">
+                    <span>+ Add Contest</span>
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor">
+                        <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <div id="add-contest-menu" class="add-contest-menu">
+                    <button class="menu-item" data-judge="codeforces">
+                        <span class="judge-icon cf">CF</span>
+                        <span>Codeforces</span>
+                    </button>
+                    <button class="menu-item" data-judge="qoj">
+                        <span class="judge-icon qoj">QOJ</span>
+                        <span>QOJ</span>
+                    </button>
+                    <button class="menu-item" data-judge="boj">
+                        <span class="judge-icon boj">BOJ</span>
+                        <span>BOJ</span>
+                    </button>
+                </div>
+            </div>
         </div>
         <div id="practice-records-container" class="practice-records-container">
             <div id="add-record-form-container"></div>
@@ -36,8 +57,36 @@ export function createPracticeRecordsPage() {
         </div>
     `;
 
-    // Add event listener for Add Codeforces button
-    document.getElementById('add-codeforces-btn').addEventListener('click', showAddCodeforcesForm);
+    // Add event listeners for dropdown
+    const dropdownBtn = document.getElementById('add-contest-btn');
+    const dropdownMenu = document.getElementById('add-contest-menu');
+
+    dropdownBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        dropdownMenu.classList.toggle('show');
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.add-contest-dropdown')) {
+            dropdownMenu.classList.remove('show');
+        }
+    });
+
+    // Handle menu item clicks
+    dropdownMenu.querySelectorAll('.menu-item:not(.disabled)').forEach(item => {
+        item.addEventListener('click', () => {
+            dropdownMenu.classList.remove('show');
+            const judge = item.dataset.judge;
+            if (judge === 'codeforces') {
+                showAddCodeforcesForm();
+            } else if (judge === 'qoj') {
+                showAddQOJForm();
+            } else if (judge === 'boj') {
+                showAddBOJForm();
+            }
+        });
+    });
 
     // Render add record form if pending contest
     if (_state.practiceRecordsState.pendingContestId) {
@@ -291,8 +340,9 @@ export function renderPracticeRecord(recordId, record) {
     const headerRow = document.createElement('tr');
 
     const contestHeader = document.createElement('th');
-    // Show "Contest" for Codeforces, "Year" for others
-    contestHeader.textContent = contest.source === 'codeforces' ? 'Contest' : 'Year';
+    // Show "ID" for external judges (CF, BOJ, QOJ), "Year" for internal contests
+    const externalSources = ['codeforces', 'boj', 'qoj'];
+    contestHeader.textContent = externalSources.includes(contest.source) ? 'ID' : 'Year';
     headerRow.appendChild(contestHeader);
 
     // Add individual problem ID headers
@@ -378,10 +428,30 @@ function handleDeleteRecord(recordId) {
 // ========== Codeforces Integration ==========
 
 /**
- * Cloudflare Worker URL for fetching contest materials
- * Set to null to disable announcement/editorial fetching
+ * Contest Crawler API URL
  */
-const WORKER_URL = 'https://cf-crawler.arnoldpark03.workers.dev';
+const CRAWLER_API_URL = 'https://contest-crawler.arnoldpark03.workers.dev';
+
+/**
+ * API Token for contest-crawler (required for enqueue endpoints)
+ */
+const CRAWLER_API_TOKEN = 'CHANGE_ME_LONG_RANDOM';
+
+/**
+ * Polling interval for job status (ms)
+ */
+const POLL_INTERVAL = 2000;
+
+/**
+ * Maximum polling attempts before timeout
+ */
+const MAX_POLL_ATTEMPTS = 30; // 60 seconds max
+
+/**
+ * Status callback for UI updates during fetch
+ * @callback StatusCallback
+ * @param {string} message - Status message to display
+ */
 
 /**
  * Parse Codeforces URL or contest ID
@@ -407,49 +477,202 @@ function parseCodeforcesInput(input) {
 }
 
 /**
- * Fetch complete contest data from Cloudflare Worker
- * The worker fetches from both Codeforces API and HTML to get:
- * - Contest name and problems (from API)
- * - Announcement, editorial, and all contest materials (from HTML)
+ * Get the R2 cache key for a Codeforces contest
+ * @param {string} contestId - Contest ID
+ * @param {boolean} isGym - Whether it's a gym contest
+ * @returns {string} R2 object key
+ */
+function getCacheKey(contestId, isGym) {
+    const contestType = isGym ? 'gym' : 'contest';
+    return `cache/cf/${contestType}/${contestId}.json`;
+}
+
+/**
+ * Check if contest data is cached in R2
+ * @param {string} cacheKey - R2 object key
+ * @returns {Promise<Object|null>} Cached data or null if not found
+ */
+async function checkCache(cacheKey) {
+    try {
+        const encodedKey = encodeURIComponent(cacheKey);
+        const response = await fetch(`${CRAWLER_API_URL}/obj/${encodedKey}`);
+
+        if (response.ok) {
+            const data = await response.json();
+            if (!data.error) {
+                console.log('✅ Cache hit:', cacheKey);
+                return data;
+            }
+        }
+        console.log('📭 Cache miss:', cacheKey);
+        return null;
+    } catch (error) {
+        console.log('📭 Cache check failed:', error.message);
+        return null;
+    }
+}
+
+/**
+ * Enqueue a Codeforces crawl job
+ * @param {string} contestId - Contest ID
+ * @param {boolean} isGym - Whether it's a gym contest
+ * @param {string} cacheKey - R2 output key
+ * @returns {Promise<string>} Job ID
+ */
+async function enqueueJob(contestId, isGym, cacheKey) {
+    const contestType = isGym ? 'gym' : 'contest';
+    const cfUrl = `https://codeforces.com/${contestType}/${contestId}`;
+
+    const response = await fetch(`${CRAWLER_API_URL}/enqueue/fetch/cf?token=${CRAWLER_API_TOKEN}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            url: cfUrl,
+            outputKey: cacheKey
+        })
+    });
+
+    if (!response.ok) {
+        const errorText = await response.text();
+        throw new Error(`Failed to enqueue job: ${response.status} - ${errorText}`);
+    }
+
+    const result = await response.json();
+
+    if (!result.ok) {
+        throw new Error(result.error || 'Failed to enqueue job');
+    }
+
+    console.log('📤 Job enqueued:', result.jobId);
+    return result.jobId;
+}
+
+/**
+ * Poll job status until completion
+ * @param {string} jobId - Job ID
+ * @param {StatusCallback} [onStatus] - Optional callback for status updates
+ * @returns {Promise<Object>} Completed job data
+ */
+async function pollJobStatus(jobId, onStatus) {
+    for (let attempt = 0; attempt < MAX_POLL_ATTEMPTS; attempt++) {
+        const response = await fetch(`${CRAWLER_API_URL}/job?id=${jobId}`);
+        const job = await response.json();
+
+        console.log(`🔄 Poll ${attempt + 1}/${MAX_POLL_ATTEMPTS}:`, job);
+
+        if (job.status === 'DONE') {
+            console.log('✅ Job completed:', jobId, job);
+            return job;
+        }
+
+        if (job.status === 'FAILED') {
+            console.error('❌ Job failed:', job);
+            throw new Error(job.error || 'Job failed');
+        }
+
+        // Update UI with current status
+        if (onStatus) {
+            if (job.status === 'QUEUED') {
+                onStatus(`Waiting in queue... (${attempt + 1})`);
+            } else if (job.status === 'RUNNING') {
+                onStatus(`Crawling contest data... (${attempt + 1})`);
+            }
+        }
+
+        // Wait before next poll
+        await new Promise(resolve => setTimeout(resolve, POLL_INTERVAL));
+    }
+
+    throw new Error('Job timed out after ' + MAX_POLL_ATTEMPTS + ' attempts');
+}
+
+/**
+ * Fetch contest data from R2 after job completion
+ * @param {string} outputKey - R2 object key
+ * @returns {Promise<Object>} Contest data
+ */
+async function fetchJobResult(outputKey) {
+    const encodedKey = encodeURIComponent(outputKey);
+    const response = await fetch(`${CRAWLER_API_URL}/obj/${encodedKey}`);
+
+    if (!response.ok) {
+        throw new Error(`Failed to fetch result: ${response.status}`);
+    }
+
+    const data = await response.json();
+
+    if (data.error) {
+        throw new Error(data.error);
+    }
+
+    return data;
+}
+
+/**
+ * Fetch complete contest data using contest-crawler API
+ * Uses R2 cache when available, otherwise enqueues a crawl job
  *
  * @param {string} contestId - Contest ID
  * @param {boolean} isGym - Whether it's a gym contest
+ * @param {StatusCallback} [onStatus] - Optional callback for status updates
  * @returns {Promise<Object>} Complete contest object ready to use
  */
-async function fetchCodeforcesContestData(contestId, isGym = false) {
-    if (!WORKER_URL) {
-        throw new Error('Cloudflare Worker URL not configured');
-    }
+async function fetchCodeforcesContestData(contestId, isGym = false, onStatus) {
+    const cacheKey = getCacheKey(contestId, isGym);
 
-    const contestType = isGym ? 'gym' : 'contest';
-
-    try {
-        const response = await fetch(`${WORKER_URL}?contestId=${contestId}&type=${contestType}`);
-
-        if (!response.ok) {
-            throw new Error(`Worker returned ${response.status}: ${response.statusText}`);
-        }
-
-        const contestData = await response.json();
-
-        if (contestData.error) {
-            throw new Error(contestData.error);
-        }
-
-        console.log('✅ Fetched contest data from worker:', {
-            id: contestData.id,
-            name: contestData.name,
-            problems: contestData.problems?.length || 0,
-            materials: contestData.materials?.length || 0,
-            hasAnnouncement: !!contestData.link?.official,
-            hasEditorial: !!contestData.link?.editorials
+    // Step 1: Check cache
+    if (onStatus) onStatus('Checking cache...');
+    const cached = await checkCache(cacheKey);
+    if (cached) {
+        console.log('✅ Using cached contest data:', {
+            id: cached.id,
+            name: cached.name,
+            problems: cached.problems?.length || 0
         });
-
-        return contestData;
-    } catch (error) {
-        console.error('❌ Worker fetch failed:', error);
-        throw error;
+        return cached;
     }
+
+    // Step 2: Enqueue crawl job
+    if (onStatus) onStatus('Queuing crawl job...');
+    const jobId = await enqueueJob(contestId, isGym, cacheKey);
+
+    // Step 3: Poll until done
+    const job = await pollJobStatus(jobId, onStatus);
+
+    // Step 4: Fetch result
+    if (onStatus) onStatus('Fetching result...');
+    const contestData = await fetchJobResult(job.outputKey);
+
+    console.log('✅ Fetched contest data:', {
+        id: contestData.id,
+        name: contestData.name,
+        problems: contestData.problems?.length || 0,
+        materials: contestData.materials?.length || 0,
+        hasAnnouncement: !!contestData.link?.official,
+        hasEditorial: !!contestData.link?.editorials
+    });
+
+    return contestData;
+}
+
+/**
+ * Recursively remove undefined values from an object (Firestore doesn't accept undefined)
+ * @param {Object} obj - Object to clean
+ * @returns {Object} Cleaned object
+ */
+function removeUndefined(obj) {
+    if (obj === null || obj === undefined) return null;
+    if (typeof obj !== 'object') return obj;
+    if (Array.isArray(obj)) {
+        return obj.map(item => removeUndefined(item)).filter(item => item !== undefined);
+    }
+    const cleaned = {};
+    for (const [key, value] of Object.entries(obj)) {
+        if (value !== undefined) {
+            cleaned[key] = removeUndefined(value);
+        }
+    }
+    return cleaned;
 }
 
 /**
@@ -457,38 +680,89 @@ async function fetchCodeforcesContestData(contestId, isGym = false) {
  * @param {string} contestId - Contest ID
  * @param {boolean} isGym - Whether it's a gym contest
  * @param {string} date - Date string (YYYY-MM-DD)
+ * @param {StatusCallback} [onStatus] - Optional callback for status updates
  */
-export async function addCodeforcesContest(contestId, isGym, date) {
+export async function addCodeforcesContest(contestId, isGym, date, onStatus) {
     try {
-        // Fetch complete contest data from worker
-        // Worker returns a fully-formed contest object
-        const contest = await fetchCodeforcesContestData(contestId, isGym);
+        // Fetch complete contest data from contest-crawler API
+        // Uses R2 cache when available, otherwise enqueues a crawl job
+        const contest = await fetchCodeforcesContestData(contestId, isGym, onStatus);
 
-        const internalContestId = contest.id;
+        // Construct internal ID (crawler returns contestId as numeric, we need full path)
+        const contestType = isGym ? 'Gym' : 'Contest';
+        const internalContestId = contest.id || `Codeforces > ${contestType} > ${contest.contestId || contestId}`;
+
+        // Normalize contest object for in-memory use
+        contest.id = internalContestId;
+        contest.source = 'codeforces';
+        contest.year = contest.contestId || contestId;  // Use contest number as "year" for display
+        contest.problems = contest.problems.map(p => ({
+            ...p,
+            CF: p.CF || p.statementUrl || `https://codeforces.com/${isGym ? 'gym' : 'contest'}/${contestId}/problem/${p.id}`
+        }));
 
         // Add to contest database (in-memory)
         _state.contestDatabase[internalContestId] = contest;
         console.log('✅ Added to contestDatabase:', internalContestId);
 
         // Save to user's Codeforces contests (persisted to Firestore)
-        // Create a clean copy without status/difficulty fields that might be added later
+        // Create a clean copy matching ICPC structure
+        const cfBaseUrl = `https://codeforces.com/${isGym ? 'gym' : 'contest'}/${contestId}`;
+
+        // Build link object (matching ICPC structure)
+        const link = {
+            CF: contest.link?.contest || cfBaseUrl,
+            statements: contest.link?.statements || `${cfBaseUrl}/problems`,
+            standing: contest.link?.standings || `${cfBaseUrl}/standings`
+        };
+        // Add optional links if available
+        if (contest.link?.editorials) {
+            link.editorials = contest.link.editorials;
+        }
+        if (contest.link?.announcement) {
+            link.official = contest.link.announcement;
+        }
+
+        // Build crawled_data from materials (PDFs and attachments)
+        const crawled_data = {};
+        if (contest.materials && Array.isArray(contest.materials)) {
+            contest.materials.forEach(m => {
+                if (m.url && m.text) {
+                    const key = `cf-${m.text.replace(/[^a-zA-Z0-9]/g, '-')}`;
+                    crawled_data[key] = m.url;
+                }
+            });
+        }
+
         const cleanContest = {
-            ...contest,
+            id: internalContestId,
+            name: contest.name || `Contest ${contestId}`,
+            category: ['Codeforces', contestType],
+            year: String(contest.contestId || contestId),
+            source: 'codeforces',
+            sourceUrl: contest.sourceUrl || cfBaseUrl,
+            link,
             problems: contest.problems.map(p => ({
-                id: p.id,
-                title: p.title,
-                CF: p.CF
-                // Explicitly exclude status and difficulty fields
+                id: String(p.id || ''),
+                title: String(p.title || p.id || ''),
+                CF: String(p.CF || p.statementUrl || `${cfBaseUrl}/problem/${p.id}`)
             }))
         };
+
+        // Add crawled_data if not empty
+        if (Object.keys(crawled_data).length > 0) {
+            cleanContest.crawled_data = crawled_data;
+        }
+
+        // Debug: check for any remaining undefined
+        console.log('📋 cleanContest before save:', JSON.stringify(cleanContest, (k, v) => v === undefined ? '__UNDEFINED__' : v));
         _state.userCodeforcesContests[internalContestId] = cleanContest;
         console.log('✅ Added to userCodeforcesContests:', internalContestId);
         console.log('📊 Contest being saved:', {
             name: cleanContest.name,
             contestNum: cleanContest.contestNum,
             problemCount: cleanContest.problems.length,
-            firstProblem: cleanContest.problems[0],
-            materials: cleanContest.materials?.length || 0
+            firstProblem: cleanContest.problems[0]
         });
         console.log('📊 Current userCodeforcesContests:', Object.keys(_state.userCodeforcesContests));
 
@@ -560,17 +834,526 @@ async function handleAddCodeforcesContest() {
     // Show loading state
     addBtn.disabled = true;
     addBtn.textContent = 'Adding...';
-    statusEl.textContent = 'Fetching contest data...';
+    statusEl.textContent = 'Starting...';
     statusEl.className = 'status show';
 
+    // Status callback to update UI during fetch
+    const updateStatus = (message) => {
+        statusEl.textContent = message;
+    };
+
     try {
-        await addCodeforcesContest(parsed.id, parsed.isGym, date);
+        await addCodeforcesContest(parsed.id, parsed.isGym, date, updateStatus);
 
         // Success - re-render page
         statusEl.textContent = 'Contest added successfully!';
         statusEl.className = 'status success show';
 
         // Clear form and re-render timeline
+        setTimeout(() => {
+            document.getElementById('add-record-form-container').innerHTML = '';
+            createPracticeRecordsPage();
+        }, 1000);
+
+    } catch (error) {
+        statusEl.textContent = `Error: ${error.message}`;
+        statusEl.className = 'status error show';
+        addBtn.disabled = false;
+        addBtn.textContent = 'Add Contest';
+    }
+}
+
+// ========== QOJ Integration ==========
+
+/**
+ * Parse QOJ URL or contest ID
+ * @param {string} input - Contest ID or URL
+ * @returns {{id: string}|null}
+ */
+function parseQOJInput(input) {
+    input = input.trim();
+
+    // Try to match URL format: qoj.ac/contest/123
+    const contestMatch = input.match(/qoj\.ac\/contest\/(\d+)/);
+    if (contestMatch) return { id: contestMatch[1] };
+
+    // Try to parse as just a number
+    if (/^\d+$/.test(input)) {
+        return { id: input };
+    }
+
+    return null;
+}
+
+/**
+ * Get the R2 cache key for a QOJ contest
+ */
+function getQOJCacheKey(contestId) {
+    return `cache/qoj/contest/${contestId}.json`;
+}
+
+/**
+ * Enqueue a QOJ crawl job
+ */
+async function enqueueQOJJob(contestId, cacheKey) {
+    const qojUrl = `https://qoj.ac/contest/${contestId}`;
+
+    const response = await fetch(`${CRAWLER_API_URL}/enqueue/fetch/qoj?token=${CRAWLER_API_TOKEN}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            url: qojUrl,
+            outputKey: cacheKey
+        })
+    });
+
+    if (!response.ok) {
+        const errorText = await response.text();
+        throw new Error(`Failed to enqueue job: ${response.status} - ${errorText}`);
+    }
+
+    const result = await response.json();
+
+    if (!result.ok) {
+        throw new Error(result.error || 'Failed to enqueue job');
+    }
+
+    console.log('📤 QOJ Job enqueued:', result.jobId);
+    return result.jobId;
+}
+
+/**
+ * Fetch QOJ contest data
+ */
+async function fetchQOJContestData(contestId, onStatus) {
+    const cacheKey = getQOJCacheKey(contestId);
+
+    // Step 1: Check cache
+    if (onStatus) onStatus('Checking cache...');
+    const cached = await checkCache(cacheKey);
+    if (cached) {
+        console.log('✅ Using cached QOJ contest data:', cached.name);
+        return cached;
+    }
+
+    // Step 2: Enqueue crawl job
+    if (onStatus) onStatus('Queuing crawl job...');
+    const jobId = await enqueueQOJJob(contestId, cacheKey);
+
+    // Step 3: Poll until done
+    const job = await pollJobStatus(jobId, onStatus);
+
+    // Step 4: Fetch result
+    if (onStatus) onStatus('Fetching result...');
+    const contestData = await fetchJobResult(job.outputKey);
+
+    console.log('✅ Fetched QOJ contest data:', contestData.name);
+    return contestData;
+}
+
+/**
+ * Add QOJ contest to database and practice records
+ */
+export async function addQOJContest(contestId, date, onStatus) {
+    try {
+        const contest = await fetchQOJContestData(contestId, onStatus);
+
+        console.log('📋 Raw QOJ contest data:', JSON.stringify(contest, null, 2));
+
+        // Construct internal ID
+        const internalContestId = `QOJ > Contest > ${contest.contestId || contestId}`;
+        const qojBaseUrl = `https://qoj.ac/contest/${contest.contestId || contestId}`;
+
+        // Normalize problems - QOJ returns: {id, title, problemId, link}
+        const normalizedProblems = (contest.problems || []).map(p => ({
+            id: String(p.id || ''),
+            title: String(p.title || p.id || ''),
+            QOJ: String(p.link || `${qojBaseUrl}/problem/${p.problemId || p.id}`)
+        }));
+
+        // Build link object (matching ICPC structure)
+        const link = {
+            QOJ: contest.link?.contest || qojBaseUrl,
+            standing: contest.link?.standings || `${qojBaseUrl}/standings`
+        };
+        // Add optional links if available
+        if (contest.link?.statements) {
+            link.statements = contest.link.statements;
+        }
+        if (contest.link?.editorials) {
+            link.editorials = contest.link.editorials;
+        }
+
+        // Build crawled_data from attachments
+        const crawled_data = {};
+        if (contest.attachments && Array.isArray(contest.attachments)) {
+            contest.attachments.forEach(a => {
+                if (a.url && a.text) {
+                    const key = `qoj-${a.text.replace(/[^a-zA-Z0-9]/g, '-')}`;
+                    crawled_data[key] = a.url;
+                }
+            });
+        }
+
+        // Create clean contest matching ICPC structure
+        const cleanContest = {
+            id: internalContestId,
+            name: String(contest.name || `QOJ Contest ${contestId}`),
+            category: contest.category || ['QOJ', 'Contest'],
+            year: String(contest.contestId || contestId),
+            source: 'qoj',
+            sourceUrl: String(contest.sourceUrl || qojBaseUrl),
+            link,
+            problems: normalizedProblems
+        };
+
+        // Add crawled_data if not empty
+        if (Object.keys(crawled_data).length > 0) {
+            cleanContest.crawled_data = crawled_data;
+        }
+
+        // Add to contest database (in-memory)
+        _state.contestDatabase[internalContestId] = cleanContest;
+        console.log('✅ Added QOJ to contestDatabase:', internalContestId);
+
+        // Save to Firestore
+        console.log('📋 QOJ cleanContest before save:', JSON.stringify(cleanContest, (k, v) => v === undefined ? '__UNDEFINED__' : v));
+        _state.userCodeforcesContests[internalContestId] = cleanContest;
+        _state.saveUserCodeforcesContests();
+        _state.addPracticeRecord(internalContestId, date);
+
+        console.log('✅ QOJ contest fully added:', internalContestId);
+        return internalContestId;
+    } catch (error) {
+        console.error('❌ Error adding QOJ contest:', error);
+        throw error;
+    }
+}
+
+/**
+ * Show form to add QOJ contest
+ */
+export function showAddQOJForm() {
+    const container = document.getElementById('add-record-form-container');
+
+    container.innerHTML = `
+        <div class="add-record-form">
+            <h2>Add QOJ Contest</h2>
+            <div class="form-group">
+                <label for="qoj-contest-input">Contest ID or URL:</label>
+                <input type="text" id="qoj-contest-input" placeholder="e.g., 1234 or https://qoj.ac/contest/1234" />
+                <div class="input-hint">Enter a QOJ contest ID (e.g., 1234) or full URL</div>
+            </div>
+            <div class="form-group">
+                <label for="qoj-record-date">Date:</label>
+                <input type="date" id="qoj-record-date" value="${new Date().toISOString().split('T')[0]}" />
+            </div>
+            <div class="form-buttons">
+                <button id="qoj-add-btn" class="primary-btn">Add Contest</button>
+                <button id="qoj-cancel-btn" class="secondary-btn">Cancel</button>
+            </div>
+            <div id="qoj-status" class="status"></div>
+        </div>
+    `;
+
+    document.getElementById('qoj-add-btn').addEventListener('click', handleAddQOJContest);
+    document.getElementById('qoj-cancel-btn').addEventListener('click', () => {
+        container.innerHTML = '';
+    });
+}
+
+/**
+ * Handle adding QOJ contest
+ */
+async function handleAddQOJContest() {
+    const input = document.getElementById('qoj-contest-input').value;
+    const date = document.getElementById('qoj-record-date').value;
+    const statusEl = document.getElementById('qoj-status');
+    const addBtn = document.getElementById('qoj-add-btn');
+
+    const parsed = parseQOJInput(input);
+    if (!parsed) {
+        statusEl.textContent = 'Invalid contest ID or URL';
+        statusEl.className = 'status error show';
+        return;
+    }
+
+    addBtn.disabled = true;
+    addBtn.textContent = 'Adding...';
+    statusEl.textContent = 'Starting...';
+    statusEl.className = 'status show';
+
+    const updateStatus = (message) => {
+        statusEl.textContent = message;
+    };
+
+    try {
+        await addQOJContest(parsed.id, date, updateStatus);
+
+        statusEl.textContent = 'Contest added successfully!';
+        statusEl.className = 'status success show';
+
+        setTimeout(() => {
+            document.getElementById('add-record-form-container').innerHTML = '';
+            createPracticeRecordsPage();
+        }, 1000);
+
+    } catch (error) {
+        statusEl.textContent = `Error: ${error.message}`;
+        statusEl.className = 'status error show';
+        addBtn.disabled = false;
+        addBtn.textContent = 'Add Contest';
+    }
+}
+
+// ========== BOJ Integration ==========
+
+/**
+ * Parse BOJ URL or category ID
+ * @param {string} input - Category ID or URL
+ * @returns {{id: string}|null}
+ */
+function parseBOJInput(input) {
+    input = input.trim();
+
+    // Try to match URL format: acmicpc.net/category/detail/123 or /category/123
+    const detailMatch = input.match(/acmicpc\.net\/category\/detail\/(\d+)/);
+    if (detailMatch) return { id: detailMatch[1] };
+
+    const categoryMatch = input.match(/acmicpc\.net\/category\/(\d+)/);
+    if (categoryMatch) return { id: categoryMatch[1] };
+
+    // Try to parse as just a number
+    if (/^\d+$/.test(input)) {
+        return { id: input };
+    }
+
+    return null;
+}
+
+/**
+ * Get the R2 cache key for a BOJ category
+ */
+function getBOJCacheKey(categoryId) {
+    return `cache/boj/category/${categoryId}.json`;
+}
+
+/**
+ * Enqueue a BOJ crawl job
+ */
+async function enqueueBOJJob(categoryId, cacheKey) {
+    const bojUrl = `https://www.acmicpc.net/category/detail/${categoryId}`;
+
+    const response = await fetch(`${CRAWLER_API_URL}/enqueue/fetch/boj?token=${CRAWLER_API_TOKEN}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            url: bojUrl,
+            outputKey: cacheKey
+        })
+    });
+
+    if (!response.ok) {
+        const errorText = await response.text();
+        throw new Error(`Failed to enqueue job: ${response.status} - ${errorText}`);
+    }
+
+    const result = await response.json();
+
+    if (!result.ok) {
+        throw new Error(result.error || 'Failed to enqueue job');
+    }
+
+    console.log('📤 BOJ Job enqueued:', result.jobId);
+    return result.jobId;
+}
+
+/**
+ * Fetch BOJ contest data
+ */
+async function fetchBOJContestData(categoryId, onStatus) {
+    const cacheKey = getBOJCacheKey(categoryId);
+
+    // Step 1: Check cache
+    if (onStatus) onStatus('Checking cache...');
+    const cached = await checkCache(cacheKey);
+    if (cached) {
+        console.log('✅ Using cached BOJ contest data:', cached.name);
+        return cached;
+    }
+
+    // Step 2: Enqueue crawl job
+    if (onStatus) onStatus('Queuing crawl job...');
+    const jobId = await enqueueBOJJob(categoryId, cacheKey);
+
+    // Step 3: Poll until done
+    const job = await pollJobStatus(jobId, onStatus);
+
+    // Step 4: Fetch result
+    if (onStatus) onStatus('Fetching result...');
+    const contestData = await fetchJobResult(job.outputKey);
+
+    console.log('✅ Fetched BOJ contest data:', contestData.name);
+    return contestData;
+}
+
+/**
+ * Add BOJ contest to database and practice records
+ */
+export async function addBOJContest(categoryId, date, onStatus) {
+    try {
+        const contest = await fetchBOJContestData(categoryId, onStatus);
+
+        console.log('📋 Raw BOJ contest data:', JSON.stringify(contest, null, 2));
+
+        // Construct internal ID
+        const internalContestId = `BOJ > Category > ${contest.categoryId || categoryId}`;
+        const bojBaseUrl = `https://www.acmicpc.net/category/detail/${contest.categoryId || categoryId}`;
+
+        // Get problems (BOJ may have divisions or flat problems)
+        let rawProblems = contest.problems || [];
+        if (contest.divisions && contest.divisions.length > 0) {
+            // Flatten divisions into single problem list
+            rawProblems = contest.divisions.flatMap(div => div.problems || []);
+        }
+
+        // Normalize problems - BOJ returns: {number, letter, title, link}
+        // Use letter as id if available (like ICPC "A", "B"), otherwise use number
+        const normalizedProblems = rawProblems.map((p, idx) => ({
+            id: String(p.letter || p.number || idx + 1),
+            title: String(p.title || p.number || ''),
+            BOJ: String(p.link || `https://www.acmicpc.net/problem/${p.number || p.id}`)
+        }));
+
+        // Build link object (matching ICPC structure)
+        const link = {
+            BOJ: bojBaseUrl
+        };
+
+        // Add external links if available
+        if (contest.externalLinks && Array.isArray(contest.externalLinks)) {
+            contest.externalLinks.forEach(ext => {
+                if (ext.url && ext.text) {
+                    // Try to identify the link type
+                    const textLower = ext.text.toLowerCase();
+                    if (textLower.includes('codeforces') || ext.url.includes('codeforces.com')) {
+                        link.CF = ext.url;
+                    } else if (textLower.includes('qoj') || ext.url.includes('qoj.ac')) {
+                        link.QOJ = ext.url;
+                    } else if (textLower.includes('standing') || textLower.includes('scoreboard')) {
+                        link.standing = ext.url;
+                    } else if (textLower.includes('editorial') || textLower.includes('solution')) {
+                        link.editorials = ext.url;
+                    } else if (textLower.includes('statement') || textLower.includes('problem')) {
+                        link.statements = ext.url;
+                    }
+                }
+            });
+        }
+
+        // Build category path if available
+        const category = contest.categoryPath && contest.categoryPath.length > 0
+            ? ['BOJ', ...contest.categoryPath]
+            : ['BOJ', 'Category'];
+
+        // Create clean contest matching ICPC structure
+        const cleanContest = {
+            id: internalContestId,
+            name: String(contest.name || `BOJ Category ${categoryId}`),
+            category,
+            year: String(contest.categoryId || categoryId),
+            source: 'boj',
+            sourceUrl: String(contest.sourceUrl || bojBaseUrl),
+            link,
+            problems: normalizedProblems
+        };
+
+        // Add shortCode if available
+        if (contest.shortCode) {
+            cleanContest.shortCode = contest.shortCode;
+        }
+
+        // Add to contest database (in-memory)
+        _state.contestDatabase[internalContestId] = cleanContest;
+        console.log('✅ Added BOJ to contestDatabase:', internalContestId);
+
+        // Save to Firestore
+        console.log('📋 BOJ cleanContest before save:', JSON.stringify(cleanContest, (k, v) => v === undefined ? '__UNDEFINED__' : v));
+        _state.userCodeforcesContests[internalContestId] = cleanContest;
+        _state.saveUserCodeforcesContests();
+        _state.addPracticeRecord(internalContestId, date);
+
+        console.log('✅ BOJ contest fully added:', internalContestId);
+        return internalContestId;
+    } catch (error) {
+        console.error('❌ Error adding BOJ contest:', error);
+        throw error;
+    }
+}
+
+/**
+ * Show form to add BOJ contest
+ */
+export function showAddBOJForm() {
+    const container = document.getElementById('add-record-form-container');
+
+    container.innerHTML = `
+        <div class="add-record-form">
+            <h2>Add BOJ Contest</h2>
+            <div class="form-group">
+                <label for="boj-contest-input">Category ID or URL:</label>
+                <input type="text" id="boj-contest-input" placeholder="e.g., 3948 or https://www.acmicpc.net/category/detail/3948" />
+                <div class="input-hint">Enter a BOJ category ID (e.g., 3948) or full URL</div>
+            </div>
+            <div class="form-group">
+                <label for="boj-record-date">Date:</label>
+                <input type="date" id="boj-record-date" value="${new Date().toISOString().split('T')[0]}" />
+            </div>
+            <div class="form-buttons">
+                <button id="boj-add-btn" class="primary-btn">Add Contest</button>
+                <button id="boj-cancel-btn" class="secondary-btn">Cancel</button>
+            </div>
+            <div id="boj-status" class="status"></div>
+        </div>
+    `;
+
+    document.getElementById('boj-add-btn').addEventListener('click', handleAddBOJContest);
+    document.getElementById('boj-cancel-btn').addEventListener('click', () => {
+        container.innerHTML = '';
+    });
+}
+
+/**
+ * Handle adding BOJ contest
+ */
+async function handleAddBOJContest() {
+    const input = document.getElementById('boj-contest-input').value;
+    const date = document.getElementById('boj-record-date').value;
+    const statusEl = document.getElementById('boj-status');
+    const addBtn = document.getElementById('boj-add-btn');
+
+    const parsed = parseBOJInput(input);
+    if (!parsed) {
+        statusEl.textContent = 'Invalid category ID or URL';
+        statusEl.className = 'status error show';
+        return;
+    }
+
+    addBtn.disabled = true;
+    addBtn.textContent = 'Adding...';
+    statusEl.textContent = 'Starting...';
+    statusEl.className = 'status show';
+
+    const updateStatus = (message) => {
+        statusEl.textContent = message;
+    };
+
+    try {
+        await addBOJContest(parsed.id, date, updateStatus);
+
+        statusEl.textContent = 'Contest added successfully!';
+        statusEl.className = 'status success show';
+
         setTimeout(() => {
             document.getElementById('add-record-form-container').innerHTML = '';
             createPracticeRecordsPage();

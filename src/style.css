@@ -1120,22 +1120,102 @@ body {
     min-height: 0;
 }
 
-/* Add Codeforces Button */
-.add-codeforces-btn {
+/* Add Contest Dropdown */
+.add-contest-dropdown {
+    position: relative;
+}
+
+.add-contest-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     background-color: var(--primary-color);
     color: white;
     border: none;
-    padding: 10px 20px;
-    border-radius: 6px;
+    padding: 10px 16px;
+    border-radius: 8px;
     font-weight: 500;
     cursor: pointer;
     transition: background-color 0.2s;
-    font-size: 0.95rem;
-    margin-left: 20px;
+    font-size: 0.9rem;
 }
 
-.add-codeforces-btn:hover {
+.add-contest-btn:hover {
     background-color: var(--primary-dark);
+}
+
+.add-contest-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    min-width: 180px;
+    padding: 6px;
+    z-index: 100;
+}
+
+.add-contest-menu.show {
+    display: block;
+}
+
+.add-contest-menu .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    background: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    transition: background-color 0.15s;
+}
+
+.add-contest-menu .menu-item:hover:not(.disabled) {
+    background-color: var(--hover-color, #f5f5f5);
+}
+
+.add-contest-menu .menu-item.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.judge-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: white;
+}
+
+.judge-icon.cf {
+    background: linear-gradient(135deg, #1a8cff, #0066cc);
+}
+
+.judge-icon.qoj {
+    background: linear-gradient(135deg, #9b59b6, #8e44ad);
+}
+
+.judge-icon.boj {
+    background: linear-gradient(135deg, #27ae60, #1e8449);
+}
+
+.coming-soon {
+    margin-left: auto;
+    font-size: 0.7rem;
+    color: #999;
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 4px;
 }
 
 .content-header {
