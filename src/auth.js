@@ -2,6 +2,7 @@
 import * as store from './userStore.js';
 import {config} from './api.js';
 import * as cloud from './cloudAuth.js';
+import {showJudgeSync} from './judgeSync.js';
 
 let isLogin = true;
 
@@ -47,6 +48,7 @@ export function showAccount() {
             });
             main.querySelector('.auth-container').appendChild(form);
         }
+        showJudgeSync(main.querySelector('.auth-container'));
         return;
     }
     main.innerHTML = `<div class="auth-container">

@@ -56,6 +56,10 @@ async function restore() {
     model.loadUserState(data);
 }
 
+export async function reloadUserData() {
+    if (user) await restore();
+}
+
 export async function initialize(catalog, callback) {
     baseCatalog = catalog;
     onChange = callback;

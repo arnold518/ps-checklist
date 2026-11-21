@@ -5,6 +5,7 @@ import {JUDGE_LINKS, PROBLEM_STATES} from './constants.js';
 import * as store from './userStore.js';
 import * as ui from './ui.js';
 import {addDifficultyControls} from './problemExtras.js';
+import {showProblemSubmissions} from './judgeSync.js';
 
 function addProblemLinks(panel, problem, materials) {
     const links = document.createElement('div');
@@ -51,6 +52,7 @@ function createStatusControl(problemId) {
         button.textContent = PROBLEM_STATES[status];
     };
     update();
+    row.addEventListener('progresssync', update);
     button.addEventListener('click', async () => {
         button.disabled = true;
         try {
@@ -112,7 +114,8 @@ export function handleProblemClick(problemCell) {
         close();
     });
     header.append(titleContainer, closeButton);
-    problemInfo.append(header, createStatusControl(problem.id));
+    const statusControl = createStatusControl(problem.id);
+    problemInfo.append(header, statusControl);
 
     const difficulty = document.createElement('div');
     difficulty.className = 'problem-info-difficulty';
@@ -121,6 +124,15 @@ export function handleProblemClick(problemCell) {
     const materials = (contest.data.problemMaterials || []).filter(item => item.problemId === problem.id);
     addProblemLinks(problemInfo, problem, materials);
     addDifficultyControls(difficulty, problem.id);
+    if (store.user && (problem.link.cf || problem.link.atcoder || problem.link.boj || problem.bojParts?.length)) {
+        showProblemSubmissions(problemInfo, problem, value => {
+            if (Number.isInteger(value) && value > (_state.problemProgress.get(problem.id) || 0)) {
+                _state.problemProgress.set(problem.id, value);
+                statusControl.dispatchEvent(new Event('progresssync'));
+                ui.refreshProgress();
+            }
+        });
+    }
 
     problemInfo.classList.add('active');
     name.focus({preventScroll: true});

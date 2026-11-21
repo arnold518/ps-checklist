@@ -153,7 +153,8 @@ class StorageApp:
             return True
         if route not in {'/catalog','/auth/session','/auth/login','/auth/signup','/auth/logout',
                          '/problem/difficulty','/problem/difficulties',difficulty_refresh_route,'/operation/result',
-                         '/user/difficulty','/user/note',
+                         '/user/difficulty','/user/note','/user/judge-sync','/user/judge-sync/run',
+                         '/user/judge-sync/submissions',
                          '/user/state','/user/progress','/user/view','/user/practice','/user/practice/delete',
                          '/user/import','/user/saved/remove','/admin/catalog','/admin/derive',
                          '/admin/category','/admin/category/result','/admin/raw-imports','/admin/raw-imports/row',
@@ -239,6 +240,9 @@ class StorageApp:
                 if route.startswith('/admin/'):
                     from .admin import dispatch
                     result = dispatch(self,handler,method,route,body,queue,user)
+                elif route.startswith('/user/judge-sync'):
+                    from .judge_sync import dispatch
+                    result = dispatch(self, handler, method, route, body, token, user)
                 elif route == '/user/state' and method == 'GET':
                     result = self.rpc('public','deployment_state',{},token)
                     from .catalog_order import raw_order

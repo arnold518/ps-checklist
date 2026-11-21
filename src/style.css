@@ -1684,3 +1684,39 @@ textarea.admin-grid-input { display: block; resize: none; }
     #sidebar .resize-handle { display: none; }
     #main-content { min-width: 0; }
 }
+
+.judge-sync {
+    display: grid;
+    gap: 0.65rem;
+    margin-top: 1.5rem;
+}
+
+.judge-sync h2,
+.judge-sync h3,
+.judge-sync p {
+    margin: 0;
+}
+
+.judge-sync form {
+    display: grid;
+    gap: 0.45rem;
+    padding-block: 0.6rem;
+}
+
+.judge-sync ul {
+    padding-inline-start: 1.25rem;
+}
+
+.problem-info .submission-history {
+    flex-basis: 100%;
+    padding-block: 0.35rem;
+}
+
+.submission-history summary {
+    cursor: pointer;
+}
+
+.submission-history ul:empty,
+.submission-history p:empty {
+    display: none;
+}

@@ -287,6 +287,34 @@ async function route(request,env,url) {
     const path=url.pathname.slice('/api'.length);
     if(path==='/auth/session' && request.method==='GET') return ok({enabled:true,user:user?{id:user.id,email:user.email,isAdmin:admin(env,user)}:null});
     if(path==='/user/state' && request.method==='GET') { signed(user); return wrapped(await db(env,'public','deployment_state',{}, {token,stream:true})); }
+    if(path==='/user/judge-sync' && request.method==='GET') {
+        signed(user);
+        return ok(await db(env,'public','judge_connections',{}, {token}));
+    }
+    if(path==='/user/judge-sync/submissions' && request.method==='GET') {
+        signed(user);
+        const keys=[...url.searchParams.keys()];
+        const judge=url.searchParams.get('judge')??'cf';
+        const before=url.searchParams.get('before');
+        const problem=url.searchParams.get('problemId');
+        if(!['cf','atcoder'].includes(judge) || new Set(keys).size!==keys.length
+            || keys.some(key=>!['before','problemId','judge'].includes(key))
+            || (before!==null && !/^[1-9][0-9]{0,17}$/.test(before))) fail('Invalid submission query.');
+        return ok(await db(env,'public',judge==='atcoder'?'atcoder_submissions':'judge_submissions',{
+            p_before:before,p_problem_id:problem===null?null:id(problem)
+        },{token}));
+    }
+    if(['/user/judge-sync','/user/judge-sync/run'].includes(path) && request.method==='POST') {
+        signed(user);
+        const run=path.endsWith('/run');
+        const body=await bodyJson(request,4096);
+        exact(body,run?['judge']:['judge','handle']);
+        if(!['cf','boj','atcoder'].includes(body.judge)) fail('Choose a supported judge.');
+        if(!run && body.handle!==null && typeof body.handle!=='string') fail('Provide a valid handle.');
+        return ok(await db(env,'public','set_judge_connection',{
+            p_judge:body.judge,p_handle:run?null:body.handle?.trim()??null,p_run:run
+        },{token}));
+    }
     if(path==='/user/note') return note(request,env,url,token,user);
     if((path==='/problem/difficulties' || path===difficultyRefresh) && request.method==='POST') {
         const body=await bodyJson(request,8192); exact(body,['problemIds']);

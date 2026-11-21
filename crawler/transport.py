@@ -18,6 +18,9 @@ from .qoj import QojAccessError, QojClient
 
 ALLOWED_HOSTS = {"codeforces.com", "atcoder.jp", "qoj.ac", "www2.ioi-jp.org", "oj.uz", "static.oj.uz"}
 ALLOWED_HOSTS.update(BOJ_HOSTS)
+ATCODER_SUBMISSION_HOST = "kenkoooo.com"
+ATCODER_SUBMISSION_PATH = "/atcoder/atcoder-api/v3/user/submissions"
+ALLOWED_HOSTS.add(ATCODER_SUBMISSION_HOST)
 MAX_PAGE_BYTES = 32 * 1024 * 1024
 REDIRECT_STATUSES = {301, 302, 303, 307, 308}
 
@@ -32,6 +35,8 @@ def validate_source_url(url):
         parts = urlsplit(url)
         valid = (parts.scheme == "https" and parts.hostname in ALLOWED_HOSTS
                  and parts.port in (None, 443) and parts.username is None and parts.password is None)
+        if parts.hostname == ATCODER_SUBMISSION_HOST:
+            valid = valid and parts.path == ATCODER_SUBMISSION_PATH and not parts.fragment
     except ValueError:
         valid = False
     if not valid:
@@ -107,6 +112,7 @@ class SourceTransport:
         if host in BOJ_HOSTS:
             host = "acmicpc.net"
         interval = (2.1 if host == "codeforces.com" and "/api/" in url
+                    else max(self.min_interval, 1.1) if host == ATCODER_SUBMISSION_HOST
                     else max(self.min_interval, 3.0) if host == "qoj.ac"
                     else max(self.min_interval, 1.0) if host == "acmicpc.net"
                     else self.min_interval)
@@ -120,10 +126,10 @@ class SourceTransport:
                 raise FetchError("UPSTREAM_TIMEOUT", "Source pacing exceeded the collection deadline.", 504, True)
             time.sleep(delay)
 
-    def get(self, url, context):
+    def get(self, url, context, *, cache=True):
         validate_source_url(url)
         context.source(url)
-        cached = self._cached(url)
+        cached = self._cached(url) if cache else None
         if cached:
             context.source(cached.url, cached.fetched_at)
             return cached
@@ -142,7 +148,8 @@ class SourceTransport:
                 self._pace(url, context)
                 page = self._get_cf_browser(url, context)
         context.source(page.url, page.fetched_at)
-        self._store(url, page)
+        if cache:
+            self._store(url, page)
         return page
 
     def _get_qoj(self, url, context):
@@ -191,7 +198,8 @@ class SourceTransport:
 
     def _get_public(self, url, context):
         current = url
-        boj = urlsplit(url).hostname in BOJ_HOSTS
+        host = urlsplit(url).hostname
+        boj = host in BOJ_HOSTS
         headers = {"User-Agent": "ps-checklist-fetch/1.0", "Accept-Language": "en-US,en;q=0.9",
                    "Accept": "text/html,application/json;q=0.9"}
         for step in range(6):
@@ -203,6 +211,9 @@ class SourceTransport:
                 validate_source_url(current)
                 if urlsplit(current).hostname in BOJ_HOSTS:
                     raise FetchError("UPSTREAM_PARSE_ERROR", "The source redirected to a different judge.")
+                if ATCODER_SUBMISSION_HOST in (host, urlsplit(current).hostname):
+                    if current != url:
+                        raise FetchError("UPSTREAM_PARSE_ERROR", "AtCoder Problems redirected its submission API.")
             try:
                 timeout = min(15, context.remaining())
                 with requests.get(current, headers=headers, allow_redirects=False,

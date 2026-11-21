@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from storage.app import StorageApp
 from crawler.remote import Agent
+from crawler.judge_sync import sync_connection
 from crawler.contracts import FetchContext, contest, summary
 import requests
 from playwright.sync_api import sync_playwright, expect
@@ -140,6 +141,32 @@ try:
         created_problems.extend(p['id'] for p in imported['problems'])
         assert api('/user/state',tokens[0])['data']['savedContests'][0]['contestId'] == created_contests[0]
         print('Outbound agent completed a synthetic native fetch through the real queue, R2 result, and import RPC.',flush=True)
+        from types import SimpleNamespace
+        sync_handle = 'fixture_' + uuid.uuid4().hex[:12]
+        fixture_ac = {'id': 424242, 'contestId': native, 'creationTimeSeconds': 1795245000,
+                      'verdict': 'OK', 'testset': 'TESTS', 'programmingLanguage': 'C++',
+                      'author': {'members': [{'handle': sync_handle}]},
+                      'problem': {'contestId': native, 'index': 'A', 'name': 'Hosted fixture problem', 'points': 100}}
+        fixture_rows = [{**fixture_ac, 'id': 424241, 'verdict': 'WRONG_ANSWER'},
+                        {**fixture_ac, 'id': 424240, 'verdict': 'PARTIAL', 'points': 34},
+                        {**fixture_ac, 'id': 424239, 'testset': 'PRETESTS'},
+                        {**fixture_ac, 'id': 424238, 'verdict': None}]
+        fixture_transport = SimpleNamespace(get=lambda *_args, **_kwargs: SimpleNamespace(json=lambda: {
+            'status': 'OK', 'result': fixture_rows}))
+
+        def sync_fixture():
+            # Claim only this fixture account. The local database can also
+            # have real connections waiting for their background sync.
+            claim = json.loads(sql(f"""
+                WITH claimed AS (
+                    UPDATE app_private.judge_connections
+                    SET lease=gen_random_uuid(),lease_until=clock_timestamp()+interval '2 minutes'
+                    WHERE user_id='{users[0]}' AND judge='cf'
+                    RETURNING id,lease,judge,handle,cursor
+                )
+                SELECT to_jsonb(claimed) FROM claimed;
+            """))
+            assert sync_connection(app, SimpleNamespace(transport=fixture_transport), claim)
         settings = {'PS_API_URL':API,'PS_SUPABASE_URL':app.url,'PS_SUPABASE_ANON_KEY':app.key,'PS_AUTH_PROVIDERS':''}
         subprocess.run([sys.executable,str(ROOT/'scripts/build_pages.py'),'--output',str(directory/'site')],cwd=ROOT,
             env={**os.environ,**settings},check=True,stdout=subprocess.DEVNULL)
@@ -181,11 +208,39 @@ try:
             expect(row.locator('.difficulty-0')).to_be_visible()
             assert api('/problem/difficulty?problemId='+created_problems[0],tokens[0])['data']['communityTier']['vote'] is None
             page.locator('#account-button').click()
+            page.get_by_role('textbox',name='Codeforces',exact=True).fill(sync_handle)
+            with page.expect_response(lambda response: response.url == API+'/user/judge-sync'
+                                      and response.request.method == 'POST') as saved:
+                page.get_by_role('button',name='Save handle',exact=True).first.click()
+            assert saved.value.ok
+            sync_fixture()
+            expect(page.get_by_role('link',name='Hosted fixture problem · Wrong answer',exact=False)).to_be_visible(timeout=25000)
+            history = '/user/judge-sync/submissions?problemId='+created_problems[0]
+            assert api(history,tokens[1])['data'] == {'submissions':[],'boj':[],'problemStatus':None}
+            attempted = api(history,tokens[0])['data']
+            assert attempted['problemStatus'] == 1
+            assert [item['id'] for item in attempted['submissions']] == ['424241','424240','424239','424238']
+            fixture_rows.insert(0,fixture_ac)
+            api('/user/judge-sync/run',tokens[0],{'judge':'cf'})
+            sync_fixture()
+            assert api(history,tokens[0])['data']['problemStatus'] == 2
+            page.locator('.nav-item[data-category="platforms"]').click()
+            page.locator('.dir-name-btn').filter(has_text='Codeforces').click()
+            if not page.locator('td[data-problem-id]').count():
+                page.locator('.dir-name-btn').filter(has_text='Codeforces').click()
+            page.locator('td[data-problem-id]').click()
+            panel=page.get_by_role('region',name='Problem details')
+            panel.get_by_text('Submissions',exact=True).click()
+            expect(panel.get_by_role('link',name='Partial score · 34/100',exact=False)).to_be_visible()
+            expect(panel.get_by_role('link',name='Accepted',exact=False)).to_be_visible()
+            expect(panel.get_by_role('link',name='Pending',exact=False)).to_be_visible()
+            expect(panel.locator('.status-btn')).to_have_text('Solved')
+            page.locator('#account-button').click()
             page.get_by_role('button',name='Sign out',exact=True).click()
             expect(page.locator('#account-button')).to_have_text('Sign in')
             assert not browser_errors, browser_errors
             browser.close()
-            print('Built Pages bundle in Chromium: login, difficulty vote save and reload, logout.',flush=True)
+            print('Built Pages in Chromium: login, difficulty votes, private submission history, Attempted → Solved, and logout.',flush=True)
 finally:
     if server:
         server.shutdown(); server.server_close()

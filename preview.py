@@ -9,6 +9,7 @@ from urllib.parse import unquote, urlsplit, parse_qs
 ROOT = Path(__file__).resolve().parent
 PUBLIC_FILES = frozenset({
     "index.html", "config.js", "src/api.js", "src/cloudAuth.js", "src/problemExtras.js", "src/difficulty.js",
+    "src/judgeSync.js",
     "src/main.js", "src/state.js", "src/ui.js", "src/tree.js",
     "src/contest.js", "src/problem.js", "src/constants.js", "src/style.css",
     "src/practiceRecords.js", "src/platforms.js", "src/platformCategories.js", "src/fetchClient.js",
@@ -140,7 +141,9 @@ def make_preview_handler(queue, storage=None):
 
 def main():
     from crawler.admin import AdminFetchService
+    from crawler.judge_sync import start_sync
     from crawler.queue import JobQueue
+    from storage.app import StorageApp
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8001)
@@ -150,8 +153,11 @@ def main():
     queue = JobQueue(ROOT / "crawler/output/preview-jobs.sqlite3", AdminFetchService(boj_content=False))
     server = None
     try:
+        storage = StorageApp()
         queue.start()
-        server = ThreadingHTTPServer(("127.0.0.1", args.port), make_preview_handler(queue))
+        if storage.enabled:
+            start_sync(storage, queue.service, queue._stop)
+        server = ThreadingHTTPServer(("127.0.0.1", args.port), make_preview_handler(queue, storage))
         server.daemon_threads = True
         print(f"PS Checklist: http://127.0.0.1:{server.server_port}", flush=True)
         server.serve_forever()

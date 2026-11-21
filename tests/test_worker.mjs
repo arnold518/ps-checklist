@@ -66,6 +66,27 @@ test('preflight allows the configured Pages origin',async()=>{
     } finally {state.restore();}
 });
 
+test('AtCoder connection and submission routes use the signed-in session',async()=>{
+    const state=setup((name,input,options)=>{
+        assert.equal(options.headers.Authorization,'Bearer user-atcoder');
+        if(name==='set_judge_connection') {
+            assert.deepEqual(input,{p_judge:'atcoder',p_handle:'owner',p_run:false});
+            return [{judge:'atcoder',handle:'owner'}];
+        }
+        assert.equal(name,'atcoder_submissions');
+        assert.deepEqual(input,{p_before:'90020',p_problem_id:P});
+        return {submissions:[],boj:[],problemStatus:null};
+    });
+    const headers={Authorization:'Bearer user-atcoder','Content-Type':'application/json'};
+    try {
+        const route='/user/judge-sync';
+        assert.equal((await state.send(route+'/submissions?judge=atcoder')).status,401);
+        assert.equal((await state.send(route,{method:'POST',headers,
+            body:JSON.stringify({judge:'atcoder',handle:'owner'})})).status,200);
+        assert.equal((await state.send(route+'/submissions?judge=atcoder&before=90020&problemId='+P,{headers})).status,200);
+    } finally {state.restore();}
+});
+
 test('guests can refresh an approved catalog ID through their own operation result',async()=>{
     const route='/problem/difficulties/refresh';
     let queued;

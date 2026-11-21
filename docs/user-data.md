@@ -35,8 +35,32 @@ solved.ac tier. Reset Difficulty clears the selection. The shield tooltip
 includes the community mean, rounded to the nearest tier with half tiers rounded up.
 Earlier ten-point scores are stored separately. The private solution
 note API is documented in [the deployment extension](deployment.md).
-Profile handles, session-specific results, and archive
-snapshots remain later features. Their scaffold tables are retained.
+Session-specific results and archive snapshots remain later features.
+
+## Judge connections
+
+In Account, save a Codeforces or AtCoder handle, or a solved.ac handle for
+BOJ-linked progress. Saving a handle opts that account into background sync.
+The first sync reads history in batches. Subsequent syncs run hourly for
+Codeforces and AtCoder and every six hours for solved.ac. **Sync now** requests an earlier refresh.
+The preview and the hosted crawler process these jobs while running.
+
+Codeforces and AtCoder histories include the available verdicts, submission
+IDs, problems, languages, submission times, and reported points. AtCoder
+uses the community-supported [AtCoder Problems API](https://github.com/kenkoooo/AtCoderProblems/blob/main/doc/api.md),
+so recent records can lag behind AtCoder. Open **Submissions** on a problem
+to see its matching records. Handles are self-reported and use public results.
+BOJ-linked progress uses solved.ac attempt and solve snapshots.
+Recent BOJ results can require a refresh in solved.ac. Those snapshots provide
+problem-level results and part labels.
+
+Wrong answers, other judged failures, partial scores, and pretest-only passes
+mark matching problems **Attempted**. A final accepted result marks them
+**Solved**. Pending verdicts are stored and rechecked during sync. A split BOJ
+task stays **Attempted** until all required parts are solved or there is an
+equivalent whole-task solve. Sync preserves higher progress states including
+**Reviewed**. Disconnecting removes the provider's imported records and leaves
+saved progress in place.
 
 Platforms are `cf` and `atcoder`; one contest may be selected in multiple
 collections without duplicating the shared contest or problems.

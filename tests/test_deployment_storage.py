@@ -132,6 +132,128 @@ class DeploymentStorageTests(unittest.TestCase):
                 self.assertEqual(problem['link']['qoj'], qoj)
                 self.assertEqual(problem['link']['boj'], 'https://acmicpc.net/problem/10072')
 
+    def test_codeforces_sync_keeps_all_verdicts_by_problem_and_upgrades_progress(self):
+        base = {'id': 90001, 'contest': 105710, 'problem': '105710/B',
+                'name': 'Fixture', 'language': 'C++', 'epoch': 1795245000, 'testset': 'TESTS'}
+        sample = json.dumps([{**base, 'verdict': 'OK', 'points': 20, 'max_points': 100},
+                             {**base, 'id': 90000, 'verdict': 'WRONG_ANSWER'},
+                             {**base, 'id': 89999, 'problem': '105710/A', 'verdict': 'TESTING'}])
+        graded = json.dumps([{**base, 'verdict': 'OK', 'points': 100, 'max_points': 100}])
+        sql = f"""
+            UPDATE catalog.problems
+            SET payload=jsonb_set(payload,'{{link,cf}}','"https://codeforces.com/gym/105710/problem/B"')
+            WHERE id='{P}';
+            SET LOCAL ROLE authenticated;
+            SELECT public.set_judge_connection('cf','owner',false);
+            SET LOCAL ROLE service_role;
+            SELECT set_config('test.sync',public.claim_judge_sync()::text,true);
+            SELECT public.finish_judge_sync((current_setting('test.sync')::jsonb->>'id')::uuid,
+                (current_setting('test.sync')::jsonb->>'lease')::uuid,'{{}}','{sample}',true);
+            SET LOCAL ROLE authenticated;
+            SELECT set_config('test.status',(user_data.read_state()->'progress'->0->>'status'),true);
+            SELECT public.set_judge_connection('cf',NULL,true);
+            SET LOCAL ROLE service_role;
+            SELECT set_config('test.sync',public.claim_judge_sync()::text,true);
+            SELECT public.finish_judge_sync((current_setting('test.sync')::jsonb->>'id')::uuid,
+                (current_setting('test.sync')::jsonb->>'lease')::uuid,'{{}}','{graded}',true);
+            SET LOCAL ROLE authenticated;
+            SELECT set_config('test.detail',public.judge_submissions(NULL,'{P}')::text,true);
+            SELECT set_config('test.count',jsonb_array_length(public.judge_submissions()->'submissions')::text,true);
+            SELECT set_config('test.next',(public.judge_submissions(90001,'{P}')->'submissions'->0->>'id'),true);
+            SELECT user_data.set_progress('{P}',3);
+            SELECT public.set_judge_connection('cf',NULL,true);
+            SET LOCAL ROLE service_role;
+            SELECT set_config('test.sync',public.claim_judge_sync()::text,true);
+            SELECT public.finish_judge_sync((current_setting('test.sync')::jsonb->>'id')::uuid,
+                (current_setting('test.sync')::jsonb->>'lease')::uuid,'{{}}','{sample}',true);
+            SET LOCAL ROLE authenticated;
+            SELECT set_config('test.reviewed',(user_data.read_state()->'progress'->0->>'status'),true);
+            SET LOCAL request.jwt.claims='{{"sub":"{B}"}}';
+            SELECT jsonb_build_object('first',current_setting('test.status'),'next',current_setting('test.next'),
+                'count',current_setting('test.count'),'reviewed',current_setting('test.reviewed'),
+                'detail',current_setting('test.detail')::jsonb,
+                'other',public.judge_submissions(NULL,'{P}'),'otherConnections',public.judge_connections());
+        """
+        result = json.loads(self.result(sql))
+        detail = result.pop('detail')
+        self.assertEqual(result, {
+            'first': '1', 'next': '90000', 'count': '3', 'reviewed': '3',
+            'other': {'submissions': [], 'boj': [], 'problemStatus': None}, 'otherConnections': [],
+        })
+        self.assertEqual(detail['problemStatus'], 2)
+        self.assertEqual([(row['id'],row['verdict'],row['points']) for row in detail['submissions']],
+                         [('90001','OK',100),('90000','WRONG_ANSWER',None)])
+        self.assertNotEqual(self.execute('SELECT public.claim_judge_sync();',
+                            role='authenticated', user=A, check=False).returncode, 0)
+
+    def test_atcoder_sync_matches_saved_tasks_and_updates_rejudges_privately(self):
+        base = {'id': 90020, 'contest': 'abc001', 'problem': 'abc001_1',
+                'language': 'C++', 'epoch': 1795245000, 'verdict': 'WA', 'points': 20}
+        first = json.dumps([base, {**base, 'id': 90019, 'verdict': 'WJ', 'points': 0},
+                            {**base, 'id': 90018, 'contest': 'abc002', 'verdict': 'AC', 'points': 100}])
+        rejudged = json.dumps([{**base, 'verdict': 'AC', 'points': 100}])
+        sql = f"""
+            UPDATE catalog.problems
+            SET payload=jsonb_set(payload,'{{link,atcoder}}','"https://atcoder.jp/contests/abc001/tasks/abc001_1"'),
+                is_public=false
+            WHERE id='{P}';
+            INSERT INTO user_data.saved_contests(user_id,contest_id,payload)
+                VALUES ('{A}','{C}','{{"platforms":["atcoder"]}}');
+            SET LOCAL ROLE authenticated;
+            SELECT public.set_judge_connection('atcoder','owner',false);
+            SET LOCAL ROLE service_role;
+            SELECT set_config('test.sync',public.claim_judge_sync()::text,true);
+            SELECT public.finish_judge_sync((current_setting('test.sync')::jsonb->>'id')::uuid,
+                (current_setting('test.sync')::jsonb->>'lease')::uuid,'{{}}','{first}',true);
+            SET LOCAL ROLE authenticated;
+            SELECT set_config('test.attempted',public.atcoder_submissions(NULL,'{P}')->>'problemStatus',true);
+            SELECT public.set_judge_connection('atcoder',NULL,true);
+            SET LOCAL ROLE service_role;
+            SELECT set_config('test.sync',public.claim_judge_sync()::text,true);
+            SELECT public.finish_judge_sync((current_setting('test.sync')::jsonb->>'id')::uuid,
+                (current_setting('test.sync')::jsonb->>'lease')::uuid,'{{}}','{rejudged}',true);
+            SET LOCAL ROLE authenticated;
+            SELECT set_config('test.detail',public.atcoder_submissions(NULL,'{P}')::text,true);
+            SELECT set_config('test.total',public.judge_connections()->0->>'count',true);
+            SELECT set_config('test.next',public.atcoder_submissions(90020,'{P}')->'submissions'->0->>'id',true);
+            SET LOCAL request.jwt.claims='{{"sub":"{B}"}}';
+            SELECT jsonb_build_object('attempted',current_setting('test.attempted'),'total',current_setting('test.total'),
+                'next',current_setting('test.next'),'detail',current_setting('test.detail')::jsonb,
+                'other',public.atcoder_submissions(NULL,'{P}'));
+        """
+        result = json.loads(self.result(sql))
+        detail = result.pop('detail')
+        self.assertEqual(result, {'attempted': '1', 'total': '3', 'next': '90019',
+                                  'other': {'problemStatus': None, 'submissions': [], 'boj': []}})
+        self.assertEqual(detail['problemStatus'], 2)
+        self.assertEqual([(s['id'], s['verdict'], s['points']) for s in detail['submissions']],
+                         [('90020', 'AC', 100), ('90019', 'WJ', 0)])
+
+    def test_boj_sync_requires_all_parts_and_creates_no_submission_id(self):
+        sql = self.boj_adoption() + f"""
+            INSERT INTO app_private.boj_problems(problem_id,title,observed_at)
+                VALUES(10073,'Gondola Part 2',now());
+            INSERT INTO app_private.catalog_boj_problems(catalog_problem_id,boj_problem_id,part_order,evidence)
+                VALUES('{P}',10073,2,'Second part');
+            SET LOCAL ROLE authenticated;
+            SELECT public.set_judge_connection('boj','test_handle',false);
+            SET LOCAL ROLE service_role;
+            SELECT set_config('test.sync',public.claim_judge_sync()::text,true);
+            SELECT public.finish_judge_sync((current_setting('test.sync')::jsonb->>'id')::uuid,
+                (current_setting('test.sync')::jsonb->>'lease')::uuid,'{{}}','[{{"id":10072,"status":2}},{{"id":10073,"status":1}}]',true);
+            SET LOCAL ROLE authenticated;
+            SELECT set_config('test.partial',(public.judge_submissions(NULL,'{P}')->>'problemStatus'),true);
+            SELECT public.set_judge_connection('boj',NULL,true);
+            SET LOCAL ROLE service_role;
+            SELECT set_config('test.sync',public.claim_judge_sync()::text,true);
+            SELECT public.finish_judge_sync((current_setting('test.sync')::jsonb->>'id')::uuid,
+                (current_setting('test.sync')::jsonb->>'lease')::uuid,'{{}}','[{{"id":10073,"status":2}}]',true);
+            SET LOCAL ROLE authenticated;
+            SELECT jsonb_build_object('partial',current_setting('test.partial'),
+                'solved',user_data.read_state()->'progress'->0->>'status','records',public.judge_submissions(NULL,'{P}')->'submissions');
+        """
+        self.assertEqual(json.loads(self.result(sql)), {'partial': '1', 'solved': '2', 'records': []})
+
     @staticmethod
     def rating(level=5, observed='2026-11-21T01:10:00Z', *, outcome='mapped'):
         result = {'bojId':10072,'checkedAt':observed,'outcome':outcome}
