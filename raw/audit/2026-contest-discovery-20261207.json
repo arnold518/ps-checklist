@@ -1,0 +1,419 @@
+{
+  "checkedOn": "2026-12-07",
+  "priorBatchContests": 41,
+  "candidateRows": [
+    {
+      "qojId": 4937,
+      "category": "ICPC > Regionals > Europe > Regionals > Central Europe > Poland Collegiate Programming Contest (AMPPZ)",
+      "year": "2026",
+      "contest_label": "",
+      "title": "The 5th Universal Cup. Stage 10: Grand Prix of Nowy Sącz",
+      "note": "Verify the Nowy Sacz replay against the AMPPZ 2026 packet before publication."
+    },
+    {
+      "qojId": 4930,
+      "category": "Olympiad > China > National Olympiad in Informatics in Provinces (NOIP)",
+      "year": "2026",
+      "contest_label": "",
+      "title": "National Olympiad in Informatics in Provinces 2026 (NOIP 2026)",
+      "note": ""
+    },
+    {
+      "qojId": 4899,
+      "category": "Olympiad > Sweden > Programmeringsolympiaden (PO) > Final",
+      "year": "2026",
+      "contest_label": "",
+      "title": "Programmeringsolympiadens final 2026 (PO Final 2026)",
+      "note": ""
+    },
+    {
+      "qojId": 5003,
+      "category": "Olympiad > Sweden > Programmeringsolympiaden (PO) > Team Selection",
+      "year": "2026",
+      "contest_label": "Day 1",
+      "title": "Programmeringsolympiadens lägertävling 2026 – dag 1 (PO Camp 2026 Day 1)",
+      "note": ""
+    },
+    {
+      "qojId": 5004,
+      "category": "Olympiad > Sweden > Programmeringsolympiaden (PO) > Team Selection",
+      "year": "2026",
+      "contest_label": "Day 2",
+      "title": "Programmeringsolympiadens lägertävling 2026 – dag 2 (PO Camp 2026 Day 2)",
+      "note": ""
+    },
+    {
+      "qojId": 4709,
+      "category": "Olympiad > Thailand > Thailand Olympiad in Informatics (TOI)",
+      "year": "2026",
+      "contest_label": "Day 1",
+      "title": "Thailand Olympiad in Informatics 2026 Day 1",
+      "note": ""
+    },
+    {
+      "qojId": 4710,
+      "category": "Olympiad > Thailand > Thailand Olympiad in Informatics (TOI)",
+      "year": "2026",
+      "contest_label": "Day 2",
+      "title": "Thailand Olympiad in Informatics 2026 Day 2",
+      "note": ""
+    },
+    {
+      "qojId": 4123,
+      "category": "Olympiad > Turkey > Turkish IOI Team Selection Test (TST)",
+      "year": "2026",
+      "contest_label": "Day 1",
+      "title": "Turkish IOI Team Selection Test 2026 — Day 1",
+      "note": ""
+    },
+    {
+      "qojId": 4124,
+      "category": "Olympiad > Turkey > Turkish IOI Team Selection Test (TST)",
+      "year": "2026",
+      "contest_label": "Day 2",
+      "title": "Turkish IOI Team Selection Test 2026 — Day 2",
+      "note": ""
+    },
+    {
+      "qojId": 4125,
+      "category": "Olympiad > Turkey > Turkish IOI Team Selection Test (TST)",
+      "year": "2026",
+      "contest_label": "Day 3",
+      "title": "Turkish IOI Team Selection Test 2026 — Day 3",
+      "note": ""
+    },
+    {
+      "qojId": 3946,
+      "category": "Olympiad > Algeria > Algerian Olympiad in Informatics (AOI) > Team Selection Test",
+      "year": "2026",
+      "contest_label": "Day 1",
+      "title": "Algerian Olympiad in Informatics Team Selection Test 2026 (AOI TST 2026) Day 1",
+      "note": ""
+    },
+    {
+      "qojId": 3947,
+      "category": "Olympiad > Algeria > Algerian Olympiad in Informatics (AOI) > Team Selection Test",
+      "year": "2026",
+      "contest_label": "Day 2",
+      "title": "Algerian Olympiad in Informatics Team Selection Test 2026 (AOI TST 2026) Day 2",
+      "note": ""
+    },
+    {
+      "qojId": 3779,
+      "category": "Olympiad > Southeast Asia Team Selection Test (SEATST)",
+      "year": "2026",
+      "contest_label": "Day 1",
+      "title": "Southeast Asia Team Selection Test 2026 Day 1 (SEATST 2026 Day 1)",
+      "note": ""
+    },
+    {
+      "qojId": 3780,
+      "category": "Olympiad > Southeast Asia Team Selection Test (SEATST)",
+      "year": "2026",
+      "contest_label": "Day 2",
+      "title": "Southeast Asia Team Selection Test 2026 Day 2 (SEATST 2026 Day 2)",
+      "note": ""
+    },
+    {
+      "qojId": 3342,
+      "category": "Olympiad > China > China Team Selection (CTS)",
+      "year": "2026",
+      "contest_label": "Day 1",
+      "title": "IOI 2026 中国国家队选拔 第一试 (CTS 2026 Day 1)",
+      "note": ""
+    },
+    {
+      "qojId": 3343,
+      "category": "Olympiad > China > China Team Selection (CTS)",
+      "year": "2026",
+      "contest_label": "Day 2",
+      "title": "IOI 2026 中国国家队选拔 第二试 (CTS 2026 Day 2)",
+      "note": ""
+    },
+    {
+      "qojId": 2639,
+      "category": "Olympiad > Croatia > Croatian Open Competition in Informatics (COCI)",
+      "year": "2026",
+      "contest_label": "Contest 1",
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #1",
+      "note": "Season 2025/2026 is catalogued by ending year 2026."
+    },
+    {
+      "qojId": 2640,
+      "category": "Olympiad > Croatia > Croatian Open Competition in Informatics (COCI)",
+      "year": "2026",
+      "contest_label": "Contest 2",
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #2",
+      "note": "Season 2025/2026 is catalogued by ending year 2026."
+    },
+    {
+      "qojId": 2778,
+      "category": "Olympiad > Croatia > Croatian Open Competition in Informatics (COCI)",
+      "year": "2026",
+      "contest_label": "Contest 3",
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #3",
+      "note": "Season 2025/2026 is catalogued by ending year 2026."
+    },
+    {
+      "qojId": 3385,
+      "category": "Olympiad > Croatia > Croatian Open Competition in Informatics (COCI)",
+      "year": "2026",
+      "contest_label": "Contest 4",
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #4",
+      "note": "Season 2025/2026 is catalogued by ending year 2026."
+    },
+    {
+      "qojId": 3492,
+      "category": "Olympiad > Croatia > Croatian Open Competition in Informatics (COCI)",
+      "year": "2026",
+      "contest_label": "Contest 5",
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #5",
+      "note": "Season 2025/2026 is catalogued by ending year 2026."
+    },
+    {
+      "qojId": 3581,
+      "category": "Olympiad > Croatia > Croatian Open Competition in Informatics (COCI)",
+      "year": "2026",
+      "contest_label": "Contest 6",
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #6",
+      "note": "Season 2025/2026 is catalogued by ending year 2026."
+    },
+    {
+      "qojId": 2835,
+      "category": "Olympiad > Ukraine > Ukrainian Olympiad in Informatics (UOI) > Final Stage",
+      "year": "2026",
+      "contest_label": "Day 1",
+      "title": "Ukrainian Olympiads in Informatics 2026, Stage III, Day 1",
+      "note": "Organizer identifies Stage III as the national final, held 6-10 May 2026."
+    },
+    {
+      "qojId": 2836,
+      "category": "Olympiad > Ukraine > Ukrainian Olympiad in Informatics (UOI) > Final Stage",
+      "year": "2026",
+      "contest_label": "Day 2",
+      "title": "Ukrainian Olympiads in Informatics 2026, Stage III, Day 2",
+      "note": "Organizer identifies Stage III as the national final, held 6-10 May 2026."
+    },
+    {
+      "qojId": 4005,
+      "category": "Olympiad > Canadian Computing Competition (CCC)",
+      "year": "2026",
+      "contest_label": "Junior",
+      "title": "2026 Canadian Computing Competition Junior",
+      "note": ""
+    },
+    {
+      "qojId": 4006,
+      "category": "Olympiad > Canadian Computing Competition (CCC)",
+      "year": "2026",
+      "contest_label": "Senior",
+      "title": "2026 Canadian Computing Competition Senior",
+      "note": ""
+    },
+    {
+      "qojId": 4754,
+      "category": "ICPC > Regionals > Latin America > Regionals > Argentina",
+      "year": "2026",
+      "contest_label": "",
+      "title": "The 2026 Torneo Argentino de Programación",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    },
+    {
+      "qojId": 4730,
+      "category": "ICPC > Regionals > Latin America > Regionals > Chile",
+      "year": "2026",
+      "contest_label": "",
+      "title": "The 2026 ICPC Chile Subregional",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    },
+    {
+      "qojId": 4731,
+      "category": "ICPC > Regionals > Latin America > Regionals > Bolivia",
+      "year": "2026",
+      "contest_label": "Phase 2",
+      "title": "The 2026 Nacional ICPC Bolivia – Fase 2",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    },
+    {
+      "qojId": 4770,
+      "category": "ICPC > Regionals > Latin America > Regionals > Colombia",
+      "year": "2026",
+      "contest_label": "",
+      "title": "The 2026 Maratón Nacional de Programación ACIS/REDIS",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    },
+    {
+      "qojId": 4665,
+      "category": "ICPC > Regionals > Latin America > Regionals > Brazil",
+      "year": "2026",
+      "contest_label": "Phase 1",
+      "title": "The 2026 ICPC South America – Brazil First Phase",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    },
+    {
+      "qojId": 4735,
+      "category": "ICPC > Regionals > Latin America > Regionals > Mexico and Central America",
+      "year": "2026",
+      "contest_label": "Round 1",
+      "title": "The 2026 Gran Premio de México y Centroamérica – Primera Fecha",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    },
+    {
+      "qojId": 4772,
+      "category": "ICPC > Regionals > Latin America > Regionals > Mexico and Central America",
+      "year": "2026",
+      "contest_label": "Round 2",
+      "title": "The 2026 Gran Premio de México y Centroamérica – Segunda Fecha",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    },
+    {
+      "qojId": 4792,
+      "category": "ICPC > Regionals > Latin America > Regionals > Mexico and Central America",
+      "year": "2026",
+      "contest_label": "Repechage",
+      "title": "The 2026 Gran Premio de México y Centroamérica – Repechaje",
+      "note": "Distinct national or subregional stage; preserve its phase and round identity."
+    }
+  ],
+  "evidence": [
+    "https://qoj.ac/contests",
+    "https://qoj.ac/contests?tab=olympiad",
+    "https://qoj.ac/contests?tab=icpc",
+    "https://uoi.ua/en/news/uoi2026"
+  ],
+  "excludedPhases": [
+    "practice",
+    "warmup",
+    "school mock contests",
+    "ungraded training exercises",
+    "2027 edition qualifiers"
+  ],
+  "reviewedOrganizerDays": [
+    {
+      "key": "info1cup-day1",
+      "title": "InfO(1) Cup 2026, Day 1",
+      "category": [
+        "Olympiad",
+        "InfO(1) Cup"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://info1cup.com/files"
+      ]
+    },
+    {
+      "key": "info1cup-day2",
+      "title": "InfO(1) Cup 2026, Day 2",
+      "category": [
+        "Olympiad",
+        "InfO(1) Cup"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://info1cup.com/files"
+      ]
+    },
+    {
+      "key": "jboi-day1",
+      "title": "Junior Balkan Olympiad in Informatics 2026, Day 1",
+      "category": [
+        "Olympiad",
+        "Junior Balkan Olympiad in Informatics (JBOI)"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://jboi2026.bhoi.ba/tasks"
+      ]
+    },
+    {
+      "key": "jboi-day2",
+      "title": "Junior Balkan Olympiad in Informatics 2026, Day 2",
+      "category": [
+        "Olympiad",
+        "Junior Balkan Olympiad in Informatics (JBOI)"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://jboi2026.bhoi.ba/tasks"
+      ]
+    },
+    {
+      "key": "balkan-day1",
+      "title": "Balkan Olympiad in Informatics 2026, Day 1",
+      "category": [
+        "Olympiad",
+        "Balkan Olympiad in Informatics (Balkan OI)"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://infos.infosbg.com/contests/BOI/2026",
+        "https://electicode.tj/en/olympiad/bkoi/2026"
+      ]
+    },
+    {
+      "key": "balkan-day2",
+      "title": "Balkan Olympiad in Informatics 2026, Day 2",
+      "category": [
+        "Olympiad",
+        "Balkan Olympiad in Informatics (Balkan OI)"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://infos.infosbg.com/contests/BOI/2026",
+        "https://electicode.tj/en/olympiad/bkoi/2026"
+      ]
+    },
+    {
+      "key": "polish-final-day1",
+      "title": "XXXIII Polish Olympiad in Informatics, Final, Day 1",
+      "category": [
+        "Olympiad",
+        "Poland",
+        "Polish Olympiad in Informatics (POI)",
+        "Final Stage"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://www.oi.edu.pl/l/42/",
+        "https://szkopul.edu.pl/problemset/problem/a0qKqyZmbnu2gCu_P8LSmKtV/site/",
+        "https://szkopul.edu.pl/problemset/problem/i1DZIWhPW7P03dKICkwxIB56/site/",
+        "https://szkopul.edu.pl/problemset/problem/OnOWgAFz2077iJuTKJvbNOCx/site/"
+      ]
+    },
+    {
+      "key": "polish-final-day2",
+      "title": "XXXIII Polish Olympiad in Informatics, Final, Day 2",
+      "category": [
+        "Olympiad",
+        "Poland",
+        "Polish Olympiad in Informatics (POI)",
+        "Final Stage"
+      ],
+      "problemCount": 3,
+      "sources": [
+        "https://www.oi.edu.pl/l/42/",
+        "https://szkopul.edu.pl/problemset/problem/nNRmLjU-KBuT9rVjbu8Hl8js/site/",
+        "https://szkopul.edu.pl/problemset/problem/Vc3EYISNd8DRaR6CC1g_4Dhy/site/",
+        "https://szkopul.edu.pl/problemset/problem/1M2UtUN-WqIVZu5YBXvVvrJw/site/"
+      ]
+    }
+  ],
+  "pendingPrivateTaskLists": [
+    {
+      "qoj": "https://qoj.ac/contest/2835",
+      "title": "UOI 2026, Final Stage, Day 1",
+      "problemCount": 5,
+      "nativeProblemPageStatus": "UPSTREAM_FORBIDDEN",
+      "officialSource": "https://uoi.ua/en/news/uoi2026",
+      "note": "Original ZIP is public but contains TeX statements and exceeds the 64 MB selected-file limit. Eolymp problem API requires sign-in. Retained pending; no private page bypass."
+    },
+    {
+      "qoj": "https://qoj.ac/contest/2836",
+      "title": "UOI 2026, Final Stage, Day 2",
+      "problemCount": 5,
+      "nativeProblemPageStatus": "UPSTREAM_FORBIDDEN",
+      "officialSource": "https://uoi.ua/en/news/uoi2026",
+      "note": "Original ZIP is public but contains TeX statements and exceeds the 64 MB selected-file limit. Eolymp problem API requires sign-in. Retained pending; no private page bypass."
+    }
+  ]
+}

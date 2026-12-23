@@ -163,7 +163,7 @@ class SourceTransport:
     def _get_qoj(self, url, context):
         try:
             if self._qoj is None:
-                args = {"timeout": 15}
+                args = {"timeout": 15, "browser_fallback": True}
                 if self.credentials_path is not None:
                     args["path"] = self.credentials_path
                 self._qoj = QojClient.from_credentials_file(**args)

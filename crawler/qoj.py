@@ -1,10 +1,12 @@
-"""Minimal authenticated QOJ HTML access, using only the Python standard library."""
+"""Authenticated QOJ access with an optional browser-compatible TLS transport."""
 
 import argparse
 from dataclasses import dataclass, field
+from email.message import Message
 import hashlib
 from html.parser import HTMLParser
 from http.cookiejar import CookieJar
+from io import BytesIO
 import json
 from pathlib import Path
 import re
@@ -12,7 +14,8 @@ import threading
 import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
-from urllib.request import build_opener, HTTPCookieProcessor, HTTPRedirectHandler, Request
+from urllib.request import build_opener, HTTPCookieProcessor, HTTPRedirectHandler, HTTPSHandler, Request
+from urllib.response import addinfourl
 
 
 LOGIN_URL = "https://qoj.ac/login"
@@ -42,6 +45,46 @@ class _QojRedirectHandler(HTTPRedirectHandler):
     def redirect_request(self, request, response, code, message, headers, new_url):
         _validate_url(new_url)
         return super().redirect_request(request, response, code, message, headers, new_url)
+
+
+class _BrowserHttpsHandler(HTTPSHandler):
+    """Keep urllib's checked redirects and cookie handling around browser TLS."""
+
+    def __init__(self, client):
+        super().__init__()
+        self.client = client
+
+    def https_open(self, request):
+        from curl_cffi import requests
+        _validate_url(request.full_url)
+        headers = {key: value for key, value in request.header_items()
+                   if key.lower() != 'user-agent'}
+        response = None
+        try:
+            response = requests.request(request.get_method(), request.full_url, data=request.data,
+                headers=headers, impersonate='chrome', timeout=request.timeout,
+                allow_redirects=False, stream=True, accept_encoding='identity')
+            chunks, size = [], 0
+            for chunk in response.iter_content(chunk_size=64 * 1024):
+                if self.client._deadline is not None and time.monotonic() >= self.client._deadline:
+                    raise QojAccessError('UPSTREAM_TIMEOUT', 'The QOJ collection deadline was exceeded.')
+                size += len(chunk)
+                if size > self.client._response_limit:
+                    raise QojAccessError('RESOURCE_TOO_LARGE', 'QOJ returned an oversized resource.')
+                chunks.append(chunk)
+            message = Message()
+            for key, value in response.headers.multi_items():
+                message[key] = value
+            result = addinfourl(BytesIO(b''.join(chunks)), message, request.full_url, response.status_code)
+            result.msg = 'QOJ browser transport'
+            return result
+        except requests.exceptions.Timeout:
+            raise URLError(TimeoutError()) from None
+        except requests.exceptions.RequestException:
+            raise URLError('The QOJ connection failed.') from None
+        finally:
+            if response is not None:
+                response.close()
 
 
 class _Markup(HTMLParser):
@@ -86,7 +129,7 @@ class QojPage:
 class QojClient:
     """One account/session per client. Cookies stay in memory; reads are serialized."""
 
-    def __init__(self, username, password, timeout=20):
+    def __init__(self, username, password, timeout=20, browser_fallback=False):
         if (not isinstance(username, str) or not username.strip()
                 or not isinstance(password, str) or not password):
             raise QojAccessError("CREDENTIALS_MISSING", "Fill QOJ_USERNAME and QOJ_PASSWORD in crawler/credential.json.")
@@ -98,6 +141,21 @@ class QojClient:
         self._authenticated = False
         self._lock = threading.Lock()
         self._deadline = None
+        self._browser_fallback = browser_fallback
+        self._browser_enabled = False
+        self._response_limit = 16 * 1024 * 1024
+
+    def _enable_browser(self):
+        if not self._browser_fallback or self._browser_enabled:
+            return False
+        try:
+            import curl_cffi
+        except ImportError:
+            return False
+        self._opener = build_opener(_BrowserHttpsHandler(self), _QojRedirectHandler(),
+                                    HTTPCookieProcessor(self._cookies))
+        self._browser_enabled = True
+        return True
 
     @classmethod
     def from_credentials_file(cls, path=CREDENTIAL_PATH, **kwargs):
@@ -111,6 +169,9 @@ class QojClient:
 
     def _request(self, url, form=None):
         _validate_url(url)
+        if self._browser_enabled and url == LOGIN_URL:
+            url += '?locale=en'
+        self._response_limit = 16 * 1024 * 1024
         headers = {
             "User-Agent": "ps-checklist-qoj/0.1",
             "Accept": "text/html,application/xhtml+xml,text/plain;q=0.9",
@@ -157,6 +218,8 @@ class QojClient:
                 markup = _Markup(text)
                 if (response.headers.get("cf-mitigated", "").lower() == "challenge"
                         or markup.title.lower().startswith("just a moment")):
+                    if self._enable_browser():
+                        return self._request(url, form)
                     raise QojAccessError("UPSTREAM_BLOCKED", "QOJ returned a Cloudflare challenge. Login cannot proceed from this environment.")
                 login_required = urlsplit(final_url).path.rstrip("/") == "/login" or markup.password_field
                 if response.status == 401:
@@ -231,6 +294,7 @@ class QojClient:
                         timeout = self._timeout
                         if self._deadline is not None:
                             timeout = min(timeout, max(0.1, self._deadline - time.monotonic()))
+                        self._response_limit = max_bytes
                         response = self._opener.open(request, timeout=timeout)
                     except HTTPError as error:
                         response = error
@@ -241,6 +305,8 @@ class QojClient:
                             self._authenticated = False
                             continue
                         if response.status == 403:
+                            if response.headers.get('cf-mitigated', '').lower() == 'challenge' and self._enable_browser():
+                                continue
                             raise QojAccessError("UPSTREAM_FORBIDDEN", "QOJ denied this download.", 403)
                         if response.status >= 400:
                             raise QojAccessError("UPSTREAM_HTTP_ERROR", f"QOJ returned HTTP {response.status}.", response.status)

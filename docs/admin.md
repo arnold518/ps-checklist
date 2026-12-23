@@ -254,6 +254,32 @@ corrections for raw rows 808 and 831. It records the new CSV checksum while
 retaining the original batch ID seed, so already published contest IDs remain
 stable.
 
+Recent editions can use a separate standard CSV batch, preserving the historical
+`raw/contests.csv`. Give both fetch and publish commands the same `--csv` and
+artifact directory. `publish_raw_contests.py --env-file .env.deployment` targets
+the hosted database and its configured private R2 archive. Use a separate
+`--receipts` directory for each batch.
+
+For bulk maintenance, `--direct-db` uses `SUPABASE_DB_URL` and calls the same
+catalog publication function in a transaction. It defers redundant full-catalog
+responses, then reads the changed records, versions, refresh settings and usages
+before committing. Conflict checks and archive validation still run. The
+transaction-local setting resets on commit or rollback. Publication requests
+carry versions and refresh settings only for the records they modify.
+Normal editor publication renders the complete catalog once after all writes.
+
+`--materials-review` accepts a batch-checksum-bound JSON review of supplemental
+official documents. Each review must match the complete native roster and judge
+URLs. A reviewed complete statement packet can cover missing QOJ page discovery;
+its downloaded checksum and size must match before publication. The December 2026
+batch and its review records live in `raw/audit/2026-contest-*-20261206.*`.
+`publish_reviewed_contests.py` handles explicitly reviewed official PDF rosters
+and individual organizer days split from an annual judge list, using the same
+editor validation, private archive and publication function. Optional
+`archiveProofs` bind selected files to reviewed checksums and sizes. HTML
+editorials require an explicit `onlineEditorialUrls` list; every other selected
+document must archive successfully.
+
 The raw batch publisher can also attach ordered per-problem PDFs when every
 selected filename uniquely spells out its matching QOJ problem title. It checks
 the entire list, the saved CSV curation, and the final contest member order

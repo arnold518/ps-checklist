@@ -115,6 +115,15 @@ to apply the same observations to the hosted catalog. Public contest attachments
 appear in the contest materials list. DOJ can fill an open statement or editorial
 slot on a problem, and an automatic DOJ selection can be replaced by a
 higher-priority source during normal refresh.
+Automatic statement and editorial selection uses QOJ → Codeforces → DOJ →
+oj.uz → AtCoder, independently for each role. Manual and curated selections
+remain protected.
+
+To download and archive the selected DOJ files after applying the scan, run
+`.venv/bin/python scripts/archive_doj_materials.py --apply --report /tmp/doj-archives.jsonl`.
+Pass `--env-file .env.deployment` for the hosted catalog and R2 archive. Omit
+`--apply` to count pending downloads. The command uses the shared file archiver,
+preserves existing selections, skips archived links, and records per-file receipts.
 
 DOJ's public Categories archive lists ICPC and Olympiad problem sets. The
 [reviewed archive bindings](../raw/audit/doj-archive-bindings.csv) record

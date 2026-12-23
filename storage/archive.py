@@ -87,6 +87,8 @@ class ArchiveStore:
         self.config = read_environment() if config is None else config
         self.reader = reader
         self._qoj = None
+        self._qoj_rate_limited = False
+        self._last_cf_download = 0.0
         names = ('R2_ACCOUNT_ID', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY', 'R2_PRIVATE_BUCKET')
         configured = [bool(self.config.get(name)) for name in names]
         if any(configured) and not all(configured):
@@ -163,30 +165,42 @@ class ArchiveStore:
                 parts = urlsplit(url)
                 binary_problem = False
                 if parts.hostname == 'codeforces.com' and '/problem/' in parts.path:
+                    head = None
                     try:
-                        head = requests.head(url, timeout=10, allow_redirects=False)
+                        from curl_cffi import requests as browser_requests
+                        head = browser_requests.head(url, impersonate='chrome',
+                            timeout=min(5, context.remaining()), allow_redirects=False)
                         binary_problem = (head.status_code == 200
                                           and head.headers.get('content-type', '').split(';', 1)[0].lower()
                                           in ('application/pdf', 'application/msword', 'application/zip'))
-                    except requests.RequestException:
+                    except (requests.RequestException, browser_requests.exceptions.RequestException):
                         pass
+                    finally:
+                        if head is not None:
+                            head.close()
                 if not binary_problem:
                     skipped.append(url)
                     continue
             try:
                 if self.reader is read_resource and urlsplit(url).hostname == 'qoj.ac' and urlsplit(url).path == '/download.php':
+                    if self._qoj_rate_limited:
+                        raise StorageError('QOJ download requests are paused after a rate limit.',
+                            429, 'ARCHIVE_RATE_LIMITED')
                     if self._qoj is None:
-                        self._qoj = QojClient.from_credentials_file()
+                        self._qoj = QojClient.from_credentials_file(browser_fallback=True)
                     delay = self._last_qoj_download + 3.0 - time.monotonic()
                     if delay > 0:
                         time.sleep(delay)
                     self._last_qoj_download = time.monotonic()
                     body, mime, final_url, headers = self._qoj.fetch_download(
                         url, max_bytes=MAX_FILE, deadline=context.deadline)
+                elif self.reader is read_resource and urlsplit(url).hostname == 'codeforces.com':
+                    body, mime, final_url, headers = self.read_codeforces(url, context)
                 else:
                     body, mime, final_url, headers = self.reader(url, context, max_bytes=MAX_FILE, include_headers=True)
             except QojAccessError as error:
                 if error.http_status == 429:
+                    self._qoj_rate_limited = True
                     raise StorageError('QOJ rate limited selected attachment downloads.', 429,
                                        'ARCHIVE_RATE_LIMITED') from None
                 raise StorageError(f'Could not archive selected material {url}: {error}', 502, 'ARCHIVE_FETCH_FAILED') from None
@@ -211,6 +225,47 @@ class ArchiveStore:
             if item['url'] in by_url:
                 item['archiveId'] = by_url[item['url']]
         return result, manifest, skipped
+
+    def read_codeforces(self, url, context):
+        """Read public judge files with the same browser TLS used by discovery."""
+        from curl_cffi import requests as browser_requests
+        from urllib.parse import urljoin
+        current = url
+        for _ in range(5):
+            parts = urlsplit(current)
+            if (parts.scheme != 'https' or parts.hostname != 'codeforces.com'
+                    or parts.port not in (None, 443) or parts.username or parts.password):
+                raise FetchError('UNSAFE_RESOURCE', 'Codeforces redirected outside its public files.', 400)
+            delay = self._last_cf_download + 0.3 - time.monotonic()
+            if delay > 0:
+                time.sleep(min(delay, context.remaining()))
+            self._last_cf_download = time.monotonic()
+            response = None
+            try:
+                response = browser_requests.get(current, impersonate='chrome', stream=True,
+                    accept_encoding='identity', allow_redirects=False,
+                    timeout=min(20, context.remaining()))
+                if response.status_code in (301, 302, 303, 307, 308):
+                    current = urljoin(current, response.headers.get('Location', ''))
+                    continue
+                if response.status_code != 200:
+                    raise FetchError('RESOURCE_UNAVAILABLE',
+                        f'Codeforces file returned HTTP {response.status_code}.', 502)
+                chunks, size = [], 0
+                for chunk in response.iter_content(chunk_size=65536):
+                    context.remaining()
+                    size += len(chunk)
+                    if size > MAX_FILE:
+                        raise FetchError('RESOURCE_TOO_LARGE', 'The selected file exceeds the download limit.', 400)
+                    chunks.append(chunk)
+                return (b''.join(chunks), response.headers.get('Content-Type', ''),
+                    current, dict(response.headers))
+            except browser_requests.exceptions.RequestException:
+                raise FetchError('RESOURCE_UNAVAILABLE', 'Could not read the Codeforces file.', 502) from None
+            finally:
+                if response is not None:
+                    response.close()
+        raise FetchError('RESOURCE_UNAVAILABLE', 'Too many Codeforces file redirects.', 502)
 
 
 def serve(app, handler, archive_id, method):

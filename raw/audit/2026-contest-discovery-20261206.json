@@ -1,0 +1,48 @@
+{
+  "checked_on": "2026-12-06",
+  "purpose": "Discovery inventory only; not an admin import file. No database writes were made.",
+  "catalog": {
+    "public_contests": 1377,
+    "curated_contests": 1045,
+    "curated_2026_by_family": {
+      "ICPC": 4,
+      "Olympiad": 30
+    }
+  },
+  "rows": 51,
+  "by_status": {
+    "new_existing_series": 8,
+    "new_series": 33,
+    "source_needed": 1,
+    "upcoming": 5,
+    "existing_mirror": 1,
+    "outside_2026_edition_scope": 3
+  },
+  "new_by_family": {
+    "ICPC": 19,
+    "Olympiad": 22
+  },
+  "recommended_first_batch": {
+    "contests": 8,
+    "problem_slots": 106,
+    "series": [
+      "Korea",
+      "NWERC",
+      "Shenyang",
+      "Northwestern Russia",
+      "Southern Russia",
+      "Latin America Regional",
+      "Jakarta",
+      "Japan"
+    ]
+  },
+  "scope": "First pass across QOJ, Codeforces Gym/regular API, DOJ, oj.uz, AtCoder, AOJ and organizer sites. Existing series first; additional series explicitly flagged. Not an exhaustive worldwide national-olympiad inventory.",
+  "verification_limits": [
+    "Candidates were checked against public catalog URLs and existing series/year placement. Full problem-by-problem mirror equivalence is still pending.",
+    "QOJ catalog/category listings were readable through web search, but native QOJ requests from this machine returned UPSTREAM_BLOCKED.",
+    "Codeforces Gym listing API worked; Gym standings API returned FAILED and was not treated as zero tasks.",
+    "Problem counts come from readable judge listings, live DOJ/AtCoder rosters, or the official Yokohama PDF; empty counts are unverified."
+  ],
+  "raw_contests_sha256_unchanged": "7bf0edc657f076977a0c4494f2695bdfe4f933582a00af8a1fd90fb1753722d8",
+  "candidate_csv": "raw/audit/2026-contest-candidates-20261206.csv"
+}

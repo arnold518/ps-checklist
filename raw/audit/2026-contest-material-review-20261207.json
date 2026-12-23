@@ -1,0 +1,714 @@
+{
+  "sourceSha256": "8e3311e403bb826bd2fdae647ef686c6f19fb7a7233cdf1087b14dd38dc06899",
+  "reviewedAt": "2026-12-07",
+  "rows": {
+    "1": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/4937"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/28900",
+          "title": "Acrobats"
+        },
+        {
+          "url": "https://qoj.ac/problem/28901",
+          "title": "Logic Gates"
+        },
+        {
+          "url": "https://qoj.ac/problem/28902",
+          "title": "Precious Tokens"
+        },
+        {
+          "url": "https://qoj.ac/problem/28903",
+          "title": "A Good Contest"
+        },
+        {
+          "url": "https://qoj.ac/problem/28904",
+          "title": "Gene Editing"
+        },
+        {
+          "url": "https://qoj.ac/problem/28905",
+          "title": "First Solve"
+        },
+        {
+          "url": "https://qoj.ac/problem/28906",
+          "title": "The Squirrel Game"
+        },
+        {
+          "url": "https://qoj.ac/problem/28907",
+          "title": "Hotel Lift"
+        },
+        {
+          "url": "https://qoj.ac/problem/28908",
+          "title": "How Many Rs?"
+        },
+        {
+          "url": "https://qoj.ac/problem/28909",
+          "title": "How to Pack the Blocks?"
+        },
+        {
+          "url": "https://qoj.ac/problem/28910",
+          "title": "Barcode"
+        },
+        {
+          "url": "https://qoj.ac/problem/28911",
+          "title": "Counting to Three"
+        },
+        {
+          "url": "https://qoj.ac/problem/28912",
+          "title": "Mission: Make It on Time"
+        },
+        {
+          "url": "https://qoj.ac/problem/28913",
+          "title": "Parentheses"
+        }
+      ],
+      "completeStatementPacket": true,
+      "packetProof": {
+        "url": "https://qoj.ac/download.php?id=4937&r=0&type=attachments",
+        "sha256": "a2293ed477f84bf5871832c677a0a3824bcc42b4ca521e0e338e9e0d27b0b884",
+        "size": 154385,
+        "hints": {
+          "url": "https://qoj.ac/download.php?id=4937&r=0&type=attachments",
+          "title": null,
+          "year": null,
+          "problems": [
+            {
+              "index": "A",
+              "name": "Acrobats",
+              "url": null
+            },
+            {
+              "index": "B",
+              "name": "Logic Gates",
+              "url": null
+            },
+            {
+              "index": "C",
+              "name": "Precious Tokens",
+              "url": null
+            },
+            {
+              "index": "D",
+              "name": "A Good Contest",
+              "url": null
+            },
+            {
+              "index": "E",
+              "name": "Gene Editing",
+              "url": null
+            },
+            {
+              "index": "F",
+              "name": "First Solve",
+              "url": null
+            },
+            {
+              "index": "G",
+              "name": "The Squirrel Game",
+              "url": null
+            },
+            {
+              "index": "H",
+              "name": "Hotel Lift",
+              "url": null
+            },
+            {
+              "index": "I",
+              "name": "How Many Rs?",
+              "url": null
+            },
+            {
+              "index": "J",
+              "name": "How to Pack the Blocks?",
+              "url": null
+            },
+            {
+              "index": "K",
+              "name": "Barcode",
+              "url": null
+            },
+            {
+              "index": "L",
+              "name": "Counting to Three",
+              "url": null
+            },
+            {
+              "index": "M",
+              "name": "Mission: Make It on Time",
+              "url": null
+            },
+            {
+              "index": "N",
+              "name": "Parentheses",
+              "url": null
+            }
+          ],
+          "contestLinks": []
+        }
+      },
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements (English)",
+          "language": "en",
+          "url": "https://qoj.ac/download.php?id=4937&r=0&type=attachments"
+        }
+      ],
+      "editionEvidence": [
+        "https://ucup.ac/",
+        "https://pwd.events/en/news/xxx-amppz-2026-nowy-sacz"
+      ],
+      "editionReview": "Universal Cup explicitly identifies Stage 10 as AMPPZ 2026, Nov 27-29; its 14 task headings match the public packet."
+    },
+    "27": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/4754"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/26839",
+          "title": "At the midpoint"
+        },
+        {
+          "url": "https://qoj.ac/problem/26840",
+          "title": "Breaking Rosarigasino"
+        },
+        {
+          "url": "https://qoj.ac/problem/26841",
+          "title": "Confrontation of Numbers"
+        },
+        {
+          "url": "https://qoj.ac/problem/26842",
+          "title": "Digit One Dilemma"
+        },
+        {
+          "url": "https://qoj.ac/problem/26843",
+          "title": "Engaging Card Game"
+        },
+        {
+          "url": "https://qoj.ac/problem/26844",
+          "title": "Flow of Messages"
+        },
+        {
+          "url": "https://qoj.ac/problem/26845",
+          "title": "Galactic Southern Cross"
+        },
+        {
+          "url": "https://qoj.ac/problem/26846",
+          "title": "Harmonic Arrays"
+        },
+        {
+          "url": "https://qoj.ac/problem/26847",
+          "title": "Is There a Winner?"
+        },
+        {
+          "url": "https://qoj.ac/problem/26848",
+          "title": "Joy of playing TAPum"
+        },
+        {
+          "url": "https://qoj.ac/problem/26849",
+          "title": "Kilograms Exceeded"
+        },
+        {
+          "url": "https://qoj.ac/problem/26850",
+          "title": "Luana’s Album"
+        },
+        {
+          "url": "https://qoj.ac/problem/26851",
+          "title": "Mendocinos Mismanaging Malbec"
+        },
+        {
+          "url": "https://qoj.ac/problem/26852",
+          "title": "Number of Strings"
+        }
+      ],
+      "completeStatementPacket": true,
+      "packetProof": {
+        "url": "https://qoj.ac/download.php?id=4754&r=0&type=attachments",
+        "sha256": "e92e1059672ed59fe4b1678b87540507e892e09c7e007039d0c1c52afd869588",
+        "size": 1215932,
+        "hints": {
+          "url": "https://qoj.ac/download.php?id=4754&r=0&type=attachments",
+          "title": null,
+          "year": "2026",
+          "problems": [
+            {
+              "index": "A",
+              "name": "At the midpoint",
+              "url": null
+            },
+            {
+              "index": "B",
+              "name": "Breaking Rosarigasino",
+              "url": null
+            },
+            {
+              "index": "C",
+              "name": "Confrontation of Numbers",
+              "url": null
+            },
+            {
+              "index": "D",
+              "name": "Digit One Dilemma",
+              "url": null
+            },
+            {
+              "index": "E",
+              "name": "Engaging Card Game",
+              "url": null
+            },
+            {
+              "index": "F",
+              "name": "Flow of Messages",
+              "url": null
+            },
+            {
+              "index": "G",
+              "name": "Galactic Southern Cross",
+              "url": null
+            },
+            {
+              "index": "H",
+              "name": "Harmonic Arrays",
+              "url": null
+            },
+            {
+              "index": "I",
+              "name": "Is There a Winner?",
+              "url": null
+            },
+            {
+              "index": "J",
+              "name": "Joy of playing TAPum",
+              "url": null
+            },
+            {
+              "index": "K",
+              "name": "Kilograms Exceeded",
+              "url": null
+            },
+            {
+              "index": "L",
+              "name": "Luana’s Album",
+              "url": null
+            },
+            {
+              "index": "M",
+              "name": "Mendocinos Mismanaging Malbec",
+              "url": null
+            },
+            {
+              "index": "N",
+              "name": "Number of Strings",
+              "url": null
+            }
+          ],
+          "contestLinks": []
+        }
+      },
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements (English)",
+          "language": "en",
+          "url": "https://qoj.ac/download.php?id=4754&r=0&type=attachments"
+        }
+      ]
+    },
+    "31": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/4665"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/26340",
+          "title": "High Frequency"
+        },
+        {
+          "url": "https://qoj.ac/problem/26341",
+          "title": "Sequences"
+        },
+        {
+          "url": "https://qoj.ac/problem/26342",
+          "title": "Exchange Rate"
+        },
+        {
+          "url": "https://qoj.ac/problem/26343",
+          "title": "Dragons in Harmony"
+        },
+        {
+          "url": "https://qoj.ac/problem/26344",
+          "title": "Network Editing"
+        },
+        {
+          "url": "https://qoj.ac/problem/26345",
+          "title": "Flower"
+        },
+        {
+          "url": "https://qoj.ac/problem/26346",
+          "title": "Genes"
+        },
+        {
+          "url": "https://qoj.ac/problem/26347",
+          "title": "Traffic Lights"
+        },
+        {
+          "url": "https://qoj.ac/problem/26348",
+          "title": "Inside the Guinea Pig Playpen"
+        },
+        {
+          "url": "https://qoj.ac/problem/26349",
+          "title": "Phone Lines"
+        },
+        {
+          "url": "https://qoj.ac/problem/26350",
+          "title": "Contingency"
+        },
+        {
+          "url": "https://qoj.ac/problem/26351",
+          "title": "Maze"
+        },
+        {
+          "url": "https://qoj.ac/problem/26352",
+          "title": "Microwave"
+        },
+        {
+          "url": "https://qoj.ac/problem/26353",
+          "title": "Nlogônia’s Keys"
+        }
+      ],
+      "completeStatementPacket": true,
+      "packetProof": {
+        "url": "https://qoj.ac/download.php?id=4665&r=0&type=attachments",
+        "sha256": "632155c26b0fd7093d83ef97d19affe38ceb01f3d899bf2b80d4cd1bd81d0414",
+        "size": 322729,
+        "hints": {
+          "url": "https://qoj.ac/download.php?id=4665&r=0&type=attachments",
+          "title": "ICPC-LATAM Subregionals",
+          "year": "2026",
+          "problems": [
+            {
+              "index": "A",
+              "name": "– High Frequency",
+              "url": null
+            },
+            {
+              "index": "B",
+              "name": "– Sequences",
+              "url": null
+            },
+            {
+              "index": "C",
+              "name": "– Exchange Rate",
+              "url": null
+            },
+            {
+              "index": "D",
+              "name": "– Dragons in Harmony",
+              "url": null
+            },
+            {
+              "index": "E",
+              "name": "– Network Editing",
+              "url": null
+            },
+            {
+              "index": "F",
+              "name": "– Flower",
+              "url": null
+            },
+            {
+              "index": "G",
+              "name": "– Genes",
+              "url": null
+            },
+            {
+              "index": "H",
+              "name": "– Traffic Lights",
+              "url": null
+            },
+            {
+              "index": "I",
+              "name": "– Inside the Guinea Pig Playpen",
+              "url": null
+            },
+            {
+              "index": "J",
+              "name": "– Phone Lines",
+              "url": null
+            },
+            {
+              "index": "K",
+              "name": "– Contingency",
+              "url": null
+            },
+            {
+              "index": "L",
+              "name": "– Maze",
+              "url": null
+            },
+            {
+              "index": "M",
+              "name": "– Microwave",
+              "url": null
+            },
+            {
+              "index": "N",
+              "name": "– Nlogˆonia’s Keys",
+              "url": null
+            }
+          ],
+          "contestLinks": []
+        }
+      },
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements (English)",
+          "language": "en",
+          "url": "https://qoj.ac/download.php?id=4665&r=0&type=attachments"
+        }
+      ]
+    },
+    "18": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/2640"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/15380",
+          "title": "Minesweeper"
+        },
+        {
+          "url": "https://qoj.ac/problem/15381",
+          "title": "Dodatna"
+        },
+        {
+          "url": "https://qoj.ac/problem/15382",
+          "title": "Natjecanje"
+        },
+        {
+          "url": "https://qoj.ac/problem/15383",
+          "title": "Rastući"
+        },
+        {
+          "url": "https://qoj.ac/problem/15384",
+          "title": "Tornjevi"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest2_tasks.pdf"
+        },
+        {
+          "role": "editorial",
+          "title": "Official editorial and solutions (ZIP)",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest2_solutions.zip"
+        }
+      ],
+      "official": "https://hsin.hr/coci/archive/2025_2026/",
+      "evidence": [
+        "https://hsin.hr/coci/archive/2025_2026/"
+      ],
+      "reviewNote": "Five native tasks match the organizer task PDF and the editorial.pdf inside its official solutions ZIP."
+    },
+    "19": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/2778"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/15385",
+          "title": "Kist"
+        },
+        {
+          "url": "https://qoj.ac/problem/15386",
+          "title": "Festival"
+        },
+        {
+          "url": "https://qoj.ac/problem/15387",
+          "title": "Domjenak"
+        },
+        {
+          "url": "https://qoj.ac/problem/15388",
+          "title": "Drzava"
+        },
+        {
+          "url": "https://qoj.ac/problem/15389",
+          "title": "Ravnalo"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest3_tasks.pdf"
+        },
+        {
+          "role": "editorial",
+          "title": "Official editorial and solutions (ZIP)",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest3_solutions.zip"
+        }
+      ],
+      "official": "https://hsin.hr/coci/archive/2025_2026/",
+      "evidence": [
+        "https://hsin.hr/coci/archive/2025_2026/"
+      ],
+      "reviewNote": "Five native tasks match the organizer task PDF and the editorial.pdf inside its official solutions ZIP."
+    },
+    "20": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3385"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/17540",
+          "title": "Zombie Apocalypse"
+        },
+        {
+          "url": "https://qoj.ac/problem/17541",
+          "title": "Tomahawk"
+        },
+        {
+          "url": "https://qoj.ac/problem/17542",
+          "title": "Magija"
+        },
+        {
+          "url": "https://qoj.ac/problem/17543",
+          "title": "Sladoled"
+        },
+        {
+          "url": "https://qoj.ac/problem/17544",
+          "title": "Tjelesni"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest4_tasks.pdf"
+        },
+        {
+          "role": "editorial",
+          "title": "Official editorial and solutions (ZIP)",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest4_solutions.zip"
+        }
+      ],
+      "official": "https://hsin.hr/coci/archive/2025_2026/",
+      "evidence": [
+        "https://hsin.hr/coci/archive/2025_2026/"
+      ],
+      "reviewNote": "Five native tasks match the organizer task PDF and the editorial.pdf inside its official solutions ZIP."
+    },
+    "21": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3492"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/17594",
+          "title": "Škare"
+        },
+        {
+          "url": "https://qoj.ac/problem/17595",
+          "title": "Težina"
+        },
+        {
+          "url": "https://qoj.ac/problem/17596",
+          "title": "Pet"
+        },
+        {
+          "url": "https://qoj.ac/problem/17597",
+          "title": "Slaganje"
+        },
+        {
+          "url": "https://qoj.ac/problem/17598",
+          "title": "Struktura"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest5_tasks.pdf"
+        },
+        {
+          "role": "editorial",
+          "title": "Official editorial and solutions (ZIP)",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest5_solutions.zip"
+        }
+      ],
+      "official": "https://hsin.hr/coci/archive/2025_2026/",
+      "evidence": [
+        "https://hsin.hr/coci/archive/2025_2026/"
+      ],
+      "reviewNote": "Five native tasks match the organizer task PDF and the editorial.pdf inside its official solutions ZIP."
+    },
+    "22": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3581"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/17617",
+          "title": "Čokolada"
+        },
+        {
+          "url": "https://qoj.ac/problem/17618",
+          "title": "Džeparac"
+        },
+        {
+          "url": "https://qoj.ac/problem/17619",
+          "title": "Prepisivanje"
+        },
+        {
+          "url": "https://qoj.ac/problem/17620",
+          "title": "Skijanje"
+        },
+        {
+          "url": "https://qoj.ac/problem/17621",
+          "title": "Učionica"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Official problem statements",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest6_tasks.pdf"
+        },
+        {
+          "role": "editorial",
+          "title": "Official editorial and solutions (ZIP)",
+          "language": "en",
+          "url": "https://hsin.hr/coci/archive/2025_2026/contest6_solutions.zip"
+        }
+      ],
+      "official": "https://hsin.hr/coci/archive/2025_2026/",
+      "evidence": [
+        "https://hsin.hr/coci/archive/2025_2026/"
+      ],
+      "reviewNote": "Five native tasks match the organizer task PDF and the editorial.pdf inside its official solutions ZIP."
+    }
+  }
+}

@@ -1,0 +1,674 @@
+{
+  "year": "2026",
+  "reviewedAt": "2026-12-06",
+  "sourceDigests": {
+    "yokohama-hints.json": "23720e1e94ea1f6874e7a3582d8b7a2786de342c99ef057a3f23081959740ea6",
+    "jakarta-source.json": "d925885e10b3c7415bb180c234ed09d6d01178509898c33058017efb867f90f0",
+    "joig-source.json": "7241c7b3a9e9ecc057faae383a2017ced3ddd98c0146822cc04eb8f15c04b614",
+    "joig-official.html": "4f480fb1a0721bf7dca2a9dea8eb2a144d7234fc9385130baa8a3ca14d9c70da"
+  },
+  "contests": [
+    {
+      "key": "yokohama",
+      "title": "The 2026 ICPC Asia Yokohama Regional Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Japan"
+      ],
+      "link": {
+        "official": "https://icpc.jp/2026/"
+      },
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Problem statement",
+          "language": "en",
+          "url": "https://icpc.jp/2026/docs/all_contest_en_with_cover.pdf"
+        },
+        {
+          "role": "editorial",
+          "title": "Editorial",
+          "language": "en",
+          "url": "https://icpc.jp/2026/docs/problem_analysis_en.pdf"
+        }
+      ],
+      "evidence": [
+        "https://icpc.jp/2026/",
+        "https://onlinejudge.u-aizu.ac.jp/beta/room.html#ICPCOOC2026"
+      ],
+      "problems": [
+        {
+          "index": "A",
+          "title": "Climbing Logistics",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "B",
+          "title": "Rainbow Items",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "C",
+          "title": "Need Breaks",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "D",
+          "title": "Order by Exclusive OR",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "E",
+          "title": "01/10 Matching",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "F",
+          "title": "Median of Projections",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "G",
+          "title": "Sightseeing",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "H",
+          "title": "Wrestling Japan Open",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "I",
+          "title": "Round-Robin Tournament with Handicaps",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "J",
+          "title": "Wiping Out Monsters",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "K",
+          "title": "Lexmax of Lexmin",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "L",
+          "title": "Repeating Decimals",
+          "link": {},
+          "materials": []
+        },
+        {
+          "index": "M",
+          "title": "Is One Round Trip Enough?",
+          "link": {},
+          "materials": []
+        }
+      ]
+    },
+    {
+      "key": "jakarta",
+      "title": "The 2026 ICPC Asia Jakarta Regional Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Indonesia (Jakarta)"
+      ],
+      "link": {
+        "doj": "https://doj.kr/en/categories/icpc/asia-pacific/jakarta-regional/2026",
+        "official": "https://competition.binus.ac.id/icpc2026/"
+      },
+      "evidence": [
+        "https://doj.kr/en/categories/icpc/asia-pacific/jakarta-regional/2026",
+        "https://tlx.toki.id/problems/icpc-jakarta-2026"
+      ],
+      "materials": [],
+      "problems": [
+        {
+          "index": "A",
+          "title": "Sunstone",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1849"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s2hdx9gu5oxxe0cab0xhr?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "B",
+          "title": "How to Make Otoge Kyoku!",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1850"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s2hlh9gueoxxe5l48m05b?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "C",
+          "title": "Sisyphean Tropentris",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1851"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s2h4j9gtyoxxewo4x0kkv?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "D",
+          "title": "Neurotypical",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1852"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s2tq59gzhoxxe33pz0zd3?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "E",
+          "title": "Necklace of Harmonia",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1853"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s2sfu9gyyoxxe71uire7q?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "F",
+          "title": "Danse Macabre",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1854"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s2s5f9gymoxxeqgkz37v6?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "G",
+          "title": "Grid Game V: Vengeance",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1855"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s3a639h8yoxxetsfx7yec?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "H",
+          "title": "Crossing the Rubicon",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1856"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s38mv9h87oxxedukaz6ks?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "I",
+          "title": "Warna-Warni",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1857"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s38e69h7zoxxewf7qjktd?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "J",
+          "title": "Art Restoration",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1858"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s4h6r07u3agmh5eguk0e9?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "K",
+          "title": "Breadth is Depth, Depth is Breadth",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1859"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s3jti9hjxoxxe167dsv69?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "L",
+          "title": "Surely Colourable",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1860"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s3k8r9hk4oxxeg3uhq2dh?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "M",
+          "title": "Capturing Lightning in a Bottle",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1861"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s3t1r9hu5oxxeojcmeips?locale=en"
+            }
+          ]
+        },
+        {
+          "index": "N",
+          "title": "Equiangular Hexacontaheptagon",
+          "link": {
+            "doj": "https://doj.kr/en/problems/1862"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://doj.kr/api/problem-statements/cmx1s3ssg9httoxxefisyegm6?locale=en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "joig-1",
+      "title": "JOIG 2025/2026 Final Stage, Competition 1",
+      "contestLabel": "Competition 1",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics for Girls (JOIG)",
+        "Final Stage"
+      ],
+      "link": {
+        "official": "https://www2.ioi-jp.org/joig/2025/2026-final/"
+      },
+      "materials": [],
+      "evidence": [
+        "https://www2.ioi-jp.org/joig/2025/2026-final/",
+        "https://atcoder.jp/contests/joig2026final"
+      ],
+      "review": "The annual AtCoder roster is split into three organizer competitions. Same-title JOI tasks are kept separate because constraints and scoring differ.",
+      "problems": [
+        {
+          "index": "A",
+          "title": "マカロン (Macaron)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_a"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-macaron.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-macaron-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "B",
+          "title": "運動会 (Sports Festival)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_b"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-sports.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-sports-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "C",
+          "title": "ケーキの飾りつけ (Cake 4)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_c"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-cake.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-cake-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "D",
+          "title": "カジノ (Casino)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_d"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-casino.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-casino-review.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "joig-2",
+      "title": "JOIG 2025/2026 Final Stage, Competition 2",
+      "contestLabel": "Competition 2",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics for Girls (JOIG)",
+        "Final Stage"
+      ],
+      "link": {
+        "official": "https://www2.ioi-jp.org/joig/2025/2026-final/"
+      },
+      "materials": [],
+      "evidence": [
+        "https://www2.ioi-jp.org/joig/2025/2026-final/",
+        "https://atcoder.jp/contests/joig2026final"
+      ],
+      "review": "The annual AtCoder roster is split into three organizer competitions. Same-title JOI tasks are kept separate because constraints and scoring differ.",
+      "problems": [
+        {
+          "index": "E",
+          "title": "鉄道旅行 4 (Railway Trip 4)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_e"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-train.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-train-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "F",
+          "title": "動物園 (Zoo)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_f"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-zoo.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-zoo-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "G",
+          "title": "かかし 2 (Scarecrows 2)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_g"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-scarecrows.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-scarecrows-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "H",
+          "title": "スタンプラリー 5 (Collecting Stamps 5)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_h"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-stamps.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-stamps-review.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "joig-3",
+      "title": "JOIG 2025/2026 Final Stage, Competition 3",
+      "contestLabel": "Competition 3",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics for Girls (JOIG)",
+        "Final Stage"
+      ],
+      "link": {
+        "official": "https://www2.ioi-jp.org/joig/2025/2026-final/"
+      },
+      "materials": [],
+      "evidence": [
+        "https://www2.ioi-jp.org/joig/2025/2026-final/",
+        "https://atcoder.jp/contests/joig2026final"
+      ],
+      "review": "The annual AtCoder roster is split into three organizer competitions. Same-title JOI tasks are kept separate because constraints and scoring differ.",
+      "problems": [
+        {
+          "index": "I",
+          "title": "チーズとネズミ (Cheeses and Mice)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_i"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-cheese.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-cheese-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "J",
+          "title": "カレーライス (Curry and Rice)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_j"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-curry.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-curry-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "K",
+          "title": "お菓子詰め (Packing Snacks)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_k"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-snacks.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-snacks-review.pdf"
+            }
+          ]
+        },
+        {
+          "index": "L",
+          "title": "電圧 2 (Voltage 2)",
+          "link": {
+            "atcoder": "https://atcoder.jp/contests/joig2026final/tasks/joig2026final_l"
+          },
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-voltage.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "ja",
+              "url": "https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-voltage-review.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

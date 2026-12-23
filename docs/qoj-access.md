@@ -75,6 +75,13 @@ credentials alone cannot resolve it. `LOGIN_FAILED` means the login response was
 not accepted, and `AUTH_REQUIRED` means the requested resource still led to login
 after one refresh. A successful login does not grant access to private contests.
 
+The application transport and selected-file archiver enable one browser-compatible
+TLS fallback through the existing `curl_cffi` dependency. It retains the same
+cookie jar, checked QOJ-only redirects, deadlines, and file-size limits. The
+fallback requests the English login URL; a remaining challenge or permission
+denial is still reported. The standalone client's default remains standard-library
+only; callers can opt in with `browser_fallback=True`.
+
 The client fetches HTML only. The HTTP service now parses categories, contests,
 and problems through it and uses one persistent session for queued QOJ work.
 Document downloading remains a separate planned step. The fetch contracts and

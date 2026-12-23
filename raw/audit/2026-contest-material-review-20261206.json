@@ -1,0 +1,966 @@
+{
+  "sourceSha256": "cedc6081635436f40f3baed8303724f5ec48560b64b1d8d79fdfddbd233218b8",
+  "reviewedAt": "2026-12-06",
+  "rows": {
+    "1": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/4934"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/29037",
+          "title": "Baduk Solitaire"
+        },
+        {
+          "url": "https://qoj.ac/problem/29038",
+          "title": "Boss Raid Log"
+        },
+        {
+          "url": "https://qoj.ac/problem/29039",
+          "title": "Chemistry Experiment"
+        },
+        {
+          "url": "https://qoj.ac/problem/29040",
+          "title": "Circuit X"
+        },
+        {
+          "url": "https://qoj.ac/problem/29041",
+          "title": "Drones"
+        },
+        {
+          "url": "https://qoj.ac/problem/29042",
+          "title": "Erin Needs Cake"
+        },
+        {
+          "url": "https://qoj.ac/problem/29043",
+          "title": "Glowing Devices"
+        },
+        {
+          "url": "https://qoj.ac/problem/29044",
+          "title": "Last Jump"
+        },
+        {
+          "url": "https://qoj.ac/problem/29045",
+          "title": "Potion Shop"
+        },
+        {
+          "url": "https://qoj.ac/problem/29046",
+          "title": "Safe"
+        },
+        {
+          "url": "https://qoj.ac/problem/29047",
+          "title": "Stepping Numbers"
+        },
+        {
+          "url": "https://qoj.ac/problem/29048",
+          "title": "Summoning Triangle"
+        },
+        {
+          "url": "https://qoj.ac/problem/29049",
+          "title": "Workbench"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Problem statements",
+          "language": "en",
+          "url": "https://static.icpckorea.net/2026/regional/problemset.pdf"
+        },
+        {
+          "role": "editorial",
+          "title": "Editorial",
+          "language": "en",
+          "url": "https://static.icpckorea.net/2026/regional/writeups.pdf"
+        }
+      ],
+      "problemMaterials": [
+        {
+          "problemUrl": "https://qoj.ac/problem/29037",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29037&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29038",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29038&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29039",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29039&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29040",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29040&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29041",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29041&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29042",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29042&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29043",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29043&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29044",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29044&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29045",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29045&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29046",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29046&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29047",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29047&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29048",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29048&type=statement"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29049",
+          "role": "statement",
+          "title": "Default statement document",
+          "language": null,
+          "url": "https://qoj.ac/download.php?id=29049&type=statement"
+        }
+      ],
+      "official": "https://icpckorea.org/2026-seoul/",
+      "completeStatementPacket": true,
+      "packetProof": {
+        "url": "https://static.icpckorea.net/2026/regional/problemset.pdf",
+        "sha256": "3d0aa5ba58c99f88872a04e3365dd2c28696a98bed06edbf55846b9ad2b4ff33",
+        "size": 3364119,
+        "hints": {
+          "url": "https://static.icpckorea.net/2026/regional/problemset.pdf",
+          "title": "ICPC 2026  Asia Regional – Seoul",
+          "year": "2026",
+          "problems": [
+            {
+              "index": "Set",
+              "name": "Please check that you have 13 problems that span across 28 pages in total (including two cover",
+              "url": null
+            },
+            {
+              "index": "A",
+              "name": "Baduk Solitaire",
+              "url": null
+            },
+            {
+              "index": "B",
+              "name": "Boss Raid Log",
+              "url": null
+            },
+            {
+              "index": "C",
+              "name": "Chemistry Experiment",
+              "url": null
+            },
+            {
+              "index": "D",
+              "name": "Circuit X",
+              "url": null
+            },
+            {
+              "index": "E",
+              "name": "Drones",
+              "url": null
+            },
+            {
+              "index": "F",
+              "name": "Erin Needs Cake",
+              "url": null
+            },
+            {
+              "index": "G",
+              "name": "Glowing Devices",
+              "url": null
+            },
+            {
+              "index": "H",
+              "name": "Last Jump",
+              "url": null
+            },
+            {
+              "index": "I",
+              "name": "Potion Shop",
+              "url": null
+            },
+            {
+              "index": "J",
+              "name": "Safe",
+              "url": null
+            },
+            {
+              "index": "K",
+              "name": "Stepping Numbers",
+              "url": null
+            },
+            {
+              "index": "L",
+              "name": "Summoning Triangle",
+              "url": null
+            },
+            {
+              "index": "M",
+              "name": "Workbench",
+              "url": null
+            }
+          ],
+          "contestLinks": []
+        }
+      },
+      "observedQojStatementProofs": [
+        {
+          "problemUrl": "https://qoj.ac/problem/29037",
+          "checkpointSha256": "8f69a74b449f40fefa799d1606a9015566613e7c8b7e8476f96297e49c62aadc"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29038",
+          "checkpointSha256": "d917b4c11ceb957fde028bfa308092726bad9aead5f53fc1269d34491233909d"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29039",
+          "checkpointSha256": "328c830d4b06a1c4046acd6b25b2e8c551f08f228367a5955131a6b1fa32196e"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29040",
+          "checkpointSha256": "b3ffab8475d236a457886de71e4069becccb0a04413c43117dcd1147a78bde3e"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29041",
+          "checkpointSha256": "265a71037fd6a3760f47ba89795cafa253043f0e402dfc49957d54da2d3c18c7"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29042",
+          "checkpointSha256": "fc616fe8363e1cca77f87a917bd9e284c2d55863bd10bb20f368ee9b1c55d3a1"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29043",
+          "checkpointSha256": "538c1f3a4244c42167eb5be6eba9c6828f246af009bd28c63f2760ea3061b3df"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29044",
+          "checkpointSha256": "564cbdaa8e500577930be322b26c84eee56bfe52dbfc27379186db96213b9933"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29045",
+          "checkpointSha256": "32311036bb2d7505f80a2e1aef12ed0d1a8e90dd4afdfb871e490d83510e087c"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29046",
+          "checkpointSha256": "0daaecb71ad4ccc4f4b93a6347a012b7db0ad7d3c768f1d3d802e731bd525ccb"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29047",
+          "checkpointSha256": "e6dffe6a326669baca9653def0c172d1cc1a33065d9967eb5b9707954befef0b"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29048",
+          "checkpointSha256": "e75efaf2b8dddcd522f59a284d39d78c7e54ea5be5ac03d1c123f4f8fa2d4a26"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/29049",
+          "checkpointSha256": "12b5bf7b087fe5dac8b7fada229f0c16777e262e7574100358d174afac16c7f0"
+        }
+      ]
+    },
+    "4": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/4936",
+        "cf": "https://codeforces.com/gym/106826"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/29062",
+          "title": "AALEX.EXE"
+        },
+        {
+          "url": "https://qoj.ac/problem/29063",
+          "title": "Binary Search Trees"
+        },
+        {
+          "url": "https://qoj.ac/problem/29064",
+          "title": "Cable Network"
+        },
+        {
+          "url": "https://qoj.ac/problem/29065",
+          "title": "Divide and Count"
+        },
+        {
+          "url": "https://qoj.ac/problem/29066",
+          "title": "Efficient Packing"
+        },
+        {
+          "url": "https://qoj.ac/problem/29067",
+          "title": "Four Pieces"
+        },
+        {
+          "url": "https://qoj.ac/problem/29068",
+          "title": "Goin' Round"
+        },
+        {
+          "url": "https://qoj.ac/problem/29069",
+          "title": "Hidden Integer"
+        },
+        {
+          "url": "https://qoj.ac/problem/29070",
+          "title": "Inverse Exchange"
+        },
+        {
+          "url": "https://qoj.ac/problem/29071",
+          "title": "Just Stack It"
+        },
+        {
+          "url": "https://qoj.ac/problem/29072",
+          "title": "KitKat Kit"
+        },
+        {
+          "url": "https://qoj.ac/problem/29073",
+          "title": "Lost on a Train"
+        },
+        {
+          "url": "https://qoj.ac/problem/29074",
+          "title": "Museum"
+        },
+        {
+          "url": "https://qoj.ac/problem/29075",
+          "title": "Nuts and Bolts"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "Problem statements",
+          "language": "en",
+          "url": "https://nerc.itmo.ru/archive/2026/northern/statements.pdf"
+        }
+      ],
+      "problemMaterials": [
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/A",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/A"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/B",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/B"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/C",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/C"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/D",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/D"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/E",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/E"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/F",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/F"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/G",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/G"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/H",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/H"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/I",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/I"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/J",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/J"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/K",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/K"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/L",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/L"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/M",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/M"
+        },
+        {
+          "problemUrl": "https://codeforces.com/gym/106826/problem/N",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": null,
+          "url": "https://codeforces.com/gym/106826/problem/N"
+        }
+      ],
+      "completeStatementPacket": true,
+      "packetProof": {
+        "url": "https://nerc.itmo.ru/archive/2026/northern/statements.pdf",
+        "sha256": "b1230dcbab8e01a39e8456dbe71e6bd01bbe6b7826a5e748e3658e213c02122d",
+        "size": 108361,
+        "hints": {
+          "url": "https://nerc.itmo.ru/archive/2026/northern/statements.pdf",
+          "title": "ICPC 2026–2027 Northwestern Russia Regional Contest",
+          "year": "2026",
+          "problems": [
+            {
+              "index": "A",
+              "name": "AALEX.EXE",
+              "url": null
+            },
+            {
+              "index": "B",
+              "name": "Binary Search Trees",
+              "url": null
+            },
+            {
+              "index": "C",
+              "name": "Cable Network",
+              "url": null
+            },
+            {
+              "index": "D",
+              "name": "Divide and Count",
+              "url": null
+            },
+            {
+              "index": "E",
+              "name": "Eﬃcient Packing",
+              "url": null
+            },
+            {
+              "index": "F",
+              "name": "Four Pieces",
+              "url": null
+            },
+            {
+              "index": "G",
+              "name": "Goin’ Round",
+              "url": null
+            },
+            {
+              "index": "H",
+              "name": "Hidden Integer",
+              "url": null
+            },
+            {
+              "index": "I",
+              "name": "Inverse Exchange",
+              "url": null
+            },
+            {
+              "index": "J",
+              "name": "Just Stack It",
+              "url": null
+            },
+            {
+              "index": "K",
+              "name": "KitKat Kit",
+              "url": null
+            },
+            {
+              "index": "L",
+              "name": "Lost on a Train",
+              "url": null
+            },
+            {
+              "index": "M",
+              "name": "Museum",
+              "url": null
+            },
+            {
+              "index": "N",
+              "name": "Nuts and Bolts",
+              "url": null
+            }
+          ],
+          "contestLinks": []
+        }
+      },
+      "unavailableQojProblemPages": [
+        {
+          "url": "https://qoj.ac/problem/29062",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29063",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29064",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29065",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29066",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29067",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29068",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29069",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29070",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29071",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29072",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29073",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29074",
+          "code": "UPSTREAM_FORBIDDEN"
+        },
+        {
+          "url": "https://qoj.ac/problem/29075",
+          "code": "UPSTREAM_FORBIDDEN"
+        }
+      ],
+      "materialSourceReason": "The individual QOJ pages deny access; use the public Codeforces statement links and the verified official statement packet."
+    },
+    "20": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3949"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/19045",
+          "title": "Increasing"
+        },
+        {
+          "url": "https://qoj.ac/problem/19046",
+          "title": "Reconstruct"
+        },
+        {
+          "url": "https://qoj.ac/problem/19047",
+          "title": "XORting"
+        }
+      ],
+      "materials": [],
+      "problemMaterials": [
+        {
+          "problemUrl": "https://qoj.ac/problem/19045",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/increasing.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19045",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/increasing_presentation.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19046",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/reconstruct.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19046",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/reconstruct_presentation.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19047",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/xorting.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19047",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/xorting_presentation.pdf"
+        }
+      ],
+      "official": "https://www.ejoi2026.lmio.lt/competition/tasks/",
+      "pageSha256": "5cc9db3812e609d4f3034ad2dbf068fba922c91c25d6ce2907b360d486c86493"
+    },
+    "21": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3950"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/19048",
+          "title": "Automata"
+        },
+        {
+          "url": "https://qoj.ac/problem/19049",
+          "title": "Elevator"
+        },
+        {
+          "url": "https://qoj.ac/problem/19050",
+          "title": "Teamfulness"
+        }
+      ],
+      "materials": [],
+      "problemMaterials": [
+        {
+          "problemUrl": "https://qoj.ac/problem/19048",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/automata.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19048",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/automata_presentation.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19049",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/elevator.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19049",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/elevator_presentation.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19050",
+          "role": "statement",
+          "title": "Problem statement",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/teamfulness.pdf"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/19050",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://www.ejoi2026.lmio.lt/files/teamfulness_presentation.pdf"
+        }
+      ],
+      "official": "https://www.ejoi2026.lmio.lt/competition/tasks/",
+      "pageSha256": "5cc9db3812e609d4f3034ad2dbf068fba922c91c25d6ce2907b360d486c86493"
+    },
+    "28": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3801"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/18495",
+          "title": "Waterloo Tag"
+        },
+        {
+          "url": "https://qoj.ac/problem/18496",
+          "title": "Melborp"
+        },
+        {
+          "url": "https://qoj.ac/problem/18497",
+          "title": "Beyond Counting"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "CCO 2026 statements (both days)",
+          "language": "en",
+          "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CCOProblems.pdf"
+        }
+      ],
+      "problemMaterials": [],
+      "official": "https://cemc.uwaterloo.ca/resources/past-contests?academic_year=All&contest_category=80&grade=All",
+      "packetProof": {
+        "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CCOProblems.pdf",
+        "sha256": "8f08022480f4158627e510bb30c75fbae40784c6370b9ec3046ca18d63c49402",
+        "size": 440436,
+        "hints": {
+          "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CCOProblems.pdf",
+          "title": "2026 Canadian Computing Olympiad",
+          "year": "2026",
+          "problems": null,
+          "contestLinks": []
+        },
+        "verifiedDayHeadings": [
+          [
+            1,
+            1,
+            "Waterloo Tag"
+          ],
+          [
+            1,
+            2,
+            "Melborp"
+          ],
+          [
+            1,
+            3,
+            "Beyond Counting"
+          ],
+          [
+            2,
+            1,
+            "Asymmetry"
+          ],
+          [
+            2,
+            2,
+            "Tree Traversals"
+          ],
+          [
+            2,
+            3,
+            "Walking on a Graph"
+          ]
+        ]
+      }
+    },
+    "29": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3802"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/18498",
+          "title": "Asymmetry"
+        },
+        {
+          "url": "https://qoj.ac/problem/18499",
+          "title": "Tree Traversals"
+        },
+        {
+          "url": "https://qoj.ac/problem/18500",
+          "title": "Walking on a Graph"
+        }
+      ],
+      "materials": [
+        {
+          "role": "statement",
+          "title": "CCO 2026 statements (both days)",
+          "language": "en",
+          "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CCOProblems.pdf"
+        }
+      ],
+      "problemMaterials": [],
+      "official": "https://cemc.uwaterloo.ca/resources/past-contests?academic_year=All&contest_category=80&grade=All",
+      "packetProof": {
+        "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CCOProblems.pdf",
+        "sha256": "8f08022480f4158627e510bb30c75fbae40784c6370b9ec3046ca18d63c49402",
+        "size": 440436,
+        "hints": {
+          "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CCOProblems.pdf",
+          "title": "2026 Canadian Computing Olympiad",
+          "year": "2026",
+          "problems": null,
+          "contestLinks": []
+        },
+        "verifiedDayHeadings": [
+          [
+            1,
+            1,
+            "Waterloo Tag"
+          ],
+          [
+            1,
+            2,
+            "Melborp"
+          ],
+          [
+            1,
+            3,
+            "Beyond Counting"
+          ],
+          [
+            2,
+            1,
+            "Asymmetry"
+          ],
+          [
+            2,
+            2,
+            "Tree Traversals"
+          ],
+          [
+            2,
+            3,
+            "Walking on a Graph"
+          ]
+        ]
+      }
+    },
+    "36": {
+      "sourceLinks": {
+        "qoj": "https://qoj.ac/contest/3637"
+      },
+      "rosterSource": "qoj",
+      "roster": [
+        {
+          "url": "https://qoj.ac/problem/17622",
+          "title": "Name Change"
+        },
+        {
+          "url": "https://qoj.ac/problem/17623",
+          "title": "Alarms"
+        },
+        {
+          "url": "https://qoj.ac/problem/17624",
+          "title": "Backrooms"
+        },
+        {
+          "url": "https://qoj.ac/problem/17625",
+          "title": "Catching Apples"
+        }
+      ],
+      "official": "https://nordic.progolymp.se/index",
+      "pageSha256": "78502d86b69322ee4112ac00d70cad20b30078e60432c8c75ccab0c212bcdb4a",
+      "problemMaterials": [
+        {
+          "problemUrl": "https://qoj.ac/problem/17622",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://hackmd.io/@Matistjati/HyLXVdY9Wg"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/17623",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://hackmd.io/@Matistjati/BJE1MIh5Zg"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/17624",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://hackmd.io/@Matistjati/ryDRixKcWl"
+        },
+        {
+          "problemUrl": "https://qoj.ac/problem/17625",
+          "role": "editorial",
+          "title": "Official editorial",
+          "language": "en",
+          "url": "https://hackmd.io/@Matistjati/SyaEZ_hcbl"
+        }
+      ]
+    }
+  }
+}

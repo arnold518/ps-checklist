@@ -1,0 +1,754 @@
+{
+  "year": "2026",
+  "reviewedAt": "2026-12-07",
+  "contests": [
+    {
+      "key": "info1cup-day1",
+      "title": "InfO(1) Cup 2026, Day 1",
+      "category": [
+        "Olympiad",
+        "InfO(1) Cup"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "official": "https://info1cup.com/"
+      },
+      "materials": [
+        {
+          "role": "editorial",
+          "title": "Official editorial (both days)",
+          "language": "en",
+          "url": "https://info1cup.com/_app/immutable/assets/info1cup_2026-9ffb0160.pdf"
+        }
+      ],
+      "problems": [
+        {
+          "index": "digitsum",
+          "title": "Digit Sum",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://info1cup.com/archive/2026/day%201/digitsum/digitsum.pdf"
+            }
+          ]
+        },
+        {
+          "index": "training",
+          "title": "Training",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://info1cup.com/archive/2026/day%201/training/Training.pdf"
+            }
+          ]
+        },
+        {
+          "index": "triangulation",
+          "title": "Triangulation",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://info1cup.com/archive/2026/day%201/triangulation/Triangulation.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://info1cup.com/files"
+      ],
+      "archiveProofs": [
+        {
+          "url": "https://info1cup.com/_app/immutable/assets/info1cup_2026-9ffb0160.pdf",
+          "sha256": "9ffb016047c1d89df0790a50399300929e490fa2909a6cb5c26b2d85490cd98c",
+          "size": 530679
+        },
+        {
+          "url": "https://info1cup.com/archive/2026/day%201/digitsum/digitsum.pdf",
+          "sha256": "9a44b8cde3b8d8406b5d021bfffcbb07d06c7ede51d86b74948b50dfc9fe430a",
+          "size": 117780
+        },
+        {
+          "url": "https://info1cup.com/archive/2026/day%201/training/Training.pdf",
+          "sha256": "d475e3e257be22018ffc5ec2db11d7179193589a6e928d3cf0e3c229ebb61181",
+          "size": 123695
+        },
+        {
+          "url": "https://info1cup.com/archive/2026/day%201/triangulation/Triangulation.pdf",
+          "sha256": "20771eef46657e1ba272f6401a20051e4b0569b053b4f1eaaa8894d4dac29c4c",
+          "size": 120258
+        }
+      ]
+    },
+    {
+      "key": "info1cup-day2",
+      "title": "InfO(1) Cup 2026, Day 2",
+      "category": [
+        "Olympiad",
+        "InfO(1) Cup"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "official": "https://info1cup.com/"
+      },
+      "materials": [
+        {
+          "role": "editorial",
+          "title": "Official editorial (both days)",
+          "language": "en",
+          "url": "https://info1cup.com/_app/immutable/assets/info1cup_2026-9ffb0160.pdf"
+        }
+      ],
+      "problems": [
+        {
+          "index": "growGravity",
+          "title": "Grow Gravity",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://info1cup.com/archive/2026/day%202/grow%20gravity/growGravity.pdf"
+            }
+          ]
+        },
+        {
+          "index": "hearts",
+          "title": "Hearts",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://info1cup.com/archive/2026/day%202/hearts/hearts.pdf"
+            }
+          ]
+        },
+        {
+          "index": "trees",
+          "title": "Trees",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://info1cup.com/archive/2026/day%202/trees/trees.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://info1cup.com/files"
+      ],
+      "archiveProofs": [
+        {
+          "url": "https://info1cup.com/_app/immutable/assets/info1cup_2026-9ffb0160.pdf",
+          "sha256": "9ffb016047c1d89df0790a50399300929e490fa2909a6cb5c26b2d85490cd98c",
+          "size": 530679
+        },
+        {
+          "url": "https://info1cup.com/archive/2026/day%202/grow%20gravity/growGravity.pdf",
+          "sha256": "d77ece36ee16b299c47781f345301d5c8d9c0dfd52b8a86bd7120cb16dc44585",
+          "size": 148230
+        },
+        {
+          "url": "https://info1cup.com/archive/2026/day%202/hearts/hearts.pdf",
+          "sha256": "9cbfd9bb98a8a1628c44364a59914e2d627ab0021c251c88e1ea0e1a1384fa4f",
+          "size": 124948
+        },
+        {
+          "url": "https://info1cup.com/archive/2026/day%202/trees/trees.pdf",
+          "sha256": "8a1a4692031eabfe1342409272a70039c4d1bdbad46ba1685167c54a2ecd0c36",
+          "size": 123283
+        }
+      ]
+    },
+    {
+      "key": "jboi-day1",
+      "title": "Junior Balkan Olympiad in Informatics 2026, Day 1",
+      "category": [
+        "Olympiad",
+        "Junior Balkan Olympiad in Informatics (JBOI)"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "official": "https://jboi2026.bhoi.ba/"
+      },
+      "materials": [],
+      "problems": [
+        {
+          "index": "racecar",
+          "title": "Racecar",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day1/racecar.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day1/racecar-editorial.pdf"
+            }
+          ]
+        },
+        {
+          "index": "treemax",
+          "title": "Treemax",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day1/treemax.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day1/treemax-editorial.pdf"
+            }
+          ]
+        },
+        {
+          "index": "sketch",
+          "title": "Sketch show",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day1/sketch.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day1/sketch-editorial.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://jboi2026.bhoi.ba/tasks"
+      ],
+      "archiveProofs": [
+        {
+          "url": "https://jboi2026.bhoi.ba/day1/racecar.pdf",
+          "sha256": "575999509c7bbd3d084b55dd144808b4d4fac54a8963dc63c516ec4362455b85",
+          "size": 345439
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day1/racecar-editorial.pdf",
+          "sha256": "23cc1a1d9bbf9fd33e7b69863dbb51a924e15a5ca0b8c5fb90d2c2bf337db856",
+          "size": 318572
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day1/treemax.pdf",
+          "sha256": "5d7bcd80945cb0e68ee78e3537d39f1d8914e556821c7d7259c5bd5980b5d5ea",
+          "size": 375132
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day1/treemax-editorial.pdf",
+          "sha256": "df5477a148f4b76be577ee5fa465579aba94ee779014027402361005ec9089e0",
+          "size": 381211
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day1/sketch.pdf",
+          "sha256": "57551a75a30cbf4ce81d73f3c3dc5e9fd568377b1ba336ad3beb5b090fd0acc3",
+          "size": 529189
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day1/sketch-editorial.pdf",
+          "sha256": "4f884a6f0f5370df82845ae598c9caa0950082bb0244f29fa13d6646f055ee70",
+          "size": 337393
+        }
+      ]
+    },
+    {
+      "key": "jboi-day2",
+      "title": "Junior Balkan Olympiad in Informatics 2026, Day 2",
+      "category": [
+        "Olympiad",
+        "Junior Balkan Olympiad in Informatics (JBOI)"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "official": "https://jboi2026.bhoi.ba/"
+      },
+      "materials": [],
+      "problems": [
+        {
+          "index": "parade",
+          "title": "Team Parade",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day2/parade.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day2/parade-editorial.pdf"
+            }
+          ]
+        },
+        {
+          "index": "lines",
+          "title": "Lines",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day2/lines.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day2/lines-editorial.pdf"
+            }
+          ]
+        },
+        {
+          "index": "christmastree",
+          "title": "Christmas Tree",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day2/christmas_tree.pdf"
+            },
+            {
+              "role": "editorial",
+              "title": "Editorial",
+              "language": "en",
+              "url": "https://jboi2026.bhoi.ba/day2/christmas_tree-editorial.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://jboi2026.bhoi.ba/tasks"
+      ],
+      "archiveProofs": [
+        {
+          "url": "https://jboi2026.bhoi.ba/day2/parade.pdf",
+          "sha256": "14309bc96a070d7d621ffcc131335bed53ac061489ca280a36f0b7dff41eb13c",
+          "size": 342693
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day2/parade-editorial.pdf",
+          "sha256": "62cfa568adf7d63f16cff3e118916fe0b33217a428817bfd628793298b1b587e",
+          "size": 406695
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day2/lines.pdf",
+          "sha256": "c658330492294cfe044663c60bb6d00f25a67b6f58477e844debf7fe12baf3f6",
+          "size": 434486
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day2/lines-editorial.pdf",
+          "sha256": "a996278ad5671f7b986d72c40e638ca13a2fcb39279449f8b4f5c8eb45a5cf2c",
+          "size": 337161
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day2/christmas_tree.pdf",
+          "sha256": "54bb62ca63c0c6b975a737f33d6a037892fbd9df81f5d696ca054eea2fa3287e",
+          "size": 1043999
+        },
+        {
+          "url": "https://jboi2026.bhoi.ba/day2/christmas_tree-editorial.pdf",
+          "sha256": "cc7024d7ab21b1aaae375c8bca1b04cd1142ff204240418a9838fc37dcc00e0d",
+          "size": 424494
+        }
+      ]
+    },
+    {
+      "key": "balkan-day1",
+      "title": "Balkan Olympiad in Informatics 2026, Day 1",
+      "category": [
+        "Olympiad",
+        "Balkan Olympiad in Informatics (Balkan OI)"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "official": "https://boi2026.al/"
+      },
+      "materials": [],
+      "problems": [
+        {
+          "index": "tiling",
+          "title": "Tiling",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "bg",
+              "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day1/statements/tiling.pdf"
+            }
+          ]
+        },
+        {
+          "index": "fences",
+          "title": "Fences",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "bg",
+              "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day1/statements/fences.pdf"
+            }
+          ]
+        },
+        {
+          "index": "house",
+          "title": "The Stone House",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "bg",
+              "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day1/statements/house.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://infos.infosbg.com/contests/BOI/2026",
+        "https://electicode.tj/en/olympiad/bkoi/2026"
+      ],
+      "notes": "Bulgarian statements from the national delegation archive; English titles bound by task code.",
+      "archiveProofs": [
+        {
+          "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day1/statements/tiling.pdf",
+          "sha256": "244a84d0314d4c0bed72d8cc2ef327931d2d92e0c550a4ff3e746aec45e2ff0b",
+          "size": 251239
+        },
+        {
+          "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day1/statements/fences.pdf",
+          "sha256": "2556d3e8a8cf76889531af255df3fc31844fa8853d5ab7f2d4452b5a606b4f2c",
+          "size": 176143
+        },
+        {
+          "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day1/statements/house.pdf",
+          "sha256": "2220894cea300e49f38f3e7b05e2a1ed50b984e6452a00ae3aab6f07c1a5a90a",
+          "size": 344282
+        }
+      ]
+    },
+    {
+      "key": "balkan-day2",
+      "title": "Balkan Olympiad in Informatics 2026, Day 2",
+      "category": [
+        "Olympiad",
+        "Balkan Olympiad in Informatics (Balkan OI)"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "official": "https://boi2026.al/"
+      },
+      "materials": [],
+      "problems": [
+        {
+          "index": "windows",
+          "title": "A Thousand and One Windows",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "bg",
+              "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day2/statements/windows.pdf"
+            }
+          ]
+        },
+        {
+          "index": "mosaic",
+          "title": "The Mosaic of Lin",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "bg",
+              "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day2/statements/mosaic.pdf"
+            }
+          ]
+        },
+        {
+          "index": "jammers",
+          "title": "Jammers",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "bg",
+              "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day2/statements/jammers.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://infos.infosbg.com/contests/BOI/2026",
+        "https://electicode.tj/en/olympiad/bkoi/2026"
+      ],
+      "notes": "Bulgarian statements from the national delegation archive; English titles bound by task code.",
+      "archiveProofs": [
+        {
+          "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day2/statements/windows.pdf",
+          "sha256": "6d2d83d6a1af44b58b948f8f749357cc1fc72ad205ab6492e70bbfd9a5a40598",
+          "size": 179117
+        },
+        {
+          "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day2/statements/mosaic.pdf",
+          "sha256": "b2cb1e96e17cf7540cf08c8d675275a48d96750d7b70f8c567e94a0d211af288",
+          "size": 179560
+        },
+        {
+          "url": "https://infos.infosbg.com/files/Contests/BOI/2026/day2/statements/jammers.pdf",
+          "sha256": "ac0ee3404977dd2894d4d9e788aa00aa154e8dfe31966ba32a1503145c782cf8",
+          "size": 334190
+        }
+      ]
+    },
+    {
+      "key": "polish-final-day1",
+      "title": "XXXIII Polish Olympiad in Informatics, Final, Day 1",
+      "category": [
+        "Olympiad",
+        "Poland",
+        "Polish Olympiad in Informatics (POI)",
+        "Final Stage"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "official": "https://www.oi.edu.pl/l/690/"
+      },
+      "materials": [],
+      "problems": [
+        {
+          "index": "des",
+          "title": "Deszcze meteorów",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "pl",
+              "url": "https://szkopul.edu.pl/problemset/problem/a0qKqyZmbnu2gCu_P8LSmKtV/statement/"
+            },
+            {
+              "role": "editorial",
+              "title": "Official editorial",
+              "language": "pl",
+              "url": "https://www.oi.edu.pl/l/oi33_3_des/"
+            }
+          ]
+        },
+        {
+          "index": "dys",
+          "title": "Dyscyplina",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "pl",
+              "url": "https://szkopul.edu.pl/problemset/problem/i1DZIWhPW7P03dKICkwxIB56/statement/"
+            },
+            {
+              "role": "editorial",
+              "title": "Official editorial",
+              "language": "pl",
+              "url": "https://www.oi.edu.pl/l/oi33_3_dys/"
+            }
+          ]
+        },
+        {
+          "index": "lic",
+          "title": "Licytacje",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "pl",
+              "url": "https://szkopul.edu.pl/problemset/problem/OnOWgAFz2077iJuTKJvbNOCx/statement/"
+            },
+            {
+              "role": "editorial",
+              "title": "Official editorial",
+              "language": "pl",
+              "url": "https://www.oi.edu.pl/l/oi33_3_lic/"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://www.oi.edu.pl/l/42/",
+        "https://szkopul.edu.pl/problemset/problem/a0qKqyZmbnu2gCu_P8LSmKtV/site/",
+        "https://szkopul.edu.pl/problemset/problem/i1DZIWhPW7P03dKICkwxIB56/site/",
+        "https://szkopul.edu.pl/problemset/problem/OnOWgAFz2077iJuTKJvbNOCx/site/"
+      ],
+      "onlineEditorialUrls": [
+        "https://www.oi.edu.pl/l/oi33_3_des/",
+        "https://www.oi.edu.pl/l/oi33_3_dys/",
+        "https://www.oi.edu.pl/l/oi33_3_lic/"
+      ],
+      "archiveProofs": [
+        {
+          "url": "https://szkopul.edu.pl/problemset/problem/a0qKqyZmbnu2gCu_P8LSmKtV/statement/",
+          "sha256": "96c08718517f4b374a628d7394c06a69f9bc978ac2ee573492fe43b953aefd98",
+          "size": 90206
+        },
+        {
+          "url": "https://szkopul.edu.pl/problemset/problem/i1DZIWhPW7P03dKICkwxIB56/statement/",
+          "sha256": "0b93a57826ee7cd3cd0bd8b909c28e05990fdd50415be5da3d23ea20ba58bec0",
+          "size": 86682
+        },
+        {
+          "url": "https://szkopul.edu.pl/problemset/problem/OnOWgAFz2077iJuTKJvbNOCx/statement/",
+          "sha256": "e7ab2eec08a11b6da48522bc7a5b7eed46c6b93d1f12733ae9aa5bb1b15dc7b5",
+          "size": 172614
+        }
+      ]
+    },
+    {
+      "key": "polish-final-day2",
+      "title": "XXXIII Polish Olympiad in Informatics, Final, Day 2",
+      "category": [
+        "Olympiad",
+        "Poland",
+        "Polish Olympiad in Informatics (POI)",
+        "Final Stage"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "official": "https://www.oi.edu.pl/l/690/"
+      },
+      "materials": [],
+      "problems": [
+        {
+          "index": "rzb",
+          "title": "Rozbudowa Bajtocji",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "pl",
+              "url": "https://szkopul.edu.pl/problemset/problem/nNRmLjU-KBuT9rVjbu8Hl8js/statement/"
+            },
+            {
+              "role": "editorial",
+              "title": "Official editorial",
+              "language": "pl",
+              "url": "https://www.oi.edu.pl/l/oi33_3_rzb/"
+            }
+          ]
+        },
+        {
+          "index": "ste",
+          "title": "Steganografia",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "pl",
+              "url": "https://szkopul.edu.pl/problemset/problem/Vc3EYISNd8DRaR6CC1g_4Dhy/statement/"
+            },
+            {
+              "role": "editorial",
+              "title": "Official editorial",
+              "language": "pl",
+              "url": "https://www.oi.edu.pl/l/oi33_3_ste/"
+            }
+          ]
+        },
+        {
+          "index": "zli",
+          "title": "Zliczanie Z",
+          "link": {},
+          "materials": [
+            {
+              "role": "statement",
+              "title": "Problem statement",
+              "language": "pl",
+              "url": "https://szkopul.edu.pl/problemset/problem/1M2UtUN-WqIVZu5YBXvVvrJw/statement/"
+            },
+            {
+              "role": "editorial",
+              "title": "Official editorial",
+              "language": "pl",
+              "url": "https://www.oi.edu.pl/l/oi33_3_zli/"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://www.oi.edu.pl/l/42/",
+        "https://szkopul.edu.pl/problemset/problem/nNRmLjU-KBuT9rVjbu8Hl8js/site/",
+        "https://szkopul.edu.pl/problemset/problem/Vc3EYISNd8DRaR6CC1g_4Dhy/site/",
+        "https://szkopul.edu.pl/problemset/problem/1M2UtUN-WqIVZu5YBXvVvrJw/site/"
+      ],
+      "onlineEditorialUrls": [
+        "https://www.oi.edu.pl/l/oi33_3_rzb/",
+        "https://www.oi.edu.pl/l/oi33_3_ste/",
+        "https://www.oi.edu.pl/l/oi33_3_zli/"
+      ],
+      "archiveProofs": [
+        {
+          "url": "https://szkopul.edu.pl/problemset/problem/nNRmLjU-KBuT9rVjbu8Hl8js/statement/",
+          "sha256": "2753a79affb0635f3537af3275cdf76b3373a4292b4556e1922a2525287e672a",
+          "size": 89074
+        },
+        {
+          "url": "https://szkopul.edu.pl/problemset/problem/Vc3EYISNd8DRaR6CC1g_4Dhy/statement/",
+          "sha256": "1ed9aef07dde3bcf1c73a7c35751c2119ad3e6eb560c8a72ec4c3a939d99eb12",
+          "size": 104546
+        },
+        {
+          "url": "https://szkopul.edu.pl/problemset/problem/1M2UtUN-WqIVZu5YBXvVvrJw/statement/",
+          "sha256": "34de8239481be9c1db41181d9e03fe8946d02eec2c094a7e9f442037387680c6",
+          "size": 89606
+        }
+      ]
+    }
+  ],
+  "sourceDigests": {
+    "info1cup-official.html": "003af503e3d14a66ff6825b4ce5004b3f69d1049dc4a7180ba2cad7e58f5d06a",
+    "jboi-tasks.html": "30c3ad38f761866dd960bed0099574bb55348a99f1ec1e1494a494b212305cdd",
+    "balkan-files.html": "b7d7a88a06700a7e8328222fe2c8b15229853369977e5453c020b592326f9d77",
+    "polish-index.html": "98bd6261aacfb15518d326f8591cf31bcaee8c9c0bcc2d714539e2115e3d57a6"
+  }
+}

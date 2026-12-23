@@ -43,25 +43,41 @@ def empty_catalog():
 
 
 class ProblemMaterialTests(unittest.TestCase):
-    def test_one_statement_is_selected_across_judges_and_doj_is_the_fallback(self):
+    def test_material_priority_and_refresh_upgrade_across_judges(self):
         pid = 'sample'
         urls = {'qoj':'https://qoj.ac/qoj.pdf', 'cf':'https://codeforces.com/cf.pdf',
-                'ojuz':'https://static.oj.uz/ojuz.pdf', 'doj':'https://doj.kr/api/problem-statements/sample?locale=en'}
+                'doj':'https://doj.kr/api/problem-statements/sample?locale=en',
+                'ojuz':'https://static.oj.uz/ojuz.pdf', 'atcoder':'https://atcoder.jp/atcoder.pdf'}
         sources = [{'source':source,'problems':[{'problemId':pid,'materials':[
-            {'role':'statement','url':url,'language':'en','official':True}
+            {'role':role,'url':url,'language':'en','official':True}
+            for role in ('statement', 'editorial')
         ]}]} for source,url in reversed(list(urls.items()))]
-        draft = {'contest':{'problems':[{'problemId':pid}]}, 'refresh':{'contest':{}},
-                 'sources':sources}
-        fill_problem_materials(draft)
-        self.assertEqual([m['url'] for m in draft['contest']['problemMaterials']], [urls['qoj']])
+        for available, expected in (
+                (('qoj', 'cf', 'doj', 'ojuz', 'atcoder'), 'qoj'),
+                (('cf', 'doj', 'ojuz', 'atcoder'), 'cf'),
+                (('doj', 'ojuz', 'atcoder'), 'doj'),
+                (('ojuz', 'atcoder'), 'ojuz'),
+                (('atcoder',), 'atcoder')):
+            with self.subTest(available=available):
+                draft = {'contest':{'problems':[{'problemId':pid}]}, 'refresh':{'contest':{}},
+                         'sources':[s for s in sources if s['source'] in available]}
+                fill_problem_materials(draft)
+                self.assertEqual({m['role']:m['url'] for m in draft['contest']['problemMaterials']},
+                                 {role:urls[expected] for role in ('statement', 'editorial')})
 
         draft = {'contest':{'problems':[{'problemId':pid}]}, 'refresh':{'contest':{}},
                  'sources':sources[:1]}
         fill_problem_materials(draft)
-        self.assertEqual([m['url'] for m in draft['contest']['problemMaterials']], [urls['doj']])
+        self.assertEqual({m['url'] for m in draft['contest']['problemMaterials']}, {urls['atcoder']})
+        draft['sources'] = sources[:3]
+        fill_problem_materials(draft)
+        self.assertEqual({m['url'] for m in draft['contest']['problemMaterials']}, {urls['doj']})
+        draft['sources'] = sources[:2]
+        fill_problem_materials(draft)
+        self.assertEqual({m['url'] for m in draft['contest']['problemMaterials']}, {urls['doj']})
         draft['sources'] = sources
         fill_problem_materials(draft)
-        self.assertEqual([m['url'] for m in draft['contest']['problemMaterials']], [urls['qoj']])
+        self.assertEqual({m['url'] for m in draft['contest']['problemMaterials']}, {urls['qoj']})
 
     def test_qoj_cf_atcoder_priority_after_shared_problem_merge(self):
         draft = make_draft(discovery(('qoj', 'cf', 'atcoder')), empty_catalog())

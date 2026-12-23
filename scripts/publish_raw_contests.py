@@ -22,6 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from scripts.fetch_raw_contests import atomic_json, request_for  # noqa: E402
+from scripts.catalog_maintenance import MaintenanceApp  # noqa: E402
+from scripts.reviewed_contest_materials import selection as material_selection, apply as apply_material_selection  # noqa: E402
 from scripts.reviewed_qoj_fallbacks import reviewed as reviewed_qoj_fallback  # noqa: E402
 from scripts.official_koi import verified_order as verified_koi_order  # noqa: E402
 from scripts.official_ktst import verified_order as verified_ktst_order  # noqa: E402
@@ -56,8 +58,8 @@ from scripts.usaco_official import (  # noqa: E402
     qoj_refs, verified_exception as verified_usaco_exception, verified_official,
 )
 from storage.admin import make_draft, validate_form  # noqa: E402
-from storage.app import StorageApp, StorageError  # noqa: E402
-from storage.archive import ArchiveStore, LOCAL_ROOT, MAX_TOTAL, material_url  # noqa: E402
+from storage.app import StorageApp, StorageError, read_environment  # noqa: E402
+from storage.archive import ArchiveStore, LOCAL_ROOT, MAX_TOTAL, judge_html_page, material_url  # noqa: E402
 from storage.problem_merge import resolve_choices, title_key  # noqa: E402
 
 
@@ -471,7 +473,9 @@ def selected_contest_materials(draft, raw, preferred_statement=None):
     for role in ('statement', 'editorial'):
         raw_url = preferred_statement if role == 'statement' and preferred_statement else raw.get('link.' + role)
         item = next((item for item in available if item['role'] == role and item['url'] == raw_url), None) if raw_url else None
-        item = item or next((item for item in available if item['role'] == role), None)
+        candidates = [item for item in available if item['role'] == role]
+        item = item or next((item for item in candidates if not judge_html_page(item['url'])), None)
+        item = item or next(iter(candidates), None)
         if item:
             chosen.append(item)
     draft['contest']['materials'] = chosen
@@ -1014,11 +1018,13 @@ def attach_reviewed_qoj_statement(draft, proof):
     rules.setdefault('problemMaterialSources', {}).pop(key, None)
 
 
-def prepare(artifact, catalog, manifest, allow_warnings):
+def prepare(artifact, catalog, manifest, allow_warnings, materials_review=None):
     qoj_fallback = reviewed_qoj_fallback(artifact)
+    material_review = material_selection(artifact, materials_review)
     if artifact['status'] in ('error', 'deferred'):
         raise StorageError('The source fetch failed or was rate limited.')
-    if artifact.get('qojMaterialsPending') and not qoj_fallback:
+    if (artifact.get('qojMaterialsPending') and not qoj_fallback
+            and not (material_review or {}).get('completeStatementPacket')):
         raise StorageError('QOJ problem materials are still queued for enrichment.')
     discovery = artifact['result']
     required_archives = required_attachment_urls(artifact)
@@ -1108,15 +1114,24 @@ def prepare(artifact, catalog, manifest, allow_warnings):
         raise StorageError('The reviewed attachment was not selected for archiving.')
     ids = {item['problemId'] for item in contest['problems']}
     problems = [problem for problem in draft['problems'] if problem['id'] in ids]
-    body = {'contest': contest, 'problems': problems, 'versions': draft['versions'],
-            'refresh': draft.get('refresh')}
+    versions = {kind: {key: value for key, value in draft['versions'][kind].items()
+        if key in ({contest['id']} if kind == 'contests' else ids)}
+        for kind in ('contests', 'problems')}
+    refresh = draft.get('refresh')
+    if refresh:
+        refresh = {**refresh, 'problems': {key: value for key, value in refresh['problems'].items() if key in ids}}
+    body = {'contest': contest, 'problems': problems, 'versions': versions, 'refresh': refresh}
+    apply_material_selection(body, material_review)
     validate_form(body)
     return body
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--publish', action='store_true', help='write eligible rows to the local catalog')
+    parser.add_argument('--publish', action='store_true', help='write eligible rows to the configured catalog')
+    parser.add_argument('--env-file', type=Path, default=ROOT / '.env.storage')
+    parser.add_argument('--direct-db', action='store_true', help='use the hosted PostgreSQL maintenance connection')
+    parser.add_argument('--materials-review', type=Path)
     parser.add_argument('--allow-warnings', action='store_true', help='include rows with source warnings')
     parser.add_argument('--csv', type=Path, default=ROOT / 'raw/contests.csv')
     parser.add_argument('--fetched', type=Path, default=ROOT / 'storage/output/raw-fetch')
@@ -1132,9 +1147,12 @@ def main():
         except BlockingIOError:
             raise RuntimeError('Another raw publication is already running.') from None
     manifest, artifacts = load_batch(args.csv, args.fetched)
+    materials_review = json.loads(args.materials_review.read_text()) if args.materials_review else None
+    if materials_review and materials_review.get('sourceSha256') != manifest['sourceSha256']:
+        raise ValueError('The material review belongs to a different CSV batch.')
     if args.row and any(index < 1 or index > len(artifacts) for index in args.row):
         parser.error('--row must refer to an existing CSV row')
-    app = StorageApp()
+    app = MaintenanceApp(read_environment(args.env_file), direct_db=args.direct_db)
     if not app.enabled:
         raise RuntimeError('Local database configuration is unavailable.')
     catalog = app.rpc('catalog', 'admin_catalog', {}, privileged=True)
@@ -1178,12 +1196,17 @@ def main():
                         'status': 'published', 'contestId': expected_id, 'reconciled': True})
                 counts['existing'] += 1
                 continue
-            body = prepare(artifact, catalog, manifest, args.allow_warnings)
+            body = prepare(artifact, catalog, manifest, args.allow_warnings, materials_review)
             if not args.publish:
                 counts['ready'] += 1
                 continue
             ensure_archive_space(archive)
             prepared, files, skipped = archive.prepare(body['contest'])
+            reviewed_materials = material_selection(artifact, materials_review)
+            packet = (reviewed_materials or {}).get('packetProof')
+            if packet and not any(file['sourceUrl'] == packet['url']
+                    and file['sha256'] == packet['sha256'] and file['size'] == packet['size'] for file in files):
+                raise StorageError('The selected packet differs from the reviewed complete statement PDF.')
             qoj_fallback = reviewed_qoj_fallback(artifact)
             if qoj_fallback and not all(any(
                     file['sourceUrl'] == url and file['sha256'] == digest
@@ -1217,6 +1240,7 @@ def main():
                 'status': 'published', 'contestId': prepared['id'],
                 'archivedFiles': len(files), 'sourceOnlyLinks': len(skipped)})
             counts['published'] += 1
+            print(f'row {index}: published {len(body["problems"])} problems, {len(files)} archived files', flush=True)
         except (StorageError, ValueError, KeyError, TypeError) as error:
             if args.publish and rpc_attempted and isinstance(error, StorageError):
                 # A timed-out RPC might have committed even if its response was

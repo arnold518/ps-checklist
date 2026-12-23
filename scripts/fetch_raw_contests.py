@@ -104,6 +104,8 @@ def main():
                 raise ValueError(f'Row {index} changed; choose another --output directory')
             if args.retry_empty_sources and not saved.get('result', {}).get('data', {}).get('sources'):
                 pending_retry.append(item)
+            elif args.base_pass and args.retry_partial and saved['status'] == 'partial':
+                pending_retry.append(item)
             elif not args.base_pass and (saved['status'] == 'deferred'
                     or (saved['status'] == 'error' and args.retry_errors)
                     or (saved['status'] == 'partial' and args.retry_partial)):

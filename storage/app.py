@@ -34,13 +34,14 @@ def read_environment(path=ROOT / '.env.storage'):
 
 
 class StorageApp:
-    def __init__(self, config=None):
+    def __init__(self, config=None, *, request_timeout=15):
         self.config_path = config is None
         self.config = read_environment() if config is None else config
         self.url = self.config.get('SUPABASE_URL', '').rstrip('/')
         self.key = self.config.get('SUPABASE_ANON_KEY', '')
         self.service_key = self.config.get('SUPABASE_SERVICE_ROLE_KEY', '')
         self.enabled = bool(self.url and self.key and self.service_key)
+        self.request_timeout = request_timeout
         self._refresh_lock = threading.Lock()
         self._refresh_cache = {}
 
@@ -56,7 +57,7 @@ class StorageApp:
             headers.update({'Accept-Profile':schema, 'Content-Profile':schema})
         try:
             response = requests.request(method or ('POST' if body is not None else 'GET'),
-                                        self.url + path, headers=headers, json=body, timeout=15)
+                                        self.url + path, headers=headers, json=body, timeout=self.request_timeout)
             value = response.json() if response.content else None
         except (requests.RequestException, ValueError):
             raise StorageError('Account storage could not be reached. Please try again.', 503, 'STORAGE_UNAVAILABLE') from None

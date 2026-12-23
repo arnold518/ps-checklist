@@ -1,0 +1,2062 @@
+{
+  "checkedAt": "2026-12-08T05:29:11.567371+00:00",
+  "scope": "Only exact contest series category paths present before the 2026 imports. A parent directory alone does not qualify.",
+  "baselineCategoryCount": 40,
+  "retainedAddedRows": 9,
+  "removedGlobalPlacements": 72,
+  "currentGlobal2026Rows": 43,
+  "currentGlobalRows": 1054,
+  "publishedCategoryCount": 40,
+  "archiveAndProblemRecordsPreserved": true,
+  "otherContestMetadataPreserved": true,
+  "historicalCsvSha256": "7bf0edc657f076977a0c4494f2695bdfe4f933582a00af8a1fd90fb1753722d8",
+  "retainedRows": [
+    {
+      "batch": "20261206",
+      "id": "e68e6654-895a-5092-8bf2-8736afd80ccd",
+      "row": 1,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Korea"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC Asia Seoul Regional Contest",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261206",
+      "id": "9b1d3fa6-a7c9-5809-ba52-5ec686df468e",
+      "row": 2,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "Regionals",
+        "Northwestern European Regional Contest (NWERC)"
+      ],
+      "problemCount": 12,
+      "title": "The 2026 ICPC Northwestern Europe Regional Contest (NWERC 2026)",
+      "archiveObjects": 14,
+      "pdfObjects": 14
+    },
+    {
+      "batch": "20261206",
+      "id": "65d1b5e0-da1d-5536-b90f-9435b0eb4536",
+      "row": 3,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia East Continent",
+        "Regionals",
+        "Shenyang"
+      ],
+      "problemCount": 13,
+      "title": "The 5th Universal Cup. Stage 9: Grand Prix of Shenyang",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261206",
+      "id": "73236c3c-91ee-5890-8471-df5533e1d935",
+      "row": 4,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Northern Eurasia",
+        "Regionals",
+        "Northwestern Russia Regional Contest (NWRRC)"
+      ],
+      "problemCount": 14,
+      "title": "The 2026 ICPC Northwestern Russia Regional Contest",
+      "archiveObjects": 8,
+      "pdfObjects": 8
+    },
+    {
+      "batch": "20261206",
+      "id": "29813879-dabc-5739-873c-abd4a20ad3a7",
+      "row": 5,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Northern Eurasia",
+        "Regionals",
+        "Southern Russia"
+      ],
+      "problemCount": 14,
+      "title": "2026-2027 ICPC, NERC, Southern and Volga Russian Regional Contest",
+      "archiveObjects": 1,
+      "pdfObjects": 1
+    },
+    {
+      "batch": "20261206",
+      "id": "8a7724a1-824a-5dc7-a3b0-5a5bdcdd05b9",
+      "row": 6,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Latin America Regional Contest"
+      ],
+      "problemCount": 13,
+      "title": "2026-2027 ICPC Latin American Regional Programming Contest",
+      "archiveObjects": 2,
+      "pdfObjects": 2
+    },
+    {
+      "batch": "20261206",
+      "id": "68f68f3c-7134-531b-8b68-e292ca74c8d9",
+      "special": "yokohama",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Japan"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC Asia Yokohama Regional Contest",
+      "archiveObjects": 2,
+      "pdfObjects": 2
+    },
+    {
+      "batch": "20261206",
+      "id": "cff06527-dd0e-5245-be4f-3cc84ade52b5",
+      "special": "jakarta",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Indonesia (Jakarta)"
+      ],
+      "problemCount": 14,
+      "title": "The 2026 ICPC Asia Jakarta Regional Contest",
+      "archiveObjects": 14,
+      "pdfObjects": 14
+    },
+    {
+      "batch": "20261207",
+      "id": "fb9743d2-c22e-5608-aaf5-02c9639d15de",
+      "row": 1,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "Regionals",
+        "Central Europe",
+        "Poland Collegiate Programming Contest (AMPPZ)"
+      ],
+      "problemCount": 14,
+      "title": "The 5th Universal Cup. Stage 10: Grand Prix of Nowy Sącz",
+      "archiveObjects": 1,
+      "pdfObjects": 1
+    }
+  ],
+  "unplacedRows": [
+    {
+      "batch": "20261206",
+      "id": "5b6032aa-5f5b-547e-b3f2-01aef07e14d1",
+      "row": 7,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia East Continent",
+        "Regionals",
+        "Chengdu"
+      ],
+      "problemCount": 13,
+      "title": "The 5th Universal Cup. Stage 5: Grand Prix of Chengdu",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261206",
+      "id": "d37a35f9-4d7b-5a93-8883-cad0adec25dc",
+      "row": 8,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia East Continent",
+        "Regionals",
+        "Wuhan"
+      ],
+      "problemCount": 13,
+      "title": "The 5th Universal Cup. Stage 7: Grand Prix of Wuhan",
+      "archiveObjects": 14,
+      "pdfObjects": 14
+    },
+    {
+      "batch": "20261206",
+      "id": "e9307aed-5ce6-5107-ac93-3c6774519fdf",
+      "row": 9,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia East Continent",
+        "Regionals",
+        "Xi'an"
+      ],
+      "problemCount": 13,
+      "title": "The 5th Universal Cup. Stage 4: Grand Prix of Xi'an",
+      "archiveObjects": 14,
+      "pdfObjects": 14
+    },
+    {
+      "batch": "20261206",
+      "id": "ff220b14-0c31-5fbf-b7fe-05f8c2b54d34",
+      "row": 10,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "Regionals",
+        "Nordic Collegiate Programming Contest (NCPC)"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC Nordic Collegiate Programming Contest (NCPC 2026)",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261206",
+      "id": "2562c0fd-d2b1-5354-867b-618fd6b1c05b",
+      "row": 11,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "Regionals",
+        "German Collegiate Programming Contest (GCPC)"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC German Collegiate Programming Contest",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261206",
+      "id": "cca11c67-690a-56e2-bb36-a5e558a90759",
+      "row": 12,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "Regionals",
+        "United Kingdom and Ireland Programming Contest (UKIEPC)"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC UK & Ireland Programming Contest (UKIEPC 2026)",
+      "archiveObjects": 15,
+      "pdfObjects": 14
+    },
+    {
+      "batch": "20261206",
+      "id": "72ad7134-c27c-5522-8a43-a05fdc28aae3",
+      "row": 13,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "North America",
+        "Regionals",
+        "Pacific Northwest"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC North America Pacific Northwest Regional Contest (Div. 1)",
+      "archiveObjects": 14,
+      "pdfObjects": 14
+    },
+    {
+      "batch": "20261206",
+      "id": "c5e26774-505f-5ffa-a862-d0d5e9cf285d",
+      "row": 14,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "North America",
+        "Regionals",
+        "Pacific Northwest"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC North America Pacific Northwest Regional Contest (Div. 2)",
+      "archiveObjects": 14,
+      "pdfObjects": 14
+    },
+    {
+      "batch": "20261206",
+      "id": "6374c889-3aed-5297-83d8-6da677fafacf",
+      "row": 15,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "North America",
+        "Regionals",
+        "Rocky Mountain"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC North America Rocky Mountain Regional Contest",
+      "archiveObjects": 13,
+      "pdfObjects": 13
+    },
+    {
+      "batch": "20261206",
+      "id": "f4b4c43f-40c1-54b3-b7e6-ea54e93301b0",
+      "row": 16,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Northern Eurasia",
+        "Regionals",
+        "Belarus"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 ICPC Belarus Regional Contest",
+      "archiveObjects": 2,
+      "pdfObjects": 2
+    },
+    {
+      "batch": "20261206",
+      "id": "f34e8c0f-8680-57d1-9c66-97fd0de29bd3",
+      "row": 17,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Northern Eurasia",
+        "Regionals",
+        "Kyrgyzstan"
+      ],
+      "problemCount": 9,
+      "title": "2026-2027 ICPC NERC, Kyrgyzstan Regional Contest",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261206",
+      "id": "1473b678-a135-5576-803b-75aef08fe7fb",
+      "row": 18,
+      "category": [
+        "Olympiad",
+        "European Girls' Olympiad in Informatics (EGOI)"
+      ],
+      "problemCount": 4,
+      "title": "European Girls' Olympiad in Informatics 2026 Day 1 (EGOI 2026 Day 1)",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "c1afeada-7b3c-5e53-9169-b1e1ed5cb8a7",
+      "row": 19,
+      "category": [
+        "Olympiad",
+        "European Girls' Olympiad in Informatics (EGOI)"
+      ],
+      "problemCount": 4,
+      "title": "European Girls' Olympiad in Informatics 2026 Day 2 (EGOI 2026 Day 2)",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "3373cb7c-36e5-55fd-8e37-522a4670144c",
+      "row": 20,
+      "category": [
+        "Olympiad",
+        "European Junior Olympiad in Informatics (eJOI)"
+      ],
+      "problemCount": 3,
+      "title": "European Junior Olympiad in Informatics 2026 Day 1",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261206",
+      "id": "00c32c90-6a05-5b83-8a31-60d86555060e",
+      "row": 21,
+      "category": [
+        "Olympiad",
+        "European Junior Olympiad in Informatics (eJOI)"
+      ],
+      "problemCount": 3,
+      "title": "European Junior Olympiad in Informatics 2026 Day 2",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261206",
+      "id": "623c54d5-d8eb-5b10-a81d-9f9ca624c2cd",
+      "row": 22,
+      "category": [
+        "Olympiad",
+        "China",
+        "National Olympiad in Informatics (NOI)"
+      ],
+      "problemCount": 3,
+      "title": "(China) National Olympiad in Informatics 2026 Day 1 (NOI 2026 Day 1)",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261206",
+      "id": "0c803a5b-9632-5820-b4a4-7f7980d46016",
+      "row": 23,
+      "category": [
+        "Olympiad",
+        "China",
+        "National Olympiad in Informatics (NOI)"
+      ],
+      "problemCount": 3,
+      "title": "(China) National Olympiad in Informatics 2026 Day 2 (NOI 2026 Day 2)",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261206",
+      "id": "3a1bf840-2fa8-561b-a485-43e6750a92f7",
+      "row": 24,
+      "category": [
+        "Olympiad",
+        "Russia",
+        "All-Russian Olympiad in Informatics (ROI)"
+      ],
+      "problemCount": 4,
+      "title": "All-Russian Olympiad in Informatics 2026 Day 1 (ROI 2026 Day 1)",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261206",
+      "id": "77725fdf-83d2-5e3d-9d9d-a8d79b3874fe",
+      "row": 25,
+      "category": [
+        "Olympiad",
+        "Russia",
+        "All-Russian Olympiad in Informatics (ROI)"
+      ],
+      "problemCount": 4,
+      "title": "All-Russian Olympiad in Informatics 2026 Day 2 (ROI 2026 Day 2)",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261206",
+      "id": "d6d5f6f5-9cf7-5d08-ba72-d0669e773751",
+      "row": 26,
+      "category": [
+        "Olympiad",
+        "Pan African Informatics Olympiad (PAIO)"
+      ],
+      "problemCount": 4,
+      "title": "Pan African Informatics Olympiad 2026 Day 1 (PAIO 2026 Day 1)",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "7f4fa957-8303-5b1e-8c4c-8d16f0df7b00",
+      "row": 27,
+      "category": [
+        "Olympiad",
+        "Pan African Informatics Olympiad (PAIO)"
+      ],
+      "problemCount": 4,
+      "title": "Pan African Informatics Olympiad 2026 Day 2 (PAIO 2026 Day 2)",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "89040d43-fe94-5891-8d4c-4807ce7e23d0",
+      "row": 28,
+      "category": [
+        "Olympiad",
+        "Canadian Computing Olympiad (CCO)"
+      ],
+      "problemCount": 3,
+      "title": "2026 Canadian Computing Olympiad Day 1",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "2f1ffa37-2a18-5a6c-900f-c90dd17a4c2f",
+      "row": 29,
+      "category": [
+        "Olympiad",
+        "Canadian Computing Olympiad (CCO)"
+      ],
+      "problemCount": 3,
+      "title": "2026 Canadian Computing Olympiad Day 2",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "02082f14-f89c-5f41-974e-b2af7d3e0a17",
+      "row": 30,
+      "category": [
+        "Olympiad",
+        "Russia",
+        "Open Olympiad in Informatics (OOI)"
+      ],
+      "problemCount": 4,
+      "title": "XX Open Olympiad in Informatics (OOI 2025/2026) Day 1",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "c7efd37b-a0ed-5859-a904-93e38fb953d7",
+      "row": 31,
+      "category": [
+        "Olympiad",
+        "Russia",
+        "Open Olympiad in Informatics (OOI)"
+      ],
+      "problemCount": 4,
+      "title": "XX Open Olympiad in Informatics (OOI 2025/2026) Day 2",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261206",
+      "id": "35566c30-5d8b-56a6-bdbb-fdeb8af7eaa4",
+      "row": 32,
+      "category": [
+        "Olympiad",
+        "Al-Khwarizmi International Informatics Olympiad"
+      ],
+      "problemCount": 4,
+      "title": "The 4th Al-Khwarizmi International Informatics Olympiad (KHIMIO 2026). Day 1",
+      "archiveObjects": 8,
+      "pdfObjects": 8
+    },
+    {
+      "batch": "20261206",
+      "id": "6a946dee-ddea-50f7-99ff-755cc1e09189",
+      "row": 33,
+      "category": [
+        "Olympiad",
+        "Al-Khwarizmi International Informatics Olympiad"
+      ],
+      "problemCount": 4,
+      "title": "The 4th Al-Khwarizmi International Informatics Olympiad (KHIMIO 2026). Day 2",
+      "archiveObjects": 8,
+      "pdfObjects": 8
+    },
+    {
+      "batch": "20261206",
+      "id": "19c99ef0-ae72-5ed7-b464-0b82a2a8e813",
+      "row": 34,
+      "category": [
+        "Olympiad",
+        "Singapore",
+        "National Olympiad in Informatics (NOI)"
+      ],
+      "problemCount": 5,
+      "title": "(Singapore) National Olympiad in Informatics 2026 Final Contest",
+      "archiveObjects": 5,
+      "pdfObjects": 5
+    },
+    {
+      "batch": "20261206",
+      "id": "2f59470d-95c7-53de-9788-cadb6731df72",
+      "row": 35,
+      "category": [
+        "Olympiad",
+        "Malaysian Computing Olympiad (MCO)"
+      ],
+      "problemCount": 4,
+      "title": "Malaysian Computing Olympiad 2026 (MCO 2026)",
+      "archiveObjects": 5,
+      "pdfObjects": 5
+    },
+    {
+      "batch": "20261206",
+      "id": "324ea39f-e112-5879-a658-d4d2a798e885",
+      "row": 36,
+      "category": [
+        "Olympiad",
+        "Nordic Olympiad in Informatics (NOI)"
+      ],
+      "problemCount": 4,
+      "title": "Nordic Olympiad in Informatics 2026",
+      "archiveObjects": 0,
+      "pdfObjects": 0
+    },
+    {
+      "batch": "20261206",
+      "id": "72b5b860-c987-549b-8707-880641d8d65a",
+      "special": "joig-1",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics for Girls (JOIG)",
+        "Final Stage"
+      ],
+      "problemCount": 4,
+      "title": "JOIG 2025/2026 Final Stage, Competition 1",
+      "archiveObjects": 8,
+      "pdfObjects": 8
+    },
+    {
+      "batch": "20261206",
+      "id": "f68358b9-01c9-5aec-bad8-4a82893dc6b7",
+      "special": "joig-2",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics for Girls (JOIG)",
+        "Final Stage"
+      ],
+      "problemCount": 4,
+      "title": "JOIG 2025/2026 Final Stage, Competition 2",
+      "archiveObjects": 8,
+      "pdfObjects": 8
+    },
+    {
+      "batch": "20261206",
+      "id": "eef8ebca-9256-5e39-9283-a315671c5826",
+      "special": "joig-3",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics for Girls (JOIG)",
+        "Final Stage"
+      ],
+      "problemCount": 4,
+      "title": "JOIG 2025/2026 Final Stage, Competition 3",
+      "archiveObjects": 8,
+      "pdfObjects": 8
+    },
+    {
+      "batch": "20261207",
+      "id": "737cc7ae-7d8b-5aa9-88ac-d267390bbbe4",
+      "row": 2,
+      "category": [
+        "Olympiad",
+        "China",
+        "National Olympiad in Informatics in Provinces (NOIP)"
+      ],
+      "problemCount": 4,
+      "title": "National Olympiad in Informatics in Provinces 2026 (NOIP 2026)",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261207",
+      "id": "68f6ea83-6347-5f52-bf23-78f75e1a1aae",
+      "row": 3,
+      "category": [
+        "Olympiad",
+        "Sweden",
+        "Programmeringsolympiaden (PO)",
+        "Final"
+      ],
+      "problemCount": 7,
+      "title": "Programmeringsolympiadens final 2026 (PO Final 2026)",
+      "archiveObjects": 7,
+      "pdfObjects": 7
+    },
+    {
+      "batch": "20261207",
+      "id": "5e71fb58-9b1b-5d2f-80c3-208378e61592",
+      "row": 4,
+      "category": [
+        "Olympiad",
+        "Sweden",
+        "Programmeringsolympiaden (PO)",
+        "Team Selection"
+      ],
+      "problemCount": 3,
+      "title": "Programmeringsolympiadens lägertävling 2026 – dag 1 (PO Camp 2026 Day 1)",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "0e0bf56f-fadd-59c3-9dbe-3dd3ea2e7f39",
+      "row": 5,
+      "category": [
+        "Olympiad",
+        "Sweden",
+        "Programmeringsolympiaden (PO)",
+        "Team Selection"
+      ],
+      "problemCount": 3,
+      "title": "Programmeringsolympiadens lägertävling 2026 – dag 2 (PO Camp 2026 Day 2)",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "45efbf46-0470-5a71-8e80-3a1fd4dc76f5",
+      "row": 6,
+      "category": [
+        "Olympiad",
+        "Thailand",
+        "Thailand Olympiad in Informatics (TOI)"
+      ],
+      "problemCount": 3,
+      "title": "Thailand Olympiad in Informatics 2026 Day 1",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261207",
+      "id": "392020b7-a2ff-550a-af04-abe60aff0189",
+      "row": 7,
+      "category": [
+        "Olympiad",
+        "Thailand",
+        "Thailand Olympiad in Informatics (TOI)"
+      ],
+      "problemCount": 3,
+      "title": "Thailand Olympiad in Informatics 2026 Day 2",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261207",
+      "id": "a9142c86-f91d-564f-b422-f5165efdb699",
+      "row": 8,
+      "category": [
+        "Olympiad",
+        "Turkey",
+        "Turkish IOI Team Selection Test (TST)"
+      ],
+      "problemCount": 3,
+      "title": "Turkish IOI Team Selection Test 2026 — Day 1",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "ffd98232-615a-5d15-93fc-21a70b10f367",
+      "row": 9,
+      "category": [
+        "Olympiad",
+        "Turkey",
+        "Turkish IOI Team Selection Test (TST)"
+      ],
+      "problemCount": 3,
+      "title": "Turkish IOI Team Selection Test 2026 — Day 2",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "fe4a6202-256e-5c5a-af3c-eadf1e0e0e4b",
+      "row": 10,
+      "category": [
+        "Olympiad",
+        "Turkey",
+        "Turkish IOI Team Selection Test (TST)"
+      ],
+      "problemCount": 3,
+      "title": "Turkish IOI Team Selection Test 2026 — Day 3",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "58cce39f-b35f-5148-bb1a-de3c04ba974c",
+      "row": 11,
+      "category": [
+        "Olympiad",
+        "Algeria",
+        "Algerian Olympiad in Informatics (AOI)",
+        "Team Selection Test"
+      ],
+      "problemCount": 3,
+      "title": "Algerian Olympiad in Informatics Team Selection Test 2026 (AOI TST 2026) Day 1",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "5da1ecc6-b5bd-5097-a97d-9813f9bfaac7",
+      "row": 12,
+      "category": [
+        "Olympiad",
+        "Algeria",
+        "Algerian Olympiad in Informatics (AOI)",
+        "Team Selection Test"
+      ],
+      "problemCount": 3,
+      "title": "Algerian Olympiad in Informatics Team Selection Test 2026 (AOI TST 2026) Day 2",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "92da4093-8a9d-59bf-842f-b3dfd66b01ab",
+      "row": 13,
+      "category": [
+        "Olympiad",
+        "Southeast Asia Team Selection Test (SEATST)"
+      ],
+      "problemCount": 3,
+      "title": "Southeast Asia Team Selection Test 2026 Day 1 (SEATST 2026 Day 1)",
+      "archiveObjects": 0,
+      "pdfObjects": 0
+    },
+    {
+      "batch": "20261207",
+      "id": "5df4ef5f-4442-5ea1-8676-cc15b37a4649",
+      "row": 14,
+      "category": [
+        "Olympiad",
+        "Southeast Asia Team Selection Test (SEATST)"
+      ],
+      "problemCount": 3,
+      "title": "Southeast Asia Team Selection Test 2026 Day 2 (SEATST 2026 Day 2)",
+      "archiveObjects": 0,
+      "pdfObjects": 0
+    },
+    {
+      "batch": "20261207",
+      "id": "5493c4ec-810d-50e9-9f45-61030203b6d9",
+      "row": 15,
+      "category": [
+        "Olympiad",
+        "China",
+        "China Team Selection (CTS)"
+      ],
+      "problemCount": 3,
+      "title": "IOI 2026 中国国家队选拔 第一试 (CTS 2026 Day 1)",
+      "archiveObjects": 7,
+      "pdfObjects": 7
+    },
+    {
+      "batch": "20261207",
+      "id": "d9052715-c2ec-572c-98f5-31a23f46fd32",
+      "row": 16,
+      "category": [
+        "Olympiad",
+        "China",
+        "China Team Selection (CTS)"
+      ],
+      "problemCount": 3,
+      "title": "IOI 2026 中国国家队选拔 第二试 (CTS 2026 Day 2)",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "49fed999-2208-55ae-9aff-f96b2f1bc906",
+      "row": 17,
+      "category": [
+        "Olympiad",
+        "Croatia",
+        "Croatian Open Competition in Informatics (COCI)"
+      ],
+      "problemCount": 5,
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #1",
+      "archiveObjects": 7,
+      "pdfObjects": 7
+    },
+    {
+      "batch": "20261207",
+      "id": "368d4cd6-92ab-5186-97b2-e6926727ff76",
+      "row": 18,
+      "category": [
+        "Olympiad",
+        "Croatia",
+        "Croatian Open Competition in Informatics (COCI)"
+      ],
+      "problemCount": 5,
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #2",
+      "archiveObjects": 7,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "9005dd86-a03c-58c4-84a2-d9234b168cf3",
+      "row": 19,
+      "category": [
+        "Olympiad",
+        "Croatia",
+        "Croatian Open Competition in Informatics (COCI)"
+      ],
+      "problemCount": 5,
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #3",
+      "archiveObjects": 7,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "db170e4b-9d2d-58f1-b638-e9a43463ceb3",
+      "row": 20,
+      "category": [
+        "Olympiad",
+        "Croatia",
+        "Croatian Open Competition in Informatics (COCI)"
+      ],
+      "problemCount": 5,
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #4",
+      "archiveObjects": 7,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "be9d8fca-4b0e-57a8-a0e4-3c24271c5349",
+      "row": 21,
+      "category": [
+        "Olympiad",
+        "Croatia",
+        "Croatian Open Competition in Informatics (COCI)"
+      ],
+      "problemCount": 5,
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #5",
+      "archiveObjects": 7,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "137ea00d-58e2-5828-bcd8-0a35d51a4053",
+      "row": 22,
+      "category": [
+        "Olympiad",
+        "Croatia",
+        "Croatian Open Competition in Informatics (COCI)"
+      ],
+      "problemCount": 5,
+      "title": "Croatian Open Competition in Informatics 2025/2026 Contest #6",
+      "archiveObjects": 7,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "4c32eaa3-282a-54b7-ab25-be8a2a006da7",
+      "row": 25,
+      "category": [
+        "Olympiad",
+        "Canadian Computing Competition (CCC)"
+      ],
+      "problemCount": 5,
+      "title": "2026 Canadian Computing Competition Junior",
+      "archiveObjects": 5,
+      "pdfObjects": 5
+    },
+    {
+      "batch": "20261207",
+      "id": "82994d4b-34fb-5001-8082-6e3c0096dc66",
+      "row": 26,
+      "category": [
+        "Olympiad",
+        "Canadian Computing Competition (CCC)"
+      ],
+      "problemCount": 5,
+      "title": "2026 Canadian Computing Competition Senior",
+      "archiveObjects": 5,
+      "pdfObjects": 5
+    },
+    {
+      "batch": "20261207",
+      "id": "f580132c-6dee-59ba-910b-293850385e6c",
+      "row": 27,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Argentina"
+      ],
+      "problemCount": 14,
+      "title": "The 2026 Torneo Argentino de Programación",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261207",
+      "id": "adfb173f-8116-563b-bffc-79495d679c1c",
+      "row": 28,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Chile"
+      ],
+      "problemCount": 14,
+      "title": "The 2026 ICPC Chile Subregional",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261207",
+      "id": "660ff9e5-d983-54ba-9271-308a66155746",
+      "row": 29,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Bolivia"
+      ],
+      "problemCount": 11,
+      "title": "The 2026 Nacional ICPC Bolivia – Fase 2",
+      "archiveObjects": 13,
+      "pdfObjects": 13
+    },
+    {
+      "batch": "20261207",
+      "id": "c775452f-f0bf-5d1d-9e61-17dc74e3e856",
+      "row": 30,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Colombia"
+      ],
+      "problemCount": 13,
+      "title": "The 2026 Maratón Nacional de Programación ACIS/REDIS",
+      "archiveObjects": 13,
+      "pdfObjects": 13
+    },
+    {
+      "batch": "20261207",
+      "id": "9a58a143-79a0-52b6-a8aa-054cdb7827f4",
+      "row": 31,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Brazil"
+      ],
+      "problemCount": 14,
+      "title": "The 2026 ICPC South America – Brazil First Phase",
+      "archiveObjects": 15,
+      "pdfObjects": 15
+    },
+    {
+      "batch": "20261207",
+      "id": "9a2a5706-dd51-5c78-b573-0e45454033bc",
+      "row": 32,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Mexico and Central America"
+      ],
+      "problemCount": 12,
+      "title": "The 2026 Gran Premio de México y Centroamérica – Primera Fecha",
+      "archiveObjects": 0,
+      "pdfObjects": 0
+    },
+    {
+      "batch": "20261207",
+      "id": "94482c19-1864-560e-9eec-07b2b1032426",
+      "row": 33,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Mexico and Central America"
+      ],
+      "problemCount": 12,
+      "title": "The 2026 Gran Premio de México y Centroamérica – Segunda Fecha",
+      "archiveObjects": 0,
+      "pdfObjects": 0
+    },
+    {
+      "batch": "20261207",
+      "id": "66fd5465-0cc7-5b7c-9077-31ee7f2561ed",
+      "row": 34,
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Regionals",
+        "Mexico and Central America"
+      ],
+      "problemCount": 14,
+      "title": "The 2026 Gran Premio de México y Centroamérica – Repechaje",
+      "archiveObjects": 0,
+      "pdfObjects": 0
+    },
+    {
+      "batch": "20261207",
+      "id": "50b0c1f2-3143-5977-b350-c6db5d057c4f",
+      "special": "info1cup-day1",
+      "category": [
+        "Olympiad",
+        "InfO(1) Cup"
+      ],
+      "problemCount": 3,
+      "title": "InfO(1) Cup 2026, Day 1",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261207",
+      "id": "4a105f53-a1a8-566c-aaf0-12828ed27b35",
+      "special": "info1cup-day2",
+      "category": [
+        "Olympiad",
+        "InfO(1) Cup"
+      ],
+      "problemCount": 3,
+      "title": "InfO(1) Cup 2026, Day 2",
+      "archiveObjects": 4,
+      "pdfObjects": 4
+    },
+    {
+      "batch": "20261207",
+      "id": "513038b0-6664-538d-a193-bea2c83d6e8e",
+      "special": "jboi-day1",
+      "category": [
+        "Olympiad",
+        "Junior Balkan Olympiad in Informatics (JBOI)"
+      ],
+      "problemCount": 3,
+      "title": "Junior Balkan Olympiad in Informatics 2026, Day 1",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "29d751b1-41cf-575f-9036-cd9af347c212",
+      "special": "jboi-day2",
+      "category": [
+        "Olympiad",
+        "Junior Balkan Olympiad in Informatics (JBOI)"
+      ],
+      "problemCount": 3,
+      "title": "Junior Balkan Olympiad in Informatics 2026, Day 2",
+      "archiveObjects": 6,
+      "pdfObjects": 6
+    },
+    {
+      "batch": "20261207",
+      "id": "b60072df-4b5b-58e9-a7b0-52d32886abbd",
+      "special": "balkan-day1",
+      "category": [
+        "Olympiad",
+        "Balkan Olympiad in Informatics (Balkan OI)"
+      ],
+      "problemCount": 3,
+      "title": "Balkan Olympiad in Informatics 2026, Day 1",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "bef867c1-ef15-5aec-a907-355f82307e98",
+      "special": "balkan-day2",
+      "category": [
+        "Olympiad",
+        "Balkan Olympiad in Informatics (Balkan OI)"
+      ],
+      "problemCount": 3,
+      "title": "Balkan Olympiad in Informatics 2026, Day 2",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "ee7cbe03-ca4d-5929-b052-a4d65f74642b",
+      "special": "polish-final-day1",
+      "category": [
+        "Olympiad",
+        "Poland",
+        "Polish Olympiad in Informatics (POI)",
+        "Final Stage"
+      ],
+      "problemCount": 3,
+      "title": "XXXIII Polish Olympiad in Informatics, Final, Day 1",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    },
+    {
+      "batch": "20261207",
+      "id": "c649c003-95a2-5647-8972-d2d7d78f04f5",
+      "special": "polish-final-day2",
+      "category": [
+        "Olympiad",
+        "Poland",
+        "Polish Olympiad in Informatics (POI)",
+        "Final Stage"
+      ],
+      "problemCount": 3,
+      "title": "XXXIII Polish Olympiad in Informatics, Final, Day 2",
+      "archiveObjects": 3,
+      "pdfObjects": 3
+    }
+  ],
+  "current2026Contests": [
+    {
+      "id": "65d1b5e0-da1d-5536-b90f-9435b0eb4536",
+      "title": "The 5th Universal Cup. Stage 9: Grand Prix of Shenyang",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia East Continent",
+        "Regionals",
+        "Shenyang"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/4926",
+        "atcoder": null,
+        "official": null,
+        "standings": null
+      },
+      "problemCount": 13,
+      "newAddition": true
+    },
+    {
+      "id": "979f63e4-3e53-587f-bc1b-338c54b81bc2",
+      "title": "The 2026 ICPC Asia Pacific Championship",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Asia Pacific Championship"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": "https://codeforces.com/contest/2206",
+        "doj": "https://doj.kr/en/categories/icpc/asia-pacific/asia-pacific-championship/2026",
+        "qoj": "https://qoj.ac/contest/3747",
+        "atcoder": null,
+        "official": "https://fileserv.icpc.jp/championship2026/",
+        "standings": "https://storage.googleapis.com/files.icpc.jp/championship2026/standings.html"
+      },
+      "problemCount": 13,
+      "newAddition": false
+    },
+    {
+      "id": "cff06527-dd0e-5245-be4f-3cc84ade52b5",
+      "title": "The 2026 ICPC Asia Jakarta Regional Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Indonesia (Jakarta)"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/icpc/asia-pacific/jakarta-regional/2026",
+        "qoj": null,
+        "atcoder": null,
+        "official": "https://competition.binus.ac.id/icpc2026/",
+        "standings": null
+      },
+      "problemCount": 14,
+      "newAddition": true
+    },
+    {
+      "id": "68f68f3c-7134-531b-8b68-e292ca74c8d9",
+      "title": "The 2026 ICPC Asia Yokohama Regional Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Japan"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": null,
+        "atcoder": null,
+        "official": "https://icpc.jp/2026/",
+        "standings": null
+      },
+      "problemCount": 13,
+      "newAddition": true
+    },
+    {
+      "id": "e68e6654-895a-5092-8bf2-8736afd80ccd",
+      "title": "The 2026 ICPC Asia Seoul Regional Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Asia Pacific",
+        "Regionals",
+        "Korea"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/4934",
+        "atcoder": null,
+        "official": "https://icpckorea.org/2026-seoul/",
+        "standings": null
+      },
+      "problemCount": 13,
+      "newAddition": true
+    },
+    {
+      "id": "87fbe19e-4da0-5cde-b165-07f125239c9f",
+      "title": "The 4th Universal Cup. Stage 16: Grand Prix of Warsaw",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "European Championship"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3347",
+        "atcoder": null,
+        "official": "https://euc.icpc.global/home-2026/",
+        "standings": "https://euc.icpc.global/scoreboard/2026/"
+      },
+      "problemCount": 11,
+      "newAddition": false
+    },
+    {
+      "id": "fb9743d2-c22e-5608-aaf5-02c9639d15de",
+      "title": "The 5th Universal Cup. Stage 10: Grand Prix of Nowy Sącz",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "Regionals",
+        "Central Europe",
+        "Poland Collegiate Programming Contest (AMPPZ)"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/4937",
+        "atcoder": null,
+        "official": null,
+        "standings": null
+      },
+      "problemCount": 14,
+      "newAddition": true
+    },
+    {
+      "id": "9b1d3fa6-a7c9-5809-ba52-5ec686df468e",
+      "title": "The 2026 ICPC Northwestern Europe Regional Contest (NWERC 2026)",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Europe",
+        "Regionals",
+        "Northwestern European Regional Contest (NWERC)"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/4935",
+        "atcoder": null,
+        "official": null,
+        "standings": null
+      },
+      "problemCount": 12,
+      "newAddition": true
+    },
+    {
+      "id": "e05d5cfa-465e-5d1f-9f63-cbe357d622cf",
+      "title": "The 2026 ICPC Latin America Championship",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Latin America Championship"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": "https://codeforces.com/gym/106416",
+        "qoj": "https://qoj.ac/contest/3762",
+        "atcoder": null,
+        "official": "https://latam2026.icpc.cl/en/",
+        "standings": "https://scorelatam.naquadah.com.br/pda26/"
+      },
+      "problemCount": 12,
+      "newAddition": false
+    },
+    {
+      "id": "8a7724a1-824a-5dc7-a3b0-5a5bdcdd05b9",
+      "title": "2026-2027 ICPC Latin American Regional Programming Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Latin America",
+        "Latin America Regional Contest"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": "https://codeforces.com/gym/106849",
+        "qoj": null,
+        "atcoder": null,
+        "official": "https://scorelatam.naquadah.com.br/",
+        "standings": null
+      },
+      "problemCount": 13,
+      "newAddition": true
+    },
+    {
+      "id": "01211b9c-653a-56db-8805-cc5e7674bf38",
+      "title": "The 2026 ICPC North America Championship",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "North America Championship (NAC NAIPC)"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4690",
+        "qoj": "https://qoj.ac/contest/3518",
+        "atcoder": null,
+        "official": "https://nac.icpc.global/",
+        "standings": "https://nac.icpc.global/scoreboard/2026/nac/index.html"
+      },
+      "problemCount": 13,
+      "newAddition": false
+    },
+    {
+      "id": "73236c3c-91ee-5890-8471-df5533e1d935",
+      "title": "The 2026 ICPC Northwestern Russia Regional Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Northern Eurasia",
+        "Regionals",
+        "Northwestern Russia Regional Contest (NWRRC)"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": "https://codeforces.com/gym/106826",
+        "qoj": "https://qoj.ac/contest/4936",
+        "atcoder": null,
+        "official": "https://nerc.itmo.ru/",
+        "standings": null
+      },
+      "problemCount": 14,
+      "newAddition": true
+    },
+    {
+      "id": "29813879-dabc-5739-873c-abd4a20ad3a7",
+      "title": "2026-2027 ICPC, NERC, Southern and Volga Russian Regional Contest",
+      "category": [
+        "ICPC",
+        "Regionals",
+        "Northern Eurasia",
+        "Regionals",
+        "Southern Russia"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": "https://codeforces.com/gym/106825",
+        "qoj": null,
+        "atcoder": null,
+        "official": null,
+        "standings": null
+      },
+      "problemCount": 14,
+      "newAddition": true
+    },
+    {
+      "id": "1eb44c94-de03-5a61-b978-c1165b117236",
+      "title": "Asia-Pacific Informatics Olympiad 2026 (APIO 2026)",
+      "category": [
+        "Olympiad",
+        "Asia-Pacific Informatics Olympiad (APIO)"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3763",
+        "ojuz": "https://oj.uz/problems/source/apio2026",
+        "atcoder": null,
+        "official": "https://www.apio2026.ntnu.tw/",
+        "standings": "https://www.apio2026.ntnu.tw/ranking"
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "feb5ba7c-58ac-5345-a978-5e2e986b7ea4",
+      "title": "Baltic Olympiad in Informatics 2026 Day 1",
+      "category": [
+        "Olympiad",
+        "Baltic Olympiad in Informatics (BOI)"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3717",
+        "ojuz": "https://oj.uz/problems/source/boi2026day1",
+        "atcoder": null,
+        "official": "https://boi2026.cses.fi/",
+        "standings": "https://boi.cses.fi/scoreboard.php?2026"
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "9c5454d7-c156-5abf-8f07-975198e80479",
+      "title": "Baltic Olympiad in Informatics 2026 Day 2",
+      "category": [
+        "Olympiad",
+        "Baltic Olympiad in Informatics (BOI)"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3718",
+        "ojuz": "https://oj.uz/problems/source/boi2026day2",
+        "atcoder": null,
+        "official": "https://boi2026.cses.fi/",
+        "standings": "https://boi.cses.fi/scoreboard.php?2026"
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "9040594d-132c-5e26-a5e6-1b1e109e02d1",
+      "title": "Central European Olympiad in Informatics 2026 Day 1 (CEOI 2026 Day 1)",
+      "category": [
+        "Olympiad",
+        "Central-European Olympiad in Informatics (CEOI)"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/olympiad/ceoi/ceoi-2026/day-1",
+        "qoj": "https://qoj.ac/contest/3942",
+        "ojuz": "https://oj.uz/problems/source/ceoi2026day1",
+        "atcoder": null,
+        "official": null,
+        "standings": "https://putka-ceoi.acm.si/contests/-/group/ceoi-2026/"
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "6fce7769-ab9d-5f57-833c-8f481537dcd7",
+      "title": "Central European Olympiad in Informatics 2026 Day 2 (CEOI 2026 Day 2)",
+      "category": [
+        "Olympiad",
+        "Central-European Olympiad in Informatics (CEOI)"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/olympiad/ceoi/ceoi-2026/day-2",
+        "qoj": "https://qoj.ac/contest/3943",
+        "ojuz": "https://oj.uz/problems/source/ceoi2026day2",
+        "atcoder": null,
+        "official": null,
+        "standings": "https://putka-ceoi.acm.si/contests/-/group/ceoi-2026/"
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "583b59c5-536c-5baa-ab8d-6fca381bbc1c",
+      "title": "International Olympiad in Informatics 2026 Day 1 (IOI 2026 Day 1)",
+      "category": [
+        "Olympiad",
+        "International Olympiad in Informatics (IOI)"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/olympiad/ioi/ioi2026/day1",
+        "qoj": "https://qoj.ac/contest/3952",
+        "ojuz": "https://oj.uz/problems/source/ioi2026day1",
+        "atcoder": null,
+        "official": "https://ioinformatics.org/page/ioi-2026/61",
+        "standings": "https://stats.ioinformatics.org/results/2026"
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "7c3385b3-b5e4-51d9-9b7e-c26a696fe6c7",
+      "title": "International Olympiad in Informatics 2026 Day 2 (IOI 2026 Day 2)",
+      "category": [
+        "Olympiad",
+        "International Olympiad in Informatics (IOI)"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/olympiad/ioi/ioi2026/day2",
+        "qoj": "https://qoj.ac/contest/3953",
+        "ojuz": "https://oj.uz/problems/source/ioi2026day2",
+        "atcoder": null,
+        "official": "https://ioinformatics.org/page/ioi-2026/61",
+        "standings": "https://stats.ioinformatics.org/results/2026"
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "5eba1611-068d-58cd-b614-b87a1dc8dc87",
+      "title": "The 25th Japanese Olympiad in Informatics (JOI 2025/2026) Semifinals Stage",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics (JOI)"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3386",
+        "atcoder": "https://atcoder.jp/contests/joi2026sf",
+        "official": "https://www2.ioi-jp.org/joi/2025/2026-sf/",
+        "standings": null
+      },
+      "problemCount": 6,
+      "newAddition": false
+    },
+    {
+      "id": "4e4def98-fbdb-5214-8339-55a2ef57fc69",
+      "title": "The 25th Japanese Olympiad in Informatics (JOI 2025/2026) Final Stage. Day 1",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics Spring Camp (JOISC)"
+      ],
+      "contestLabel": "Day 1",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3571",
+        "ojuz": "https://oj.uz/problems/source/joisc2026day1",
+        "atcoder": null,
+        "official": "https://www2.ioi-jp.org/joi/2025/2026-final/",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "4a422963-d5f1-5b9a-b723-03bc765ff50f",
+      "title": "The 25th Japanese Olympiad in Informatics (JOI 2025/2026) Final Stage. Day 2",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics Spring Camp (JOISC)"
+      ],
+      "contestLabel": "Day 2",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3572",
+        "ojuz": "https://oj.uz/problems/source/joisc2026day2",
+        "atcoder": null,
+        "official": "https://www2.ioi-jp.org/joi/2025/2026-final/",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "4f83f7f7-9eeb-5d9e-b930-e48dc2728a17",
+      "title": "The 25th Japanese Olympiad in Informatics (JOI 2025/2026) Final Stage. Day 3",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics Spring Camp (JOISC)"
+      ],
+      "contestLabel": "Day 3",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3573",
+        "ojuz": "https://oj.uz/problems/source/joisc2026day3",
+        "atcoder": null,
+        "official": "https://www2.ioi-jp.org/joi/2025/2026-final/",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "8645b182-4f9c-524f-9067-b54f1c48238d",
+      "title": "The 25th Japanese Olympiad in Informatics (JOI 2025/2026) Final Stage. Day 4",
+      "category": [
+        "Olympiad",
+        "Japan",
+        "Japanese Olympiad in Informatics Spring Camp (JOISC)"
+      ],
+      "contestLabel": "Day 4",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3574",
+        "ojuz": "https://oj.uz/problems/source/joisc2026day4",
+        "atcoder": null,
+        "official": "https://www2.ioi-jp.org/joi/2025/2026-final/",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "a958a6f1-65f6-5f52-83a4-a3dea97a6e3c",
+      "title": "Korea IOI Team Selection Test (KOI TST) 2026, 1st Selection Contest",
+      "category": [
+        "Olympiad",
+        "Korea",
+        "Korea IOI Team Selection Test (KTST)"
+      ],
+      "contestLabel": "Test 1",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4672",
+        "qoj": "https://qoj.ac/contest/3392",
+        "atcoder": null,
+        "official": "https://www.ioikorea.or.kr/archives/ioitst/2026/",
+        "standings": "https://www.ioikorea.or.kr/scoreboard/ioitst/2026/"
+      },
+      "problemCount": 4,
+      "newAddition": false
+    },
+    {
+      "id": "24616ea9-6842-523e-a7c6-f545132f74e2",
+      "title": "Korea IOI Team Selection Test (KOI TST) 2026, 2nd Selection Contest",
+      "category": [
+        "Olympiad",
+        "Korea",
+        "Korea IOI Team Selection Test (KTST)"
+      ],
+      "contestLabel": "Test 2",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4673",
+        "qoj": "https://qoj.ac/contest/3393",
+        "atcoder": null,
+        "official": "https://www.ioikorea.or.kr/archives/ioitst/2026/",
+        "standings": "https://www.ioikorea.or.kr/scoreboard/ioitst/2026/"
+      },
+      "problemCount": 4,
+      "newAddition": false
+    },
+    {
+      "id": "bef942ed-40e9-56bc-9148-8ca0b016d86e",
+      "title": "Korea Olympiad in Informatics 2026, 2nd Competition, Elementary School Division",
+      "category": [
+        "Olympiad",
+        "Korea",
+        "Korea Olympiad in Informatics (KOI)",
+        "Elementary School Division"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/olympiad/korea/koi/2026/round-2/elementary",
+        "qoj": "https://qoj.ac/contest/3964",
+        "atcoder": null,
+        "official": "https://koi.or.kr/koi/2026/2/",
+        "standings": "https://koi.or.kr/scoreboard/koi/2026/2/e/"
+      },
+      "problemCount": 4,
+      "newAddition": false
+    },
+    {
+      "id": "1416b13c-03e1-5ddb-8e74-bd9498ea64c8",
+      "title": "Korea Olympiad in Informatics 2026, 2nd Competition, Senior Division",
+      "category": [
+        "Olympiad",
+        "Korea",
+        "Korea Olympiad in Informatics (KOI)",
+        "High School Division"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/olympiad/korea/koi/2026/round-2/high",
+        "qoj": "https://qoj.ac/contest/3966",
+        "atcoder": null,
+        "official": "https://koi.or.kr/koi/2026/2/",
+        "standings": "https://koi.or.kr/scoreboard/koi/2026/2/h/"
+      },
+      "problemCount": 4,
+      "newAddition": false
+    },
+    {
+      "id": "c20d39e4-b6b5-5fa6-8f5c-c55ea4884f35",
+      "title": "Korea Olympiad in Informatics 2026, 2nd Competition, Junior Division",
+      "category": [
+        "Olympiad",
+        "Korea",
+        "Korea Olympiad in Informatics (KOI)",
+        "Middle School Division"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "doj": "https://doj.kr/en/categories/olympiad/korea/koi/2026/round-2/middle",
+        "qoj": "https://qoj.ac/contest/3965",
+        "atcoder": null,
+        "official": "https://koi.or.kr/koi/2026/2/",
+        "standings": "https://koi.or.kr/scoreboard/koi/2026/2/m/"
+      },
+      "problemCount": 4,
+      "newAddition": false
+    },
+    {
+      "id": "3e289d53-9a13-5f55-8f67-5cec84c1db0e",
+      "title": "USACO 2026 First Contest (Bronze)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Bronze Division"
+      ],
+      "contestLabel": "Contest 1",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4664",
+        "qoj": "https://qoj.ac/contest/3058",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest1results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "ce3a37f6-8b19-5cec-9b95-7ab9e1d0ecf4",
+      "title": "USACO 2026 Second Contest (Bronze)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Bronze Division"
+      ],
+      "contestLabel": "Contest 2",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4670",
+        "qoj": "https://qoj.ac/contest/3378",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest2results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "9d48b35d-8d11-5b37-a308-1bab91a77d5b",
+      "title": "USACO 2026 Third Contest (Bronze)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Bronze Division"
+      ],
+      "contestLabel": "Contest 3",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3442",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest3results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "f8e05cc8-c775-5f4a-97a1-b6c6d69c8207",
+      "title": "USACO 2026 First Contest (Gold)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Gold Division"
+      ],
+      "contestLabel": "Contest 1",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4662",
+        "qoj": "https://qoj.ac/contest/3060",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest1results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "824d4a67-bdfb-5333-8080-8a0a3e466d47",
+      "title": "USACO 2026 Second Contest (Gold)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Gold Division"
+      ],
+      "contestLabel": "Contest 2",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4668",
+        "qoj": "https://qoj.ac/contest/3380",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest2results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "e2017c30-9184-5cc8-a293-360d09cc2af1",
+      "title": "USACO 2026 Third Contest (Gold)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Gold Division"
+      ],
+      "contestLabel": "Contest 3",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3444",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest3results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "179c68f5-604f-569f-9129-32ce0a2ce0ab",
+      "title": "USACO 2026 First Contest (Platinum)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Platinum Division"
+      ],
+      "contestLabel": "Contest 1",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4661",
+        "qoj": "https://qoj.ac/contest/3061",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest1results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "7d938db7-cc0d-5648-b954-3366befdf5d7",
+      "title": "USACO 2026 Second Contest (Platinum)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Platinum Division"
+      ],
+      "contestLabel": "Contest 2",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4667",
+        "qoj": "https://qoj.ac/contest/3381",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest2results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "d8e6f4a1-7498-535a-974b-19370692d15c",
+      "title": "USACO 2026 Third Contest (Platinum)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Platinum Division"
+      ],
+      "contestLabel": "Contest 3",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3445",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest3results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "c683a7dc-a2fa-53fb-844a-28efa105aebd",
+      "title": "USACO 2026 First Contest (Silver)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Silver Division"
+      ],
+      "contestLabel": "Contest 1",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4663",
+        "qoj": "https://qoj.ac/contest/3059",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest1results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "58646683-2247-5c0e-90d5-f48a6383c8e8",
+      "title": "USACO 2026 Second Contest (Silver)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Silver Division"
+      ],
+      "contestLabel": "Contest 2",
+      "link": {
+        "cf": null,
+        "boj": "https://acmicpc.net/category/detail/4669",
+        "qoj": "https://qoj.ac/contest/3379",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest2results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "60fd9dee-e9b0-571c-ac3e-2e0d17d79ac9",
+      "title": "USACO 2026 Third Contest (Silver)",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "Silver Division"
+      ],
+      "contestLabel": "Contest 3",
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3443",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26contest3results",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    },
+    {
+      "id": "dcd3b2f3-2e19-5c5a-94a0-03e58d14487c",
+      "title": "USACO 2026 US Open Contest",
+      "category": [
+        "Olympiad",
+        "USA Computing Olympiad (USACO)",
+        "US Open Championship"
+      ],
+      "contestLabel": null,
+      "link": {
+        "cf": null,
+        "qoj": "https://qoj.ac/contest/3765",
+        "atcoder": null,
+        "official": "https://usaco.org/index.php?page=season26open",
+        "standings": null
+      },
+      "problemCount": 3,
+      "newAddition": false
+    }
+  ]
+}
