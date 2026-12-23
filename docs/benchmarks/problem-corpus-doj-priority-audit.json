@@ -1,0 +1,79 @@
+{
+    "status": "no-current-Global-corpus-PDF-source-drift-from-DOJ-or-priority-update",
+    "checked_at": "2026-12-06T05:20:38.941246+00:00",
+    "read_only_catalog_and_archive_access": true,
+    "scope": [
+        "ICPC",
+        "Olympiad"
+    ],
+    "environments": {
+        "storage": {
+            "contests": 1045,
+            "problems": 6133,
+            "membership_changes": 0,
+            "changed_selected_material_buckets": 0,
+            "archive_objects_compared": 5490,
+            "PDF_objects_compared": 5452,
+            "archive_content_binding_changes": 0,
+            "missing_archive_objects": 0,
+            "problem_metadata_changes": {
+                "title": 541
+            },
+            "contest_metadata_changes": {}
+        },
+        "deployment": {
+            "contests": 1045,
+            "problems": 6133,
+            "membership_changes": 0,
+            "changed_selected_material_buckets": 0,
+            "archive_objects_compared": 5490,
+            "PDF_objects_compared": 5452,
+            "archive_content_binding_changes": 0,
+            "missing_archive_objects": 0,
+            "problem_metadata_changes": {},
+            "contest_metadata_changes": {}
+        }
+    },
+    "DOJ_archived_links": 34,
+    "DOJ_contests": 18,
+    "DOJ_link_Global_problem_overlap": 0,
+    "DOJ_link_Global_contest_overlap": 0,
+    "DOJ_contests_have_no_curated_category": true,
+    "frozen_catalog_sha256": "07eb629b4b3f7eeca83a9f7654f3d1b1a58474a5f38fd9c00ae6460b7cc925c7",
+    "active_export_matches_prepared_manifest": true,
+    "active_export_manifest_sha256": "098436cdf24971ba38c6df789c4216609a649becb2b347c7cd7d43c76cbec1f8",
+    "priority_before": [
+        "qoj",
+        "cf",
+        "atcoder",
+        "ojuz",
+        "doj"
+    ],
+    "priority_current": [
+        "qoj",
+        "cf",
+        "doj",
+        "ojuz",
+        "atcoder"
+    ],
+    "conclusion": "No current selected source URL, archive ID, SHA256, size, content type or content-addressed key changed in scope. Existing source-bound Markdown and asset reviews require no invalidation for this update. Current local catalog titles differ for 541 problems; hosted titles match the frozen snapshot. This audit does not replace the ongoing full local corpus checker.",
+    "no_source_replacement_or_retranscription_needed_for_observed_update": true,
+    "future_refresh_must_compare_new_selections_to_frozen_bindings": true,
+    "evidence": {
+        "storage-archive-index.json": "e5b1f6f525aeb632c709f893af424bc72f23e2776db4aec6ff223f1bf8e57dc3",
+        "local-title-diff.json": "40d7e9930865b37136f78b18d9dc9559d3c79412731e52ea489d86644aec7a8d",
+        "deployment-archive-content-audit.json": "bf859ab1275da6c05a3081976ad6174480d88618e7dce1711f2f3b72747adc52",
+        "doj-receipt-current-contests.json": "4da80114539bd9e8af3b14d0b34e8d34b16bf05dd22e900daa39a7fc3561f1c5",
+        "deployment-archive-index.json": "4de376e43c0f189594b98423cb332730a62379449ea0fb87598a0b17f41484a8",
+        "doj-receipt-current-materials.json": "3a90fda57205a605e14b9893875a875d1c0e8ed6ad0e4ef1c4ca5a36d1f6ce60",
+        "deployment-catalog.json": "99993195a4589a7f606268fd58e2c77711681a4b68a19825534f4d11e0a03c9a",
+        "deployment-archive-diff.json": "a08bf70d827c4a275c0c314020c48021f2184ecf3ee4d81dd0150e7794164037",
+        "storage-catalog.json": "b91a4042b744745ad9b25147759418b4d5a20b961acca639e9083922c59c3f56",
+        "storage-selection-diff.json": "db4b9e25ce395b5b42e159bcbebf0a6f2bf23eb0014343f1b6e2848ae32ea40c",
+        "capture.json": "8243ed47b7eb3ebbadc3328da615bc9713ec8246f11180b26626dc43697e8320",
+        "storage-archive-content-audit.json": "6dcf81f52b2709514b487f6244945a0f8c804ca8b0c8672843b9b60b2b564602",
+        "deployment-selection-diff.json": "e164faa76cac44e0197850e8bbd9c6ccbd8ecbd26f41c2f37f4b659d4c0840ff"
+    },
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

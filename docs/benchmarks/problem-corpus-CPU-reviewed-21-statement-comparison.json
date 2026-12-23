@@ -1,0 +1,46 @@
+{
+    "status": "read-only-held-out-reference-evaluation",
+    "summary": {
+        "evaluated_problems": 21,
+        "original_conversion_exceptions": 0,
+        "mean_prose_bag_token_recall": 0.9920749701057586,
+        "reference_math_expressions": 406,
+        "exact_conservative_TeX_matches": 69,
+        "named_sample_column_token_sequence_matches": 2,
+        "fresh_model_conversions": 0,
+        "reference_text_passed_to_converter": false,
+        "new_ready_roles": 0,
+        "API_calls": 0,
+        "all_original_drafts_and_approvals_unchanged": true
+    },
+    "limitations": [
+        "Twenty-one English native TeX statements are not a corpus-wide accuracy estimate.",
+        "Bag recall does not check word order, punctuation or exact wording.",
+        "Literal TeX mismatches may include equivalent formula formatting.",
+        "Sample token checks do not prove exact spaces, line breaks, blank rows or case boundaries.",
+        "Image counts do not check diagram content, completeness, alpha or placement.",
+        "Every draft still requires independent source and render review."
+    ],
+    "detailed_result": "storage/output/problem-corpus-workflow/approved-publication-neerc2008-and-neerc2009-statements-20261212/CPU-draft-comparison.json",
+    "detailed_result_sha256": "58a4449352c93bf0a08821b77fa36ec51d0b4fa43590a1f0d8d1e44187518fdc",
+    "examples_inspected": [
+        {
+            "year": 2008,
+            "index": "B",
+            "finding": "Native maze omitted; action/response values placed under spurious empty header columns."
+        },
+        {
+            "year": 2008,
+            "index": "E",
+            "finding": "Instruction arguments split across artificial columns, breaking their native sample association."
+        },
+        {
+            "year": 2009,
+            "index": "A",
+            "finding": "Sample coordinates split across artificial columns; output precision lost editable math formatting."
+        }
+    ],
+    "AI_evaluation_used_tokens": true,
+    "API_calls": 0,
+    "new_ready_roles": 0
+}

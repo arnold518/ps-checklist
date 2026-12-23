@@ -1,0 +1,87 @@
+{
+    "status": "processing-after-exact-global-checkpoint-passed",
+    "tasks": 3904,
+    "unique_PDFs": 3904,
+    "copied_PDF_bytes": 933653822,
+    "queue_sha256": "a32762225f230444626345101b4157d90d5a1cbbe8a163292ab5bfb7d74a6663",
+    "launch": {
+        "pid": 1612490,
+        "command": [
+            "/home/arnold/arnold/github/ps-checklist/.venv/bin/python",
+            "scripts/problem_corpus_cpu_queue.py",
+            "--queue",
+            "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus-workflow/global-statement-CPU-queue-20261212",
+            "--marker",
+            "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus-ocr-env/bin/marker_single"
+        ],
+        "queue_sha256": "a32762225f230444626345101b4157d90d5a1cbbe8a163292ab5bfb7d74a6663",
+        "single_CPU_worker": true,
+        "wait_for_verified_checkpoint": true,
+        "disk_reserve_bytes": 2147483648
+    },
+    "source_exceptions": [
+        {
+            "problem_id": "0a4491f9-6b8f-4b14-8c0a-fac004d1a89b",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "5bf2fcec-bac8-4328-bc2c-de3e28f1843b",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "1efc2757-4552-4d1d-9689-0f201876fb30",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "f518819c-4faf-47e4-867b-269abf36c8ca",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "a7fe8613-d2a5-4745-995e-0defb25b047d",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "952f3ef5-6b46-4393-8c48-4d6198444bfb",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "5489ad71-e004-4a65-8e1a-be21cf8123bc",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "bd535b16-0fd7-47e9-92df-d7aec7f9b288",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        },
+        {
+            "problem_id": "51065714-badb-409e-a17b-d452f135cd9a",
+            "reason": "retained-native-HTML-needs-source-or-required-data-review"
+        }
+    ],
+    "scheduler_tests_passed": 8,
+    "combined_focused_tests_passed": 20,
+    "CPU_conversion_API_calls": 0,
+    "canonical_writes": 0,
+    "new_ready_roles": 0,
+    "queue_is_not_a_readiness_or_fidelity_claim": true,
+    "minimum_available_MiB": 1200,
+    "per_PDF_timeout_seconds": 300,
+    "parallel_workers": 1,
+    "offline_models": true,
+    "interactive_AI_review_uses_tokens": true,
+    "minimum_free_disk_MiB": 2048,
+    "three_real_cache_resume_and_corruption_probe": "storage/output/problem-corpus-workflow/cpu-queue-real-cache-smoke-20261212/report.json",
+    "last_live_state": {
+        "status": "running",
+        "pid": 1612490,
+        "tasks": 3904,
+        "drafts_complete": 853,
+        "conversion_exceptions": 5,
+        "new_ready_roles": 0,
+        "canonical_writes": 0,
+        "API_calls": 0,
+        "time": "2026-12-11T18:16:13.064651+00:00",
+        "elapsed_seconds": 10938.352584962966,
+        "problem_id": "34ee3327-51bb-463c-859b-de62e1259b42"
+    },
+    "prerequisite_checkpoint_sha256": "e0d475672da0c35191fded4914a4e8df233b41afd1e79bf7bc1ef40cde3a471c"
+}

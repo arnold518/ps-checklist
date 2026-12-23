@@ -1,0 +1,212 @@
+{
+    "status": "source-render-review-and-closed-scope-passed-global-publication-pending",
+    "approved_statement_roles": 11,
+    "selected_source_pages_viewed": 15,
+    "rendered_preview_pages_viewed": 18,
+    "editable_math_expressions": 274,
+    "sample_cases": 21,
+    "native_SVG_groups": 10,
+    "original_graphic_references_retained": 40,
+    "source_profile_fault_probes_passed": 4,
+    "MathJax_renderer_tests_passed": 2,
+    "native_PDF_slots_unchanged": 13,
+    "approval": {
+        "schema_version": 1,
+        "status": "source-and-render-review-passed",
+        "baseline_manifest_sha256": "b749a4e75efaf2a5745fbea38a14b3c23a4db2f4344ec479ec58964210be9438",
+        "records": [
+            {
+                "problem_id": "2f6acaa2-12a7-4093-b0c4-8e1d79ee3e60",
+                "role": "statement",
+                "markdown_sha256": "891c7dd7a0df947d9604658e8c405109fe718f344c8b1bd82e07619c44401263",
+                "review_sha256": "fdbd4e23b5fb968665784c9e07348c8d26ccf2ebffa435bc00460d7c8f0f476e",
+                "pdf_sha256": "1d2e549789df768ea65c18e82c30cfa45b8fac78a047e69eedbf3f68dc3799b7"
+            },
+            {
+                "problem_id": "77011d6f-f04b-4db9-96b3-5da777a0d704",
+                "role": "statement",
+                "markdown_sha256": "da6b5230c87a15f17e46e55af095313fa48389062f09392a64ff5dde0368a44b",
+                "review_sha256": "966b4b3057ccf8663fd89e89d4c7f9f585e7c620ebbf7c464f13be28a27c7cce",
+                "pdf_sha256": "6a7964361e53396b170eb97f0cd9c0c49394cb59126c6a1280fc817cacb873a9"
+            },
+            {
+                "problem_id": "452fb71d-4d7c-49e8-a8c8-049f8a0bba2a",
+                "role": "statement",
+                "markdown_sha256": "710fecca3dd612ff3288e382b6a355b25743dd2e96e803c610316a798eafb87a",
+                "review_sha256": "b1bfe271d5d663f4d9ff4af2cadc20bf5f9e2a31b6ac6f121d281867abb09c26",
+                "pdf_sha256": "dc428d6c771ccd5407b44e5a2911e90c090cd577908fbff92cdfb3e42f539e34"
+            },
+            {
+                "problem_id": "dc517f35-9646-4e30-b14b-42dcf54d9579",
+                "role": "statement",
+                "markdown_sha256": "5c5d140ee2216dfc5521da0523c4271c799da2df2865afca1ac852678809559d",
+                "review_sha256": "1d677abe037f8382a0a5731ed6022083f2ccb82e5ff63a8648676b21eb00f6ce",
+                "pdf_sha256": "8c1c3800bb4669c3727d71252d201938edfc1a0ffe128787b4366da68c98d71c"
+            },
+            {
+                "problem_id": "fa6baae8-7be2-4ba8-948d-23e2a7513397",
+                "role": "statement",
+                "markdown_sha256": "a37fd039d354648d260706cc60e41d7f471b6cdeec19f0d9bd8b3218938979d6",
+                "review_sha256": "0427d70fecf6ec1c7ea70496ef6855608e0aef3ac9e4d7582974b838599a3924",
+                "pdf_sha256": "b51d719c49065ce7e34c612a214e562a3d2e96db14b4ff1da5e5ce959117c2e0"
+            },
+            {
+                "problem_id": "20043414-39b1-4558-a382-602336f53c75",
+                "role": "statement",
+                "markdown_sha256": "bed71c77c5a00e0d6603d5363ee98c20f53201a7f318c8a0c99a57b5eb54d024",
+                "review_sha256": "185b70fbd84b99d170f10e1c54de313899c2d9bce464e7be5efc8fcc6e26fc56",
+                "pdf_sha256": "a75b410cfb46487a1478064169fb35c19aec038e36ad3b080a4700d94a84f894"
+            },
+            {
+                "problem_id": "a106895b-039e-40a8-9754-40875fc5a3b3",
+                "role": "statement",
+                "markdown_sha256": "ea3d56b55a39007a0baf9b85291569562f03613ba888b029335ab32eeb17cc23",
+                "review_sha256": "6d8bb446ef70586cb8f0f0e3ed26710e41c9a3e4faf0d42d4c8f75cb4328b0ce",
+                "pdf_sha256": "5909ed2c7917a67ec62087b556a530892512e8f88f869e6c94dfe4268497c570"
+            },
+            {
+                "problem_id": "1573c9ef-8b57-4f67-a201-3d507029b041",
+                "role": "statement",
+                "markdown_sha256": "0a3cab907974bdfcc6d5fddc316e3e03d982c4af1fbe68d44c3f7fdf572ce182",
+                "review_sha256": "8184cc53b5f62c88ca169fe3277e72fd9f13d261e76ed0ced1228ae5c53c19e4",
+                "pdf_sha256": "86012985e2fb01edebabfeb054631984db9b6f89596d06c3b4ecb124825c2e45"
+            },
+            {
+                "problem_id": "661b2afc-5a00-46f9-b9ad-757400f20d4e",
+                "role": "statement",
+                "markdown_sha256": "093d9bc9b6530f7c8bac7746323229be4fe35895ba24fd39c4f55a7884f1b4c8",
+                "review_sha256": "e658bda6f41bbe0177823b58fc6eff89e52fbc7bcc9f6a47fa2ed7423f12355f",
+                "pdf_sha256": "2f200772078e0ec0c17fbc9d1aeb8562755ec02b6d3fc782cdc3e1686f1b1ecf"
+            },
+            {
+                "problem_id": "935fdce4-14b1-4afe-a773-3caee5889234",
+                "role": "statement",
+                "markdown_sha256": "9531056e449dcba5f5b9f969439f1ee7e2eda21becda6b66e4e21f01daca4eb7",
+                "review_sha256": "b5ba234bac3a4e71427f05bc7551d676d03cef8e949aaef82f5651736894604e",
+                "pdf_sha256": "0d4786b354441aed4d1173ef82c5589df0c0b74e571d15e971423d5fb81f35be"
+            },
+            {
+                "problem_id": "a35d7080-eb61-4630-a36c-ae33777ab065",
+                "role": "statement",
+                "markdown_sha256": "60ab275feeb239dd8c3962d5723597fa65838df557d85482f4ee5247384664b8",
+                "review_sha256": "2b8844ec8b944c1b283bd2de4be3f99d481a929ee880309b78fd6a575b0d2e90",
+                "pdf_sha256": "d94181446545e4802d9af5bb390c53e81c5d00e7d728beb5d7936e2b284a2ae7"
+            }
+        ],
+        "native_pages_actually_viewed": 15,
+        "combined_preview_pages_actually_viewed": 18,
+        "preview_sha256": "5543ac3e16a280ec50e2604e8455ce7466dd0df95d9702f1dfa5d14d0545f73d",
+        "preview_pages": [
+            {
+                "page": 1,
+                "sha256": "d8e96748d924af95e63ad2fe5602bf7388275f1e9a1c75a64694ce48d1570dc2"
+            },
+            {
+                "page": 2,
+                "sha256": "667d1a810e476735fe8ca65d6c81689c59b4b99a971fc699d7f4ad3abc1c6582"
+            },
+            {
+                "page": 3,
+                "sha256": "72dd6e9a28a8c2a15812caa4b7ce6cf9b6bdc3c6ade29673e46533f58e88c961"
+            },
+            {
+                "page": 4,
+                "sha256": "03c309217528961a4f62f58ce6d1236b8401a3f3f790cdba8640725f7488b53f"
+            },
+            {
+                "page": 5,
+                "sha256": "26466a75ab545abe6d99521b15414107c98c6084694129b9c0f14292820e0902"
+            },
+            {
+                "page": 6,
+                "sha256": "1b54f3b3778ce48bd57f1fecb691d5d21eba561c2613990e2f8089d4365ee7e1"
+            },
+            {
+                "page": 7,
+                "sha256": "bdb2df03f2c330ff1a197b069909088b622d0dd6c55e9f2e95fd45dccbd5ebf0"
+            },
+            {
+                "page": 8,
+                "sha256": "daf234e394df60fa5468473aa011e261ff473c9f412f528d32a29056788bdd2f"
+            },
+            {
+                "page": 9,
+                "sha256": "27735d212217f2e83a37f96cb6e2170c31447059c86648f559b045ead6632efe"
+            },
+            {
+                "page": 10,
+                "sha256": "862f10c51603f2382ca1d56fa3d71fc2443d1a85bb982124a0c3bbd24b05b6e4"
+            },
+            {
+                "page": 11,
+                "sha256": "59ab211a7d7b0d9cfa39ae37e34e7f3ab09408b7e752a300d0cdd86f3cefab13"
+            },
+            {
+                "page": 12,
+                "sha256": "ca2f3eb95a72122e2c48a359db38ade98d17809c21537896d112a25b008505f6"
+            },
+            {
+                "page": 13,
+                "sha256": "f9d390d8cccbcd9e1ecf34019269da02dfb14fab6f5bdca0fe36000d20e9b8d4"
+            },
+            {
+                "page": 14,
+                "sha256": "45fa60fcb3b7fb102e6f46520fbfebd1204bf0ece7a10d4618a52bd0656a78c9"
+            },
+            {
+                "page": 15,
+                "sha256": "5d428b61f41fe0bc280fbe7340d40c258e4a6b559b4f52414e6932a6dc630325"
+            },
+            {
+                "page": 16,
+                "sha256": "a280111e924288c2a0ea9f47a0ee179f67684eb8ca3e80137e7237c311869113"
+            },
+            {
+                "page": 17,
+                "sha256": "88bbc42d2fadf374d40ae4ce45e23caecb114ca0c7a3e8eced524ab3a49f4844"
+            },
+            {
+                "page": 18,
+                "sha256": "bd602e276bbe0f8bf2cf643d314db132d3e136171f3b0364efdda0ccbdfe2bff"
+            }
+        ],
+        "render_report_sha256": "1c39bc279c918a05c8b6d0c9bfda11717623ad3d6205f707c3f6e781e3391ce7",
+        "editable_math_expressions": 274,
+        "sample_cases": 21,
+        "native_SVG_placements": 10,
+        "original_diagrams_retained_in_groups": 40,
+        "source_profile_fault_probes_passed": 4,
+        "explicit_MathJax_renderer_tests_passed": 2,
+        "source_PDF_changes": 0,
+        "source_selections_changed": false,
+        "converter_model_calls": 0,
+        "converter_network_requests": 0,
+        "interactive_AI_review_uses_tokens": true,
+        "review_time": "2026-12-11T14:22:38.304920+00:00",
+        "new_global_ready_roles": 0,
+        "global_install_performed": false
+    },
+    "scope_audit": {
+        "status": "reviewed-Markdown-closed-scope-export-check-and-preservation-passed",
+        "counts": {
+            "contest_editorial_pdf": 1,
+            "contest_statement_pdf": 1,
+            "markdown_editorial_pending": 11,
+            "markdown_statement_ready": 11,
+            "problem_statement_pdf": 11
+        },
+        "new_scoped_ready_roles": 11,
+        "new_global_ready_roles": 0,
+        "PDF_slots_checked": 13,
+        "reviewed_pdf_transcriptions": 11,
+        "all_native_PDF_slots_unchanged": true,
+        "all_unrelated_roles_and_metadata_unchanged": true,
+        "global_install_performed": false,
+        "approval_sha256": "6ae8601eb44204ad323a464329b29b5976b4d1001f9d4ea8d411d624192c10b9",
+        "full_goal_active": true,
+        "full_goal_complete": false
+    },
+    "new_global_ready_roles": 0,
+    "editorial_navigation_finding": "21pages,336links; static profile correctly refuses",
+    "interactive_AI_review_uses_tokens": true
+}

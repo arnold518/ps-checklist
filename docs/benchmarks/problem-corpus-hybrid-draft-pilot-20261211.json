@@ -1,0 +1,55 @@
+{
+    "status": "unattended-drafts-and-native-structure-passed-body-fidelity-pending",
+    "records": [
+        {
+            "index": "D",
+            "problem_id": "e4f97300-e02a-4cb7-b3f1-ac5e415f104a",
+            "markdown_sha256": "2f51dd256a20ba7ba9fa9bfcfe4b4e0c61a064b6029234fcf471cd8634e12d25",
+            "native_header_exact": true,
+            "literal_sample_streams_and_blank_rows_match_native_pack": true,
+            "native_SVG_placements": 0,
+            "status": "partial",
+            "body_and_math_fidelity_proven": false
+        },
+        {
+            "index": "A",
+            "problem_id": "ab077641-7723-4f6b-ac0a-06fb5720fdc7",
+            "markdown_sha256": "4b5b8a3e71f358818e3dfbebf6f31c796a11e552a8785b2fc361e191c50bbfc6",
+            "native_header_exact": true,
+            "literal_sample_streams_and_blank_rows_match_native_pack": true,
+            "native_SVG_placements": 1,
+            "status": "partial",
+            "body_and_math_fidelity_proven": false
+        },
+        {
+            "index": "F",
+            "problem_id": "bb042576-da91-43f9-beca-a7614d410167",
+            "markdown_sha256": "3b48c147f92da97ede70c56326a83310c7576e17fd2b256afb7020aef798ea55",
+            "native_header_exact": true,
+            "literal_sample_streams_and_blank_rows_match_native_pack": true,
+            "native_SVG_placements": 0,
+            "status": "partial",
+            "body_and_math_fidelity_proven": false
+        }
+    ],
+    "selected_PDFs": 3,
+    "native_PDF_pages": 4,
+    "elapsed_seconds": 40.55825828900561,
+    "OCR_elapsed_seconds": 35.68867269495968,
+    "OCR_cache_hits": 0,
+    "peak_worker_RSS_KiB": 826724,
+    "model_API_calls": 0,
+    "reference_Markdown_used": false,
+    "new_ready_roles": 0,
+    "canonical_writes": 0,
+    "known_remaining_fidelity_issues": [
+        "OCR math includes malformed exponent 1 0 ^ 6",
+        "Body prose and inline math flattening still require source review"
+    ],
+    "interactive_development_and_review_use_AI_tokens": true,
+    "implementation_sha256": {
+        "problem_corpus_hybrid_drafts.py": "6454c0131369c19ac68e2205fd4493de08dcaec81cc3d7785c1054c0a3fe79dc",
+        "problem_corpus_cpu_ocr.py": "0ba29d97c50d70068bb1c23cc5f71391844e0929da13f326dc984e0c9fb67805",
+        "problem_corpus_moscow_structure.py": "9a96501990d5b15a4228276095e11557f08a0a9e165a94243cf883a74b4f7a3e"
+    }
+}

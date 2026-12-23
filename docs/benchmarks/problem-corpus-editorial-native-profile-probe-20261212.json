@@ -1,0 +1,11 @@
+{
+    "status": "bounded-source-layout-probe-complete-navigation-successor-required",
+    "source_pairs": 20,
+    "direct_static_profile_passes": 0,
+    "sources_with_native_document_navigation": 17,
+    "over_page_budget": 2,
+    "report_sha256": "00fa5ca827927b5c039a0ac72565e1315231a47091f70923d4c73ebac9e72755",
+    "typed_navigation_inventory_sha256": "fc6a0e68acc4c6187d150e5a589640d12545301335d50f43d1e84fea37e052b8",
+    "new_PDF_slots": 0,
+    "model_calls": 0
+}

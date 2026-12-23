@@ -1,0 +1,29 @@
+{
+    "status": "four-PDF-transcriptions-source-render-and-closed-scope-verified-global-install-deferred",
+    "native_problem_PDFs_captured": 13,
+    "native_pages_captured": 14,
+    "native_source_pages_actually_viewed": 4,
+    "source_render_approved_statements": 4,
+    "remaining_statement_roles": 9,
+    "editable_math_expressions": 84,
+    "sample_cases_checked": 5,
+    "combined_preview_pages_actually_viewed": 5,
+    "closed_scope_PDF_slots_checked": 28,
+    "all_PDFs_and_unrelated_roles_unchanged": true,
+    "approved_indices": [
+        "B",
+        "C",
+        "D",
+        "E"
+    ],
+    "all_thirteen_editorials_already_ready": true,
+    "global_baseline_checkpoint": "storage/output/problem-corpus/checkpoints/2026-12-08-neerc2016-all-statements-ready",
+    "global_baseline_verified": true,
+    "source_transcription_method": "interactive-AI-from-pinned-standalone-PDF",
+    "interactive_AI_authorship_and_review_are_not_zero_token_work": true,
+    "renderer_model_calls": 0,
+    "source_PDF_replacements": 0,
+    "new_global_ready_roles": 0,
+    "global_install_performed": false,
+    "initial_wording_typo_caught_before_approval_and_evidence_retained": true
+}

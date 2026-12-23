@@ -1,0 +1,14 @@
+{
+    "status": "complete-native-editorial-TeX-package-discovered-awaiting-source-adapter-and-review",
+    "official_source_url": "https://2024.nwerc.eu/main/solutions.zip",
+    "complete_archive_sha256": "bff8ab65857deb7896c09149d7dc022105baec6219205d9f1c2883e01dc1ad37",
+    "complete_archive_bytes": 446143347,
+    "native_editorial_TeX_packages": 13,
+    "saved_book_pages_pixel_text_geometry_and_state_matched": 34,
+    "selected_saved_PDF_sha256": "38aa4b32b21636bab6e064b2e89af76a5f0b9f5a0621c2c11d5e47072e03b99f",
+    "packaged_web_PDF_sha256": "67bff1001ebe7958774e5f5232eba32ca20c88b7b0d71369d7c6eb44bde3e410",
+    "source_code_executed": false,
+    "new_ready_roles": 0,
+    "canonical_writes": 0,
+    "model_calls": 0
+}

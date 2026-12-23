@@ -1,0 +1,27 @@
+{
+    "status": "prepared-and-launched-awaiting-full-global-verification",
+    "baseline_checkpoint": "storage/output/problem-corpus/checkpoints/2026-12-05-moscow2024-thirteen-editorial-pdfs",
+    "new_native_editorial_PDFs": 12,
+    "new_reviewed_editorial_Markdown_roles": 13,
+    "affected_problem_files": 25,
+    "new_transcription_input_files": 26,
+    "expected_counts": {
+        "contest_editorial_pdf": 668,
+        "contest_statement_pdf": 1045,
+        "markdown_editorial_missing": 2367,
+        "markdown_editorial_partial": 1274,
+        "markdown_editorial_pending": 1109,
+        "markdown_editorial_ready": 1383,
+        "markdown_statement_partial": 4006,
+        "markdown_statement_ready": 2127,
+        "problem_editorial_pdf": 2657,
+        "problem_statement_pdf": 6133
+    },
+    "expected_PDF_slots": 10529,
+    "native_objects_and_all_prior_roles_and_source_versions_retained": true,
+    "focused_tests_passed": 21,
+    "global_verification_complete": false,
+    "work_directory": "storage/output/problem-corpus/inputs/workflow-moscow2022-pdfs-and-moscow2024-reviewed-Markdown",
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

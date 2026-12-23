@@ -1,0 +1,15 @@
+{
+    "status": "passed",
+    "real_CPU_OCR_conversions": 1,
+    "cache_hits": 1,
+    "report_rows_with_correct_distinct_task_identities": 2,
+    "second_identity_is_synthetic": true,
+    "cold_conversion_seconds": 12.072082664002664,
+    "source_PDF_sha256": "5912d430a1aa9574ed34662d4d73fb4c99f1e014fc76dd3e613136c0de0def95",
+    "converter_receipt_sha256": "cade7f9c1b717558d69e059b89f4a68a7f88a2229b9458b164741d7d0e0a2bbc",
+    "worker_sha256": "fc8b61f9cc83d8f5fc739ddbdbb0d7dca3eeffe1ab87affa5d01742831088251",
+    "new_ready_roles": 0,
+    "canonical_writes": 0,
+    "API_calls": 0,
+    "focused_cache_tests_passed": 3
+}

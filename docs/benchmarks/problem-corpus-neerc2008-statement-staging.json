@@ -1,0 +1,18 @@
+{
+    "status": "source-render-approved-and-isolated-scope-verified",
+    "roles": 11,
+    "ready_statements_added_globally": 0,
+    "editable_math_expressions": 170,
+    "exact_native_sample_pairs": 22,
+    "native_SVG_placements": 5,
+    "native_PDF_pages_actually_viewed": 14,
+    "final_preview_pages_actually_viewed": 16,
+    "approval_sha256": "3ecdf0aba4f021ad5a771852fb9f99b48d2f8fdbdad78d512176c508e86e5fba",
+    "scope_verification_sha256": "9a121a8f5f4d4f886fccd2ddda10e5eba033df4e494539675352b4d19ba8c309",
+    "all_12_native_PDF_slots_unchanged": true,
+    "all_editorials_and_root_metadata_unchanged": true,
+    "converter_model_calls": 0,
+    "interactive_AI_review_uses_tokens": true,
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

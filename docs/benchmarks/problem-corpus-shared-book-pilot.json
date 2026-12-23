@@ -1,0 +1,1146 @@
+{
+    "status": "native-editorial-PDFs-staged-Markdown-partial",
+    "profile": "single-column-exact-task-headings-v1",
+    "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+    "contest_title": "The 2020 Northern Eurasia Finals Online",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+        "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+        "locator": null
+    },
+    "native_source_pages": 9,
+    "problem_PDFs_staged": 15,
+    "PDFs_missing_globally_before_stage": 0,
+    "regions_compared": 60,
+    "records": [
+        {
+            "index": "A",
+            "problemId": "eb85c03b-fc3a-43d4-a4e5-690e119f3635",
+            "PDF_sha256": "654715aa68d9d5b520f2d96e300009ba0366c606edf15a86535117210091727f",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                52.035,
+                                595.2760009765625,
+                                296.31031799316406
+                            ]
+                        },
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem A. Almost Balanced Tree"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/39158ccc7123ef7e2416724026f2acae7c5059159f92cdfa37fd0f6c1d9c90f0",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "B",
+            "problemId": "57888d70-633f-4c6a-ae4c-4757a86e6d9a",
+            "PDF_sha256": "76cfe4d66d81189f140068c7c222e37915924ab363d0da466d4ba2c483aa3fea",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                296.31031799316406,
+                                595.2760009765625,
+                                625.8669128417969
+                            ]
+                        },
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem B. Brain-teaser"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/0d2b3de6b3e5998d7f7c65e2ad6f1f8b9155c9cc5ff89057ee6acbad58ae66eb",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "C",
+            "problemId": "6b6b5d5b-616d-44e7-9f75-0eecabfebfbb",
+            "PDF_sha256": "067179832bf404fbe7c50e106ef9e4b4c451fd40d26a2aaeb3131486300e3342",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                625.8669128417969,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 1,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                52.035,
+                                595.2760009765625,
+                                322.5041961669922
+                            ]
+                        },
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem C. Color the Tree"
+                }
+            },
+            "regions_checked": 6,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/604532be2b91c7ff192ae05e9009a9575e3f4b074869eabef74627ceb4196162",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "D",
+            "problemId": "61e6f238-7904-4fd4-9368-4c25e93dc1d8",
+            "PDF_sha256": "05624b3f5de06d30cb6e0ab69be900ec98e6e62bf179aad59a60fd1e447df2aa",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                322.5041961669922,
+                                595.2760009765625,
+                                616.500244140625
+                            ]
+                        },
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem D. Down We Dig"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/97d321f7d99a00c9136b1cd2d80d70897ae6276c51002768592cdb134071a4b9",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "E",
+            "problemId": "72bf13a3-f34a-4e09-b165-37ec184b828e",
+            "PDF_sha256": "1eee76bce626aa432672091eb8ef8f9ea808bf8183f91d4f7f432ba6283364f5",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                616.500244140625,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 2,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem E. Easy Measurements"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/d3078f888efe9f1756c8d7db75c8d638875390e2121ab2f8aa90d67a5aa498ee",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "F",
+            "problemId": "f1fe515c-eb9b-48f0-9002-dadc5022a3c1",
+            "PDF_sha256": "5a15cf82eacf9aceec422aa5b1ade0c082c914e8c3b940cb4d0721f8940d1b13",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 3,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 3,
+                            "box": [
+                                0,
+                                54.06240852355957,
+                                595.2760009765625,
+                                513.5543518066406
+                            ]
+                        },
+                        {
+                            "page": 3,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem F. Find a Square"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/e1cc826b4274173193cd0d10b39891dfb13f6d67e3052a8c5a024228913019ee",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "G",
+            "problemId": "3cc971b3-0745-44df-8836-12153f53b133",
+            "PDF_sha256": "4d878fb3b5ba3cdf8322e72630c50ee293b700f525e44b9f6ad8fb99be59c64e",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 3,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 3,
+                            "box": [
+                                0,
+                                513.5543518066406,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 3,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem G. Geometrical Combinatorics"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/9aa0c3af996083aa0ef21f4c8cdd6683088d2ce0dbba7c7bda95dc84151abd6f",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "H",
+            "problemId": "212ef12f-36e7-453a-8952-ab81a5f27d11",
+            "PDF_sha256": "dd128456b76873a4e9f09fbf1d486aec9d44ffa5c9fff6c22586d0bf5cdc3829",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 4,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 4,
+                            "box": [
+                                0,
+                                54.06240852355957,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 4,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 5,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 5,
+                            "box": [
+                                0,
+                                52.035,
+                                595.2760009765625,
+                                341.4222869873047
+                            ]
+                        },
+                        {
+                            "page": 5,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem H. Hit the Hay"
+                }
+            },
+            "regions_checked": 6,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/d9eeffd52a86792334fe863fca86fc983056fa63e29c119a0225c9afb2efe652",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "I",
+            "problemId": "c16c3077-08e4-48e0-90f1-ec52cbefcf56",
+            "PDF_sha256": "0d2ce041668765060700bc22d97f6871b250fffc608df5d3a4cf33af0e430e1e",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 5,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 5,
+                            "box": [
+                                0,
+                                341.4222869873047,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 5,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem I. Interactive Knockout"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/63169f584dbfa125311809b94edf6c0fb3f95a3f821c809a4b8ee4522307caae",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "J",
+            "problemId": "9da858a0-c9e7-4f3a-8136-a3e08c861d03",
+            "PDF_sha256": "7ab6abb814a776b2a067a8a7d1ee07c96e1bc78a39129f41e58d66d790d230f5",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                54.06240852355957,
+                                595.2760009765625,
+                                472.65538024902344
+                            ]
+                        },
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem J. Jumping Cat"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/a3fadcce358d62e6f5bb165d4d073e95b2b2a711bf8cbf45f514c7a18ada71db",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "K",
+            "problemId": "d34ee045-4edc-45b2-9af4-ecb0b1d14d91",
+            "PDF_sha256": "4cc4b5f190770db47d125034ee09920189fdde7eb6d6085508688f6877d7d328",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                472.65538024902344,
+                                595.2760009765625,
+                                607.3774108886719
+                            ]
+                        },
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem K. Kate’s 2021 Celebration"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/fa4eb29b62fb85d2c15a7aef2c5ebcbf8c3400d25a6860574e748d74d5bc57b7",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "L",
+            "problemId": "ec369077-6d5b-4b99-b029-d5be96079a1e",
+            "PDF_sha256": "9e67e36f890d6cb520b835727769ea759d7c8e657c395d6f977abd0372ca93cc",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                607.3774108886719,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 6,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 7,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 7,
+                            "box": [
+                                0,
+                                52.035,
+                                595.2760009765625,
+                                613.9973754882812
+                            ]
+                        },
+                        {
+                            "page": 7,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem L. Lookup Performance"
+                }
+            },
+            "regions_checked": 6,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/728ec6040beac7be0bc3b18c1c30d1520abe4c96834a6957f0a34e1bde2b3b72",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "M",
+            "problemId": "bb55d252-4900-4e17-affe-6340840cc255",
+            "PDF_sha256": "ac758bc77c6fb78182f3bc4c9f0e9b8a70b53035371c2baeec84858c3f2e6512",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 7,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 7,
+                            "box": [
+                                0,
+                                613.9973754882812,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 7,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                52.035,
+                                595.2760009765625,
+                                92.70960998535156
+                            ]
+                        },
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem M. Miser"
+                }
+            },
+            "regions_checked": 6,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/c01f67ef2047908a62ae0d6bfee55a9ffbd4120784377be7fe3ac7c2cd1aa1e7",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "N",
+            "problemId": "ac988de1-6020-4a5c-80bf-f33f7166fb1e",
+            "PDF_sha256": "2d95acce6ea819715b10506e7b03164b5a5c2b1848cab274800f2b8033a0583b",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                92.70960998535156,
+                                595.2760009765625,
+                                484.4770050048828
+                            ]
+                        },
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem N. New Flat"
+                }
+            },
+            "regions_checked": 3,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/209e9a8332d50992ca86dda33f926a1495dd16b15f686f613a95b78759b56ebd",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        },
+        {
+            "index": "O",
+            "problemId": "9ccf6477-d75c-4826-b290-f5a1108a50ee",
+            "PDF_sha256": "b73fb703b88be57c5bcfb68ea45821a82a06981fd6f4a0cd8f9b4189ecfd4e6c",
+            "source": {
+                "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+                "language": null,
+                "material_id": null,
+                "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+                "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+                "method": null,
+                "scope": "contest",
+                "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+                "locator": {
+                    "regions": [
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                484.4770050048828,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 8,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 9,
+                            "box": [
+                                0,
+                                0,
+                                595.2760009765625,
+                                52.035
+                            ],
+                            "context": true
+                        },
+                        {
+                            "page": 9,
+                            "box": [
+                                0,
+                                52.035,
+                                595.2760009765625,
+                                797.3
+                            ]
+                        },
+                        {
+                            "page": 9,
+                            "box": [
+                                0,
+                                797.3,
+                                595.2760009765625,
+                                841.8900146484375
+                            ],
+                            "context": true
+                        }
+                    ],
+                    "heading": "Problem O. Optimum Server Location"
+                }
+            },
+            "regions_checked": 6,
+            "markdown_status": "partial",
+            "fresh_Markdown_reviewed": false,
+            "artifact_root": "cache/booklet-excerpt/d87d0c2b38f36d8233fc8572a8cf14955ffb29264da7ea5bceadfe38433e4cbb",
+            "comparison_with_completed_regions": {
+                "all_selected_native_glyph_identities_and_origins_equal": true,
+                "identical_PDF_bytes_claimed": false,
+                "blank_margin_cuts_may_differ": true
+            }
+        }
+    ],
+    "stage_events": [
+        {
+            "stage": "booklet-map",
+            "key": "9276eecce68a5e59ebf62ed1c5a20a4fa2cb8a9263f421295cf7d73fa1874169",
+            "cached": false,
+            "seconds": 1.0533092719851993
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "39158ccc7123ef7e2416724026f2acae7c5059159f92cdfa37fd0f6c1d9c90f0",
+            "cached": false,
+            "seconds": 0.10644128400599584
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "0d2b3de6b3e5998d7f7c65e2ad6f1f8b9155c9cc5ff89057ee6acbad58ae66eb",
+            "cached": false,
+            "seconds": 0.15720689203590155
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "604532be2b91c7ff192ae05e9009a9575e3f4b074869eabef74627ceb4196162",
+            "cached": false,
+            "seconds": 0.28194062499096617
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "97d321f7d99a00c9136b1cd2d80d70897ae6276c51002768592cdb134071a4b9",
+            "cached": false,
+            "seconds": 0.0891669180127792
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "d3078f888efe9f1756c8d7db75c8d638875390e2121ab2f8aa90d67a5aa498ee",
+            "cached": false,
+            "seconds": 0.0876829189946875
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "e1cc826b4274173193cd0d10b39891dfb13f6d67e3052a8c5a024228913019ee",
+            "cached": false,
+            "seconds": 0.2395064589800313
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "9aa0c3af996083aa0ef21f4c8cdd6683088d2ce0dbba7c7bda95dc84151abd6f",
+            "cached": false,
+            "seconds": 0.11309509602142498
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "d9eeffd52a86792334fe863fca86fc983056fa63e29c119a0225c9afb2efe652",
+            "cached": false,
+            "seconds": 0.30269207002129406
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "63169f584dbfa125311809b94edf6c0fb3f95a3f821c809a4b8ee4522307caae",
+            "cached": false,
+            "seconds": 0.12291849299799651
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "a3fadcce358d62e6f5bb165d4d073e95b2b2a711bf8cbf45f514c7a18ada71db",
+            "cached": false,
+            "seconds": 0.0942891399608925
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "fa4eb29b62fb85d2c15a7aef2c5ebcbf8c3400d25a6860574e748d74d5bc57b7",
+            "cached": false,
+            "seconds": 0.12015444901771843
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "728ec6040beac7be0bc3b18c1c30d1520abe4c96834a6957f0a34e1bde2b3b72",
+            "cached": false,
+            "seconds": 0.2671202030032873
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "c01f67ef2047908a62ae0d6bfee55a9ffbd4120784377be7fe3ac7c2cd1aa1e7",
+            "cached": false,
+            "seconds": 0.17386896297102794
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "209e9a8332d50992ca86dda33f926a1495dd16b15f686f613a95b78759b56ebd",
+            "cached": false,
+            "seconds": 0.10595359903527424
+        },
+        {
+            "stage": "booklet-excerpt",
+            "key": "d87d0c2b38f36d8233fc8572a8cf14955ffb29264da7ea5bceadfe38433e4cbb",
+            "cached": false,
+            "seconds": 0.21853265800746158
+        }
+    ],
+    "model_calls": 0,
+    "network_requests": 0,
+    "global_install_performed": false,
+    "elapsed_seconds": 12.414763487991877,
+    "global_manifest_unchanged": true,
+    "implementation_sha256": "a5548f482917bdb47c91e84bb23b1a4b1eeb65c1f831a00b79658126fec9db2f",
+    "focused_tests": {
+        "passed": 6,
+        "failed": 0
+    }
+}

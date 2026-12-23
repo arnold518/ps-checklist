@@ -1,0 +1,20 @@
+{
+    "status": "source-render-approved-and-isolated-scope-verified",
+    "roles": 10,
+    "retained_partial_roles": 1,
+    "ready_statements_added_globally": 0,
+    "editable_math_expressions": 236,
+    "exact_native_sample_pairs": 19,
+    "native_SVG_placements": 3,
+    "native_PDF_pages_actually_viewed": 13,
+    "final_preview_pages_actually_viewed": 14,
+    "approval_sha256": "46abe922088bad8c22beed73fe42af77d8b080bb9dd2f5185b98fe09a48e8456",
+    "scope_verification_sha256": "92a4e6b1ea0aff786e2cc3fd7131385415c0812ec056d10fac9d99d714257d60",
+    "all_12_native_PDF_slots_unchanged": true,
+    "all_editorials_and_root_metadata_unchanged": true,
+    "converter_model_calls": 0,
+    "interactive_AI_review_uses_tokens": true,
+    "exception": "Inspection diagram absent from selected PDF, confirmed with MuPDF and Poppler",
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

@@ -1,0 +1,43 @@
+{
+    "status": "CPU-drafts-source-render-and-closed-scope-check-passed-awaiting-global-publication",
+    "problems": 11,
+    "selected_native_pages": 14,
+    "source_pages_actually_viewed": 14,
+    "source_archive_bytes": 77295310,
+    "source_archive_members": 2383,
+    "document_and_test_image_members_retained": 241,
+    "complete_statement_TeX_units_in_this_archive": 0,
+    "CPU_launch": {
+        "pid": 1553485,
+        "script": "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus-workflow/neerc2013-native-source-preparation/run-cpu-drafts.py",
+        "source_PDFs": 11,
+        "source_pages": 14,
+        "new_ready_roles": 0,
+        "initial_source_guard_failure_retained": true
+    },
+    "new_global_ready_roles": 0,
+    "API_calls": 0,
+    "gold_passed_to_converter": false,
+    "source_inventory_evidence": "storage/output/problem-corpus-workflow/neerc2013-native-source-preparation/native-source-search/native-member-capture.json",
+    "native_images_for_test_inputs_kept_separate": true,
+    "latest_worker_state_observed": {
+        "status": "complete",
+        "drafts": 11,
+        "new_ready_roles": 0
+    },
+    "initial_input_path_guard_rejection_retained": true,
+    "inputs_now_exact_regular_file_PDF_copies": true,
+    "CPU_completed": {
+        "returncode": 0,
+        "elapsed_seconds": 128.56083447206765,
+        "new_ready_roles": 0
+    },
+    "source_render_approval_sha256": "d0605e1fea7d2f725cda60f7e060a6d58848ff5438e1bc0d3cd8d48009383ea2",
+    "closed_scope_audit_sha256": "12d3f3f8515fb2139110fa4d6218e4e8f35aa4058524888ebedea25f9368b7d9",
+    "native_SVG_groups": 6,
+    "sample_cases": 15,
+    "source_only_native_sample_extraction_problems": 10,
+    "bounded_source_reviewed_sample_exceptions": 1,
+    "preview_pages_actually_viewed": 16,
+    "interactive_AI_review_uses_tokens": true
+}

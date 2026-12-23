@@ -1,0 +1,998 @@
+{
+    "status": "read-only-static-slide-profile-routing-complete",
+    "baseline_checkpoint": "storage/output/problem-corpus/checkpoints/2026-12-05-moscow2024-thirteen-editorial-pdfs",
+    "profile_module_sha256": "ed15a0801775a686d345da1528d55d3f59805bba67aecda1d54ffed4323cde0e",
+    "excluded_active_contests": [
+        "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "99d6456c-09fa-53ac-b383-2284063c906e"
+    ],
+    "counts": {
+        "needs-another-profile": 105,
+        "static-native-slide-profile-supported": 1
+    },
+    "reasons": {
+        "Static slide profile requires landscape pages.": 45,
+        "Document navigation, actions, forms or attachments need another profile.": 43,
+        "Source exceeds the 150-page staging budget.": 4,
+        "Introductory context exceeds the three-page cover budget.": 11,
+        "Presentation annotations need a reviewed array of indirect objects.": 1,
+        "Every content slide must have a known native task heading.": 1
+    },
+    "supported_missing_editorial_PDFs": 11,
+    "classification_is_not_a_native_copy_or_Markdown_approval": true,
+    "model_calls": 0,
+    "network_requests": 0,
+    "seconds": 9.485,
+    "rows": [
+        {
+            "contest_id": "17b02e9b-258a-59b7-ad34-ede7fd7871d6",
+            "title": "The 2021 ICPC Asia Taipei Regional Programming Contest",
+            "source_sha256": "a8de37e38e9217b3d8fd53a87e29d97ce8b4bd7b8bc21495927e1a3db6d66b87",
+            "missing_editorial_PDFs": 13,
+            "pages": 44,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "2624cc87-de1e-56fe-83cf-40a29360afb8",
+            "title": "The 2017 Polish Collegiate Programming Contest (AMPPZ 2017)",
+            "source_sha256": "6739387dc7b8a38777e989a53f0a7621c91cad03548cc493df39271130a00e87",
+            "missing_editorial_PDFs": 13,
+            "pages": 39,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "3b3d90c2-e8d7-579b-80b5-101e03c450ca",
+            "title": "The 4th Universal Cup. Stage 8: Grand Prix of Poland",
+            "source_sha256": "b2abba1ca62cae47aa5c0de02a822ef385bf55ada780c0b2a38ce8ef395a119b",
+            "missing_editorial_PDFs": 13,
+            "pages": 154,
+            "status": "needs-another-profile",
+            "reason": "Source exceeds the 150-page staging budget."
+        },
+        {
+            "contest_id": "3db53a83-dfd4-5f42-8dd6-b6799560e9cc",
+            "title": "The 4th Universal Cup. Stage 0: Trial Contest",
+            "source_sha256": "be7a33a7bd44a3fcdfd3fa185b5ed2c56b4379fbe86e78d532b5fadbc38110d1",
+            "missing_editorial_PDFs": 13,
+            "pages": 58,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "4847ca15-bbf1-5b46-8957-2d8073a65b36",
+            "title": "The 3rd Universal Cup. Stage 19: Shenyang",
+            "source_sha256": "bc9318519b0ceb4ca5050eeeeac4c27c3a08bd45aba27387992b2cada016a6bd",
+            "missing_editorial_PDFs": 13,
+            "pages": 46,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "594ca1f5-8615-5c8a-885c-fc160d03abf0",
+            "title": "The 3rd Universal Cup. Stage 16: Nanjing",
+            "source_sha256": "ab0867b846c84469c8d7b03a8f7224cd976fc9d910220e8a1f58d788c27ed2d7",
+            "missing_editorial_PDFs": 13,
+            "pages": 50,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "8851464f-307c-5460-a66d-417996cbb9a7",
+            "title": "2020-2021 ICPC Asia - Taipei-Hsinchu Regional",
+            "source_sha256": "e43a1ef76972107170e9dbfec60219e26811b6f7a059cb1b8849f894bcdb179f",
+            "missing_editorial_PDFs": 13,
+            "pages": 46,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "a892ba16-1091-596f-a34d-ce1f33fa5d0e",
+            "title": "The 2023 ICPC Asia Taoyuan Regional Programming Contest",
+            "source_sha256": "b55a6628cad20746c6b5564646670d6002e074032c0bd3309c29febbc4d2ab90",
+            "missing_editorial_PDFs": 13,
+            "pages": 40,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "c8789571-a0f0-554a-af84-4221d44ca65e",
+            "title": "The 2020 ICPC Asia Shenyang Regional Contest",
+            "source_sha256": "ad8a9ca6d0a9898392256c351205f4cbffa978cda5e13c57b7778a4464453c40",
+            "missing_editorial_PDFs": 13,
+            "pages": 8,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "c905d42f-70f1-5cbc-ba2e-4a5cecc82aa1",
+            "title": "The 2024 ICPC Northwestern Europe Regional Contest (NWERC 2024)",
+            "source_sha256": "38aa4b32b21636bab6e064b2e89af76a5f0b9f5a0621c2c11d5e47072e03b99f",
+            "missing_editorial_PDFs": 13,
+            "pages": 34,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "d6b7eae8-11c0-5bd0-9581-a5de5953adae",
+            "title": "The 3rd Universal Cup. Stage 23: Hong Kong",
+            "source_sha256": "d270d6eff993efc92c433b69d281d44960527d057de93f094c59d4b4112e567b",
+            "missing_editorial_PDFs": 13,
+            "pages": 58,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+            "title": "The 2016 Northeastern Europe Regional Contest (NEERC 2016)",
+            "source_sha256": "edf4f26438af536d506900a126228d1f8e6d1010a767d790418f9c513bab179d",
+            "missing_editorial_PDFs": 13,
+            "pages": 49,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "ea4d31a9-0fb5-5d03-b8e2-d8a2d936ed43",
+            "title": "The 2nd Universal Cup. Stage 11: Nanjing",
+            "source_sha256": "62081996de7ef710870fe83092a921b5ccffc210fe0ea2c49f1da6b0050ebc43",
+            "missing_editorial_PDFs": 13,
+            "pages": 49,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "f091b783-783d-5617-9076-606f2c726705",
+            "title": "The 3rd Universal Cup. Stage 18: Southeastern Europe",
+            "source_sha256": "6bf1ef0ffe2ef92f2a1f9cc93db5989798d029fc2f038dd1d5bf34675cf1dbab",
+            "missing_editorial_PDFs": 13,
+            "pages": 16,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "087e3022-7ee8-512e-abb3-cbf133cfef25",
+            "title": "The 2015 ACM-ICPC Northern Subregional Contest",
+            "source_sha256": "6e4cac62b019211c8655c60bddc76c69c22126915e2d41653e245a36a9624866",
+            "missing_editorial_PDFs": 12,
+            "pages": 62,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget.",
+            "native_reader_messages": [
+                "bogus font ascent/descent values (772 / -2960)"
+            ]
+        },
+        {
+            "contest_id": "09459283-61e5-5e61-b84b-8a7aac9b1981",
+            "title": "The 2022 ICPC Asia Hong Kong Regional Contest",
+            "source_sha256": "8e2c794123df8b369c4ea66c075e8e4f03c3ab17bea4769c88ef299ad2c0c61d",
+            "missing_editorial_PDFs": 12,
+            "pages": 32,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "0a4437ba-8658-53a5-a8a0-a3f7135822b9",
+            "title": "The 2016 ACM-ICPC Asia China-Final Contest (CHINA-Final 2016)",
+            "source_sha256": "cf6144b22c630db3ccdec9b793545dd1927b0613cfd0c61cac7265bf4fb779ad",
+            "missing_editorial_PDFs": 12,
+            "pages": 19,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "148bbe37-ad3b-5777-a917-2e5cf6a3438c",
+            "title": "The 2018 ICPC Asia Jakarta Regional Contest",
+            "source_sha256": "440de5b3bcab8a2919536ecfcec82b4bde8a0f308515e36b38aff194351d9a6b",
+            "missing_editorial_PDFs": 12,
+            "pages": 8,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "16ac1ee6-b427-5642-b7be-a5ef857be666",
+            "title": "The 2015 Polish Collegiate Programming Contest (AMPPZ 2015)",
+            "source_sha256": "dd23ef35f0064a9e40af0e2e99b14010f3d7542c30c67a9cdeea07b5dce765b2",
+            "missing_editorial_PDFs": 12,
+            "pages": 42,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "17b6aed8-ff98-5ea8-817d-a00dd409439c",
+            "title": "The 2023 ICPC Northwestern Europe Regional Contest (NWERC 2023)",
+            "source_sha256": "006791f5c037895dc9626d66803edb226aa4966b739faa3dc72bef769e6969ec",
+            "missing_editorial_PDFs": 12,
+            "pages": 113,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "213fc771-25af-57af-ade1-b1ffe8cde6e2",
+            "title": "The 2022 ICPC Asia East Continent Final Contest (EC-Final 2022)",
+            "source_sha256": "87d9f01200b85634b911ad63ac50de06c407fc70fa55f0a5feee128ab6ec25ea",
+            "missing_editorial_PDFs": 12,
+            "pages": 21,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "2fe97b9b-7bc6-56e9-b0cd-192924c5feb4",
+            "title": "The 2015 ICPC Central Europe Regional Contest (CERC 2015)",
+            "source_sha256": "7bb867a60aaccee359cb40e3dc9515623a0be316f6d07a3bbd8dce3c8bd46db7",
+            "missing_editorial_PDFs": 12,
+            "pages": 125,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "4271dcce-3bd2-5fb2-96a8-f3b5ed77a0fc",
+            "title": "The 2018 ICPC Central Europe Regional Contest (CERC 2018)",
+            "source_sha256": "3b7d884ae65f218a02e31015e0394842ee2010c93cbe4ba35c7f3387a69fe3ba",
+            "missing_editorial_PDFs": 12,
+            "pages": 76,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "609c178e-1f91-5559-a7d0-fc4f125c449b",
+            "title": "The 3rd Universal Cup. Stage 26: China",
+            "source_sha256": "8d5a636bf80824f6c07491e727b86482ffef6d2401e48a7ff306838a07202399",
+            "missing_editorial_PDFs": 12,
+            "pages": 43,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "61ed119a-da22-5b66-8d98-e344d670a7b5",
+            "title": "The 4th Universal Cup. Stage 14: Grand Prix of Hong Kong",
+            "source_sha256": "0984e336e21e3f71587c66ad266afd38a0d93027ac0eeb91a222ac082f7e5600",
+            "missing_editorial_PDFs": 12,
+            "pages": 40,
+            "status": "needs-another-profile",
+            "reason": "Presentation annotations need a reviewed array of indirect objects."
+        },
+        {
+            "contest_id": "66e67b8d-6ae8-50fe-a393-4fb4f6633192",
+            "title": "The 2017 ACM-ICPC Northern Subregional Contest",
+            "source_sha256": "c7e883186396077fc24656ded2802fae5529cb43566e79739e66acbcaf7fd373",
+            "missing_editorial_PDFs": 12,
+            "pages": 61,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget.",
+            "native_reader_messages": [
+                "bogus font ascent/descent values (772 / -2960)"
+            ]
+        },
+        {
+            "contest_id": "98183f5d-51ed-50bc-bbc9-a79c3420842e",
+            "title": "The 2019 ICPC Central Europe Regional Contest (CERC 2019)",
+            "source_sha256": "836f983f461751ee02d306266dd27c48031d807c75232f581eb250fc081ac458",
+            "missing_editorial_PDFs": 12,
+            "pages": 82,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "a44c66d7-abaa-5b94-b900-9fbe1efa25eb",
+            "title": "The 2022 ICPC Asia Nanjing Regional Contest",
+            "source_sha256": "df7c85737490386719dde5cd0851e9a2beb8787a09a82ffff019b114c78d8742",
+            "missing_editorial_PDFs": 12,
+            "pages": 51,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "b2b9f012-2feb-5425-952b-71e839b9e177",
+            "title": "The 4th Universal Cup. Stage 11: Grand Prix of Southeastern Europe",
+            "source_sha256": "f5c7cc5478bb629d4469acfc151434169895da38f6888c7c5c0c615b0b72dccc",
+            "missing_editorial_PDFs": 12,
+            "pages": 16,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+            "title": "The 2015 Northeastern Europe Regional Contest (NEERC 2015)",
+            "source_sha256": "52ac4db9fe34764d37b05ee4e58eaaba576cddaea42f21df3cb11b1593c6436b",
+            "missing_editorial_PDFs": 12,
+            "pages": 40,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "bcb46d83-ccbf-5ebf-9080-48beb820276d",
+            "title": "The 2nd Universal Cup. Stage 13: Shenyang",
+            "source_sha256": "abfabec0b5cc0fa40c00da35243258fb9f41ae504ff382d9043425f2376049d7",
+            "missing_editorial_PDFs": 12,
+            "pages": 24,
+            "status": "needs-another-profile",
+            "reason": "Every content slide must have a known native task heading."
+        },
+        {
+            "contest_id": "c135c8bf-591c-50e5-85b6-1bd216d6461f",
+            "title": "The 2021 ICPC Central Europe Regional Contest (CERC 2021)",
+            "source_sha256": "d2154a452355488917dc9cd2091d909940a2c92ec730ed463d4823aa2118d0ec",
+            "missing_editorial_PDFs": 12,
+            "pages": 24,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "c5e83c97-d27c-5b6c-b898-0e6483e3bc7a",
+            "title": "Petrozavodsk Summer 2021. Day 2. The American Contest",
+            "source_sha256": "b0202cd138f8f11378589634f9e47fe38cf0354850abea76e79b39903cb0e5c7",
+            "missing_editorial_PDFs": 12,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "c7e1244f-0b90-58e9-b2a8-47768ad106e2",
+            "title": "The 2nd Universal Cup. Stage 26: Latin America",
+            "source_sha256": "382104703ebfa587b8527f2ea3f67c43a1b66a0592c254f8c3fb7a8743775d8f",
+            "missing_editorial_PDFs": 12,
+            "pages": 16,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "e63ced53-aae1-5f2a-a1e0-451a3a1cd678",
+            "title": "The 2021 ICPC Asia Seoul Regional Contest",
+            "source_sha256": "8f38ac5dc8baad7b5ad897b2fd5e5e954565e205db499ec93dbe9867282d5d45",
+            "missing_editorial_PDFs": 12,
+            "pages": 7,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "eb32d2ee-946b-5e98-a37c-66bd8967097b",
+            "title": "2021-2022 ICPC Northwestern Europe Regional Contest (NWERC 2021)",
+            "source_sha256": "8ead1271972ca117ab0525b4761c87baf72a3f20a40ad99b47bdf83603f4f029",
+            "missing_editorial_PDFs": 12,
+            "pages": 150,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "ec73419d-274c-5669-8f23-d78acd0bbefb",
+            "title": "The 2025 ICPC Northwestern Europe Regional Contest (NWERC 2025)",
+            "source_sha256": "adda48701bc33c0b5e70d707862b9e663f23d32cb5838f77ad9afd03957a8331",
+            "missing_editorial_PDFs": 12,
+            "pages": 31,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "f231aceb-44d9-533e-a1f2-6afcd5127395",
+            "title": "The 2022 ICPC Northwestern Europe Regional Contest (NWERC 2022)",
+            "source_sha256": "24161e58d076035e44f7a10f451f8f07b6a5fd377c7912c2cfccd7d7e70a9d05",
+            "missing_editorial_PDFs": 12,
+            "pages": 160,
+            "status": "needs-another-profile",
+            "reason": "Source exceeds the 150-page staging budget."
+        },
+        {
+            "contest_id": "f234eaeb-6194-58ae-90b1-4c39ba2802e2",
+            "title": "The 2nd Universal Cup. Stage 14: Southeastern Europe",
+            "source_sha256": "b429cecdf85d3fb617a7678ad7dbd6040006ea384c5c6e332726195f678a9952",
+            "missing_editorial_PDFs": 12,
+            "pages": 14,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+            "title": "The 2014 ICPC Central Europe Regional Contest (CERC 2014)",
+            "source_sha256": "00546e91d967dc29027caab3358290884cda01f73e6c146a51a2ffca7151accd",
+            "missing_editorial_PDFs": 12,
+            "pages": 165,
+            "status": "needs-another-profile",
+            "reason": "Source exceeds the 150-page staging budget."
+        },
+        {
+            "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+            "title": "The 2017 ICPC Northern Eurasia Finals",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "missing_editorial_PDFs": 12,
+            "pages": 14,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "ff1dbe2d-6cbf-55c1-b040-3e08df6671a0",
+            "title": "The 2016 ICPC Central Europe Regional Contest (CERC 2016)",
+            "source_sha256": "455bae341b21c79935317f522d6d3e957d461ab551a7688704849901d1b717ed",
+            "missing_editorial_PDFs": 12,
+            "pages": 136,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "075fe095-cc80-57cf-aa3f-5242d78dbc6e",
+            "title": "2019-2020 ICPC Southeastern European Regional Programming Contest (SEERC 2019)",
+            "source_sha256": "9069e6b340d82fbb194918bfeab45af83906ccd7fcc90b6bc50f523bd6e320b7",
+            "missing_editorial_PDFs": 11,
+            "pages": 21,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "1d7246b6-3435-5b40-b56a-80cb9b7038ba",
+            "title": "The 2016 ACM-ICPC Northern Subregional Contest",
+            "source_sha256": "1b1d62f30e6e3d68e3d9363855e8764e82512a4333d0fe8026544da807a6ddfa",
+            "missing_editorial_PDFs": 11,
+            "pages": 60,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "2555e682-78fa-5676-bbd1-85c80537e53d",
+            "title": "Petrozavodsk Winter 2020. Day 2. Japanese Contest.",
+            "source_sha256": "68465f05dee34de2ae72c274911521a585013afc7b87c5e77a6a6795be61c838",
+            "missing_editorial_PDFs": 11,
+            "pages": 99,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "26972cd1-1ba7-5b64-98ef-8af0bf4be41e",
+            "title": "The 2014 ACM-ICPC Asia Tokyo Regional Contest",
+            "source_sha256": "8afe12bb64ed5e763a50a685f1109347090f70c92c233ba9a346444226090834",
+            "missing_editorial_PDFs": 11,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "2af3f84f-095f-5343-b9c2-5f2a76f50e85",
+            "title": "2021-2022 ICPC Asia Pacific - Yokohama Regional",
+            "source_sha256": "20998cbc93e43b5a0cc465d9a9667135a9d5009dee8803b550129ed99c96db4b",
+            "missing_editorial_PDFs": 11,
+            "pages": 94,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "2daf2719-0018-5414-94b0-73718c96f54f",
+            "title": "The 2017 ACM-ICPC Asia Hong Kong Regional Contest",
+            "source_sha256": "86f8f2d8779c63322cb3ab72b0586c442697fd1198e9cca526b1f99ec4c264de",
+            "missing_editorial_PDFs": 11,
+            "pages": 13,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "2f2501e8-66f2-5283-9e01-32430edffbaa",
+            "title": "The 4th Universal Cup. Stage 6: Grand Prix of Shenyang",
+            "source_sha256": "a9af4a1fb62124a13660c79439aa98ec42866f27d14e9ca73a885df85f81b86e",
+            "missing_editorial_PDFs": 11,
+            "pages": 41,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "37f2ca5f-16d6-5951-9390-16f03e3b55c3",
+            "title": "The 2014 ACM-ICPC Northern Subregional Contest",
+            "source_sha256": "b4e4063e6251a82c146c2a539ebaf7811eda9fef57b219c6228d190dcb97f239",
+            "missing_editorial_PDFs": 11,
+            "pages": 69,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget.",
+            "native_reader_messages": [
+                "bogus font ascent/descent values (772 / -2960)"
+            ]
+        },
+        {
+            "contest_id": "3ef32c24-6a64-5697-9f99-e72bf6f705da",
+            "title": "2010-2011 ACM-ICPC, NEERC, Northern Subregional Contest",
+            "source_sha256": "0444ea97916d6b23d2c937ba98c162dbccf059e71929db2e1732125cb56bfdea",
+            "missing_editorial_PDFs": 11,
+            "pages": 10,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "4ca03168-801d-5df9-9459-38477044527e",
+            "title": "2017-2018 ICPC Northwestern Europe Regional Contest (NWERC 2017)",
+            "source_sha256": "6fad0a30cd3676250a07d1090ab2979d1f8561ce4d0b714dd56c9bc5408a28de",
+            "missing_editorial_PDFs": 11,
+            "pages": 91,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "58d07867-da71-5496-9be5-9148fc85ef65",
+            "title": "Petrozavodsk Winter 2019. Day 3. Japanese Contest",
+            "source_sha256": "53219befbc90add5ab05b28f4de5ac6d181e5470619622aa81a05aa0ea49561f",
+            "missing_editorial_PDFs": 11,
+            "pages": 92,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "6879bbad-c106-5a7c-8d59-57afaec3586e",
+            "title": "2015-2016 ICPC Asia Pacific - Tsukuba Regional Contest",
+            "source_sha256": "77318021f7425d5116da17d614455d4f2070c14d8e266ac676ceb2f142b8e68e",
+            "missing_editorial_PDFs": 11,
+            "pages": 6,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "6d800732-18e8-5a4c-a1a2-c3bcd438aee3",
+            "title": "2012-2013 ICPC Northwestern Europe Regional Contest (NWERC 2012)",
+            "source_sha256": "3ee038db8026dea4ddab108c5a5bb501d53fd986b54dc264d7ae8f3da59f3d14",
+            "missing_editorial_PDFs": 11,
+            "pages": 14,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "75cfe9a7-945e-5bc5-9d99-ba575673b4d1",
+            "title": "2018-2019 ICPC Northwestern Europe Regional Contest (NWERC 2018)",
+            "source_sha256": "d115bedf659643c3ab10b390e9e230576853d33cfa6e70c225de63b92e8df51c",
+            "missing_editorial_PDFs": 11,
+            "pages": 29,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "9cef8488-0d34-52bc-92dd-3fb245d6b52f",
+            "title": "The 2013 Northeastern Europe Regional Contest (NEERC 2013)",
+            "source_sha256": "2adb3ce692090eb04f77404ecdb547beb4f4b25257e0462db61c1cc8c01e2d55",
+            "missing_editorial_PDFs": 11,
+            "pages": 13,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "b142cd6d-4676-50ed-bf6a-d01f222ed903",
+            "title": "2015-2016 ICPC Northwestern Europe Regional Contest (NWERC 2015)",
+            "source_sha256": "ce2576a3dbd1c33cf88a346db46a302fbda05a0f7f40ee0d44732039bdc8ff54",
+            "missing_editorial_PDFs": 11,
+            "pages": 76,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "b8dd1833-b8cb-5461-a15a-977555781b6d",
+            "title": "2014-2015 ICPC Northwestern Europe Regional Contest (NWERC 2014)",
+            "source_sha256": "3a43ebf4777ded1c7cf8fe77394329388c1764e2093eabbdfa455c804763ecf4",
+            "missing_editorial_PDFs": 11,
+            "pages": 100,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+            "title": "2010-2011 ACM-ICPC Northeastern European Regional Contest (NEERC 10)",
+            "source_sha256": "411d828d0d7d05ad8af2b54812fc239086b046f43fcc358c337272e148177515",
+            "missing_editorial_PDFs": 11,
+            "pages": 15,
+            "status": "static-native-slide-profile-supported",
+            "bound_statement_aliases": 11,
+            "selected_source_pages": 25
+        },
+        {
+            "contest_id": "d2ae1e13-a42e-5c09-8345-ea496c38c546",
+            "title": "2016-2017 ICPC Northwestern Europe Regional Contest (NWERC 2016)",
+            "source_sha256": "3956b7317b067d81d9c462a9e6130fcd5691983e684ec955129cc88f1c5bf9c4",
+            "missing_editorial_PDFs": 11,
+            "pages": 68,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "dac590a7-527b-5131-9d9b-b469e2dac672",
+            "title": "2016-2017 ICPC Southwestern Europe Regional Contest",
+            "source_sha256": "c08b1881ed90931f52dfa8d5fecd5027d0f7acdc999f765420d95a43cbb42c69",
+            "missing_editorial_PDFs": 11,
+            "pages": 42,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "dbd5893e-2053-54ab-ba1b-d36cc45e90eb",
+            "title": "The 2020 ICPC Central Europe Regional Contest (CERC 2020)",
+            "source_sha256": "94ccbe68e8703d6fc98697c20d90e93fd5e5777b255f1c76e816d62c48318d8e",
+            "missing_editorial_PDFs": 11,
+            "pages": 89,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "dc5b3b60-0cb3-5b55-a4f5-85794532d523",
+            "title": "2016-2017 ICPC Asia Pacific - Tsukuba Regional Contest",
+            "source_sha256": "5db55720cf73c198c368112fbb0473de68efd83740be601f5ca394b401b44dc7",
+            "missing_editorial_PDFs": 11,
+            "pages": 69,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+            "title": "The 2014 Northeastern Europe Regional Contest (NEERC 2014)",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "missing_editorial_PDFs": 11,
+            "pages": 21,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "ffbeb80f-c96d-5210-9f1d-bd86c02706b9",
+            "title": "The 2nd Universal Cup. Stage 23: Shanghai",
+            "source_sha256": "b9d97d716d2a3a38d834633ac104e0e87d06ef0afc0510a914f9ee0ac230f6bd",
+            "missing_editorial_PDFs": 11,
+            "pages": 57,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "01030592-a578-556c-91d5-c2c2ad96350b",
+            "title": "2013-2014 ICPC Northwestern Europe Regional Contest (NWERC 2013)",
+            "source_sha256": "44544769cbf807d234276006a69b3dfcc5ada43db09fbb162cd2c65052309d92",
+            "missing_editorial_PDFs": 10,
+            "pages": 19,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "031c73ad-85e8-524f-9204-200c32a7889d",
+            "title": "The 2007 ACM-ICPC Asia Tokyo Regional Contest",
+            "source_sha256": "296d466011ddb52bf7863af9e9d32642f3de552843c3e84866e3a2960b27f3bf",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "038b84a3-a873-5062-a4a8-2b76c048dfab",
+            "title": "The 2012-2013 ICPC Southwestern Europe Regional Contest (SWERC 2012)",
+            "source_sha256": "0ea6141109c8bca8eb6d10ede2db88270456db111c825000aa50c458c30c7418",
+            "missing_editorial_PDFs": 10,
+            "pages": 32,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "11abb1ac-2a75-5da9-8bf9-b1d12d50d617",
+            "title": "The 2008 Northwestern Europe Regional Contest (NWERC 2008)",
+            "source_sha256": "e56c07103aa1cce209211953da7f37d917f73c18eac5b92639356c5776571471",
+            "missing_editorial_PDFs": 10,
+            "pages": 21,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "14500efc-463b-52b8-be03-75963b7a4c0f",
+            "title": "The 2011 ACM-ICPC Asia Fukuoka Regional Contest",
+            "source_sha256": "2989717ecf506c558488e844328b08dd04f612d7fb66979c7d87c55d36fc1f1f",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "175e32c3-13b9-5faf-85b9-824423c253b7",
+            "title": "The 2008 ACM-ICPC Asia Aizu Regional Contest",
+            "source_sha256": "fd0e7e406474fe92e179d73ee24182542bf9165b128f43236a34fe78cc2fe3c8",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "29f9fab1-4d67-540d-9fae-4a01b1dab4b5",
+            "title": "2011-2012 ICPC Northwestern Europe Regional Contest (NWERC 2011)",
+            "source_sha256": "41cc4f0edace0d140692e7f9b21337e2dd813242e993fc813ef1e657edc0a7cf",
+            "missing_editorial_PDFs": 10,
+            "pages": 93,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "33e08882-b1d8-5bb4-acd6-e9d8359a0ac7",
+            "title": "The 2013 ACM-ICPC Asia Aizu Regional Contest",
+            "source_sha256": "20ad21b891f41e2a52f8ea26fe5e78ff9591f4d3f0bb384d7d98525412988bfa",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "680f0027-02fe-5f1a-a9c4-9a071ba3ca27",
+            "title": "2013-2014 ICPC Southwestern Europe Regional Contest",
+            "source_sha256": "18a2847766092f2fbad41e54d16b7cfdf0467f2468375c1d749a3bf80b185cb8",
+            "missing_editorial_PDFs": 10,
+            "pages": 9,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "6e2faa67-f4e5-573f-be87-8a5c3ddcb76f",
+            "title": "2014-2015 ICPC Southwestern Europe Regional Contest",
+            "source_sha256": "44e785c9a29ef35b97fe9587e18d749ed5c2a611eb34e64c605cadd6df6f09bd",
+            "missing_editorial_PDFs": 10,
+            "pages": 26,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "8d4f194e-d8e7-5087-b071-79d05d3c7350",
+            "title": "The 2009 Northwestern Europe Regional Contest (NWERC 2009)",
+            "source_sha256": "d1944d860d6e242fb22fc50b373195d4e208a3950a99bee008b0ce9058ac1bea",
+            "missing_editorial_PDFs": 10,
+            "pages": 30,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "9bf0ab8b-98fd-5a4e-a6b9-09b75296b16d",
+            "title": "The 2011 ICPC Southwestern Europe Regional Contest (SWERC 2011)",
+            "source_sha256": "d808b0cd9ffdbca15ca2c61603e5517e604ec96865279f059aac8296298d4532",
+            "missing_editorial_PDFs": 10,
+            "pages": 83,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "a48b3b51-5e71-5700-aff2-a6310b5b1d13",
+            "title": "The 2010 ACM-ICPC Asia Tokyo Regional Contest",
+            "source_sha256": "31699e04193385c2d2c6316b24aa0d4da66ab65d791bb0daf4e6ce1eeb6aa5ca",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "b085aa15-447e-5b31-b824-30efe4f439d0",
+            "title": "The 2010 ICPC Southwestern Europe Regional Contest (SWERC 2010)",
+            "source_sha256": "0ec75ebd6ab660a42278da6e8868c8c6023387b32cd2157c0e141d2dc33f1ee1",
+            "missing_editorial_PDFs": 10,
+            "pages": 74,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "c777b7b5-cede-5651-9c59-6987983b1041",
+            "title": "The 2012 ACM-ICPC Asia Tokyo Regional Contest",
+            "source_sha256": "7f5e171fa4821f464655c9ba8953f3b5388cd92189daccc5c94825f8276ebf87",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "d0ad5903-5076-57a1-9291-1746e4a34993",
+            "title": "The 2010 Northwestern Europe Regional Contest (NWERC 2010)",
+            "source_sha256": "12b19b1b288aa52b8a03b38c2d16ef2463dbb1994a9f09863873a1c371be8246",
+            "missing_editorial_PDFs": 10,
+            "pages": 22,
+            "status": "needs-another-profile",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "fdf9888e-37c4-5891-97b8-dc0838cdfbaa",
+            "title": "The 2009 ACM-ICPC Asia Tokyo Regional Contest",
+            "source_sha256": "871644b058d7f74f6910778ba8c4d8ce195c823f6d4b9d151411611cca011f01",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "b9090140-2c21-5aed-afab-73a8294e5238",
+            "title": "The 2006 ACM-ICPC Asia Yokohama Regional Contest",
+            "source_sha256": "5211a5646172699172a55e9de9a6dc78018413efd56ba82c3e1f3c81cfb9366b",
+            "missing_editorial_PDFs": 9,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "cc6a335c-a87c-59c9-8843-18a12077a328",
+            "title": "2005-2006 ICPC Asia - Tokyo Regional",
+            "source_sha256": "f612134f394947b4abd4b4acd06ab130427b7f66ea51a5fb662182cd60d99c09",
+            "missing_editorial_PDFs": 9,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "ec0ba01c-fc60-55bc-bf73-76e47cfdae1c",
+            "title": "2017-2018 ICPC Asia Pacific - Tsukuba Regional Contest",
+            "source_sha256": "0a60487ce7ea421dd0efb29c7e72be88aefc58e856bfe09c195b36b1c53d47cf",
+            "missing_editorial_PDFs": 6,
+            "pages": 109,
+            "status": "needs-another-profile",
+            "reason": "Introductory context exceeds the three-page cover budget."
+        },
+        {
+            "contest_id": "1e27ff28-9dcd-5a6a-a724-683ad72643af",
+            "title": "International Olympiad in Informatics 2009 Day 1 (IOI 2009 Day 1)",
+            "source_sha256": "760140b21a476f0cc28ad0180edf66848f91eb90b2699838a7785d590a37bbe6",
+            "missing_editorial_PDFs": 4,
+            "pages": 60,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "5e14ec47-89eb-59cf-a0f9-b717df27d9a2",
+            "title": "International Olympiad in Informatics 2009 Day 2 (IOI 2009 Day 2)",
+            "source_sha256": "760140b21a476f0cc28ad0180edf66848f91eb90b2699838a7785d590a37bbe6",
+            "missing_editorial_PDFs": 4,
+            "pages": 60,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "6ae113f6-5d69-50a0-a62c-f5f62e047d5f",
+            "title": "International Olympiad in Informatics 2010 Day 2 (IOI 2010 Day 2)",
+            "source_sha256": "c5a902c8fe7223007489ffddccb28aa758be3e3ee899751e8456d929d2dfde09",
+            "missing_editorial_PDFs": 4,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "e9a0262d-d03f-5019-a2b3-decb5cb99acc",
+            "title": "International Olympiad in Informatics 2010 Day 1 (IOI 2010 Day 1)",
+            "source_sha256": "c5a902c8fe7223007489ffddccb28aa758be3e3ee899751e8456d929d2dfde09",
+            "missing_editorial_PDFs": 4,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "0eda3f18-e094-5a5c-80c8-02e701789c27",
+            "title": "International Olympiad in Informatics 2016 Day 1",
+            "source_sha256": "7dae12de89fd17aebdc623d33f8a76a185aad7272dfd26aaf6b7f21cdd55e0cc",
+            "missing_editorial_PDFs": 3,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "14745fe0-fdaf-541c-a767-c89108e89fe9",
+            "title": "International Olympiad in Informatics 2007 Day 1 (IOI 2007 Day 1)",
+            "source_sha256": "3f2be9645674cb2eeae5e8d9e64dee68c37160716138c5354979e39b81755146",
+            "missing_editorial_PDFs": 3,
+            "pages": 35,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "509dbf2c-c216-5c34-a427-e92bba7464a1",
+            "title": "Asia-Pacific Informatics Olympiad 2020 (APIO 2020)",
+            "source_sha256": "6f3bd48eee3878697e2851920b41b96f592bf7d4397e80d4004dda9292ab279f",
+            "missing_editorial_PDFs": 3,
+            "pages": 8,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "5559eb3a-e7f4-5c56-8bc5-aad18a9e90f6",
+            "title": "Asia-Pacific Informatics Olympiad 2010 (APIO 2010)",
+            "source_sha256": "e6b6092a35fea6aa213e06ef6d6d5f041096c474d6db8ae6180615822941915a",
+            "missing_editorial_PDFs": 3,
+            "pages": 10,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "6e472f0e-a153-5701-aa53-374663706a70",
+            "title": "International Olympiad in Informatics 2016 Day 2",
+            "source_sha256": "7dae12de89fd17aebdc623d33f8a76a185aad7272dfd26aaf6b7f21cdd55e0cc",
+            "missing_editorial_PDFs": 3,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "7317118f-dba9-5955-a99e-b2f3fb68f1e9",
+            "title": "Central European Olympiad in Informatics 2013 Day 2 (CEOI 2013 Day 2)",
+            "source_sha256": "8cb55470b03079726c8c78c45f79f1f62aae8711a3384328c6d5c0b246071d2c",
+            "missing_editorial_PDFs": 3,
+            "pages": 25,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "8d7d504c-995a-5afe-b1dc-4ba7f2a10a38",
+            "title": "International Olympiad in Informatics 2005 Day 2 (IOI 2005 Day 2)",
+            "source_sha256": "08ce90539802f5cdab00fb24b29464ec883ab14046bd2db7d7d31f4915e021fc",
+            "missing_editorial_PDFs": 3,
+            "pages": 39,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "982c4fbe-a4ed-5eef-b085-f43d596badf9",
+            "title": "Central European Olympiad in Informatics 2021 Day 2 (CEOI 2021 Day 2)",
+            "source_sha256": "159f8c134219f930964fa23562d6739134e88d6f8aa1f5c404776500c852ebbd",
+            "missing_editorial_PDFs": 3,
+            "pages": 11,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages.",
+            "native_reader_messages": [
+                "broken xref subsection, proceeding anyway.",
+                "format error: incorrect number of xref entries in trailer, repairing",
+                "trying to repair broken xref",
+                "repairing PDF document"
+            ]
+        },
+        {
+            "contest_id": "a7cfb07f-2e85-5dc0-b490-d3bdff54659b",
+            "title": "International Olympiad in Informatics 2008 Day 2 (IOI 2008 Day 2)",
+            "source_sha256": "21f88f3a5e16f161fe6d10c3ccba13fb16b4c0fbf8fc9dddbcf90a684dcd283f",
+            "missing_editorial_PDFs": 3,
+            "pages": 46,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "a89588ac-fd7a-51ae-aeb9-39c4673d5b46",
+            "title": "International Olympiad in Informatics 2008 Day 1 (IOI 2008 Day 1)",
+            "source_sha256": "21f88f3a5e16f161fe6d10c3ccba13fb16b4c0fbf8fc9dddbcf90a684dcd283f",
+            "missing_editorial_PDFs": 3,
+            "pages": 46,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "d28882b3-e47b-564d-95f6-d0e31f08e92d",
+            "title": "Central European Olympiad in Informatics 2013 Day 1 (CEOI 2013 Day 1)",
+            "source_sha256": "8cb55470b03079726c8c78c45f79f1f62aae8711a3384328c6d5c0b246071d2c",
+            "missing_editorial_PDFs": 3,
+            "pages": 25,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "dbf8ba07-432c-56b5-b3a2-12f629827041",
+            "title": "International Olympiad in Informatics 2007 Day 2 (IOI 2007 Day 2)",
+            "source_sha256": "3f2be9645674cb2eeae5e8d9e64dee68c37160716138c5354979e39b81755146",
+            "missing_editorial_PDFs": 3,
+            "pages": 35,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "dbfca966-04ef-5136-9923-21065dfa7f4a",
+            "title": "Asia-Pacific Informatics Olympiad 2019 (APIO 2019)",
+            "source_sha256": "d45b94ac59ad75efdd98bc1cd61a0fe1e0dc91ba46512ff6e3c273e6721a33a4",
+            "missing_editorial_PDFs": 3,
+            "pages": 2,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "dc966c7c-24dc-5fae-b143-bfdcda0414e0",
+            "title": "International Olympiad in Informatics 2005 Day 1 (IOI 2005 Day 1)",
+            "source_sha256": "08ce90539802f5cdab00fb24b29464ec883ab14046bd2db7d7d31f4915e021fc",
+            "missing_editorial_PDFs": 3,
+            "pages": 39,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "f5381db2-e872-5cfd-8ec2-abdc50babaa0",
+            "title": "Asia-Pacific Informatics Olympiad 2015 (APIO 2015)",
+            "source_sha256": "caa36ec5bf8b012b58f25d6d03579bb632e4ed154dc03e74465ddb6e19ec21cc",
+            "missing_editorial_PDFs": 3,
+            "pages": 9,
+            "status": "needs-another-profile",
+            "reason": "Static slide profile requires landscape pages."
+        },
+        {
+            "contest_id": "e442087b-f30b-5535-a10e-7930c75859b2",
+            "title": "The 2017 ACM-ICPC Central Europe Regional Contest (CERC 2017)",
+            "source_sha256": "059cfe80132c53884f827e575716c454bbac6282521031d09b77e69685ff0bae",
+            "missing_editorial_PDFs": 1,
+            "pages": 227,
+            "status": "needs-another-profile",
+            "reason": "Source exceeds the 150-page staging budget."
+        }
+    ]
+}

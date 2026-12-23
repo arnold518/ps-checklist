@@ -1,0 +1,244 @@
+{
+    "status": "thirteen-source-and-render-compared-editorial-transcriptions-staged",
+    "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+    "staged_ready_editorials": 13,
+    "new_global_ready_roles": 0,
+    "global_install_performed": false,
+    "native_source_pages_actually_viewed": [
+        1,
+        2,
+        3
+    ],
+    "current_combined_preview_pages_actually_viewed": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "math_expressions_compared": 77,
+    "production_transcription_validations_passed": 13,
+    "all_statements_PDFs_source_selections_metadata_and_prior_reviews_unchanged": true,
+    "renderer_model_calls": 0,
+    "interactive_AI_authorship_and_visual_review": true,
+    "interactive_AI_token_usage": "not exposed in local artifact",
+    "baseline_manifest_sha256": "098436cdf24971ba38c6df789c4216609a649becb2b347c7cd7d43c76cbec1f8",
+    "source_capture_sha256": "9177a3b03ae21bb36daa197c525bdaf70ddc2993c29dde9e2d3c0e80377fbc68",
+    "render_report_sha256": "ce7b10528536d6232a240e53bdc66f646b2e4ad13883020fce387c6526ac43ea",
+    "review_helper_sha256": "4eaf06a7607a8f7e50eb8cb686b1fa72ffb2f01f5ebdc6066aef77608d89ec94",
+    "records": [
+        {
+            "problem_id": "ab077641-7723-4f6b-ac0a-06fb5720fdc7",
+            "role": "editorial",
+            "index": "A",
+            "status": "ready-staged",
+            "markdown_sha256": "19a67f2b014ec0526b2a988734a64e7371c5a8063c1cb38de17700ef0db0477b",
+            "review_sha256": "8d43f6a6902ecbdfb74d33bd4067b7e43a9ef8c5710db061bb708c6f2308cb71",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "90b79143edebdad78cf3988551d9215e817d54c7d4f46d17197f8d6c70d6a471",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 5
+        },
+        {
+            "problem_id": "e313fe61-9bee-4412-a47e-8ee8c26a3874",
+            "role": "editorial",
+            "index": "B",
+            "status": "ready-staged",
+            "markdown_sha256": "57f329c822dfc6a2a0dc7083352db69425753c5eee496383415282d10b3b1e78",
+            "review_sha256": "ab33c772f7b47178eeed132852b1b13957aee2a6c16f662a7d14282f595b3b25",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "074a0bedbc5ace1e9ee9bc0c0ef7c6aba57e9ae14b507a1996f54fc6df7be1bb",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 0
+        },
+        {
+            "problem_id": "bfe8fc29-16ee-4e00-8827-5e836537b3f9",
+            "role": "editorial",
+            "index": "C",
+            "status": "ready-staged",
+            "markdown_sha256": "bbd56894b83b857333c2af07fc63ba0849bcd57d7cfc857acc555388de59c550",
+            "review_sha256": "a0b7b6984da6566720e46666a3d7eacd1bfad90e2052ef53e992c90f288b0487",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "5b23e50723e5e5c61234bb203bdffdca3ca1498d0130e2ed56c7a294edaa01ac",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 4
+        },
+        {
+            "problem_id": "e4f97300-e02a-4cb7-b3f1-ac5e415f104a",
+            "role": "editorial",
+            "index": "D",
+            "status": "ready-staged",
+            "markdown_sha256": "93ee7be3989a14a5ff14832f7a3e226d98552e639ffdabf2fcfcc9e471b7fc86",
+            "review_sha256": "960af1ab48c6a019a720603cbd0fc8ebb45c9ed26b9619b09ce83e350ca93914",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "927f9a03eda66330685b8d369a8e76a02996a4a5c5f0767f80174b86a3be3fc7",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 0
+        },
+        {
+            "problem_id": "46603873-9da4-4a59-92c8-3259245300d1",
+            "role": "editorial",
+            "index": "E",
+            "status": "ready-staged",
+            "markdown_sha256": "ac9442ec4827df32d1a5a9ca73271a9904e1da6d8104c2eebddd219ca65df919",
+            "review_sha256": "c2cb7edf9a6ffec6d6b5ce0812eff23632927217fade3d361d3a4b7c2dc60a63",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "83363f504af9c9bd715cadcd0e34af5157eceac4a618679f769eb7b39ddf2b3b",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 19
+        },
+        {
+            "problem_id": "bb042576-da91-43f9-beca-a7614d410167",
+            "role": "editorial",
+            "index": "F",
+            "status": "ready-staged",
+            "markdown_sha256": "6a5b8a8709832d7d1b7707fff433c2acde9477fbe9932d4161fb9790a8d45246",
+            "review_sha256": "25649c4b737a43fb4f8bfca802b47d73e72e322017bdf4b4b7101c1c85a64daa",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "61c8b6c89186d697f34a82ed29e21ea2d70b3f6faffc3e18710ace77e9de0f1c",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 4
+        },
+        {
+            "problem_id": "675e5cde-6543-497b-82c9-b529d23ea003",
+            "role": "editorial",
+            "index": "G",
+            "status": "ready-staged",
+            "markdown_sha256": "e6119a664f41afcd3776c99d6204ebe9da355a0da6b6f7615229178ebdd31e6e",
+            "review_sha256": "6d2f2d65d095202466afa1b074623cb135a281a0de8a87894e3fb7e31e314f1d",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "e24f0136d7673935f26d1f0a41320ec48976bb25df3af93fce646068a2b6f6a7",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 9
+        },
+        {
+            "problem_id": "179b4772-2293-411f-aa1b-8ed23bb828e9",
+            "role": "editorial",
+            "index": "H",
+            "status": "ready-staged",
+            "markdown_sha256": "eb8ea85965f0fda3a233e013614db31594db630f4b70507e9db66deaee97a523",
+            "review_sha256": "b4e0fdd5dd26dbb33680f31417e631c2060da819156aa14835cf56ff6bfe4708",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "873adbbd6bd38e606af3e96cbc8d0be6d94cfbde43e08cd1263fb6b9e3582699",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 7
+        },
+        {
+            "problem_id": "4f3766ad-4451-4814-b388-6eed60578abf",
+            "role": "editorial",
+            "index": "I",
+            "status": "ready-staged",
+            "markdown_sha256": "1eb112bdc9c66d711f5880ba2ba81c9ab678a80bb420ee172942605c1a4fd28a",
+            "review_sha256": "f5c9b48b05dfb9085930a783ab84505bf296768b02f2e35c90eff18df0efdf81",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "44c0275dd6a52bc9a751918ad4ce68393b1cb2ed046ded5bfe43fc8d4ce38e83",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 0
+        },
+        {
+            "problem_id": "26f15454-4f4f-473e-925f-0bc389f84bb4",
+            "role": "editorial",
+            "index": "J",
+            "status": "ready-staged",
+            "markdown_sha256": "c71567d914436f1af694e27aa4f935f87d0622f06859736d4113f4558843f14f",
+            "review_sha256": "cc73d0978077d13f609e03998de5f6c36c5cedce2b711185e1c582f00b383a78",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "10284944d658fa6ec8fecaa4824639b0926c09b0c247b258a88f1cd771081d4f",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "math_expressions": 9
+        },
+        {
+            "problem_id": "0daf8e0e-7c57-428f-8167-b8f962c3a2ba",
+            "role": "editorial",
+            "index": "K",
+            "status": "ready-staged",
+            "markdown_sha256": "58cc7ab104093a4d594d59acc43605514b560cc55c5c15c2bf3c19540ead75ab",
+            "review_sha256": "85257fb02f0743983ed016bc5813c7c6bcc198e487c3a4e5261a1adf54d6e877",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "79f8057f3514b32429326dc4733a40ff2394cf201a961975a584d908d651eaa1",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 3
+        },
+        {
+            "problem_id": "3c22113a-2aaa-4a10-b84d-52f75c5d750f",
+            "role": "editorial",
+            "index": "L",
+            "status": "ready-staged",
+            "markdown_sha256": "af414d7c323360409ec7a572123d200ab9e66933083552ad22f2022a63b0b1c1",
+            "review_sha256": "9bc6fc0b15b7f6db4a128402c3a90bf3b68901a99720be9b8c0fd74f6b3e6d60",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "104ae21f1803b5cc0e90e3e019d56180c8d9f9c6b70f7b7b490857a52ad9f632",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 3
+        },
+        {
+            "problem_id": "51e6bd7a-064f-4b30-b9c2-0c33e3baf39a",
+            "role": "editorial",
+            "index": "M",
+            "status": "ready-staged",
+            "markdown_sha256": "ca0fea5cf47af305e453dcc4df91eeedda9111d837bfb458533f227eb75f5450",
+            "review_sha256": "764616c888ac3e42ac8a5084499648784a27fc80bcda0815f913ae635efbdfab",
+            "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+            "native_pdf_sha256": "4e22e130f3896a97b1eef148ee77bef5d83c2ec0b7d09f012c73d73e0e781b4d",
+            "reviewed_native_excerpt_pages": [
+                1,
+                2,
+                3
+            ],
+            "math_expressions": 14
+        }
+    ],
+    "completed_at": "2026-12-06T05:37:51.100558+00:00",
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

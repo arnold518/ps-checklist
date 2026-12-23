@@ -1,0 +1,13 @@
+{
+    "status": "passed",
+    "kind": "replay-of-existing-reviewed-scope-not-fresh-source-authorship",
+    "gold_baseline": "storage/output/problem-corpus/checkpoints/2026-12-05-moscow2024-thirteen-editorial-pdfs/manifest.json.gz",
+    "gold_baseline_gzip_sha256": "1d1e748c86fd49fa2617ea8cfacd7aab1876d7c7aa9c2fe2952f3616b1fc78c4",
+    "closed_scope_ready_editorial_roles": 13,
+    "all_13_result_rows_equal_previous_verified_production": true,
+    "all_native_PDF_slots_and_sources_unchanged": true,
+    "all_untargeted_rows_unchanged": true,
+    "injected_PDF_source_drift_rejected": true,
+    "replay_model_calls": 0,
+    "replay_network_requests": 0
+}

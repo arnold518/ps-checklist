@@ -1,0 +1,106 @@
+{
+    "status": "passed",
+    "records": [
+        {
+            "index": "A",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "B",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "C",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "D",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "E",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "F",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "G",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "H",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "I",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "J",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "K",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "L",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        },
+        {
+            "index": "M",
+            "native_header_matches_reviewed_prefix": true,
+            "sample_cases_rows_and_tokens_match": true,
+            "interactive_blank_rows_and_columns_match": true,
+            "all_reviewed_figure_regions_retained_with_labels": true
+        }
+    ],
+    "problems": 13,
+    "sample_cases": 20,
+    "native_SVG_figures": 1,
+    "reference_used_only_after_extraction": true,
+    "complete_statement_body_conversion_proved": false,
+    "new_ready_roles": 0,
+    "model_calls": 0,
+    "network_requests": 0,
+    "extraction_seconds": 2.3422098689479753,
+    "total_seconds": 2.84152469097171
+}

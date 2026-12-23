@@ -1,0 +1,86 @@
+{
+    "status": "five-NEERC2016-statement-source-render-and-closed-scope-checks-passed-global-install-deferred",
+    "native_member_source": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+    "source_archive_bytes": 38476201,
+    "complete_archive_downloaded": false,
+    "complete_archive_sha256": null,
+    "retained_range_bytes": 1583119,
+    "native_members_captured_and_ZIP_CRC_checked": 92,
+    "statement_TeX_units": 13,
+    "editorial_TeX_units": 13,
+    "native_statement_PDF_pages_captured": 15,
+    "native_statement_PDF_pages_actually_viewed": 7,
+    "selected_editorial_PDF_pages": 49,
+    "archive_editorial_PDF_pages": 56,
+    "statement_PDF_errata_versions_retained": true,
+    "distinct_editorial_versions_kept_separate": true,
+    "strictly_converted_partial_drafts": 5,
+    "explicit_profile_or_graphics_exceptions": 8,
+    "native_illustration_references_to_bind": 11,
+    "literal_prose_and_sample_comparison": {
+        "drafts": 5,
+        "sample_cases": 7,
+        "all_rows_and_tokens_match": true,
+        "no_missing_or_replaced_prose": true,
+        "math_and_typography_not_proven": true
+    },
+    "sample_tilde_mismatch_caught_before_approval": true,
+    "rejected_initial_draft_retained": true,
+    "native_converter_focused_tests_passed": 10,
+    "approved_NERC2017_bodies_reproduced_exactly": 12,
+    "offline_warm_replay_and_fault_probes": {
+        "status": "offline-replay-and-three-integrity-faults-passed",
+        "cases": [
+            {
+                "case": "offline-warm-replay",
+                "status": "passed",
+                "elapsed_seconds": 0.26952727197203785,
+                "native_members_reproduced": 92,
+                "identical_capture_receipt": true
+            },
+            {
+                "case": "corrupt-range-bytes",
+                "status": "rejected",
+                "error": "",
+                "exception_type": "AssertionError"
+            },
+            {
+                "case": "changed-HTTP-version",
+                "status": "rejected",
+                "error": "",
+                "exception_type": "AssertionError"
+            },
+            {
+                "case": "corrupt-ZIP-payload",
+                "status": "rejected",
+                "error": "Bad CRC-32 for file 'neerc2016/docs/arrangement.tex'",
+                "exception_type": "BadZipFile"
+            }
+        ],
+        "source_capture_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "network_requests": 0,
+        "model_calls": 0,
+        "original_evidence_unchanged": true,
+        "complete_archive_hash_established": false,
+        "new_ready_roles": 0
+    },
+    "initial_whole_archive_download_attempt_exceeded_20_MiB_cap_and_was_discarded": true,
+    "initial_connection_failure_log_retained": "native-member-capture.log",
+    "converter_model_calls": 0,
+    "converter_network_requests": 0,
+    "interactive_AI_development_and_review_accounted_separately": true,
+    "new_ready_roles": 0,
+    "global_install_performed": false,
+    "observation_time": "2026-12-07T13:04:14.070725+00:00",
+    "source_render_approved_statements": 5,
+    "approved_editable_math_expressions": 99,
+    "approved_sample_cases": 7,
+    "combined_render_pages_actually_viewed": 6,
+    "closed_scope_PDF_slots_checked": 15,
+    "all_closed_scope_native_PDF_slots_and_unrelated_roles_unchanged": true,
+    "source_render_approval_sha256": "4faebb32949693c5630731375c44c01d848ac4f90497e5747291944521170db0",
+    "source_member_booklet_comparison": "statement-native-edition-page-comparison.json",
+    "strict_source_visual_difference_diagnostics": "statement-edition-pixel-difference-diagnostics.json",
+    "all_thirteen_QOJ_member_PDFs_automatically_proven_identical_to_native_booklet": false,
+    "observed_booklet_mismatches_do_not_change_selected_PDF_based_approvals": true
+}

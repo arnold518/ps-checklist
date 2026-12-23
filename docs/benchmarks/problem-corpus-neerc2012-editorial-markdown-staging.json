@@ -1,0 +1,26 @@
+{
+    "status": "twelve-editorials-locally-reviewed-and-closed-scope-checked-waiting-for-exact-global-source-checkpoint",
+    "editorial_roles": 12,
+    "native_pages_viewed": 13,
+    "MathJax_preview_pages_viewed": 4,
+    "editable_math_expressions": 47,
+    "native_embedded_images_copied": 1,
+    "all26nativePDFslots_unchanged": true,
+    "source_render_approval_sha256": "7eab1349962e69511ac516a9530f34220746ea17e7f6e1e4bdf2c034b2d7f466",
+    "closed_scope_audit_sha256": "4a0e2adc9bcd64d637af3af8dc1bc127d8c6754dbf89a1ff21f056dc948b9dc3",
+    "native_text_conversion_model_calls": 0,
+    "native_text_conversion_API_calls": 0,
+    "interactive_AI_source_render_review_uses_tokens": true,
+    "global_install_performed": false,
+    "new_global_ready_roles": 0,
+    "automatic_baseline_reconciliation_launch": {
+        "pid": 1887089,
+        "command": [
+            "/home/arnold/arnold/github/ps-checklist/.venv/bin/python",
+            "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus-workflow/neerc2012-editorial-native-discovery/complete-editorial-staging-after-global.py"
+        ],
+        "input_hashes_sha256": "92f1990d20d37abfdba6f8ff7ae4dcede35439bca4cbbeb67df871d11aff305d",
+        "canonical_writes": 0
+    },
+    "approval_rebase_tests_passed": 2
+}

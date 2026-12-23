@@ -1,0 +1,483 @@
+{
+    "status": "fresh-local-CPU-drafting-tested-fidelity-exceptions-retained",
+    "PDFs": 3,
+    "pages": 4,
+    "modes": [
+        {
+            "mode": "forced-all-text-OCR",
+            "records": [
+                {
+                    "index": "D",
+                    "problem_id": "e4f97300-e02a-4cb7-b3f1-ac5e415f104a",
+                    "pdf_sha256": "5912d430a1aa9574ed34662d4d73fb4c99f1e014fc76dd3e613136c0de0def95",
+                    "candidate_markdown_sha256": "2faa9077b27eaa83bcc7ceae00da418bd7d7a06d5938a70c8721d2b4e96194d7",
+                    "reference_markdown_sha256": "81c3a03359a5b96be620a7c90458c7a4efe8dfbe8cc2c82f2fc08ef382e065aa",
+                    "elapsed_seconds": 29.091505440999754,
+                    "peak_worker_RSS_KiB": 784148,
+                    "gold_math_expressions": 7,
+                    "candidate_math_expressions": 4,
+                    "exact_normalized_math_matches": 3,
+                    "math_comparison_is_conservative_not_semantic_equivalence": true,
+                    "unmatched_gold_math_expressions": [
+                        "n",
+                        "n",
+                        "n",
+                        "998\\,244\\,353"
+                    ],
+                    "gold_diagram_placements": 0,
+                    "candidate_image_placements": 0,
+                    "sample_named_columns_match_gold": false,
+                    "sample_table_shapes": [
+                        {
+                            "header_columns": [
+                                1,
+                                3
+                            ],
+                            "column_count": 4
+                        }
+                    ],
+                    "needs_fidelity_review": true,
+                    "exceptions": [
+                        "sample-values-not-associated-with-their-native-input-output-header-columns",
+                        "reviewed-math-expressions-not-retained-exactly-requires-fidelity-review"
+                    ],
+                    "ready_approval": false
+                },
+                {
+                    "index": "A",
+                    "problem_id": "ab077641-7723-4f6b-ac0a-06fb5720fdc7",
+                    "pdf_sha256": "c2688fa53d2672f9fb3d00d0d88aeabe290e850984bd24f8e2aed4f256015887",
+                    "candidate_markdown_sha256": "bda2d4ec6770d3f6504847b706f8eb8acc496bb53b9967f9f9fca85b10ed0e06",
+                    "reference_markdown_sha256": "695d9a1150afb4d21105d28d6b4f510e676a04cfcf0f238edbf564d53e211297",
+                    "elapsed_seconds": 18.62960079498589,
+                    "peak_worker_RSS_KiB": 828008,
+                    "gold_math_expressions": 47,
+                    "candidate_math_expressions": 21,
+                    "exact_normalized_math_matches": 10,
+                    "math_comparison_is_conservative_not_semantic_equivalence": true,
+                    "unmatched_gold_math_expressions": [
+                        "n",
+                        "\\ell_i",
+                        "\\ell_i",
+                        "r_i",
+                        "r_i",
+                        "i",
+                        "y=0",
+                        "x",
+                        "x",
+                        "x",
+                        "y",
+                        "y",
+                        "r_1",
+                        "r_2",
+                        "r_1\\sin\\theta_1=r_2\\sin\\theta_2",
+                        "1\\len\\le10^5",
+                        "1\\le\\ell_i\\le1000",
+                        "10^4\\ler_i\\le1.6\\cdot10^4",
+                        "t",
+                        "1\\let\\le2",
+                        "t=1",
+                        "id",
+                        "id",
+                        "\\ell",
+                        "\\ell",
+                        "r",
+                        "r",
+                        "1\\leid\\len",
+                        "1\\le\\ell\\le1000",
+                        "10^4\\ler\\le1.6\\cdot10^4",
+                        "t=2",
+                        "t=2",
+                        "ang",
+                        "ang",
+                        "ang",
+                        "(x,0)",
+                        "10^{-6}"
+                    ],
+                    "gold_diagram_placements": 1,
+                    "candidate_image_placements": 0,
+                    "sample_named_columns_match_gold": false,
+                    "sample_table_shapes": [
+                        {
+                            "header_columns": [
+                                3,
+                                4
+                            ],
+                            "column_count": 5
+                        }
+                    ],
+                    "needs_fidelity_review": true,
+                    "exceptions": [
+                        "sample-values-not-associated-with-their-native-input-output-header-columns",
+                        "native-diagram-missing",
+                        "reviewed-math-expressions-not-retained-exactly-requires-fidelity-review"
+                    ],
+                    "ready_approval": false
+                },
+                {
+                    "index": "F",
+                    "problem_id": "bb042576-da91-43f9-beca-a7614d410167",
+                    "pdf_sha256": "225bfaafdeaa4b0668e5f27c69454eaed54d7ee0ff9321cabec67cd0a6e42497",
+                    "candidate_markdown_sha256": "a2463f7ad1052f4103757a1035b3188addba70478691d926f3a59ce0817075ed",
+                    "reference_markdown_sha256": "d24e185e221839b08224468665581a2c461e6cef31ed41032c442c82621d5034",
+                    "elapsed_seconds": 10.994780189008452,
+                    "peak_worker_RSS_KiB": 776892,
+                    "gold_math_expressions": 23,
+                    "candidate_math_expressions": 6,
+                    "exact_normalized_math_matches": 1,
+                    "math_comparison_is_conservative_not_semantic_equivalence": true,
+                    "unmatched_gold_math_expressions": [
+                        "10^9",
+                        "10^9",
+                        "10^{18}",
+                        "e_\\ell",
+                        "e_\\ell",
+                        "e_r",
+                        "e_r",
+                        "f_\\ell",
+                        "f_\\ell",
+                        "f_r",
+                        "f_r",
+                        "e_\\ell\\lei\\lee_r",
+                        "f_\\ell\\lej\\lef_r",
+                        "1\\lee_\\ell\\lee_r\\le10^9",
+                        "1\\lef_\\ell\\lef_r\\le10^9",
+                        "e_1",
+                        "e_1",
+                        "f_1",
+                        "e_2",
+                        "e_2",
+                        "f_2",
+                        "f_2"
+                    ],
+                    "gold_diagram_placements": 0,
+                    "candidate_image_placements": 0,
+                    "sample_named_columns_match_gold": false,
+                    "sample_table_shapes": [
+                        {
+                            "header_columns": [
+                                1,
+                                3
+                            ],
+                            "column_count": 4
+                        }
+                    ],
+                    "needs_fidelity_review": true,
+                    "exceptions": [
+                        "sample-values-not-associated-with-their-native-input-output-header-columns",
+                        "reviewed-math-expressions-not-retained-exactly-requires-fidelity-review"
+                    ],
+                    "ready_approval": false
+                }
+            ],
+            "conversion_seconds": 58.715886424994096,
+            "peak_worker_RSS_MiB": 808.6015625,
+            "drafts": 3,
+            "problems_with_fidelity_exceptions": 3,
+            "new_ready_roles": 0,
+            "API_calls": 0,
+            "gold_passed_to_converter": false,
+            "cold_model_downloads_included_in_first_mode": true
+        },
+        {
+            "mode": "native-text-plus-math-OCR",
+            "records": [
+                {
+                    "index": "D",
+                    "problem_id": "e4f97300-e02a-4cb7-b3f1-ac5e415f104a",
+                    "pdf_sha256": "5912d430a1aa9574ed34662d4d73fb4c99f1e014fc76dd3e613136c0de0def95",
+                    "candidate_markdown_sha256": "057b850be1acd8b0892d79557728663fcb514ba6db059d058a276dd5a413c30b",
+                    "reference_markdown_sha256": "81c3a03359a5b96be620a7c90458c7a4efe8dfbe8cc2c82f2fc08ef382e065aa",
+                    "elapsed_seconds": 9.424084561062045,
+                    "peak_worker_RSS_KiB": 707628,
+                    "gold_math_expressions": 7,
+                    "candidate_math_expressions": 2,
+                    "exact_normalized_math_matches": 2,
+                    "math_comparison_is_conservative_not_semantic_equivalence": true,
+                    "unmatched_gold_math_expressions": [
+                        "n",
+                        "n",
+                        "n",
+                        "998\\,244\\,353",
+                        "998\\,244\\,353"
+                    ],
+                    "gold_diagram_placements": 0,
+                    "candidate_image_placements": 0,
+                    "sample_named_columns_match_gold": false,
+                    "sample_table_shapes": [
+                        {
+                            "header_columns": [
+                                1,
+                                3
+                            ],
+                            "column_count": 4
+                        }
+                    ],
+                    "needs_fidelity_review": true,
+                    "exceptions": [
+                        "sample-values-not-associated-with-their-native-input-output-header-columns",
+                        "reviewed-math-expressions-not-retained-exactly-requires-fidelity-review"
+                    ],
+                    "ready_approval": false
+                },
+                {
+                    "index": "A",
+                    "problem_id": "ab077641-7723-4f6b-ac0a-06fb5720fdc7",
+                    "pdf_sha256": "c2688fa53d2672f9fb3d00d0d88aeabe290e850984bd24f8e2aed4f256015887",
+                    "candidate_markdown_sha256": "d46a08396aa9dbb6d782198fbbbb708ad928f3425e64bba60eb2e4c1b15078f5",
+                    "reference_markdown_sha256": "695d9a1150afb4d21105d28d6b4f510e676a04cfcf0f238edbf564d53e211297",
+                    "elapsed_seconds": 14.327883195015602,
+                    "peak_worker_RSS_KiB": 830180,
+                    "gold_math_expressions": 47,
+                    "candidate_math_expressions": 21,
+                    "exact_normalized_math_matches": 10,
+                    "math_comparison_is_conservative_not_semantic_equivalence": true,
+                    "unmatched_gold_math_expressions": [
+                        "n",
+                        "\\ell_i",
+                        "\\ell_i",
+                        "r_i",
+                        "r_i",
+                        "i",
+                        "y=0",
+                        "x",
+                        "x",
+                        "x",
+                        "y",
+                        "y",
+                        "r_1",
+                        "r_2",
+                        "r_1\\sin\\theta_1=r_2\\sin\\theta_2",
+                        "1\\len\\le10^5",
+                        "1\\le\\ell_i\\le1000",
+                        "10^4\\ler_i\\le1.6\\cdot10^4",
+                        "t",
+                        "1\\let\\le2",
+                        "t=1",
+                        "id",
+                        "id",
+                        "\\ell",
+                        "\\ell",
+                        "r",
+                        "r",
+                        "1\\leid\\len",
+                        "1\\le\\ell\\le1000",
+                        "10^4\\ler\\le1.6\\cdot10^4",
+                        "t=2",
+                        "t=2",
+                        "ang",
+                        "ang",
+                        "ang",
+                        "(x,0)",
+                        "10^{-6}"
+                    ],
+                    "gold_diagram_placements": 1,
+                    "candidate_image_placements": 0,
+                    "sample_named_columns_match_gold": false,
+                    "sample_table_shapes": [
+                        {
+                            "header_columns": [
+                                5,
+                                6
+                            ],
+                            "column_count": 7
+                        }
+                    ],
+                    "needs_fidelity_review": true,
+                    "exceptions": [
+                        "sample-values-not-associated-with-their-native-input-output-header-columns",
+                        "native-diagram-missing",
+                        "reviewed-math-expressions-not-retained-exactly-requires-fidelity-review"
+                    ],
+                    "ready_approval": false
+                },
+                {
+                    "index": "F",
+                    "problem_id": "bb042576-da91-43f9-beca-a7614d410167",
+                    "pdf_sha256": "225bfaafdeaa4b0668e5f27c69454eaed54d7ee0ff9321cabec67cd0a6e42497",
+                    "candidate_markdown_sha256": "bf4c8e75425dc7d4bd74cf241859e0aaf6378cdc5310e693eb802cb9ddb5012f",
+                    "reference_markdown_sha256": "d24e185e221839b08224468665581a2c461e6cef31ed41032c442c82621d5034",
+                    "elapsed_seconds": 10.12224622501526,
+                    "peak_worker_RSS_KiB": 709404,
+                    "gold_math_expressions": 23,
+                    "candidate_math_expressions": 6,
+                    "exact_normalized_math_matches": 1,
+                    "math_comparison_is_conservative_not_semantic_equivalence": true,
+                    "unmatched_gold_math_expressions": [
+                        "10^9",
+                        "10^9",
+                        "10^{18}",
+                        "e_\\ell",
+                        "e_\\ell",
+                        "e_r",
+                        "e_r",
+                        "f_\\ell",
+                        "f_\\ell",
+                        "f_r",
+                        "f_r",
+                        "e_\\ell\\lei\\lee_r",
+                        "f_\\ell\\lej\\lef_r",
+                        "1\\lee_\\ell\\lee_r\\le10^9",
+                        "1\\lef_\\ell\\lef_r\\le10^9",
+                        "e_1",
+                        "e_1",
+                        "f_1",
+                        "e_2",
+                        "e_2",
+                        "f_2",
+                        "f_2"
+                    ],
+                    "gold_diagram_placements": 0,
+                    "candidate_image_placements": 0,
+                    "sample_named_columns_match_gold": false,
+                    "sample_table_shapes": [
+                        {
+                            "header_columns": [
+                                1,
+                                3
+                            ],
+                            "column_count": 4
+                        }
+                    ],
+                    "needs_fidelity_review": true,
+                    "exceptions": [
+                        "sample-values-not-associated-with-their-native-input-output-header-columns",
+                        "reviewed-math-expressions-not-retained-exactly-requires-fidelity-review"
+                    ],
+                    "ready_approval": false
+                }
+            ],
+            "conversion_seconds": 33.87421398109291,
+            "peak_worker_RSS_MiB": 810.72265625,
+            "drafts": 3,
+            "problems_with_fidelity_exceptions": 3,
+            "new_ready_roles": 0,
+            "API_calls": 0,
+            "gold_passed_to_converter": false,
+            "cold_model_downloads_included_in_first_mode": false
+        }
+    ],
+    "canonical_writes": 0,
+    "gold_used_only_for_evaluation": true,
+    "production_auto_approval_enabled": false,
+    "interactive_AI_setup_and_evaluation_still_use_tokens": true,
+    "limitations": [
+        "Three English TeX PDFs are a bounded pilot, not a corpus-wide accuracy estimate.",
+        "Missing source math/image/header structure remains a readiness blocker.",
+        "The current corpus pipeline is pinned; this separate draft worker does not modify frozen implementation files."
+    ],
+    "deterministic_native_structure_pilot": {
+        "status": "passed",
+        "records": [
+            {
+                "index": "A",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "B",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "C",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "D",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "E",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "F",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "G",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "H",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "I",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "J",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "K",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "L",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            },
+            {
+                "index": "M",
+                "native_header_matches_reviewed_prefix": true,
+                "sample_cases_rows_and_tokens_match": true,
+                "interactive_blank_rows_and_columns_match": true,
+                "all_reviewed_figure_regions_retained_with_labels": true
+            }
+        ],
+        "problems": 13,
+        "sample_cases": 20,
+        "native_SVG_figures": 1,
+        "reference_used_only_after_extraction": true,
+        "complete_statement_body_conversion_proved": false,
+        "new_ready_roles": 0,
+        "model_calls": 0,
+        "network_requests": 0,
+        "extraction_seconds": 2.3422098689479753,
+        "total_seconds": 2.84152469097171
+    },
+    "cache_integrity_probe": {
+        "status": "passed",
+        "tampered_copy_rejected": true,
+        "error": "Cached OCR output changed; preserve it for inspection.",
+        "original_candidates_unchanged": true,
+        "new_model_runs": 0
+    },
+    "warm_cache_hits_verified": 3
+}

@@ -1,0 +1,19 @@
+{
+    "status": "queued-awaiting-exact-global-checkpoint",
+    "queue_sha256": "acb2355557ad344b1280452ff5a4c81938c6df3f835997fe6c23402339ea8684",
+    "driver_sha256": "080551071b2a7502a9cd80f0215ec10e3def8a5b60aea145a8ed6969d515e5ee",
+    "tasks": 1296,
+    "unique_PDFs": 1292,
+    "source_PDF_bytes": 725245445,
+    "no_model_invocations_during_preparation": true,
+    "no_new_ready_claims": true,
+    "integrity_and_failure_reuse_tests_passed": 2,
+    "all_drafts_require_separate_source_and_render_review": true,
+    "scheduler_pid": 2992192,
+    "expected_manifest_sha256": "c9adea2ce3d2c94b7a02d36da2c1ebfffe809b56380564ad6276a8ddb02a36ac",
+    "automated_transcription_only_readiness_requires_review": true,
+    "single_CPU_worker": true,
+    "API_calls": 0,
+    "canonical_writes": 0,
+    "full_goal_active": true
+}

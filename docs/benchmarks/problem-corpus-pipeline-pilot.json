@@ -1,0 +1,720 @@
+{
+    "schema_version": 1,
+    "sample_roles": 12,
+    "sample_problems": 7,
+    "runs": {
+        "fresh-cold": {
+            "schema_version": 1,
+            "mode": "fresh",
+            "counts": {
+                "validated": 5,
+                "partial": 7
+            },
+            "profiles": {
+                "atcoder-statement-v1": 5,
+                "pdf-text-draft-v1": 7
+            },
+            "elapsed_seconds": 7.220245395030361,
+            "cache_hits": 4,
+            "stages_executed": 36,
+            "model_calls": 0,
+            "model_input_tokens": 0,
+            "model_output_tokens": 0,
+            "token_accounting_scope": "pipeline model calls only; excludes development conversation",
+            "network_requests": 0,
+            "network_attempts_blocked": 0,
+            "global_install_performed": false,
+            "baseline_manifest_sha256_unchanged": "82d67ad534b6dde26960c9bd604864ba8b0de08365c11a8d667192e79071bc07"
+        },
+        "fresh-warm": {
+            "schema_version": 1,
+            "mode": "fresh",
+            "counts": {
+                "validated": 5,
+                "partial": 7
+            },
+            "profiles": {
+                "atcoder-statement-v1": 5,
+                "pdf-text-draft-v1": 7
+            },
+            "elapsed_seconds": 1.150829843012616,
+            "cache_hits": 40,
+            "stages_executed": 0,
+            "model_calls": 0,
+            "model_input_tokens": 0,
+            "model_output_tokens": 0,
+            "token_accounting_scope": "pipeline model calls only; excludes development conversation",
+            "network_requests": 0,
+            "network_attempts_blocked": 0,
+            "global_install_performed": false,
+            "baseline_manifest_sha256_unchanged": "82d67ad534b6dde26960c9bd604864ba8b0de08365c11a8d667192e79071bc07"
+        },
+        "reviewed-cold": {
+            "schema_version": 1,
+            "mode": "reviewed",
+            "counts": {
+                "validated": 5,
+                "ready": 7
+            },
+            "profiles": {
+                "atcoder-statement-v1": 5,
+                "reviewed-pdf-v1": 7
+            },
+            "elapsed_seconds": 1.4835557650076225,
+            "cache_hits": 33,
+            "stages_executed": 7,
+            "model_calls": 0,
+            "model_input_tokens": 0,
+            "model_output_tokens": 0,
+            "token_accounting_scope": "pipeline model calls only; excludes development conversation",
+            "network_requests": 0,
+            "network_attempts_blocked": 0,
+            "global_install_performed": false,
+            "baseline_manifest_sha256_unchanged": "82d67ad534b6dde26960c9bd604864ba8b0de08365c11a8d667192e79071bc07"
+        },
+        "reviewed-warm": {
+            "schema_version": 1,
+            "mode": "reviewed",
+            "counts": {
+                "validated": 5,
+                "ready": 7
+            },
+            "profiles": {
+                "atcoder-statement-v1": 5,
+                "reviewed-pdf-v1": 7
+            },
+            "elapsed_seconds": 1.3848306590225548,
+            "cache_hits": 40,
+            "stages_executed": 0,
+            "model_calls": 0,
+            "model_input_tokens": 0,
+            "model_output_tokens": 0,
+            "token_accounting_scope": "pipeline model calls only; excludes development conversation",
+            "network_requests": 0,
+            "network_attempts_blocked": 0,
+            "global_install_performed": false,
+            "baseline_manifest_sha256_unchanged": "82d67ad534b6dde26960c9bd604864ba8b0de08365c11a8d667192e79071bc07"
+        }
+    },
+    "gold_comparisons": {
+        "fresh-cold": [
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": false,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "ec369077-6d5b-4b99-b029-d5be96079a1e",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": false,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "ac988de1-6020-4a5c-80bf-f33f7166fb1e",
+                "role": "statement",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": false,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            }
+        ],
+        "fresh-warm": [
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": false,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "ec369077-6d5b-4b99-b029-d5be96079a1e",
+                "role": "editorial",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": false,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "ac988de1-6020-4a5c-80bf-f33f7166fb1e",
+                "role": "statement",
+                "status": "partial",
+                "decision": "native-PDF-draft-needs-source-review",
+                "Markdown_body_byte_exact": false,
+                "assets_exact": false,
+                "PDF_byte_exact": true,
+                "gold_review_reused": false
+            }
+        ],
+        "reviewed-cold": [
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "ec369077-6d5b-4b99-b029-d5be96079a1e",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "ac988de1-6020-4a5c-80bf-f33f7166fb1e",
+                "role": "statement",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            }
+        ],
+        "reviewed-warm": [
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "statement",
+                "status": "validated",
+                "decision": "fresh-deterministic-conversion",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": false,
+                "gold_review_reused": false
+            },
+            {
+                "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "ec369077-6d5b-4b99-b029-d5be96079a1e",
+                "role": "editorial",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            },
+            {
+                "problem_id": "ac988de1-6020-4a5c-80bf-f33f7166fb1e",
+                "role": "statement",
+                "status": "ready",
+                "decision": "unchanged-approved-review-reused",
+                "Markdown_body_byte_exact": true,
+                "assets_exact": true,
+                "PDF_byte_exact": true,
+                "gold_review_reused": true
+            }
+        ]
+    },
+    "fault_probes": {
+        "status": "passed",
+        "injected_faults": 13,
+        "rejected_faults": 13,
+        "false_acceptances_in_these_probes": 0,
+        "original_artifacts_and_corpus_unchanged": true,
+        "not_a_universal_semantic_fidelity_guarantee": true
+    },
+    "fresh_conversion_did_not_read_reviewed_Markdown": true,
+    "fresh_PDF_page_bindings_reused": true,
+    "sample_is_known_regression_data_not_unseen_holdout": true,
+    "model_calls": 0,
+    "pipeline_AI_tokens": 0,
+    "no_claim_that_PDF_text_drafts_are_faithful_Markdown": true,
+    "global_corpus_unchanged": true,
+    "status": "passed-with-explicit-PDF-review-boundary",
+    "whole_command_seconds_before_final_report": 16.49233916500816,
+    "fault_probe_details": {
+        "status": "passed",
+        "injected_faults": 13,
+        "rejected_faults": 13,
+        "false_acceptances_in_these_probes": 0,
+        "cases": [
+            {
+                "case": "missing-HTML-paragraph",
+                "rejected": true,
+                "reason": "Candidate prose, math, code, table, link or image structure differs from native HTML.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "statement"
+            },
+            {
+                "case": "changed-HTML-formula",
+                "rejected": true,
+                "reason": "Candidate prose, math, code, table, link or image structure differs from native HTML.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "statement"
+            },
+            {
+                "case": "changed-native-sample-space",
+                "rejected": true,
+                "reason": "Candidate prose, math, code, table, link or image structure differs from native HTML.",
+                "problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713",
+                "role": "statement"
+            },
+            {
+                "case": "omitted-HTML-figure",
+                "rejected": true,
+                "reason": "Candidate prose, math, code, table, link or image structure differs from native HTML.",
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "statement"
+            },
+            {
+                "case": "corrupted-HTML-image-bytes",
+                "rejected": true,
+                "reason": "Candidate asset bytes differ from the source asset.",
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "statement"
+            },
+            {
+                "case": "changed-reviewed-PDF-formula",
+                "rejected": true,
+                "reason": "Candidate differs from its complete source-bound PDF review.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial"
+            },
+            {
+                "case": "removed-publication-credit",
+                "rejected": true,
+                "reason": "Candidate differs from its complete source-bound PDF review.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial"
+            },
+            {
+                "case": "omitted-native-SVG-asset",
+                "rejected": true,
+                "reason": "Candidate native artwork changed.",
+                "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+                "role": "editorial"
+            },
+            {
+                "case": "changed-one-alpha-sample",
+                "rejected": true,
+                "reason": "Candidate native artwork changed.",
+                "problem_id": "ec369077-6d5b-4b99-b029-d5be96079a1e",
+                "role": "editorial"
+            },
+            {
+                "case": "wrong-native-source-binding",
+                "rejected": true,
+                "reason": "Candidate differs from its complete source-bound PDF review.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial"
+            },
+            {
+                "case": "incomplete-reviewed-page-coverage",
+                "rejected": true,
+                "reason": "A review does not cover every selected PDF page.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial"
+            },
+            {
+                "case": "partial-review-presented-as-complete",
+                "rejected": true,
+                "reason": "Candidate differs from its complete source-bound PDF review.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial"
+            },
+            {
+                "case": "truncated-native-PDF",
+                "rejected": true,
+                "reason": "Candidate differs from its complete source-bound PDF review.",
+                "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+                "role": "editorial"
+            }
+        ],
+        "original_artifacts_and_corpus_unchanged": true,
+        "not_a_universal_semantic_fidelity_guarantee": true
+    },
+    "focused_tests": {
+        "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest tests.test_problem_corpus_pipeline -v",
+        "passed": 8,
+        "failed": 0
+    },
+    "native_PDF_source_page_checks": 25,
+    "distinct_native_source_pages_captured": 17,
+    "implementation_files_sha256": {
+        "scripts/problem_corpus_pipeline.py": "70b8c4ca26fe931134b6ee357b7211d10758b26adcb40e3d700bc87737af62e6",
+        "tests/test_problem_corpus_pipeline.py": "c929f52fe7fa860285619c5081de27dafbb5332e98e5541811a2b3bb1a49951a",
+        "tests/fixtures/problem-corpus-pilot.json": "e7bbcf63bf82c9af06bd2a8437e2aee26d267ab449c19cad9c6b049d538f1489"
+    },
+    "artifact_directory": "/tmp/ps-checklist-corpus-workflow-pilot-verified"
+}

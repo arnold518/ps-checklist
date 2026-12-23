@@ -1,0 +1,108 @@
+{
+    "status": "native-source-conversion-partial-drafts-and-explicit-exception-queue",
+    "records": [
+        {
+            "index": "A",
+            "problem_id": "32f81c70-d749-4dfc-a56a-3d64c24b2f51",
+            "status": "converted-partial",
+            "sample_cases": 1,
+            "math_expressions": 22,
+            "Markdown_bytes": 2472
+        },
+        {
+            "index": "B",
+            "problem_id": "1950ee6c-217a-40aa-828e-f28fdaadc918",
+            "status": "converted-partial",
+            "sample_cases": 3,
+            "math_expressions": 11,
+            "Markdown_bytes": 1971
+        },
+        {
+            "index": "C",
+            "problem_id": "4e153010-3928-4786-96c8-86a4ede3e0ef",
+            "status": "converted-partial",
+            "sample_cases": 1,
+            "math_expressions": 22,
+            "Markdown_bytes": 2825
+        },
+        {
+            "index": "D",
+            "problem_id": "4aff4e8d-fc15-4c3c-a35b-1187b574f9f6",
+            "status": "converted-partial",
+            "sample_cases": 2,
+            "math_expressions": 26,
+            "Markdown_bytes": 2945
+        },
+        {
+            "index": "E",
+            "problem_id": "55107286-2a4f-4c4a-a542-8d83376c33d4",
+            "status": "converted-partial",
+            "sample_cases": 3,
+            "math_expressions": 18,
+            "Markdown_bytes": 1834
+        },
+        {
+            "index": "F",
+            "problem_id": "9a641275-f186-4efa-8f53-786b3c222186",
+            "status": "converted-partial",
+            "sample_cases": 1,
+            "math_expressions": 24,
+            "Markdown_bytes": 3228
+        },
+        {
+            "index": "G",
+            "problem_id": "92593668-0e3f-4641-9735-c93c8e5661fb",
+            "status": "converted-partial",
+            "sample_cases": 1,
+            "math_expressions": 50,
+            "Markdown_bytes": 2929
+        },
+        {
+            "index": "H",
+            "problem_id": "dc2ba8ae-4359-444e-8630-e50f879b73a1",
+            "status": "converted-partial",
+            "sample_cases": 1,
+            "math_expressions": 59,
+            "Markdown_bytes": 4350
+        },
+        {
+            "index": "I",
+            "problem_id": "3682cf17-ccde-4744-bde9-f0e8c78572cb",
+            "status": "converted-partial",
+            "sample_cases": 1,
+            "math_expressions": 21,
+            "Markdown_bytes": 1726
+        },
+        {
+            "index": "J",
+            "problem_id": "03f3d5d1-a277-45e0-98e0-76407f004a71",
+            "status": "converted-partial",
+            "sample_cases": 2,
+            "math_expressions": 31,
+            "Markdown_bytes": 3202
+        },
+        {
+            "index": "K",
+            "problem_id": "ba77fe30-4d47-4ab3-a6d9-2308b756b91d",
+            "status": "converted-partial",
+            "sample_cases": 1,
+            "math_expressions": 34,
+            "Markdown_bytes": 2308
+        },
+        {
+            "index": "L",
+            "problem_id": "668f4b5d-19fd-4aaf-8266-db741d5826cc",
+            "status": "converted-partial",
+            "sample_cases": 2,
+            "math_expressions": 36,
+            "Markdown_bytes": 2601
+        }
+    ],
+    "source_archive_sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+    "converter_implementation_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+    "new_ready_roles": 0,
+    "converter_model_calls": 0,
+    "converter_network_requests": 0,
+    "interactive_AI_development_and_source_review_accounted_separately": true,
+    "no_claim_that_native_TeX_and_selected_PDF_editions_are_automatically_identical": true
+}

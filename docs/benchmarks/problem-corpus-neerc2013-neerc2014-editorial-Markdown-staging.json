@@ -1,0 +1,27 @@
+{
+    "status": "both-source-and-final-render-approvals-passed-isolated-checks-and-global-integration-still-required",
+    "records": [
+        {
+            "year": 2013,
+            "ready_editorials_locally_approved": 11,
+            "approval_sha256": "2c13d3b6e67f2e8bc4704aac05db7c82791578a17a96dc7159f7d535396d4274",
+            "native_pages_actually_viewed": 13,
+            "final_preview_pages_actually_viewed": 4,
+            "editable_math_expressions": 88,
+            "native_SVG_placements": 3
+        },
+        {
+            "year": 2014,
+            "ready_editorials_locally_approved": 11,
+            "approval_sha256": "b17615c0966fbe33a34bb71ef26cb07b86c49a3702bee6662f20ab9799447398",
+            "native_pages_actually_viewed": 21,
+            "final_preview_pages_actually_viewed": 6,
+            "editable_math_expressions": 78,
+            "native_SVG_placements": 11
+        }
+    ],
+    "converter_API_calls": 0,
+    "interactive_source_and_render_review_uses_AI_tokens": true,
+    "new_global_ready_roles": 0,
+    "full_goal_active": true
+}

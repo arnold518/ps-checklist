@@ -1,0 +1,19 @@
+{
+    "status": "twelve-source-render-approved-and-closed-scope-checked-statements-awaiting-accumulated-publication",
+    "statement_roles": 12,
+    "native_pages_viewed": 14,
+    "final_MathJax_pages_viewed": 17,
+    "editable_math_expressions": 144,
+    "sample_cases": 22,
+    "native_SVG_groups": 9,
+    "PDF_slots_unchanged": 13,
+    "source_render_approval_sha256": "438488c68e9eabaf1678011c810dd54c54ebeef90e6931d4687eb03ee56977d4",
+    "scoped_audit_sha256": "805c0f148c30b42d63a0f2a2730ff6d1761cb0720f8cf93cee3aa8cf5738fb50",
+    "source_PDFs_modified": false,
+    "CPU_OCR_API_calls": 0,
+    "CPU_conversion_seconds_sum": 134.46473691612482,
+    "interactive_AI_review_uses_tokens": true,
+    "native_sample_regression": "11NEERC2014problems/21nativeTeXcasesstillmatchafter2012familyextension",
+    "new_global_ready_roles": 0,
+    "global_install_performed": false
+}

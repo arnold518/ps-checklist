@@ -1,0 +1,42 @@
+{
+    "status": "source-render-review-and-closed-scope-check-passed",
+    "baseline_manifest_sha256": "2d82dabf9c119b5194f91792e65340d590e515d4d658b4532e62ce6f15edf584",
+    "approved_statement_roles": 12,
+    "native_source_pages_viewed": 16,
+    "final_preview_pages_viewed": 17,
+    "editable_math_expressions": 292,
+    "exact_native_sample_pairs": 19,
+    "native_graphics": 7,
+    "exact_editable_pixel_grid_characters": 530,
+    "exact_traffic_table_cells": 108,
+    "source_archive_contains_byte_identical_selected_contest_statement_PDF": true,
+    "selected_contest_PDF_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+    "source_profile_fault_probes_and_renderer_checks_passed": 7,
+    "scope_audit": {
+        "status": "reviewed-Markdown-closed-scope-export-check-and-preservation-passed",
+        "counts": {
+            "contest_statement_pdf": 1,
+            "markdown_editorial_missing": 12,
+            "markdown_statement_ready": 12,
+            "problem_statement_pdf": 12
+        },
+        "new_scoped_ready_roles": 12,
+        "new_global_ready_roles": 0,
+        "PDF_slots_checked": 13,
+        "reviewed_pdf_transcriptions": 12,
+        "all_native_PDF_slots_unchanged": true,
+        "all_unrelated_roles_and_metadata_unchanged": true,
+        "global_install_performed": false,
+        "approval_sha256": "84b7120e2af2c6083cbcbfe4a896f47726ef5362e617620040b6ebf5c1e8aa51",
+        "full_goal_active": true,
+        "full_goal_complete": false
+    },
+    "source_render_approval_sha256": "84b7120e2af2c6083cbcbfe4a896f47726ef5362e617620040b6ebf5c1e8aa51",
+    "native_sample_comparison_sha256": "7cd8815b4760de5ef8bd4f977f0f6968efd3a2eb016f6babd781f65c530fb530",
+    "native_literal_data_comparison_sha256": "58cf43d1603ef69e09564f182d0cd2dba1af0e8e49cf4d32aa99e75b32ebc29b",
+    "source_converter_API_calls": 0,
+    "interactive_AI_source_and_render_review_uses_tokens": true,
+    "new_global_ready_roles": 0,
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

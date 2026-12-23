@@ -1,0 +1,20 @@
+{
+    "status": "twelve-native-editorial-PDFs-staged-awaiting-archival-and-global-integration",
+    "contest_id": "29e26184-bbc2-5e02-ab0a-ffa8d9ceea21",
+    "source_url": "https://nerc.itmo.ru/archive/2012/neerc-2012-review.pdf",
+    "source_sha256": "75117f08ba6a48a238ed6b74f590deb28e91e8c81b36b1da1e872f106095485e",
+    "complete_source_pages_actually_viewed": 13,
+    "staged_problem_PDFs": 12,
+    "full_page_comparisons_passed": 24,
+    "native_heading_bitmaps_preserved": true,
+    "shared_credit_cover_preserved_in_every_excerpt": true,
+    "heading_identity_established_by_source_visual_review": true,
+    "order_alone_used_for_identity": false,
+    "canonical_writes": 0,
+    "new_global_PDFs": 0,
+    "new_ready_roles": 0,
+    "archival_registration_pending": true,
+    "interactive_AI_source_review_uses_tokens": true,
+    "source_mapping_report_sha256": "5bf46bb93627924762d2a492661eba316acf770a6cc79a41b567d7923143f1af",
+    "source_URL_verified_on_official_archive_index": true
+}

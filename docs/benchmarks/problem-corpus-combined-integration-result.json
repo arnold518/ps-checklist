@@ -1,0 +1,27 @@
+{
+    "status": "combined-global-export-check-and-checkpoint-passed",
+    "checkpoint": "storage/output/problem-corpus/checkpoints/2026-12-06-moscow2022-pdfs-and-moscow2024-editorials-ready",
+    "new_problem_editorial_PDFs": 12,
+    "new_ready_editorial_Markdown": 13,
+    "counts": {
+        "contest_editorial_pdf": 668,
+        "contest_statement_pdf": 1045,
+        "markdown_editorial_missing": 2367,
+        "markdown_editorial_partial": 1274,
+        "markdown_editorial_pending": 1109,
+        "markdown_editorial_ready": 1383,
+        "markdown_statement_partial": 4006,
+        "markdown_statement_ready": 2127,
+        "problem_editorial_pdf": 2657,
+        "problem_statement_pdf": 6133
+    },
+    "PDF_slots_checked": 10529,
+    "reviewed_pdf_transcriptions": 598,
+    "source_and_current_render_evidence_files_pinned": 82,
+    "all_source_render_evidence_hashes_rechecked": true,
+    "manifest_sha256": "0d956dea06b5b6a8119e1f5b1bac5b584f48ef3d27995b92b7b13b123f2f1dcd",
+    "verification_report_sha256": "e76bab73a502e23cfd0514d720dc5299f8b35f3fcd48c5244fdc966133c815c1",
+    "all_prior_PDFs_assets_metadata_and_unrelated_roles_retained": true,
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

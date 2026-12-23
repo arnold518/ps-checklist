@@ -1,0 +1,72 @@
+{
+    "status": "passed",
+    "full_global_export_and_check_passed": true,
+    "exact_closed_scope_global_merge": true,
+    "checkpoint_created_at": "2026-12-06T17:15:12.290111+00:00",
+    "counts": {
+        "contest_editorial_pdf": 668,
+        "contest_statement_pdf": 1045,
+        "markdown_editorial_missing": 2367,
+        "markdown_editorial_partial": 1274,
+        "markdown_editorial_pending": 1086,
+        "markdown_editorial_ready": 1406,
+        "markdown_statement_partial": 4006,
+        "markdown_statement_ready": 2127,
+        "problem_editorial_pdf": 2680,
+        "problem_statement_pdf": 6133
+    },
+    "manifest_sha256": "b8eb62610a6f6e515c9e6ab0073abf62d71092368d928432be0a36b622e299e0",
+    "verification_report_sha256": "e5142eaa5f9f47eba2cd10ad6dd899d6355386eab3d1a8e7ffdd7097fef0866e",
+    "new_problem_PDFs": 12,
+    "new_contest_PDFs": 0,
+    "new_ready_statement_sections": 0,
+    "new_ready_editorial_sections": 12,
+    "updated_whole_Markdown_files": 12,
+    "unchanged_whole_Markdown_files": 6121,
+    "both_sections_ready": 1325,
+    "all_prior_PDF_slots_and_payloads_retained": true,
+    "all_unrelated_roles_and_root_metadata_unchanged": true,
+    "immutable_review_input_files": 63605,
+    "ready_statement_unready_editorial_queue": 802,
+    "ready_editorial_unready_statement_queue": 81,
+    "pending_editorial_roles_with_unmapped_saved_contest_PDF_candidate": 1020,
+    "retained_source_work_root": "inputs/workflow-nerc2017-pdfs-and-editorial-markdown",
+    "full_goal_active": true,
+    "full_goal_complete": false,
+    "PDF_slots": 10552,
+    "unique_PDFs": 10533,
+    "unique_images": 997,
+    "reviewed_PDF_transcriptions": 621,
+    "checkpoint": "storage/output/problem-corpus/checkpoints/2026-12-06-nerc2017-pdfs-and-editorials-ready",
+    "freeze_recovery_input_revisions": {
+        "original_checkpoint": "checkpoints/2026-12-06-neerc2010-pdfs-and-editorials-ready",
+        "original_input_ledger_sha256": "a06e6611ecace5dca88f7038addc7c3b6798530bfd1493efb027f3d8c75a0aae",
+        "original_completed_check_sha256": "076a6aa3f345047a6210def94efa4fd48c1f793ffceb20f7e14a81b53a0406cc",
+        "prepared_plan_sha256": "deb8a334cf946b2ea839d838da62ebcc4864d6f2a7f78e7543c25a2835ea2ef8",
+        "revisions": [
+            {
+                "path": "scripts/fetch_raw_contests.py",
+                "before_sha256": "2f58c15ce82164096cffe3638ce8290bfd51b72f5cdc9d44bdb62d722f89bef3",
+                "after_sha256": "a704eadc31bd0dea0026d3824cbd9d6ca00df036060429c6269b8a6cf2d69615",
+                "before_bytes": "freeze-recovery/before/scripts/fetch_raw_contests.py",
+                "after_bytes": "freeze-recovery/after/scripts/fetch_raw_contests.py",
+                "reason": "Concurrent ingestion CLI edit; require either an unreferenced module or an exact guarded-main-only delta with unchanged imported helpers.",
+                "review_scope": "only-the-guarded-CLI-main-body-changed-imported-helpers-identical"
+            },
+            {
+                "path": "scripts/publish_raw_contests.py",
+                "before_sha256": "a0bf9245da5b8441fc69932b73dd4fdde5b42877064f7c23e35febf5ceac42cd",
+                "after_sha256": "987024225746ef67cb82db6d04f2d790ccaabc52c667c3e983f7abc4705f6aa7",
+                "before_bytes": "freeze-recovery/before/scripts/publish_raw_contests.py",
+                "after_bytes": "freeze-recovery/after/scripts/publish_raw_contests.py",
+                "reason": "Concurrent ingestion CLI edit; require either an unreferenced module or an exact guarded-main-only delta with unchanged imported helpers.",
+                "review_scope": "script-unreferenced-by-corpus-execution"
+            }
+        ],
+        "execution_import_closure_sha256": "b146e065cb6b36cd50d6e14530593dc7aeb724677d6a2d469425e098b045ec3e",
+        "changed_CLI_bodies_executed_by_corpus": false,
+        "imported_helper_functions_and_module_initialization_unchanged": true,
+        "export_or_full_check_repeated": false,
+        "no_quality_claim_for_unrelated_ingestion_code": true
+    }
+}

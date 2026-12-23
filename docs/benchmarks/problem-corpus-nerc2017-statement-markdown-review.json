@@ -1,0 +1,1310 @@
+{
+    "status": "source-and-render-review-passed",
+    "schema_version": 1,
+    "baseline_manifest_sha256": "9ae9e59ae76b1ffdb153675f0ad447a175fedd1f917b048eb7b514ce10d8d80d",
+    "records": [
+        {
+            "problem_id": "32f81c70-d749-4dfc-a56a-3d64c24b2f51",
+            "role": "statement",
+            "markdown_sha256": "9f406afe0d380f7243df9ff507d1fab5c6c8894be4ee80d1bf664f468b1672f5",
+            "review_sha256": "3faaa49abff9f6607b337a1ed30d12897b97550d8ef66ddca7056bbbd3444d4b",
+            "pdf_sha256": "1c43a27b27ab603aac7c3d65477bc82ea835cf06a6988020c3c2ffe7fb58a325"
+        },
+        {
+            "problem_id": "1950ee6c-217a-40aa-828e-f28fdaadc918",
+            "role": "statement",
+            "markdown_sha256": "4880d76520b9a2b359af9593eb3530ee3776cdfb5329253b537303b0fcd1ec98",
+            "review_sha256": "0887b01856e620b8df03869e2e97fcd0392800d4a4e147e261de4e810d699621",
+            "pdf_sha256": "de298d57991994d36d9ade8e790424fca52aefb6b046bb6f7d7cde8d7fb31a25"
+        },
+        {
+            "problem_id": "4e153010-3928-4786-96c8-86a4ede3e0ef",
+            "role": "statement",
+            "markdown_sha256": "108e43693682cbee9d13c34f74df148a0981512ad697d241c2a522f67be8984d",
+            "review_sha256": "08aa6046da6ace30c3708be8dc174e82fb57bb1d4d7e2e4af7779739494336a0",
+            "pdf_sha256": "469d32bdd36c70c39708f96d576464e4a1626ee7cb7db2944aca545d8f31997d"
+        },
+        {
+            "problem_id": "4aff4e8d-fc15-4c3c-a35b-1187b574f9f6",
+            "role": "statement",
+            "markdown_sha256": "2ff5a1cd19e9190873c1457444dc149ada17bfa62f69cc4e9f6f765a8fb3af6c",
+            "review_sha256": "fc407128849183d13eea914e495769b9c163849a04edcc5f770bcd900616ddd5",
+            "pdf_sha256": "355f3734c791e7b39ae97f5426d35464ea20edbf07834f86d5f1e7b5d348da57"
+        },
+        {
+            "problem_id": "55107286-2a4f-4c4a-a542-8d83376c33d4",
+            "role": "statement",
+            "markdown_sha256": "bce0d62f366b533d570b82a44285a355e8ac24004d036e62c91afe0a1f7f9d85",
+            "review_sha256": "880a6d3a135e2778bf464bb99aaf82b7236bf5d073227bd9bebc11b35896b07f",
+            "pdf_sha256": "3be2f59ebafed2552f4d257da7fb17414de7d71d515e01f6823a821061a02413"
+        },
+        {
+            "problem_id": "9a641275-f186-4efa-8f53-786b3c222186",
+            "role": "statement",
+            "markdown_sha256": "fececb48378c47d2c137c7e385a495d1f51f9f13a2a4455bbd7ea578660829e8",
+            "review_sha256": "41db3284d56f1f33fc1188ebf214b1f1b00e6f1e4d21961d356955f45c5a4ef2",
+            "pdf_sha256": "4c5c18ad1b94e6e4c9a58b4518c6b47c95414d8294b2f26cc1407866649c0573"
+        },
+        {
+            "problem_id": "92593668-0e3f-4641-9735-c93c8e5661fb",
+            "role": "statement",
+            "markdown_sha256": "3570a67858cdd9b92eaa601dc8454870c273bc2b1c38a0c18f12fc0adbf0fb7b",
+            "review_sha256": "34114bfc09ba67bebf4a1bba1a1f0f4c9fe1a2cdbb9c4299b315f82a5dc4534f",
+            "pdf_sha256": "60c36a3ae2c72bb26efa8218dcfa73cf7ee61945c370a0ad2845abc8c4ebce8d"
+        },
+        {
+            "problem_id": "dc2ba8ae-4359-444e-8630-e50f879b73a1",
+            "role": "statement",
+            "markdown_sha256": "380a1e13fcbdde9d39c8b3f476c8dc29e5864d10c6a1a6f0845e65abf114b869",
+            "review_sha256": "86d188d1d33b2c013f02c703af88e36eb344fbff3e5565584915f2cc4f01fa33",
+            "pdf_sha256": "74caa85bbf984958b8bfb3295002adea90989ba1f16f84436f5dabc53c9643f8"
+        },
+        {
+            "problem_id": "3682cf17-ccde-4744-bde9-f0e8c78572cb",
+            "role": "statement",
+            "markdown_sha256": "3939113ad46482f5301b5889d603b3643f751a59fe9321e74a7072d300cca47e",
+            "review_sha256": "9f34a7a549352eb2bcdf912af69d7ff5877113adb843ab6f37e0f816634eb380",
+            "pdf_sha256": "1bcfbcedf3a6bb041f4a281854637147905acbbf89ed9f2de2af8387d59680be"
+        },
+        {
+            "problem_id": "03f3d5d1-a277-45e0-98e0-76407f004a71",
+            "role": "statement",
+            "markdown_sha256": "6a7ac25f59fb4431fe761c0a5b5089c81cd9952a9193db6302f9a4019e6d3b64",
+            "review_sha256": "cf9c6a10aa8d9731525bff25d1f808180fb640ab4e3908611bed027e3514c804",
+            "pdf_sha256": "dde0aa8369953bf0e63eaa43996408acdf4f191b4950649aa0667b5a1e309dca"
+        },
+        {
+            "problem_id": "ba77fe30-4d47-4ab3-a6d9-2308b756b91d",
+            "role": "statement",
+            "markdown_sha256": "7790b2fb80d38c47e123c312873cc234f37b9eeb854f66e4b76962d15bfb5e5e",
+            "review_sha256": "e09cae17c9ef0c6076856071835065848598292c01abc3776627f07a140587e9",
+            "pdf_sha256": "cfcebb0adb60e16c84d57dc6bcfa33ee2eaf2254275c46552d56d6f99c76e42a"
+        },
+        {
+            "problem_id": "668f4b5d-19fd-4aaf-8266-db741d5826cc",
+            "role": "statement",
+            "markdown_sha256": "3fa8ed8889ab5d9bd0d01d6c5a9e1a6fa9237a6cf4a757fd04e7d2447817f975",
+            "review_sha256": "3e0bb676d7a63fd98020e3b0ca8b27593a97f0860818fadfedb307204cce76d4",
+            "pdf_sha256": "9df7f9aa58181359a2ac8ca69855d7f2b17b632788c11824cbd3bc12462b5b87"
+        }
+    ],
+    "native_source_pages_actually_viewed": 14,
+    "source_pages": [
+        {
+            "problem_id": "32f81c70-d749-4dfc-a56a-3d64c24b2f51",
+            "index": "A",
+            "page": 1,
+            "path": "native-source/A/page-01.png",
+            "sha256": "b4c2db4d050cc04ccb21057748fc214f27917dffac90e2ea562d999356addce4"
+        },
+        {
+            "problem_id": "1950ee6c-217a-40aa-828e-f28fdaadc918",
+            "index": "B",
+            "page": 1,
+            "path": "native-source/B/page-01.png",
+            "sha256": "b1cce8e63962747f4a5b48dbbc6d2fc3c9b036c629498f33fb1ceebd5b1e7239"
+        },
+        {
+            "problem_id": "4e153010-3928-4786-96c8-86a4ede3e0ef",
+            "index": "C",
+            "page": 1,
+            "path": "native-source/C/page-01.png",
+            "sha256": "5d4a47dd75098e3e033f6758042e8e7ab40884e3bc73ce951dd66761ae4384d8"
+        },
+        {
+            "problem_id": "4aff4e8d-fc15-4c3c-a35b-1187b574f9f6",
+            "index": "D",
+            "page": 1,
+            "path": "native-source/D/page-01.png",
+            "sha256": "9e1892a8b62526117f14cafd21680038d6d0490425f24488cb34cba51b85a948"
+        },
+        {
+            "problem_id": "4aff4e8d-fc15-4c3c-a35b-1187b574f9f6",
+            "index": "D",
+            "page": 2,
+            "path": "native-source/D/page-02.png",
+            "sha256": "ef2b5ea368358ceee49d0a771cea8af51be8813c7375e7d61e343a31e496afd2"
+        },
+        {
+            "problem_id": "55107286-2a4f-4c4a-a542-8d83376c33d4",
+            "index": "E",
+            "page": 1,
+            "path": "native-source/E/page-01.png",
+            "sha256": "56e9337aa2a180fa09dabee37c4c10c20849a3ac61f8887d13eea157e872e642"
+        },
+        {
+            "problem_id": "9a641275-f186-4efa-8f53-786b3c222186",
+            "index": "F",
+            "page": 1,
+            "path": "native-source/F/page-01.png",
+            "sha256": "bbd06fbc2d3e0f9d2b91d82e29f14ba9d99eba6f65c0e7352c4cbf0ebf851ba1"
+        },
+        {
+            "problem_id": "92593668-0e3f-4641-9735-c93c8e5661fb",
+            "index": "G",
+            "page": 1,
+            "path": "native-source/G/page-01.png",
+            "sha256": "0647b3888eed1591ba829e3dbabcdf34572a8d32347a6ab56c764cceabafda33"
+        },
+        {
+            "problem_id": "dc2ba8ae-4359-444e-8630-e50f879b73a1",
+            "index": "H",
+            "page": 1,
+            "path": "native-source/H/page-01.png",
+            "sha256": "ee5e348724a66c8ca3d386cb3598c0c51f58448e24d9a4d8e3f1d7103478e458"
+        },
+        {
+            "problem_id": "dc2ba8ae-4359-444e-8630-e50f879b73a1",
+            "index": "H",
+            "page": 2,
+            "path": "native-source/H/page-02.png",
+            "sha256": "b24f68ecfe0a7247693a03def5f82a8f4e12fb5bb5e38e2b65a4f72f61ab46b1"
+        },
+        {
+            "problem_id": "3682cf17-ccde-4744-bde9-f0e8c78572cb",
+            "index": "I",
+            "page": 1,
+            "path": "native-source/I/page-01.png",
+            "sha256": "fec4f92730141b69cb9a233829620f572a7f114f6bf7e1074c6cec78f497e036"
+        },
+        {
+            "problem_id": "03f3d5d1-a277-45e0-98e0-76407f004a71",
+            "index": "J",
+            "page": 1,
+            "path": "native-source/J/page-01.png",
+            "sha256": "96ce1404159655b6bcba8dd7a17d734eed805a1a97bb741ed23f32a19ea022c4"
+        },
+        {
+            "problem_id": "ba77fe30-4d47-4ab3-a6d9-2308b756b91d",
+            "index": "K",
+            "page": 1,
+            "path": "native-source/K/page-01.png",
+            "sha256": "2d742bc4c8b708d7bf46cc50ff3bd68353a955477d2f6beda02972b224e99209"
+        },
+        {
+            "problem_id": "668f4b5d-19fd-4aaf-8266-db741d5826cc",
+            "index": "L",
+            "page": 1,
+            "path": "native-source/L/page-01.png",
+            "sha256": "5c02a8591204b19986e0e048ee4628c5a28b1356bc88471a6632fe976ae6df6a"
+        }
+    ],
+    "combined_preview_pages_actually_viewed": 17,
+    "preview_pages": [
+        {
+            "page": 1,
+            "sha256": "04b34075ac62e85215340b5df710fe68f5d0f3ce5b2ff02bdd36d4377bae899f"
+        },
+        {
+            "page": 2,
+            "sha256": "82f9fdc791989a407a14b770b7be697fbacc361b98ac09cb41c9c6e6c552259c"
+        },
+        {
+            "page": 3,
+            "sha256": "4637ea7efd62415db835fae27652d72c46e70d5064caa382c1c1bc4c15cb3c70"
+        },
+        {
+            "page": 4,
+            "sha256": "51bd0e0bf9c80501d9a28bc8fdffdbefaadea76a094b21b0678257380ccbdec0"
+        },
+        {
+            "page": 5,
+            "sha256": "6b5be7e5ae7bd64ddc912e9750f708a177efabc6a9ce8f9649ee8c9f8e8744e8"
+        },
+        {
+            "page": 6,
+            "sha256": "fdbc5df1f7972d387f9f2b16ae8637c870e8d9e9d8828d2315ef5334efa77bfa"
+        },
+        {
+            "page": 7,
+            "sha256": "e34ea3ff55789ea1f9b394f1ba4a552b5c18f776d1a0d7ca43d72e2fe17b45ff"
+        },
+        {
+            "page": 8,
+            "sha256": "9c094f262727e9659442726b46ea714802c51849e694c31dc9f2f6aef0d79317"
+        },
+        {
+            "page": 9,
+            "sha256": "c14fac7677731f93c6e63bb467cedc0f523c5bca15cbc6857e37c3c8ff112730"
+        },
+        {
+            "page": 10,
+            "sha256": "6146923cae2a13b4a0969570ee20f1e16eb02590b6b1d3341a9a0bed15062426"
+        },
+        {
+            "page": 11,
+            "sha256": "9d06a3d9d75569e720f187eef72966a566391c93026fa056ed3516dba0a093c6"
+        },
+        {
+            "page": 12,
+            "sha256": "5207c4ef21abcf05ab36e2238256efd76348e369631eae970a48e9d1fea0faf2"
+        },
+        {
+            "page": 13,
+            "sha256": "b8b8737f14cb5a7f91a4e0c699e2547a5b7f57fab1ab8a86898887e8dbd385ac"
+        },
+        {
+            "page": 14,
+            "sha256": "178c10755e23126a40aaaf6b9e4b745d0621a81b7c5b23c6895786a888e746b1"
+        },
+        {
+            "page": 15,
+            "sha256": "d3259dccf2a7b9ccb7bf16d690050b630c2d193a756af14c757e60aedd64cc9e"
+        },
+        {
+            "page": 16,
+            "sha256": "f743079a960f2918c8baffb242f5dfb52164930ce7d90f1cb5e320a5545cabb0"
+        },
+        {
+            "page": 17,
+            "sha256": "960e9688c182b0989d4daa244e441e009a4c7b51ade3ebdd9401653372951fd7"
+        }
+    ],
+    "combined_preview_sha256": "8b4b6403fac3e2c267aa8cb874e97f2d523133f6d4feac7819d88499803713f2",
+    "render_report_sha256": "7a2053664737c3383dd722cf309e86b4fbcef8a3f30a3bca8a81f408deec61c8",
+    "editable_math_expressions": 354,
+    "sample_cases_compared_row_and_token": 19,
+    "native_vector_assets": 11,
+    "source_PDF_replacements": 0,
+    "source_selections_changed": false,
+    "native_source_archive": {
+        "url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "final_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "status": 200,
+        "sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+        "bytes": 212474,
+        "members": [
+            {
+                "name": "archive/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/archery/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/archery/archery.tex",
+                "bytes": 3574,
+                "compressed_bytes": 1431,
+                "CRC32": "0934adee"
+            },
+            {
+                "name": "archive/archery/archery_av.java",
+                "bytes": 7181,
+                "compressed_bytes": 1803,
+                "CRC32": "e8bcbee3"
+            },
+            {
+                "name": "archive/archery/archery_av_tl_n2.java",
+                "bytes": 4517,
+                "compressed_bytes": 1148,
+                "CRC32": "7d094d6a"
+            },
+            {
+                "name": "archive/archery/archery_bm.java",
+                "bytes": 6548,
+                "compressed_bytes": 1624,
+                "CRC32": "b5cc484b"
+            },
+            {
+                "name": "archive/archery/archery_bm_tl.java",
+                "bytes": 6291,
+                "compressed_bytes": 1559,
+                "CRC32": "846d5edb"
+            },
+            {
+                "name": "archive/archery/archery_re.kt",
+                "bytes": 2954,
+                "compressed_bytes": 960,
+                "CRC32": "be65da6f"
+            },
+            {
+                "name": "archive/archery/archery_tourist.c++",
+                "bytes": 3587,
+                "compressed_bytes": 1151,
+                "CRC32": "564ed256"
+            },
+            {
+                "name": "archive/archery/archery_tourist_bug.c++",
+                "bytes": 3697,
+                "compressed_bytes": 1186,
+                "CRC32": "3d8ae84a"
+            },
+            {
+                "name": "archive/archery/archery_tourist_ok.c++",
+                "bytes": 3192,
+                "compressed_bytes": 1042,
+                "CRC32": "1d128205"
+            },
+            {
+                "name": "archive/archery/archery_tourist_tl.c++",
+                "bytes": 3589,
+                "compressed_bytes": 1153,
+                "CRC32": "d0fd1d9f"
+            },
+            {
+                "name": "archive/archery/Check.java",
+                "bytes": 1716,
+                "compressed_bytes": 510,
+                "CRC32": "d8b57237"
+            },
+            {
+                "name": "archive/archery/problem.properties",
+                "bytes": 165,
+                "compressed_bytes": 97,
+                "CRC32": "2178ae57"
+            },
+            {
+                "name": "archive/archery/problem.xml",
+                "bytes": 1415,
+                "compressed_bytes": 467,
+                "CRC32": "35edb461"
+            },
+            {
+                "name": "archive/archery/Tests.java",
+                "bytes": 11664,
+                "compressed_bytes": 2261,
+                "CRC32": "0a2a0216"
+            },
+            {
+                "name": "archive/archery/tests.sha256",
+                "bytes": 1998,
+                "compressed_bytes": 1076,
+                "CRC32": "6dba7dde"
+            },
+            {
+                "name": "archive/box/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/box/box.tex",
+                "bytes": 2908,
+                "compressed_bytes": 1020,
+                "CRC32": "22cf1c70"
+            },
+            {
+                "name": "archive/box/box_al_2.java",
+                "bytes": 2286,
+                "compressed_bytes": 633,
+                "CRC32": "9b125d84"
+            },
+            {
+                "name": "archive/box/box_nn.kt",
+                "bytes": 1831,
+                "compressed_bytes": 537,
+                "CRC32": "ad04ce15"
+            },
+            {
+                "name": "archive/box/box_nn_backtrack.kt",
+                "bytes": 5917,
+                "compressed_bytes": 1652,
+                "CRC32": "71501850"
+            },
+            {
+                "name": "archive/box/box_nn_backtrack_wa.kt",
+                "bytes": 5687,
+                "compressed_bytes": 1608,
+                "CRC32": "d58f8af6"
+            },
+            {
+                "name": "archive/box/box_nn_wa.kt",
+                "bytes": 1739,
+                "compressed_bytes": 517,
+                "CRC32": "4783918e"
+            },
+            {
+                "name": "archive/box/box_nn_wa2.kt",
+                "bytes": 1737,
+                "compressed_bytes": 523,
+                "CRC32": "c28ebb6d"
+            },
+            {
+                "name": "archive/box/box_re.kt",
+                "bytes": 1696,
+                "compressed_bytes": 502,
+                "CRC32": "155885fd"
+            },
+            {
+                "name": "archive/box/box_sm.java",
+                "bytes": 3488,
+                "compressed_bytes": 924,
+                "CRC32": "a447a961"
+            },
+            {
+                "name": "archive/box/Check.kt",
+                "bytes": 1658,
+                "compressed_bytes": 481,
+                "CRC32": "d515386b"
+            },
+            {
+                "name": "archive/box/problem.properties",
+                "bytes": 165,
+                "compressed_bytes": 92,
+                "CRC32": "50ab62b3"
+            },
+            {
+                "name": "archive/box/problem.xml",
+                "bytes": 1411,
+                "compressed_bytes": 464,
+                "CRC32": "2950b236"
+            },
+            {
+                "name": "archive/box/Tests.kt",
+                "bytes": 5289,
+                "compressed_bytes": 1332,
+                "CRC32": "48367156"
+            },
+            {
+                "name": "archive/box/tests.sha256",
+                "bytes": 6068,
+                "compressed_bytes": 3322,
+                "CRC32": "8eeb5987"
+            },
+            {
+                "name": "archive/connections/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/connections/Check.cpp",
+                "bytes": 2848,
+                "compressed_bytes": 934,
+                "CRC32": "2d07b57a"
+            },
+            {
+                "name": "archive/connections/connections.tex",
+                "bytes": 3864,
+                "compressed_bytes": 1455,
+                "CRC32": "cc1f1d1f"
+            },
+            {
+                "name": "archive/connections/connections_al.java",
+                "bytes": 4806,
+                "compressed_bytes": 1164,
+                "CRC32": "0d20df64"
+            },
+            {
+                "name": "archive/connections/connections_bm.java",
+                "bytes": 6379,
+                "compressed_bytes": 1315,
+                "CRC32": "903e0b25"
+            },
+            {
+                "name": "archive/connections/connections_pi.cpp",
+                "bytes": 2091,
+                "compressed_bytes": 663,
+                "CRC32": "e5ac3b0f"
+            },
+            {
+                "name": "archive/connections/connections_re.kt",
+                "bytes": 1879,
+                "compressed_bytes": 611,
+                "CRC32": "b0715ab5"
+            },
+            {
+                "name": "archive/connections/problem.properties",
+                "bytes": 174,
+                "compressed_bytes": 94,
+                "CRC32": "3abf6cb9"
+            },
+            {
+                "name": "archive/connections/problem.xml",
+                "bytes": 1422,
+                "compressed_bytes": 458,
+                "CRC32": "cb55aac0"
+            },
+            {
+                "name": "archive/connections/Tests.java",
+                "bytes": 9889,
+                "compressed_bytes": 2230,
+                "CRC32": "e9a22130"
+            },
+            {
+                "name": "archive/connections/tests.sha256",
+                "bytes": 2146,
+                "compressed_bytes": 1153,
+                "CRC32": "00f06bde"
+            },
+            {
+                "name": "archive/design/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/design/Check.java",
+                "bytes": 4699,
+                "compressed_bytes": 1234,
+                "CRC32": "1fa997ec"
+            },
+            {
+                "name": "archive/design/design.tex",
+                "bytes": 3839,
+                "compressed_bytes": 1521,
+                "CRC32": "287724e9"
+            },
+            {
+                "name": "archive/design/design_ak.java",
+                "bytes": 4355,
+                "compressed_bytes": 1223,
+                "CRC32": "6fe0a758"
+            },
+            {
+                "name": "archive/design/design_ma.cpp",
+                "bytes": 3037,
+                "compressed_bytes": 837,
+                "CRC32": "0550f960"
+            },
+            {
+                "name": "archive/design/design_pkun.c++",
+                "bytes": 1918,
+                "compressed_bytes": 616,
+                "CRC32": "2e03e002"
+            },
+            {
+                "name": "archive/design/design_re.kt",
+                "bytes": 1989,
+                "compressed_bytes": 666,
+                "CRC32": "037d7cfb"
+            },
+            {
+                "name": "archive/design/problem.properties",
+                "bytes": 199,
+                "compressed_bytes": 109,
+                "CRC32": "125017e8"
+            },
+            {
+                "name": "archive/design/problem.xml",
+                "bytes": 1417,
+                "compressed_bytes": 459,
+                "CRC32": "56b79376"
+            },
+            {
+                "name": "archive/design/Tests.java",
+                "bytes": 5132,
+                "compressed_bytes": 1131,
+                "CRC32": "89be19dd"
+            },
+            {
+                "name": "archive/design/tests.sha256",
+                "bytes": 7575,
+                "compressed_bytes": 4059,
+                "CRC32": "773b3aeb"
+            },
+            {
+                "name": "archive/easy/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/easy/Check.java",
+                "bytes": 3063,
+                "compressed_bytes": 791,
+                "CRC32": "b347f549"
+            },
+            {
+                "name": "archive/easy/easy.tex",
+                "bytes": 2776,
+                "compressed_bytes": 989,
+                "CRC32": "560ca652"
+            },
+            {
+                "name": "archive/easy/easy_ak.java",
+                "bytes": 3394,
+                "compressed_bytes": 924,
+                "CRC32": "95909761"
+            },
+            {
+                "name": "archive/easy/easy_bm.java",
+                "bytes": 4105,
+                "compressed_bytes": 997,
+                "CRC32": "2ff9fa56"
+            },
+            {
+                "name": "archive/easy/easy_pkun.c++",
+                "bytes": 1628,
+                "compressed_bytes": 488,
+                "CRC32": "3cff84b1"
+            },
+            {
+                "name": "archive/easy/easy_pm.java",
+                "bytes": 2940,
+                "compressed_bytes": 822,
+                "CRC32": "e759f274"
+            },
+            {
+                "name": "archive/easy/easy_pm_wa.java",
+                "bytes": 3214,
+                "compressed_bytes": 858,
+                "CRC32": "f5a17121"
+            },
+            {
+                "name": "archive/easy/easy_re.kt",
+                "bytes": 1596,
+                "compressed_bytes": 489,
+                "CRC32": "ed6821d2"
+            },
+            {
+                "name": "archive/easy/problem.properties",
+                "bytes": 173,
+                "compressed_bytes": 99,
+                "CRC32": "7374576c"
+            },
+            {
+                "name": "archive/easy/problem.xml",
+                "bytes": 1412,
+                "compressed_bytes": 450,
+                "CRC32": "afedacd6"
+            },
+            {
+                "name": "archive/easy/Tests.java",
+                "bytes": 6833,
+                "compressed_bytes": 1592,
+                "CRC32": "a04de826"
+            },
+            {
+                "name": "archive/easy/tests.sha256",
+                "bytes": 1628,
+                "compressed_bytes": 877,
+                "CRC32": "b4d643a9"
+            },
+            {
+                "name": "archive/final/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/final/Check.c++",
+                "bytes": 5742,
+                "compressed_bytes": 1802,
+                "CRC32": "baf25213"
+            },
+            {
+                "name": "archive/final/final.tex",
+                "bytes": 4273,
+                "compressed_bytes": 1536,
+                "CRC32": "0d295fd9"
+            },
+            {
+                "name": "archive/final/final_pkun.c++",
+                "bytes": 2356,
+                "compressed_bytes": 777,
+                "CRC32": "280bd678"
+            },
+            {
+                "name": "archive/final/final_pm.java",
+                "bytes": 3900,
+                "compressed_bytes": 1003,
+                "CRC32": "a7688305"
+            },
+            {
+                "name": "archive/final/final_re.kt",
+                "bytes": 2434,
+                "compressed_bytes": 812,
+                "CRC32": "b7363ceb"
+            },
+            {
+                "name": "archive/final/problem.properties",
+                "bytes": 169,
+                "compressed_bytes": 99,
+                "CRC32": "91a728b0"
+            },
+            {
+                "name": "archive/final/problem.xml",
+                "bytes": 1416,
+                "compressed_bytes": 470,
+                "CRC32": "ef12762f"
+            },
+            {
+                "name": "archive/final/Tests.java",
+                "bytes": 4256,
+                "compressed_bytes": 1176,
+                "CRC32": "afe2cfb7"
+            },
+            {
+                "name": "archive/final/tests.sha256",
+                "bytes": 4070,
+                "compressed_bytes": 2217,
+                "CRC32": "f9a7138b"
+            },
+            {
+                "name": "archive/great/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/great/Check.java",
+                "bytes": 1572,
+                "compressed_bytes": 473,
+                "CRC32": "f98a7db6"
+            },
+            {
+                "name": "archive/great/great.tex",
+                "bytes": 3974,
+                "compressed_bytes": 1413,
+                "CRC32": "cbb8879e"
+            },
+            {
+                "name": "archive/great/great_nn.kt",
+                "bytes": 5332,
+                "compressed_bytes": 1374,
+                "CRC32": "f3287895"
+            },
+            {
+                "name": "archive/great/great_nn_cpp.c++",
+                "bytes": 4360,
+                "compressed_bytes": 1179,
+                "CRC32": "03d7c9e8"
+            },
+            {
+                "name": "archive/great/great_nn_java.java",
+                "bytes": 6048,
+                "compressed_bytes": 1585,
+                "CRC32": "f502707a"
+            },
+            {
+                "name": "archive/great/great_pm.java",
+                "bytes": 6290,
+                "compressed_bytes": 1518,
+                "CRC32": "3501c3c0"
+            },
+            {
+                "name": "archive/great/great_re.kt",
+                "bytes": 4530,
+                "compressed_bytes": 1292,
+                "CRC32": "fc815a98"
+            },
+            {
+                "name": "archive/great/great_va.java",
+                "bytes": 8391,
+                "compressed_bytes": 1883,
+                "CRC32": "a6962792"
+            },
+            {
+                "name": "archive/great/great_va_n2.java",
+                "bytes": 3407,
+                "compressed_bytes": 955,
+                "CRC32": "8e03c22a"
+            },
+            {
+                "name": "archive/great/great_va_n2_bs.java",
+                "bytes": 3769,
+                "compressed_bytes": 1009,
+                "CRC32": "f517243e"
+            },
+            {
+                "name": "archive/great/great_va_n2_bs_v2.java",
+                "bytes": 3614,
+                "compressed_bytes": 984,
+                "CRC32": "a0ea776a"
+            },
+            {
+                "name": "archive/great/great_va_sf.java",
+                "bytes": 6898,
+                "compressed_bytes": 1699,
+                "CRC32": "81313464"
+            },
+            {
+                "name": "archive/great/great_va_sf2.java",
+                "bytes": 7353,
+                "compressed_bytes": 1735,
+                "CRC32": "1cff187c"
+            },
+            {
+                "name": "archive/great/problem.properties",
+                "bytes": 176,
+                "compressed_bytes": 102,
+                "CRC32": "8fe48a71"
+            },
+            {
+                "name": "archive/great/problem.xml",
+                "bytes": 1413,
+                "compressed_bytes": 458,
+                "CRC32": "a4c9541b"
+            },
+            {
+                "name": "archive/great/Tests.java",
+                "bytes": 6406,
+                "compressed_bytes": 1163,
+                "CRC32": "c4fe27f1"
+            },
+            {
+                "name": "archive/great/tests.sha256",
+                "bytes": 2072,
+                "compressed_bytes": 1111,
+                "CRC32": "34fc59b7"
+            },
+            {
+                "name": "archive/hack/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/hack/Check.java",
+                "bytes": 1644,
+                "compressed_bytes": 461,
+                "CRC32": "99986cc9"
+            },
+            {
+                "name": "archive/hack/hack.tex",
+                "bytes": 5629,
+                "compressed_bytes": 2139,
+                "CRC32": "8982cc59"
+            },
+            {
+                "name": "archive/hack/hack_petr.java",
+                "bytes": 4895,
+                "compressed_bytes": 1279,
+                "CRC32": "35c6c36a"
+            },
+            {
+                "name": "archive/hack/hack_pkun.c++",
+                "bytes": 5100,
+                "compressed_bytes": 1503,
+                "CRC32": "7528fec9"
+            },
+            {
+                "name": "archive/hack/hack_pkun_logmul.c++",
+                "bytes": 5051,
+                "compressed_bytes": 1454,
+                "CRC32": "0bb1cae7"
+            },
+            {
+                "name": "archive/hack/Interact.java",
+                "bytes": 6535,
+                "compressed_bytes": 1606,
+                "CRC32": "26f1bda2"
+            },
+            {
+                "name": "archive/hack/problem.properties",
+                "bytes": 148,
+                "compressed_bytes": 84,
+                "CRC32": "94596ce7"
+            },
+            {
+                "name": "archive/hack/problem.xml",
+                "bytes": 1578,
+                "compressed_bytes": 487,
+                "CRC32": "5562f89f"
+            },
+            {
+                "name": "archive/hack/Tests.java",
+                "bytes": 3149,
+                "compressed_bytes": 900,
+                "CRC32": "c4771fa1"
+            },
+            {
+                "name": "archive/hack/tests.sha256",
+                "bytes": 2220,
+                "compressed_bytes": 1198,
+                "CRC32": "21e7ece0"
+            },
+            {
+                "name": "archive/interactive/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/interactive/Check.java",
+                "bytes": 1643,
+                "compressed_bytes": 461,
+                "CRC32": "f9c321c5"
+            },
+            {
+                "name": "archive/interactive/Interact.java",
+                "bytes": 6647,
+                "compressed_bytes": 1614,
+                "CRC32": "db8272ce"
+            },
+            {
+                "name": "archive/interactive/interactive.tex",
+                "bytes": 2732,
+                "compressed_bytes": 1018,
+                "CRC32": "356f311d"
+            },
+            {
+                "name": "archive/interactive/interactive_ak.java",
+                "bytes": 4959,
+                "compressed_bytes": 1309,
+                "CRC32": "da726938"
+            },
+            {
+                "name": "archive/interactive/interactive_bm.java",
+                "bytes": 7331,
+                "compressed_bytes": 1769,
+                "CRC32": "0f862bf7"
+            },
+            {
+                "name": "archive/interactive/interactive_bm_cpp.c++",
+                "bytes": 3387,
+                "compressed_bytes": 926,
+                "CRC32": "e33fa513"
+            },
+            {
+                "name": "archive/interactive/interactive_bm_random_opt.java",
+                "bytes": 7289,
+                "compressed_bytes": 1833,
+                "CRC32": "bb0b9b6c"
+            },
+            {
+                "name": "archive/interactive/interactive_bm_random_opt2.java",
+                "bytes": 7291,
+                "compressed_bytes": 1834,
+                "CRC32": "b383ed78"
+            },
+            {
+                "name": "archive/interactive/interactive_bm_random_opt3.java",
+                "bytes": 8491,
+                "compressed_bytes": 2070,
+                "CRC32": "330343df"
+            },
+            {
+                "name": "archive/interactive/interactive_bm_random_slow.java",
+                "bytes": 5151,
+                "compressed_bytes": 1258,
+                "CRC32": "76a2daef"
+            },
+            {
+                "name": "archive/interactive/interactive_re.kt",
+                "bytes": 2474,
+                "compressed_bytes": 734,
+                "CRC32": "3f655669"
+            },
+            {
+                "name": "archive/interactive/problem.properties",
+                "bytes": 150,
+                "compressed_bytes": 88,
+                "CRC32": "4fb64181"
+            },
+            {
+                "name": "archive/interactive/problem.xml",
+                "bytes": 1599,
+                "compressed_bytes": 487,
+                "CRC32": "8d6ff112"
+            },
+            {
+                "name": "archive/interactive/Tests.java",
+                "bytes": 2608,
+                "compressed_bytes": 802,
+                "CRC32": "700f0781"
+            },
+            {
+                "name": "archive/interactive/tests.sha256",
+                "bytes": 1110,
+                "compressed_bytes": 595,
+                "CRC32": "b8c03166"
+            },
+            {
+                "name": "archive/journey/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/journey/Check.java",
+                "bytes": 1526,
+                "compressed_bytes": 451,
+                "CRC32": "c1d426f0"
+            },
+            {
+                "name": "archive/journey/journey.tex",
+                "bytes": 4131,
+                "compressed_bytes": 1547,
+                "CRC32": "f58d67e6"
+            },
+            {
+                "name": "archive/journey/journey_ge.c++",
+                "bytes": 2892,
+                "compressed_bytes": 1014,
+                "CRC32": "de743c76"
+            },
+            {
+                "name": "archive/journey/journey_ge_naive.c++",
+                "bytes": 2378,
+                "compressed_bytes": 837,
+                "CRC32": "47b0fc7f"
+            },
+            {
+                "name": "archive/journey/journey_ge_nmk.c++",
+                "bytes": 4157,
+                "compressed_bytes": 1385,
+                "CRC32": "fb772ab4"
+            },
+            {
+                "name": "archive/journey/journey_ge_set.c++",
+                "bytes": 2836,
+                "compressed_bytes": 992,
+                "CRC32": "a980abde"
+            },
+            {
+                "name": "archive/journey/journey_ge_wa.c++",
+                "bytes": 3003,
+                "compressed_bytes": 1051,
+                "CRC32": "d8dcbaca"
+            },
+            {
+                "name": "archive/journey/journey_ge_wa2.c++",
+                "bytes": 3073,
+                "compressed_bytes": 1063,
+                "CRC32": "7996dffc"
+            },
+            {
+                "name": "archive/journey/journey_pm.java",
+                "bytes": 5049,
+                "compressed_bytes": 1395,
+                "CRC32": "6b5760e7"
+            },
+            {
+                "name": "archive/journey/journey_re.kt",
+                "bytes": 3604,
+                "compressed_bytes": 1153,
+                "CRC32": "e8724487"
+            },
+            {
+                "name": "archive/journey/journey_re_wa.kt",
+                "bytes": 3693,
+                "compressed_bytes": 1185,
+                "CRC32": "095e79be"
+            },
+            {
+                "name": "archive/journey/problem.properties",
+                "bytes": 198,
+                "compressed_bytes": 116,
+                "CRC32": "e64f4899"
+            },
+            {
+                "name": "archive/journey/problem.xml",
+                "bytes": 1418,
+                "compressed_bytes": 464,
+                "CRC32": "65081472"
+            },
+            {
+                "name": "archive/journey/Tests.java",
+                "bytes": 18233,
+                "compressed_bytes": 2932,
+                "CRC32": "c9df20ae"
+            },
+            {
+                "name": "archive/journey/tests.sha256",
+                "bytes": 9900,
+                "compressed_bytes": 5372,
+                "CRC32": "bf5c0e00"
+            },
+            {
+                "name": "archive/knapsack/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/knapsack/Check.java",
+                "bytes": 1416,
+                "compressed_bytes": 431,
+                "CRC32": "f436df31"
+            },
+            {
+                "name": "archive/knapsack/knapsack.tex",
+                "bytes": 3267,
+                "compressed_bytes": 1233,
+                "CRC32": "0c23820c"
+            },
+            {
+                "name": "archive/knapsack/knapsack_bm_re.java",
+                "bytes": 11558,
+                "compressed_bytes": 2609,
+                "CRC32": "cd77bb0e"
+            },
+            {
+                "name": "archive/knapsack/knapsack_md.java",
+                "bytes": 3690,
+                "compressed_bytes": 1232,
+                "CRC32": "30933784"
+            },
+            {
+                "name": "archive/knapsack/knapsack_md_bug1.java",
+                "bytes": 3555,
+                "compressed_bytes": 1188,
+                "CRC32": "ee1b3fb0"
+            },
+            {
+                "name": "archive/knapsack/knapsack_md_bug2.java",
+                "bytes": 3573,
+                "compressed_bytes": 1201,
+                "CRC32": "7cd2973b"
+            },
+            {
+                "name": "archive/knapsack/knapsack_md_bug3.java",
+                "bytes": 3570,
+                "compressed_bytes": 1196,
+                "CRC32": "b738ab46"
+            },
+            {
+                "name": "archive/knapsack/knapsack_petr.java",
+                "bytes": 7243,
+                "compressed_bytes": 1772,
+                "CRC32": "6ed95b39"
+            },
+            {
+                "name": "archive/knapsack/knapsack_petr_bug1.java",
+                "bytes": 7233,
+                "compressed_bytes": 1770,
+                "CRC32": "034f0a3a"
+            },
+            {
+                "name": "archive/knapsack/knapsack_petr_bug2.java",
+                "bytes": 7250,
+                "compressed_bytes": 1779,
+                "CRC32": "881c06b1"
+            },
+            {
+                "name": "archive/knapsack/knapsack_petr_bug3.java",
+                "bytes": 7224,
+                "compressed_bytes": 1767,
+                "CRC32": "c683f0a6"
+            },
+            {
+                "name": "archive/knapsack/knapsack_petr_bug4.java",
+                "bytes": 7252,
+                "compressed_bytes": 1783,
+                "CRC32": "a38bbaab"
+            },
+            {
+                "name": "archive/knapsack/knapsack_pkun.c++",
+                "bytes": 3618,
+                "compressed_bytes": 1076,
+                "CRC32": "eb54ddb1"
+            },
+            {
+                "name": "archive/knapsack/knapsack_pkun_wa.c++",
+                "bytes": 3269,
+                "compressed_bytes": 973,
+                "CRC32": "6be8bc55"
+            },
+            {
+                "name": "archive/knapsack/problem.properties",
+                "bytes": 168,
+                "compressed_bytes": 99,
+                "CRC32": "bbf12c95"
+            },
+            {
+                "name": "archive/knapsack/problem.xml",
+                "bytes": 1416,
+                "compressed_bytes": 461,
+                "CRC32": "a67c8123"
+            },
+            {
+                "name": "archive/knapsack/Tests.java",
+                "bytes": 5715,
+                "compressed_bytes": 1840,
+                "CRC32": "c1cebed4"
+            },
+            {
+                "name": "archive/knapsack/tests.sha256",
+                "bytes": 6142,
+                "compressed_bytes": 3361,
+                "CRC32": "916c9a7f"
+            },
+            {
+                "name": "archive/laminarity/",
+                "bytes": 0,
+                "compressed_bytes": 0,
+                "CRC32": "00000000"
+            },
+            {
+                "name": "archive/laminarity/Check.java",
+                "bytes": 2227,
+                "compressed_bytes": 670,
+                "CRC32": "0a7c64d0"
+            },
+            {
+                "name": "archive/laminarity/laminarity.tex",
+                "bytes": 3609,
+                "compressed_bytes": 1392,
+                "CRC32": "10abf372"
+            },
+            {
+                "name": "archive/laminarity/laminarity_ma_n.java",
+                "bytes": 6819,
+                "compressed_bytes": 1658,
+                "CRC32": "03405581"
+            },
+            {
+                "name": "archive/laminarity/laminarity_ma_nk2.cpp",
+                "bytes": 2599,
+                "compressed_bytes": 793,
+                "CRC32": "78d10637"
+            },
+            {
+                "name": "archive/laminarity/laminarity_pkun_wa.c++",
+                "bytes": 2310,
+                "compressed_bytes": 755,
+                "CRC32": "4b0e28b9"
+            },
+            {
+                "name": "archive/laminarity/laminarity_pkun_wa2.c++",
+                "bytes": 2566,
+                "compressed_bytes": 826,
+                "CRC32": "6c064756"
+            },
+            {
+                "name": "archive/laminarity/laminarity_pkun_wa3.c++",
+                "bytes": 2992,
+                "compressed_bytes": 940,
+                "CRC32": "c43b520d"
+            },
+            {
+                "name": "archive/laminarity/laminarity_sm.java",
+                "bytes": 6920,
+                "compressed_bytes": 1673,
+                "CRC32": "11f17ec3"
+            },
+            {
+                "name": "archive/laminarity/problem.properties",
+                "bytes": 180,
+                "compressed_bytes": 102,
+                "CRC32": "25d6c975"
+            },
+            {
+                "name": "archive/laminarity/problem.xml",
+                "bytes": 1418,
+                "compressed_bytes": 459,
+                "CRC32": "8114b1af"
+            },
+            {
+                "name": "archive/laminarity/Tests.java",
+                "bytes": 21839,
+                "compressed_bytes": 3478,
+                "CRC32": "b79be573"
+            },
+            {
+                "name": "archive/laminarity/tests.sha256",
+                "bytes": 6956,
+                "compressed_bytes": 3791,
+                "CRC32": "216290dd"
+            }
+        ]
+    },
+    "wording_comparison_sha256": "7a3ee8f9f76611197e4f2f913112c8ee8c06f705cf765a6f44a37d697ebc287b",
+    "figure_boundary_audit_sha256": "5a22afd9a71b211a71143bc6f5425a65781d1a14bc127b33dd147ff4b02379a5",
+    "initial_crop_rejections_retained": "initial-figure-boundary-rejections.json",
+    "initial_singular_heading_discrepancy_retained": "initial-wording-comparison.json",
+    "converter_implementation_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+    "converter_model_calls": 0,
+    "renderer_model_calls": 0,
+    "renderer_network_requests": 0,
+    "AI_development_and_source_visual_review_accounted_separately": true,
+    "global_install_performed": false,
+    "new_global_ready_roles": 0
+}

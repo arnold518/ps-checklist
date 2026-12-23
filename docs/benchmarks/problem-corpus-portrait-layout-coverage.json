@@ -1,0 +1,383 @@
+{
+    "status": "read-only-portrait-profile-routing-complete",
+    "baseline_manifest_sha256": "0d956dea06b5b6a8119e1f5b1bac5b584f48ef3d27995b92b7b13b123f2f1dcd",
+    "profile_module_sha256": "72c1a7e495c2ad896ca0b085568ae74b3081cbcc7a7bb29bf5950dc1fe74a34b",
+    "books_checked": 45,
+    "counts": {
+        "needs-another-profile": 44,
+        "supported-native-layout-only": 1
+    },
+    "reasons": {
+        "Native navigation, actions, forms or attachments need another profile.": 11,
+        "Require one repeated upper margin rule and one lower margin rule.": 29,
+        "Native task headings differ from the complete ordered contest lineup.": 1,
+        "Require static unrotated portrait pages without native annotations.": 3
+    },
+    "supported_missing_editorial_PDFs": 12,
+    "classification_is_not_a_native_copy_or_Markdown_approval": true,
+    "model_calls": 0,
+    "network_requests": 0,
+    "seconds": 34.683767308015376,
+    "rows": [
+        {
+            "contest_id": "17b02e9b-258a-59b7-ad34-ede7fd7871d6",
+            "title": "The 2021 ICPC Asia Taipei Regional Programming Contest",
+            "missing_editorial_PDFs": 13,
+            "pages": 44,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "8851464f-307c-5460-a66d-417996cbb9a7",
+            "title": "2020-2021 ICPC Asia - Taipei-Hsinchu Regional",
+            "missing_editorial_PDFs": 13,
+            "pages": 46,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "a892ba16-1091-596f-a34d-ce1f33fa5d0e",
+            "title": "The 2023 ICPC Asia Taoyuan Regional Programming Contest",
+            "missing_editorial_PDFs": 13,
+            "pages": 40,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "c8789571-a0f0-554a-af84-4221d44ca65e",
+            "title": "The 2020 ICPC Asia Shenyang Regional Contest",
+            "missing_editorial_PDFs": 13,
+            "pages": 8,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "f091b783-783d-5617-9076-606f2c726705",
+            "title": "The 3rd Universal Cup. Stage 18: Southeastern Europe",
+            "missing_editorial_PDFs": 13,
+            "pages": 16,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "148bbe37-ad3b-5777-a917-2e5cf6a3438c",
+            "title": "The 2018 ICPC Asia Jakarta Regional Contest",
+            "missing_editorial_PDFs": 12,
+            "pages": 8,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "b2b9f012-2feb-5425-952b-71e839b9e177",
+            "title": "The 4th Universal Cup. Stage 11: Grand Prix of Southeastern Europe",
+            "missing_editorial_PDFs": 12,
+            "pages": 16,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "c5e83c97-d27c-5b6c-b898-0e6483e3bc7a",
+            "title": "Petrozavodsk Summer 2021. Day 2. The American Contest",
+            "missing_editorial_PDFs": 12,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "c7e1244f-0b90-58e9-b2a8-47768ad106e2",
+            "title": "The 2nd Universal Cup. Stage 26: Latin America",
+            "missing_editorial_PDFs": 12,
+            "pages": 16,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "e63ced53-aae1-5f2a-a1e0-451a3a1cd678",
+            "title": "The 2021 ICPC Asia Seoul Regional Contest",
+            "missing_editorial_PDFs": 12,
+            "pages": 7,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "f234eaeb-6194-58ae-90b1-4c39ba2802e2",
+            "title": "The 2nd Universal Cup. Stage 14: Southeastern Europe",
+            "missing_editorial_PDFs": 12,
+            "pages": 14,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+            "title": "The 2017 ICPC Northern Eurasia Finals",
+            "missing_editorial_PDFs": 12,
+            "pages": 14,
+            "status": "supported-native-layout-only",
+            "reason": null
+        },
+        {
+            "contest_id": "075fe095-cc80-57cf-aa3f-5242d78dbc6e",
+            "title": "2019-2020 ICPC Southeastern European Regional Programming Contest (SEERC 2019)",
+            "missing_editorial_PDFs": 11,
+            "pages": 21,
+            "status": "needs-another-profile",
+            "reason": "Native task headings differ from the complete ordered contest lineup."
+        },
+        {
+            "contest_id": "26972cd1-1ba7-5b64-98ef-8af0bf4be41e",
+            "title": "The 2014 ACM-ICPC Asia Tokyo Regional Contest",
+            "missing_editorial_PDFs": 11,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "3ef32c24-6a64-5697-9f99-e72bf6f705da",
+            "title": "2010-2011 ACM-ICPC, NEERC, Northern Subregional Contest",
+            "missing_editorial_PDFs": 11,
+            "pages": 10,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "6879bbad-c106-5a7c-8d59-57afaec3586e",
+            "title": "2015-2016 ICPC Asia Pacific - Tsukuba Regional Contest",
+            "missing_editorial_PDFs": 11,
+            "pages": 6,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "031c73ad-85e8-524f-9204-200c32a7889d",
+            "title": "The 2007 ACM-ICPC Asia Tokyo Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "14500efc-463b-52b8-be03-75963b7a4c0f",
+            "title": "The 2011 ACM-ICPC Asia Fukuoka Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "175e32c3-13b9-5faf-85b9-824423c253b7",
+            "title": "The 2008 ACM-ICPC Asia Aizu Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "33e08882-b1d8-5bb4-acd6-e9d8359a0ac7",
+            "title": "The 2013 ACM-ICPC Asia Aizu Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "680f0027-02fe-5f1a-a9c4-9a071ba3ca27",
+            "title": "2013-2014 ICPC Southwestern Europe Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 9,
+            "status": "needs-another-profile",
+            "reason": "Require static unrotated portrait pages without native annotations."
+        },
+        {
+            "contest_id": "a48b3b51-5e71-5700-aff2-a6310b5b1d13",
+            "title": "The 2010 ACM-ICPC Asia Tokyo Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "c777b7b5-cede-5651-9c59-6987983b1041",
+            "title": "The 2012 ACM-ICPC Asia Tokyo Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "fdf9888e-37c4-5891-97b8-dc0838cdfbaa",
+            "title": "The 2009 ACM-ICPC Asia Tokyo Regional Contest",
+            "missing_editorial_PDFs": 10,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "b9090140-2c21-5aed-afab-73a8294e5238",
+            "title": "The 2006 ACM-ICPC Asia Yokohama Regional Contest",
+            "missing_editorial_PDFs": 9,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "cc6a335c-a87c-59c9-8843-18a12077a328",
+            "title": "2005-2006 ICPC Asia - Tokyo Regional",
+            "missing_editorial_PDFs": 9,
+            "pages": 3,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "1e27ff28-9dcd-5a6a-a724-683ad72643af",
+            "title": "International Olympiad in Informatics 2009 Day 1 (IOI 2009 Day 1)",
+            "missing_editorial_PDFs": 4,
+            "pages": 60,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "5e14ec47-89eb-59cf-a0f9-b717df27d9a2",
+            "title": "International Olympiad in Informatics 2009 Day 2 (IOI 2009 Day 2)",
+            "missing_editorial_PDFs": 4,
+            "pages": 60,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "6ae113f6-5d69-50a0-a62c-f5f62e047d5f",
+            "title": "International Olympiad in Informatics 2010 Day 2 (IOI 2010 Day 2)",
+            "missing_editorial_PDFs": 4,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "e9a0262d-d03f-5019-a2b3-decb5cb99acc",
+            "title": "International Olympiad in Informatics 2010 Day 1 (IOI 2010 Day 1)",
+            "missing_editorial_PDFs": 4,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "0eda3f18-e094-5a5c-80c8-02e701789c27",
+            "title": "International Olympiad in Informatics 2016 Day 1",
+            "missing_editorial_PDFs": 3,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "14745fe0-fdaf-541c-a767-c89108e89fe9",
+            "title": "International Olympiad in Informatics 2007 Day 1 (IOI 2007 Day 1)",
+            "missing_editorial_PDFs": 3,
+            "pages": 35,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "509dbf2c-c216-5c34-a427-e92bba7464a1",
+            "title": "Asia-Pacific Informatics Olympiad 2020 (APIO 2020)",
+            "missing_editorial_PDFs": 3,
+            "pages": 8,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "5559eb3a-e7f4-5c56-8bc5-aad18a9e90f6",
+            "title": "Asia-Pacific Informatics Olympiad 2010 (APIO 2010)",
+            "missing_editorial_PDFs": 3,
+            "pages": 10,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "6e472f0e-a153-5701-aa53-374663706a70",
+            "title": "International Olympiad in Informatics 2016 Day 2",
+            "missing_editorial_PDFs": 3,
+            "pages": 17,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "7317118f-dba9-5955-a99e-b2f3fb68f1e9",
+            "title": "Central European Olympiad in Informatics 2013 Day 2 (CEOI 2013 Day 2)",
+            "missing_editorial_PDFs": 3,
+            "pages": 25,
+            "status": "needs-another-profile",
+            "reason": "Require static unrotated portrait pages without native annotations."
+        },
+        {
+            "contest_id": "8d7d504c-995a-5afe-b1dc-4ba7f2a10a38",
+            "title": "International Olympiad in Informatics 2005 Day 2 (IOI 2005 Day 2)",
+            "missing_editorial_PDFs": 3,
+            "pages": 39,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "982c4fbe-a4ed-5eef-b085-f43d596badf9",
+            "title": "Central European Olympiad in Informatics 2021 Day 2 (CEOI 2021 Day 2)",
+            "missing_editorial_PDFs": 3,
+            "pages": 11,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "a7cfb07f-2e85-5dc0-b490-d3bdff54659b",
+            "title": "International Olympiad in Informatics 2008 Day 2 (IOI 2008 Day 2)",
+            "missing_editorial_PDFs": 3,
+            "pages": 46,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "a89588ac-fd7a-51ae-aeb9-39c4673d5b46",
+            "title": "International Olympiad in Informatics 2008 Day 1 (IOI 2008 Day 1)",
+            "missing_editorial_PDFs": 3,
+            "pages": 46,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "d28882b3-e47b-564d-95f6-d0e31f08e92d",
+            "title": "Central European Olympiad in Informatics 2013 Day 1 (CEOI 2013 Day 1)",
+            "missing_editorial_PDFs": 3,
+            "pages": 25,
+            "status": "needs-another-profile",
+            "reason": "Require static unrotated portrait pages without native annotations."
+        },
+        {
+            "contest_id": "dbf8ba07-432c-56b5-b3a2-12f629827041",
+            "title": "International Olympiad in Informatics 2007 Day 2 (IOI 2007 Day 2)",
+            "missing_editorial_PDFs": 3,
+            "pages": 35,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "dbfca966-04ef-5136-9923-21065dfa7f4a",
+            "title": "Asia-Pacific Informatics Olympiad 2019 (APIO 2019)",
+            "missing_editorial_PDFs": 3,
+            "pages": 2,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "dc966c7c-24dc-5fae-b143-bfdcda0414e0",
+            "title": "International Olympiad in Informatics 2005 Day 1 (IOI 2005 Day 1)",
+            "missing_editorial_PDFs": 3,
+            "pages": 39,
+            "status": "needs-another-profile",
+            "reason": "Require one repeated upper margin rule and one lower margin rule."
+        },
+        {
+            "contest_id": "f5381db2-e872-5cfd-8ec2-abdc50babaa0",
+            "title": "Asia-Pacific Informatics Olympiad 2015 (APIO 2015)",
+            "missing_editorial_PDFs": 3,
+            "pages": 9,
+            "status": "needs-another-profile",
+            "reason": "Native navigation, actions, forms or attachments need another profile."
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "status": "native-editorial-PDF-scoped-export-check-and-preservation-passed",
+    "contest_id": "99d6456c-09fa-53ac-b383-2284063c906e",
+    "counts": {
+        "contest_editorial_pdf": 1,
+        "contest_statement_pdf": 1,
+        "markdown_editorial_partial": 12,
+        "markdown_statement_partial": 12,
+        "problem_editorial_pdf": 12,
+        "problem_statement_pdf": 12
+    },
+    "new_problem_editorial_PDFs": 12,
+    "PDF_slots_checked": 26,
+    "all_statement_materials_bodies_and_root_metadata_unchanged": true,
+    "both_original_contest_PDFs_unchanged": true,
+    "all_new_PDFs_match_source_compared_staging": true,
+    "native_region_comparisons_reused": 57,
+    "new_checker_page_comparisons": 0,
+    "model_calls": 0,
+    "global_install_performed": false,
+    "completed_at": "2026-12-04T16:05:59.264347+00:00",
+    "full_goal_active": true,
+    "full_goal_complete": false,
+    "durable_staging_archive_receipt": {
+        "status": "staged-source-evidence-preserved-and-member-hashes-verified",
+        "archive_path": "storage/output/problem-corpus-workflow/moscow2022-staging.tar.gz",
+        "archive_sha256": "59a1e3c48ba72456a800ee24411db3cbb1d4a4f64fd8a5bbc0e44c3d23e618fe",
+        "compressed_bytes": 4665833,
+        "restored_member_hashes_checked": 66,
+        "new_staged_editorial_PDFs": 12,
+        "new_globally_ready_sections": 0,
+        "model_calls": 0,
+        "full_goal_active": true,
+        "full_goal_complete": false
+    }
+}

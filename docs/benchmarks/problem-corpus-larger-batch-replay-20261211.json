@@ -1,0 +1,55 @@
+{
+    "status": "historical-full-export-equivalence-passed",
+    "records": [
+        {
+            "work": "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus/inputs/workflow-neerc2010-seven-statement-markdown",
+            "roles": 7,
+            "manifest_sha256": "64b4464779120f475774d0f9de9cd674e58b2fba59f9519d97cdfbfc5183aa33",
+            "identical_to_completed_full_export": true,
+            "elapsed_seconds": 7.476305746007711,
+            "unchanged_problem_roles_and_all_PDF_slots_preserved": true
+        },
+        {
+            "work": "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus/inputs/workflow-nerc2017-twelve-native-tex-statements",
+            "roles": 12,
+            "manifest_sha256": "84e63f3fa3be754ce6707f827575e7bf4658250fd50dddc230f3f43e1bf7605e",
+            "identical_to_completed_full_export": true,
+            "elapsed_seconds": 7.459605398005806,
+            "unchanged_problem_roles_and_all_PDF_slots_preserved": true
+        },
+        {
+            "work": "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus/inputs/workflow-neerc2016-thirteen-native-tex-statements",
+            "roles": 13,
+            "manifest_sha256": "8679a91112387f0d5317d0e8a0dce3d81a125392f14ce31158527156642d45c8",
+            "identical_to_completed_full_export": true,
+            "elapsed_seconds": 7.899637053953484,
+            "unchanged_problem_roles_and_all_PDF_slots_preserved": true
+        }
+    ],
+    "roles": 32,
+    "publication_role_budget": 500,
+    "review_chunk_role_limits_unchanged": true,
+    "canonical_writes": 0,
+    "AI_model_calls": 0,
+    "measured_stage": "manifest composition only",
+    "not_measured": [
+        "review input pin hashing",
+        "source/asset installation",
+        "changed-scope verification",
+        "fresh PDF transcription"
+    ],
+    "unattended_PDF_AI_worker_implemented": false,
+    "new_global_ready_roles": 0,
+    "combined_replay": {
+        "works": [
+            "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus/inputs/workflow-nerc2017-twelve-native-tex-statements",
+            "/home/arnold/arnold/github/ps-checklist/storage/output/problem-corpus/inputs/workflow-neerc2016-thirteen-native-tex-statements"
+        ],
+        "independent_contest_scopes": 2,
+        "roles": 25,
+        "manifest_sha256": "8679a91112387f0d5317d0e8a0dce3d81a125392f14ce31158527156642d45c8",
+        "identical_to_completed_full_export": true,
+        "elapsed_seconds": 7.409262132016011,
+        "canonical_writes": 0
+    }
+}

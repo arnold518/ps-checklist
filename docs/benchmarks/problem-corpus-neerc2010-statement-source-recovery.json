@@ -1,0 +1,35 @@
+{
+    "status": "verified-and-frozen-all-eleven-statements-ready-four-problem-and-one-contest-source-replacements-installed",
+    "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+    "affected_problem_indices": [
+        "C",
+        "D",
+        "J",
+        "K"
+    ],
+    "old_source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+    "alternate_source_url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+    "alternate_source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+    "primary_official_URL_bytes_changed": false,
+    "two_official_URL_downloads_equal_saved_original": true,
+    "original_C_blank_with_MuPDF_and_Poppler": true,
+    "all_13_original_and_alternative_native_pages_actually_viewed": true,
+    "all_prose_and_sample_text_tokens_identical_outside_reviewed_figure_regions": true,
+    "diagram_labels_recovered_on_pages": [
+        3,
+        5,
+        13
+    ],
+    "new_Markdown_ready": 11,
+    "global_corpus_modified": true,
+    "PDF_presence_does_not_establish_content_completeness": true,
+    "evidence_root": "storage/output/problem-corpus-workflow/neerc2010-statement-markdown-preparation",
+    "staging_root": "storage/output/problem-corpus-workflow/neerc2010-complete-statement-edition",
+    "focused_edition_guard_tests_passed": 9,
+    "staged_alternate_edition_Markdown_ready": 11,
+    "global_original_source_Markdown_install_in_progress": 0,
+    "affected_PDF_replacements_still_pending": 0,
+    "approval": "storage/output/problem-corpus-workflow/neerc2010-statement-markdown-preparation/source-render-approval.json",
+    "verified_checkpoint": "storage/output/problem-corpus/checkpoints/2026-12-07-neerc2010-all-statements-ready",
+    "retired_native_versions_retained": 5
+}

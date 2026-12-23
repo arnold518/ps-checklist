@@ -1,0 +1,26 @@
+{
+    "status": "completed-interactive-source-negative-regression-passed",
+    "rejected": 3,
+    "records": [
+        {
+            "contest_id": "e74ce028-76d9-5101-b1c9-3ae59bf7b909",
+            "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+            "status": "unsupported-interactive-source-rejected",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "6b9220ac-ea7e-51b6-8292-b20715b9413d",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "status": "unsupported-interactive-source-rejected",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        },
+        {
+            "contest_id": "8e787f6b-519c-55df-ba9a-ff63f5fe345d",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "status": "unsupported-interactive-source-rejected",
+            "reason": "Document navigation, actions, forms or attachments need another profile."
+        }
+    ],
+    "positive_completed_static_booklet_fixture_available": false,
+    "scope": "Three completed presentations retain names/open-actions/transitions and must not be processed by the static profile."
+}

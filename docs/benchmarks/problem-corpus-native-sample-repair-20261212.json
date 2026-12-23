@@ -1,0 +1,23 @@
+{
+    "status": "native-sample-extraction-and-partial-draft-repair-tested",
+    "native_source_candidates": 125,
+    "native_packs": 117,
+    "native_sample_pairs": 200,
+    "native_profile_exceptions": 8,
+    "sample_repaired_partial_drafts": 106,
+    "repaired_sample_pairs": 183,
+    "repair_profile_exceptions": 11,
+    "completed_control_roles": 21,
+    "successful_completed_control_repairs": 20,
+    "injected_identity_and_grid_faults_rejected": 5,
+    "original_OCR_drafts_unchanged": true,
+    "all_non_sample_AST_and_existing_image_bytes_unchanged": true,
+    "body_math_and_missing_illustrations_still_need_review": true,
+    "source_pack_report_sha256": "8a0ddba87f5d5c72f3c7c5e6835c05b9c61b28e348fc26f52e401b808dbd80dd",
+    "repair_report_sha256": "f714a43cf8cb9ad6a8444c26cc4c6b08db19f661ccef872b82b76e46d02e6f5f",
+    "control_report_sha256": "ef066c1b98e0943438389b22c78ab10d4cae19966e1e6a95e72d89ca9181638a",
+    "verified_baseline_sha256": "bcc9051928cd32a75910af930482d75eb94b2fec7022be5ae93f64a40c7d48c2",
+    "model_calls": 0,
+    "new_ready_roles": 0,
+    "canonical_writes": 0
+}

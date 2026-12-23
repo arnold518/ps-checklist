@@ -1,0 +1,27 @@
+{
+    "schema_version": 1,
+    "baseline_manifest_sha256": "82d67ad534b6dde26960c9bd604864ba8b0de08365c11a8d667192e79071bc07",
+    "budgets": {
+        "max_roles": 12,
+        "max_native_pages": 30,
+        "max_seconds": 180,
+        "max_ai_calls": 0,
+        "max_ai_input_characters": 12000,
+        "max_ai_output_tokens": 3000,
+        "max_ai_attempts": 1
+    },
+    "targets": [
+        {"problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2", "role": "statement"},
+        {"problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2", "role": "editorial"},
+        {"problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58", "role": "statement"},
+        {"problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58", "role": "editorial"},
+        {"problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713", "role": "statement"},
+        {"problem_id": "76d9c5a1-6bb9-4945-b92f-3b857e5e3713", "role": "editorial"},
+        {"problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c", "role": "statement"},
+        {"problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c", "role": "editorial"},
+        {"problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d", "role": "statement"},
+        {"problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d", "role": "editorial"},
+        {"problem_id": "ec369077-6d5b-4b99-b029-d5be96079a1e", "role": "editorial"},
+        {"problem_id": "ac988de1-6020-4a5c-80bf-f33f7166fb1e", "role": "statement"}
+    ]
+}

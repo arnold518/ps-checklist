@@ -1,0 +1,74 @@
+{
+    "schema_version": 1,
+    "status": "source-and-render-review-passed",
+    "baseline_manifest_sha256": "8679a91112387f0d5317d0e8a0dce3d81a125392f14ce31158527156642d45c8",
+    "records": [
+        {
+            "problem_id": "e313fe61-9bee-4412-a47e-8ee8c26a3874",
+            "role": "statement",
+            "markdown_sha256": "43bf137b9360c816a6e61cf0e58b3c8867060f23690db5e64406e615cb13570c",
+            "review_sha256": "16a46ce225cf4df37a6ff6ad19c11476314ef03b0a6aeacd8ec465791f647850",
+            "pdf_sha256": "f54855e0b97ee31b83ee4367387809c956c2adb2fc812bc643515e1519854269"
+        },
+        {
+            "problem_id": "bfe8fc29-16ee-4e00-8827-5e836537b3f9",
+            "role": "statement",
+            "markdown_sha256": "0ca20ec96d49665fd143538f4737cf7eaeabca0bd897a35c2456b3c659a0821b",
+            "review_sha256": "a704631cc794877caaa879bd6083b8347c5e4962a1ccfb3c9fa8b4bc91927672",
+            "pdf_sha256": "5b89c688de6f3df768986d70cdd0976ecded669e8729355b8388082eabdae72d"
+        },
+        {
+            "problem_id": "e4f97300-e02a-4cb7-b3f1-ac5e415f104a",
+            "role": "statement",
+            "markdown_sha256": "81c3a03359a5b96be620a7c90458c7a4efe8dfbe8cc2c82f2fc08ef382e065aa",
+            "review_sha256": "a38ae7e8208c5a99fad6527db05f7915acee3a65eeda57ef12af2860704f890a",
+            "pdf_sha256": "5912d430a1aa9574ed34662d4d73fb4c99f1e014fc76dd3e613136c0de0def95"
+        },
+        {
+            "problem_id": "46603873-9da4-4a59-92c8-3259245300d1",
+            "role": "statement",
+            "markdown_sha256": "f6f56db9e44e50d2c970485284020a01077215aef6099817fec6cf6a8478069d",
+            "review_sha256": "48e122721f57e0006cac7cfb9a066d82d9cfaf7532a6ccf8dba8031c46f7f7c3",
+            "pdf_sha256": "6c7fe9d99cde1dce48c1090875254b758b81f632cb338e30076aced39905d45d"
+        }
+    ],
+    "native_source_pages_actually_viewed": 4,
+    "combined_preview_pages_actually_viewed": 5,
+    "preview_pages": [
+        {
+            "page": 1,
+            "sha256": "0624def1ec508215dcda666167407a2c516db422c5eb4767763483ad329e6035"
+        },
+        {
+            "page": 2,
+            "sha256": "e07aeee2e558fc903c08e2ffc73b95570dbf6771c2140799d9e200875c397eff"
+        },
+        {
+            "page": 3,
+            "sha256": "0c5583e5c5d817a0e06edf65f4376c6c9fa713343f1578a999c722c4967531e4"
+        },
+        {
+            "page": 4,
+            "sha256": "d74f9ab871fa439b6c01a9a9ede458cf3136df18a1a3631d796de4ec765079b0"
+        },
+        {
+            "page": 5,
+            "sha256": "630d72d6fcc95041b4dd735fda371c986902017f5dbe63ae5ede9deb3120a2c1"
+        }
+    ],
+    "combined_preview_sha256": "492e82ce7a19b8827277bbaac6cfd28255dc4006ba9feb5210e00cf630f332f2",
+    "render_report_sha256": "592deb2050051775f5ee4236a21973065cd7621bf81498901ba11f9b58c8ae39",
+    "native_comparison_sha256": "812a1725b68f1e619fd91cf09b87b867af7f1c5d6080ab80bdc3abffb259b9c3",
+    "editable_math_expressions": 84,
+    "sample_cases": 5,
+    "native_vector_assets": 0,
+    "source_PDF_replacements": 0,
+    "source_selections_changed": false,
+    "renderer_model_calls": 0,
+    "renderer_network_requests": 0,
+    "interactive_AI_authorship_and_visual_review_are_separate_costs": true,
+    "source_transcription_method": "interactive-AI-transcription-from-pinned-PDF",
+    "initial_wording_discrepancy_retained": true,
+    "new_global_ready_roles": 0,
+    "global_install_performed": false
+}

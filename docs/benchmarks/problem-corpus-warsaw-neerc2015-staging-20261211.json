@@ -1,0 +1,27 @@
+{
+    "status": "combined-approved-scope-passed-global-verification-pending",
+    "global_manifest_before_sha256": "da43d4179de32529e28520913061e27aa870f09956681de412203ff4c1dc50e7",
+    "approved_statement_roles": 22,
+    "combined_expected_global_manifest_sha256": "b749a4e75efaf2a5745fbea38a14b3c23a4db2f4344ec479ec58964210be9438",
+    "combined_scope_report": {
+        "status": "combined-approved-publication-scope-export-check-and-composition-passed",
+        "components": 2,
+        "approved_roles": 22,
+        "new_approvals_granted": 0,
+        "expected_manifest_sha256": "b749a4e75efaf2a5745fbea38a14b3c23a4db2f4344ec479ec58964210be9438",
+        "new_global_ready_roles": 0,
+        "checked_scoped_manifest_sha256": "15efb3f3b9796a6bab5014f874290b625342309118781eb78a9135d417f78ca7",
+        "expected_scoped_serialization_sha256": "be07b01f706ee844fd9e21ac62e6905d5a85828aafafec9e4dc8f275ef370ee3",
+        "scope_values_identical_to_component_composition": true,
+        "global_install_performed": false,
+        "all_PDF_slots_and_unrelated_roles_preserved": true
+    },
+    "native_PDF_slots_unchanged": 38,
+    "new_global_ready_roles": 0,
+    "native_SVG_placements": 38,
+    "editable_math_expressions": 649,
+    "sample_cases": 34,
+    "NEERC2015_Jump_status": "partial",
+    "focused_tests_passed": 57,
+    "global_install_performed": false
+}

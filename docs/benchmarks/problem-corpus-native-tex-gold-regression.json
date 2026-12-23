@@ -1,0 +1,106 @@
+{
+    "status": "differences-require-review",
+    "kind": "fresh-native-TeX-conversion-against-previously-approved-Markdown",
+    "records": [
+        {
+            "index": "E",
+            "problem_id": "8c73c19f-00ba-4ea1-9b68-db99dccf207b",
+            "native_source_sha256": "6a686550585d3524d6f0382e38e568ca73b640baa8bda875bb876747e878e5be",
+            "approved_whole_Markdown_sha256": "9ab34f58ff72e3a50a11d9e8ae998b11e6ba08cc58cb8351e970f8b939889ae4",
+            "converted_Markdown_sha256": "32b5436e69aa0d9edd389c37ef35719199a076fdf537e4b6cfcfe21af2bbb739",
+            "prose_word_tokens_identical": false,
+            "ordered_math_equal_under_listed_spacing_and_notation_normalization": false,
+            "math_expressions": 16,
+            "all_sample_rows_and_tokens_identical": true,
+            "source_sample_cases": 1,
+            "prose_differences": [
+                {
+                    "operation": "delete",
+                    "native": [
+                        "MATH"
+                    ],
+                    "reviewed": []
+                },
+                {
+                    "operation": "delete",
+                    "native": [
+                        "team"
+                    ],
+                    "reviewed": []
+                },
+                {
+                    "operation": "replace",
+                    "native": [
+                        "output"
+                    ],
+                    "reviewed": [
+                        "it",
+                        "must",
+                        "specify"
+                    ]
+                }
+            ],
+            "approved_math_expressions": 15,
+            "math_differences": [
+                {
+                    "operation": "delete",
+                    "native": [
+                        "n"
+                    ],
+                    "approved": []
+                }
+            ],
+            "status": "needs-review"
+        },
+        {
+            "index": "F",
+            "problem_id": "71043492-8201-40cc-8a16-2f82d4e91c47",
+            "native_source_sha256": "5e6744e24c698a7ed533640fe398f1d7bcdb04b4d4d87355d21a731bd86d2447",
+            "approved_whole_Markdown_sha256": "4bb6c01d73299459654638ec11df167ced200ebc60c5498b992b451a5fec82d6",
+            "converted_Markdown_sha256": "59e491f2577873e2327f67f73ed3cc4ba356fe824d658a7af9931cad50ade2c4",
+            "prose_word_tokens_identical": true,
+            "ordered_math_equal_under_listed_spacing_and_notation_normalization": true,
+            "math_expressions": 32,
+            "all_sample_rows_and_tokens_identical": true,
+            "source_sample_cases": 3,
+            "prose_differences": [],
+            "approved_math_expressions": 32,
+            "math_differences": [],
+            "status": "passed"
+        },
+        {
+            "index": "H",
+            "status": "queued-unsupported-native-source-profile",
+            "native_source_sha256": "a1d3556db2ffce08ea7fd09259803594bee315d3e5a81e3379bb0bf21c72690f",
+            "approved_whole_Markdown_sha256": "7f43a4c17d3ac9501ebb5a4fdc1505360a68396d715f051d84583b0369815ae4",
+            "exception": "Unreviewed native prose command or environment: cal, chr, ex, h, m, mbox, newcommand",
+            "source_content_silently_discarded": false
+        },
+        {
+            "index": "I",
+            "problem_id": "22b471cf-9e0f-47bf-b941-63bedd365f32",
+            "native_source_sha256": "217bedfae08babac04be2ec15d0e890f9cf5b3c89c372824d6e2dea8c2123f6c",
+            "approved_whole_Markdown_sha256": "7b49d15400d5fd8a6a3ca43953e58b72da5e69b736ea262bcfa4046781c6ec6d",
+            "converted_Markdown_sha256": "67865795c38cb0a935d25656d3d7512adf6489be777dd7c6695f140b0cede15a",
+            "prose_word_tokens_identical": true,
+            "ordered_math_equal_under_listed_spacing_and_notation_normalization": true,
+            "math_expressions": 26,
+            "all_sample_rows_and_tokens_identical": true,
+            "source_sample_cases": 1,
+            "prose_differences": [],
+            "approved_math_expressions": 26,
+            "math_differences": [],
+            "status": "passed"
+        }
+    ],
+    "source_archive_sha256": "a45f7bc5a422cf11742890c9bc7d9434f4a56288900bf7e06205a0683b05a2c4",
+    "converter_implementation_sha256": "3695fdb007b211cbc49a031b648f90962d1ab06e17d98bc3bed672bf41ae75b0",
+    "new_ready_roles": 0,
+    "converter_model_calls": 0,
+    "converter_network_requests": 0,
+    "scope_limitations": [
+        "Four text/math/sample statement units; native figure bindings are tested separately.",
+        "Prose comparison normalizes Unicode and compares word tokens; punctuation and typography require source/render review.",
+        "Math comparison normalizes spacing, leq/geq aliases, literal ellipses, single-character script braces and single-letter font arguments; it is not a general algebraic equivalence proof."
+    ]
+}

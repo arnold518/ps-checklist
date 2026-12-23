@@ -1,0 +1,20 @@
+{
+    "status": "reviewed-Markdown-closed-scope-export-check-and-preservation-passed",
+    "counts": {
+        "contest_editorial_pdf": 1,
+        "contest_statement_pdf": 1,
+        "markdown_editorial_pending": 13,
+        "markdown_statement_ready": 13,
+        "problem_statement_pdf": 13
+    },
+    "new_scoped_ready_roles": 13,
+    "new_global_ready_roles": 0,
+    "PDF_slots_checked": 15,
+    "reviewed_pdf_transcriptions": 13,
+    "all_native_PDF_slots_unchanged": true,
+    "all_unrelated_roles_and_metadata_unchanged": true,
+    "global_install_performed": false,
+    "approval_sha256": "257785b690087abe569421c327ec7ba2ac9eafb3ddb67fee7dc2dfebe3c5e57a",
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

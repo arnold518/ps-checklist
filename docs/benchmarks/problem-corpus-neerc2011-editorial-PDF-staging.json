@@ -1,0 +1,955 @@
+{
+    "status": "twelve-native-editorial-PDFs-staged-awaiting-archival-and-global-integration",
+    "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+    "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+    "source_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+    "complete_source_pages_actually_viewed": 13,
+    "source_page_coverage": [
+        {
+            "page": 1,
+            "context": true,
+            "actually_viewed": true,
+            "printed_title": "NEERC 2011 Problem Review",
+            "printed_credit": "© Roman Elizarov"
+        },
+        {
+            "page": 2,
+            "problem_id": "d8035376-2b80-40a4-8f9f-5a356ee0afcd",
+            "heading": "A. ASCII Area",
+            "actually_viewed": true
+        },
+        {
+            "page": 3,
+            "problem_id": "68976418-40df-4f52-a98a-1cac6b47f3ed",
+            "heading": "B. Binary Encoding",
+            "actually_viewed": true
+        },
+        {
+            "page": 4,
+            "problem_id": "0dabad7a-b88c-4233-a6fc-88080b9a91b3",
+            "heading": "C. Caption",
+            "actually_viewed": true
+        },
+        {
+            "page": 5,
+            "problem_id": "17c914e2-a8b1-4943-ae6c-bce0572d8bd2",
+            "heading": "D. Dictionary Size",
+            "actually_viewed": true
+        },
+        {
+            "page": 6,
+            "problem_id": "53d33577-f28a-4704-aefd-f5f908f1168f",
+            "heading": "E. Eve",
+            "actually_viewed": true
+        },
+        {
+            "page": 7,
+            "problem_id": "91f15754-d669-4fc3-b45f-7f00c0eccef0",
+            "heading": "F. Flights",
+            "actually_viewed": true
+        },
+        {
+            "page": 8,
+            "problem_id": "8e797bad-463b-4e1f-8ea7-018bc17520f4",
+            "heading": "G. GCD Guessing Game",
+            "actually_viewed": true
+        },
+        {
+            "page": 9,
+            "problem_id": "cac7f215-3928-48d3-ba86-fa176103bd92",
+            "heading": "H. Huzita Axiom 6",
+            "actually_viewed": true
+        },
+        {
+            "page": 10,
+            "problem_id": "d6749dd1-e1ce-4bfe-abd6-7211012cdd7f",
+            "heading": "I. Interactive Permutation Guessing",
+            "actually_viewed": true
+        },
+        {
+            "page": 11,
+            "problem_id": "b783afc6-460f-4831-8593-70764be1cc1b",
+            "heading": "J. Journey",
+            "actually_viewed": true
+        },
+        {
+            "page": 12,
+            "problem_id": "af60a247-6055-45c0-9e49-61076a9c7b3b",
+            "heading": "K. Kingdom roadmap",
+            "actually_viewed": true
+        },
+        {
+            "page": 13,
+            "problem_id": "c83ee60b-7200-490d-a47a-ca388287e059",
+            "heading": "L. Lanes",
+            "actually_viewed": true
+        }
+    ],
+    "records": [
+        {
+            "index": "A",
+            "problem_id": "d8035376-2b80-40a4-8f9f-5a356ee0afcd",
+            "title": "ASCII Area",
+            "heading": "A. ASCII Area",
+            "locator": {
+                "pages": [
+                    2,
+                    2
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 26,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    344.1600036621094,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "eb675fb8fc704a77e12b055a661390bbb37ea023de44c7cff033765b36313e96",
+                "source_page_png_sha256": "5e956fdd37409c98acc4231f6bcb2d4421ae7e13ee58373c1f6472abc7bb5b95",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "f789fd2dfe9bdf0fc2c67c7ea26a1c4c04cd5c56498ec594c1d76f48a6c5080b",
+                "native_statement_heading": "Problem A. ASCII Area"
+            },
+            "staged_PDF": "staged-pdfs/problems/d8035376-2b80-40a4-8f9f-5a356ee0afcd.editorial.pdf",
+            "PDF_sha256": "b98635e5a7536e7bd9798a797730fa8ed294fc7aa4e715c10894c495207e5b58",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 2,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "B",
+            "problem_id": "68976418-40df-4f52-a98a-1cac6b47f3ed",
+            "title": "Binary Encoding",
+            "heading": "B. Binary Encoding",
+            "locator": {
+                "pages": [
+                    3,
+                    3
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 30,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    451.44000244140625,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "db1b74b4ae203c57587df9c8cd94e22571ff29d74fa5a7c329c30570e77ae875",
+                "source_page_png_sha256": "757366b99c2e2514dd69538b34c4e9c07014cbe3009d3ecf4d0638ae7c800c45",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "bd5e8f8862991df5e66a844be2b3af8c785bde3f5cb4ece7ab9eec0e833c9718",
+                "native_statement_heading": "Problem B. Binary Encoding"
+            },
+            "staged_PDF": "staged-pdfs/problems/68976418-40df-4f52-a98a-1cac6b47f3ed.editorial.pdf",
+            "PDF_sha256": "1ef7206228aa024e2e270698bf0a02224c67444e840bed6839135e95730c8108",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 3,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "C",
+            "problem_id": "0dabad7a-b88c-4233-a6fc-88080b9a91b3",
+            "title": "Caption",
+            "heading": "C. Caption",
+            "locator": {
+                "pages": [
+                    4,
+                    4
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 34,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    293.3999938964844,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "5b677ced43aae2aa32590a33f80beb67f8683be67bed8785c2445aa36c3c1146",
+                "source_page_png_sha256": "0344753cb0551b7b18fdddd6deac735bf8ea1fe8de7324c66052dd18420827cb",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "e538300d7518c483e887ba5eac7bf0b1a77a636411ef64d7e70789e2e3591111",
+                "native_statement_heading": "Problem C. Caption"
+            },
+            "staged_PDF": "staged-pdfs/problems/0dabad7a-b88c-4233-a6fc-88080b9a91b3.editorial.pdf",
+            "PDF_sha256": "a4c33839241e31a02948f7d6bb4b54119c09738a4c7920ce62de84016b772f06",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 4,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "D",
+            "problem_id": "17c914e2-a8b1-4943-ae6c-bce0572d8bd2",
+            "title": "Dictionary Size",
+            "heading": "D. Dictionary Size",
+            "locator": {
+                "pages": [
+                    5,
+                    5
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 38,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    436.67999267578125,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "cb30b1e0811f7d0b900dde7684ad182816c46ea5a86735806e6fd34765e183f5",
+                "source_page_png_sha256": "06a0f63e4ccddbcdb6391248f9f54a34b9f0fe58634b9110507650690af0cf8f",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "34635a77410e707ac6a88fd07763c2f3e68ca611cc629958f40729a42cf97d4e",
+                "native_statement_heading": "Problem D. Dictionary Size"
+            },
+            "staged_PDF": "staged-pdfs/problems/17c914e2-a8b1-4943-ae6c-bce0572d8bd2.editorial.pdf",
+            "PDF_sha256": "b6ad3948afebd18317c22d410684b0df607cec536103af152021feff97817521",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 5,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "E",
+            "problem_id": "53d33577-f28a-4704-aefd-f5f908f1168f",
+            "title": "Eve",
+            "heading": "E. Eve",
+            "locator": {
+                "pages": [
+                    6,
+                    6
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 42,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    198.36000061035156,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "5f3374914fb7582583769cbee5dd7a0b00dedeaec8e32b26b302f32085f7d1cb",
+                "source_page_png_sha256": "a34594d02f6702287446cc496288db174e0136d13b04f3a35e70eeffcedb8412",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "f35ad94d547572a47d128dbe0c04bb2ed1d9b0507de563321913ba54bef106a9",
+                "native_statement_heading": "Problem E. Eve"
+            },
+            "staged_PDF": "staged-pdfs/problems/53d33577-f28a-4704-aefd-f5f908f1168f.editorial.pdf",
+            "PDF_sha256": "fe72e462b1b818dced6613056c7ebb7091f2f7070c0eb1420b1de4d9a108f810",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 6,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "F",
+            "problem_id": "91f15754-d669-4fc3-b45f-7f00c0eccef0",
+            "title": "Flights",
+            "heading": "F. Flights",
+            "locator": {
+                "pages": [
+                    7,
+                    7
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 46,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    265.32000732421875,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "f687f7b86792d49426cae4071612332f6540f539ebbf358cd36efccc8f896ab7",
+                "source_page_png_sha256": "0a30be57c968779da3f35079367ecb8b221681e2ac3aff7613d7e68848f8bbda",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "73e2b385de960f9fd89aaa8006c9298f36ab3d1f9305eb444e85df49ca3b6da1",
+                "native_statement_heading": "Problem F. Flights"
+            },
+            "staged_PDF": "staged-pdfs/problems/91f15754-d669-4fc3-b45f-7f00c0eccef0.editorial.pdf",
+            "PDF_sha256": "47d2f1ca43d5d2d4c142b631f521aa7a79ee544cc891069bd05cb4f7156d1b2f",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 7,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "G",
+            "problem_id": "8e797bad-463b-4e1f-8ea7-018bc17520f4",
+            "title": "GCD Guessing Game",
+            "heading": "G. GCD Guessing Game",
+            "locator": {
+                "pages": [
+                    8,
+                    8
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 50,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    550.4400024414062,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "b9aba0e67dac25b8635c312a770fbd79c30896d85f4a03a6c63db2abdca2bd0e",
+                "source_page_png_sha256": "82305f75f37e41cc8530b35333e7183272502b21859a1efe13289f99882fae35",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "e0367a7edde9792607a018db7ab84bdb4a2c45e7e5be6df6f1030c2630fe0fda",
+                "native_statement_heading": "Problem G. GCD Guessing Game"
+            },
+            "staged_PDF": "staged-pdfs/problems/8e797bad-463b-4e1f-8ea7-018bc17520f4.editorial.pdf",
+            "PDF_sha256": "ba2177c89dc002fa55845a9328e61461d915c7a6185057f3f9643d5d06f2d7c2",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 8,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "H",
+            "problem_id": "cac7f215-3928-48d3-ba86-fa176103bd92",
+            "title": "Huzita Axiom 6",
+            "heading": "H. Huzita Axiom 6",
+            "locator": {
+                "pages": [
+                    9,
+                    9
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 54,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    449.2799987792969,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "58e4a160c5508d693fa8401830c58c5da65afba1a46f0614f3d05e98fadc3361",
+                "source_page_png_sha256": "e3ab59e8ba8a332fa0b6fce2a4a15180518916d074e751c3f17eefefbfd745ee",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "6bc4656921993f35d25184f5139130d5ca532581e8d4f3667c2020fab6b67bd9",
+                "native_statement_heading": "Problem H. Huzita Axiom 6"
+            },
+            "staged_PDF": "staged-pdfs/problems/cac7f215-3928-48d3-ba86-fa176103bd92.editorial.pdf",
+            "PDF_sha256": "cc9f8ee3e92ffbccc48649b0b9ebd897b1d675a7fd00374d405df94952c8e516",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 9,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "I",
+            "problem_id": "d6749dd1-e1ce-4bfe-abd6-7211012cdd7f",
+            "title": "Interactive Permutation Guessing",
+            "heading": "I. Interactive Permutation Guessing",
+            "locator": {
+                "pages": [
+                    10,
+                    10
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 58,
+                "box": [
+                    18.0,
+                    31.680004119873047,
+                    708.8400268554688,
+                    92.8800048828125
+                ],
+                "image_stream_sha256": "5471948b337f3b4d62cc99fa872055f2dee10f2136b6bb50c7b66ec897fcdb93",
+                "source_page_png_sha256": "de2aa3c5b0502310752a41831b27422ae67b09177774c87a75eff6dfda5d6d26",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "d60ccaf1579a9242b61d296dfa963cd37392d916515076f7831444e1d021f094",
+                "native_statement_heading": "Problem I. Interactive Permutation Guessing"
+            },
+            "staged_PDF": "staged-pdfs/problems/d6749dd1-e1ce-4bfe-abd6-7211012cdd7f.editorial.pdf",
+            "PDF_sha256": "da56a13e28b8c14842717aa0b47a755bc175ebcf32ab9722bb599b091b6f5ff8",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 10,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "J",
+            "problem_id": "b783afc6-460f-4831-8593-70764be1cc1b",
+            "title": "Journey",
+            "heading": "J. Journey",
+            "locator": {
+                "pages": [
+                    11,
+                    11
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 62,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    272.8800048828125,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "a82bb74c0f79398f5a154bee3dc3e7d60eb677148ec3d63ed591d8dcb76e8ed0",
+                "source_page_png_sha256": "57eb619dbd59ff997f0432b17b8aeeed9a80a90ffea1efb7db82ca546634347d",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "64b8780527e330b8e956baae927913aa740901c0e0799d20dddce2c9e79ee171",
+                "native_statement_heading": "Problem J. Journey"
+            },
+            "staged_PDF": "staged-pdfs/problems/b783afc6-460f-4831-8593-70764be1cc1b.editorial.pdf",
+            "PDF_sha256": "4611fddd20733c5c2c8c571a64f87ff5b189f8bd90a44e0ba697429c0f5b1476",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 11,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "K",
+            "problem_id": "af60a247-6055-45c0-9e49-61076a9c7b3b",
+            "title": "Kingdom roadmap",
+            "heading": "K. Kingdom roadmap",
+            "locator": {
+                "pages": [
+                    12,
+                    12
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 66,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    505.79998779296875,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "79e28ebd96074ce2c272e66d2f57ca555dfcf43690e0eccc0755a3d6045e0668",
+                "source_page_png_sha256": "0f48f31d65664a551559df8cbfdd50b09b5be84445f5e64eb30953ddd785d1a5",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "6815821d85ac64650d98dc1c7094f9d36e50a40e5ea753f1cbfda8e7dff84d71",
+                "native_statement_heading": "Problem K. Kingdom Roadmap"
+            },
+            "staged_PDF": "staged-pdfs/problems/af60a247-6055-45c0-9e49-61076a9c7b3b.editorial.pdf",
+            "PDF_sha256": "8a811260beccf3588e21928f927c8fbc6b8df7e7a081e775cd4fee96028dcace",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 12,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        },
+        {
+            "index": "L",
+            "problem_id": "c83ee60b-7200-490d-a47a-ca388287e059",
+            "title": "Lanes",
+            "heading": "L. Lanes",
+            "locator": {
+                "pages": [
+                    13,
+                    13
+                ],
+                "context_pages": [
+                    [
+                        1,
+                        1
+                    ]
+                ]
+            },
+            "native_heading_binding": {
+                "xref": 70,
+                "box": [
+                    15.84000015258789,
+                    28.44001007080078,
+                    245.87998962402344,
+                    95.04000854492188
+                ],
+                "image_stream_sha256": "c174856737dcfce4c8ee3a54882dc91c8f89d7fcd83c20990300dd9fc2daee99",
+                "source_page_png_sha256": "94f4eefee1e50d687dee52b446671e714c95d11de91d04c03ce6f2bbec96ff84",
+                "heading_actually_viewed": true,
+                "native_statement_PDF_sha256": "59894348b8db81d5ebc2da41a32b658e64d8a8cac569bd660372747ebf6e7259",
+                "native_statement_heading": "Problem L. Lanes"
+            },
+            "staged_PDF": "staged-pdfs/problems/c83ee60b-7200-490d-a47a-ca388287e059.editorial.pdf",
+            "PDF_sha256": "c732d2e9f2c4f2e602544a223cfd4e45b38dc07bc5ece052edddd65a69ad8b66",
+            "checks": [
+                {
+                    "region": {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                },
+                {
+                    "region": {
+                        "page": 13,
+                        "box": [
+                            0.0,
+                            0.0,
+                            720.0,
+                            540.0
+                        ]
+                    },
+                    "all_native_ink_and_images_retained": true,
+                    "native_comparison_passed": true
+                }
+            ],
+            "source_PDF_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "Markdown_ready": false
+        }
+    ],
+    "staged_problem_PDFs": 12,
+    "full_page_comparisons_passed": 24,
+    "native_heading_bitmaps_preserved": true,
+    "shared_credit_cover_preserved_in_every_excerpt": true,
+    "heading_identity_established_by_source_visual_review": true,
+    "order_alone_used_for_identity": false,
+    "canonical_writes": 0,
+    "new_global_PDFs": 0,
+    "new_ready_roles": 0,
+    "archival_registration_pending": true,
+    "interactive_AI_source_review_uses_tokens": true,
+    "source_acquisition": {
+        "index_url": "https://nerc.itmo.ru/archive/2011.html",
+        "index_sha256": "c2faa137ca58fa14f84bbba75047fd27b67b1f3e168449a545913b73c7297b1a",
+        "candidate_links": [
+            {
+                "url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+                "label": "Analysis presentation"
+            }
+        ],
+        "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+        "sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+        "bytes": 507113,
+        "pages": 13,
+        "page_text_summaries": [
+            {
+                "page": 1,
+                "text": "NEERC 2011 \u000bProblem Review\n© Roman Elizarov \n"
+            },
+            {
+                "page": 2,
+                "text": "Scan the picture top-to-bottom, left-to right \nCount the number of „\\‟ and „/‟: \n◦If even, we‟re outside the polygon \n◦If odd, we‟re insid"
+            },
+            {
+                "page": 3,
+                "text": "Find the smallest n, such that: m <= 2n \nNow k = 2n – m, is the number of “unused” \ncodes compared to binary encoding \n◦k is exactly the m"
+            },
+            {
+                "page": 4,
+                "text": "Precompute the following costs: \n◦ e[i,j] – the cost of placing i-th letter of new text \nstarting from horizontal position j on the caption"
+            },
+            {
+                "page": 5,
+                "text": "Build a two tries: \n◦all words in a dictionary (trie of prefixes) \n◦all words in a dictionary in reverse order (trie of \nsuffixes in revers"
+            },
+            {
+                "page": 6,
+                "text": "Analyze which matrilineal family each \nindividual belongs to (the information about \nfathers should be ignored) \nA family is either sequen"
+            },
+            {
+                "page": 7,
+                "text": "Create a data structure with a “skyline” of \nparabolas (list of intervals) \nBuild trivial skyline for each missile \nRecursively merge tho"
+            },
+            {
+                "page": 8,
+                "text": "The hardest number to guess is 1 \n◦All answers are 1. All other possible numbers have to be \neliminated by questioning \nFor each prime num"
+            },
+            {
+                "page": 9,
+                "text": "For a point and a line, define a family of possible \nfolds that place this point onto this line \nparameterized by some real t.  \n◦Write an "
+            },
+            {
+                "page": 10,
+                "text": "Pick a permutation p and a number i \n◦Now try all possible positions for i in p \n◦On some of them the longest common subsequence \nhas the l"
+            },
+            {
+                "page": 11,
+                "text": "For each pair (Fi, d), where d defines one of 4 \ndirections, recursively find: \n◦Direction after executing Fi \n◦(dx, dy) - position shift a"
+            },
+            {
+                "page": 12,
+                "text": "The graph is a tree. We shall connect each \nleaf to some other leaf, so that there are no \nbridges. \nHang the tree by non-leaf node and \nr"
+            },
+            {
+                "page": 13,
+                "text": "Model left-to-right traffic assuming t = m \n◦Now move t to t-1 (reverse lane earlier) \n◦Having one more queued car at time moment t-1, \nfin"
+            }
+        ],
+        "previous_scan_missed_analysis_anchor": true,
+        "new_global_PDF_slots": 0,
+        "new_ready_roles": 0
+    },
+    "source_mapping_report_sha256": "0e260d9f1f535257fb5d66133e83b1c174915a1ad639854b9bd6fc5baeb7363e",
+    "full_goal_active": true,
+    "full_goal_complete": false
+}

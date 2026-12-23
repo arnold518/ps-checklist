@@ -1,0 +1,25 @@
+{
+    "status": "thirteen-new-editorial-PDF-contest-pilot-export-and-check-passed",
+    "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+    "counts": {
+        "contest_editorial_pdf": 1,
+        "contest_statement_pdf": 1,
+        "markdown_editorial_partial": 13,
+        "markdown_statement_partial": 13,
+        "problem_editorial_pdf": 13,
+        "problem_statement_pdf": 13
+    },
+    "PDF_slots_checked": 28,
+    "all13native_editorial_PDFs_match_independently_compared_staging": true,
+    "all13statement_materials_and_bodies_and_root_metadata_unchanged": true,
+    "both_original_contest_PDFs_unchanged": true,
+    "editorial_book_order_and_coverage_verified_in_scoped_export": true,
+    "Markdown_kept_partial": 26,
+    "native42region_comparisons_reused": true,
+    "new_checker_page_comparisons": 0,
+    "model_calls": 0,
+    "global_manifest_sha256_unchanged": "82d67ad534b6dde26960c9bd604864ba8b0de08365c11a8d667192e79071bc07",
+    "global_install_performed": false,
+    "full_goal_active": true,
+    "full_goal_complete": false
+}
