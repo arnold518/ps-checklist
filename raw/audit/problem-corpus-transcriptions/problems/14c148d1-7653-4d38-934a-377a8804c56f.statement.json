@@ -1,0 +1,94 @@
+{
+    "schema_version": 1,
+    "problem_id": "14c148d1-7653-4d38-934a-377a8804c56f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2426&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "03311d4c-0229-480c-b555-d6ba4d713339",
+        "source_sha256": "fb6b96f8997e322b6cfe6f5d9e21d2cf4eee30873e3fa8730bea73576121563d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "106e7433-19e9-58b2-86d6-bf17c8889321",
+        "locator": null
+    },
+    "pdf_sha256": "fb6b96f8997e322b6cfe6f5d9e21d2cf4eee30873e3fa8730bea73576121563d",
+    "markdown_sha256": "2cf25b827ec601cb1b17d1c1fef9985ecc3a588c5fd3a0d3312f268b07648e6d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2426&type=statement",
+            "source_sha256": "fb6b96f8997e322b6cfe6f5d9e21d2cf4eee30873e3fa8730bea73576121563d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2426&type=statement",
+            "source_sha256": "fb6b96f8997e322b6cfe6f5d9e21d2cf4eee30873e3fa8730bea73576121563d",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1c4f73d4071618367941ce30627196dffb40e9dec77f388f1f0a7aa460480038.png",
+            "sha256": "1c4f73d4071618367941ce30627196dffb40e9dec77f388f1f0a7aa460480038",
+            "source_url": "https://qoj.ac/download.php?id=2426&type=statement",
+            "source_sha256": "fb6b96f8997e322b6cfe6f5d9e21d2cf4eee30873e3fa8730bea73576121563d",
+            "locator": {
+                "page": 2,
+                "box": [
+                    264,
+                    389,
+                    339,
+                    502
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The five-camera sample tree with edges 1–2, 1–3, 2–4 and 2–5; vertices 1 and 3 are dark, while vertices 2, 4 and 5 are white"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "organizer_publication": {
+        "official_url": "https://www.boi2021.de/wp-content/uploads/2021/04/statement-boi2021-2-xanadu-en.pdf",
+        "sha256": "fb6b96f8997e322b6cfe6f5d9e21d2cf4eee30873e3fa8730bea73576121563d",
+        "bytes": 57413,
+        "matches_cached_pdf_exactly": true
+    },
+    "review_notes": "Every physical and rendered statement page is reviewed against the organizer-identical native PDF. Preserve source wording, language, physical page breaks, mathematical indices and bounds, function type keywords and italic names, header/folio text, filenames, messages, source emphasis, scoring and partial-credit conditions. Per-page normalized prose, math identifiers/numbers, mathematical operators, punctuation and native bold/italic/typewriter glyph sequences are independently compared. Bold score digits retain editable MathML styling. All nine sample input/output pairs use a fixed-width glyph grid checked against independent table extraction, retaining exact visible whitespace. Three interaction tables retain all forty-five editable cells, source headers, empty cells, acceptance rows, API call order and return values. Sixteen logos and two source-bound vector diagrams retain labels, footprints, shading, geometry and provenance without clipped glyphs. All eight footnotes gain local navigation with statement-specific IDs; combined statement/editorial rendering checks uniqueness. Books retains the statement bounds 170 while its separately published editorial retains 200, and the statement sample grader explicitly does not validate impossible() answers. Printed wether, relative room order ambiguity, the separate 50-percent Servers and 60-percent Swaps partial-credit rules, and Xanadu prizes wording are preserved. API signatures and error/termination behavior are not rewritten. Source PDFs, all editorials and contest packets stay unchanged."
+}

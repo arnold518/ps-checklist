@@ -1,0 +1,130 @@
+{
+    "schema_version": 1,
+    "problem_id": "82b8252d-8517-4393-ae35-db5d3ca0677e",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d3cfa67c-5e8e-4a29-a1b8-5275b7ccd7eb",
+        "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "29e26184-bbc2-5e02-ab0a-ffa8d9ceea21",
+        "locator": {
+            "pages": [
+                12,
+                13
+            ],
+            "heading": "Kingdom Reunion"
+        }
+    },
+    "pdf_sha256": "a294d3702445b26a150967fe5bd05568f40a4b3228808d981b59164742a9358d",
+    "markdown_sha256": "4818187c5d9122a691574c87d3b4a5db3e33a6b74b13e7fbcee048b9ae3fa357",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d82ab84a0635a8f1a3b199915b84aa3a6b26e220c63f0e2cbfc2b6190f319bb6.svg",
+            "sha256": "d82ab84a0635a8f1a3b199915b84aa3a6b26e220c63f0e2cbfc2b6190f319bb6",
+            "source_url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+            "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+            "locator": {
+                "page": 13,
+                "box": [
+                    273,
+                    113,
+                    422,
+                    255
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "First sample: complete two hatched triangles and coordinate axes",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3242dbe98121be650ffa19d48579b316942c290a008a43b650a7ae6594f75327.svg",
+            "sha256": "3242dbe98121be650ffa19d48579b316942c290a008a43b650a7ae6594f75327",
+            "source_url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+            "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+            "locator": {
+                "page": 13,
+                "box": [
+                    290,
+                    296,
+                    404,
+                    432
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Second sample: self-intersecting boundary, isolated point and coordinate axes",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/742520a7aa967cbdbdf56011473b888e20ecbf7b4467819762c260f29a62fee8.svg",
+            "sha256": "742520a7aa967cbdbdf56011473b888e20ecbf7b4467819762c260f29a62fee8",
+            "source_url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+            "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+            "locator": {
+                "page": 13,
+                "box": [
+                    262,
+                    455,
+                    427,
+                    598
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Third sample: all three overlapping polygons, separate hatch/gray fills and coordinate axes",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a4c74d2ace33f69a9bf0cbf197f27c932234a4ee6974021ea183b56d75426b7a.svg",
+            "sha256": "a4c74d2ace33f69a9bf0cbf197f27c932234a4ee6974021ea183b56d75426b7a",
+            "source_url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+            "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+            "locator": {
+                "page": 13,
+                "box": [
+                    204,
+                    628,
+                    485,
+                    745
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Fourth sample: all three separated polygons, hatch/gray fills and coordinate axes",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Complete polygon validity/intersection/union conditions and ordered literal output strings checked.10^5coordinate bound, four exact sample pairs and all polygon diagrams retain axes, isolated points, hatch/gray fills and labels. Original with one the wording retained. All14nativePDFpages and17finalMathJaxpreviewpages inspected. Printed2012context, filenames, wording and source errors retained.",
+    "source_render_review": {
+        "render_report_sha256": "67b01389cecdebb9ab16af0c70abaec9d4bf1dab1c63c6d82839c6950e5e1aa0",
+        "native_comparison_sha256": "29e076b165bf928f5f493f0922a4d90d0fbcc7544aefb84a1ffb6a2b56076ccc",
+        "corrections_sha256": "f0a21e3da9f1cfaa6248ace9cb8395ffa8386a197f83cb43119886527cfa242d",
+        "native_sample_source_sha256": "d4354cd820d6e0b9e3a238a2c9715771d2bf26d3e4e95a24f7ab219f1e0c711f",
+        "native_source_pages": [
+            "4dfb4c887da54598150d125982f46e4d6678688813578d292172850d2852d1d3",
+            "595a5485572e4adde8e9460527af2ac03d22d77229c6f178f49c2bd3766fe2c1"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

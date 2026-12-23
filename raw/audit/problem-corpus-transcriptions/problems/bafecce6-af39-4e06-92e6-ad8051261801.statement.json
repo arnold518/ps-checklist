@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "bafecce6-af39-4e06-92e6-ad8051261801",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "d0587e27b53b77dc4236ee92e6cde94d9dc681ca81928539734af9edaa2c8f17",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10473&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "de17937e-3013-449e-9474-c84abd6b58b0",
+        "source_sha256": "d0587e27b53b77dc4236ee92e6cde94d9dc681ca81928539734af9edaa2c8f17",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": null
+    },
+    "markdown_sha256": "a2a2c97aa76ab25ce2dc1ee96e89956e69c6ce4140696ec5bf53d99bbeee1920",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff.png",
+            "sha256": "7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff",
+            "source_url": "https://qoj.ac/download.php?id=10473&type=statement",
+            "source_sha256": "d0587e27b53b77dc4236ee92e6cde94d9dc681ca81928539734af9edaa2c8f17",
+            "locator": {
+                "page": 1,
+                "box": [
+                    82,
+                    18,
+                    530,
+                    73
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2011 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Orlando ICPC 2011 logos"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/108a41b493f770fad90746294b35e6b171e56b78f98ea39c8496b52f59535281.png",
+            "sha256": "108a41b493f770fad90746294b35e6b171e56b78f98ea39c8496b52f59535281",
+            "source_url": "https://qoj.ac/download.php?id=10473&type=statement",
+            "source_sha256": "d0587e27b53b77dc4236ee92e6cde94d9dc681ca81928539734af9edaa2c8f17",
+            "locator": {
+                "page": 1,
+                "box": [
+                    184.0,
+                    303.90899658203125,
+                    428.0,
+                    502.90899658203125
+                ],
+                "archive_member": null,
+                "xref": 11
+            },
+            "alt": "Original complete Trash Removal illustration, including all labels",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and current browser pages compared. The original 2011 World Finals publication header, problem letter, published English title and code, full body wording, mathematical bounds/indices, input/output rules, sample whitespace, figures and publication footers remain retained. All native nonspace glyphs are independently accounted once in editable text; source emphasis, mathematical italics and script offsets are checked. Computer Modern PDF text-layer errors are explicitly corrected to the printed symbols (56 less-or-equal signs, 9 multiplication signs and 8 right arrows across this batch), with glyph traces proving no mathematical symbols are lost as whitespace. All native image color/gray and separate alpha samples, compressed streams and source bounds remain retained; source vector graphics are checked separately. Catalog titles, including Korean and typographic-ligature variants, are preserved; the original English publication is identified by its problem letter/code/footer and exact catalog judge/download ID bindings. The original rotation/drop illustration and the emphasized instruction to round up to the next 1/100 are retained."
+}

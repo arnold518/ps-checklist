@@ -1,0 +1,74 @@
+{
+    "schema_version": 1,
+    "problem_id": "219c14bf-f22e-44a6-8ce7-543e8f656544",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/trains.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "40539b2783a9e3bd5ed711967f0241cb3026373066dfbd267b5f9db222c6d513",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f90d7830-fd34-514d-aa66-bfbb2449d87a",
+        "locator": {
+            "pages": [
+                1,
+                3
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/trains.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/219c14bf-f22e-44a6-8ce7-543e8f656544/editorial.json",
+            "sha256": "6e69fa1796a16c2780f3c3f4560779af941ac18eda1a4231db7376c696abcec3"
+        }
+    },
+    "pdf_sha256": "40539b2783a9e3bd5ed711967f0241cb3026373066dfbd267b5f9db222c6d513",
+    "markdown_sha256": "480a3d453d86ac7ffa461116f3afb8cd5e1466a2f4a46ae744801e7db363948b",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1b2f603f5d93025049bba52395bcc29aba0b783e862b1dbcf48f422e3f40390f.png",
+            "sha256": "1b2f603f5d93025049bba52395bcc29aba0b783e862b1dbcf48f422e3f40390f",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/trains.pdf",
+            "source_sha256": "40539b2783a9e3bd5ed711967f0241cb3026373066dfbd267b5f9db222c6d513",
+            "locator": {
+                "page": 1,
+                "box": [
+                    260,
+                    48,
+                    334,
+                    116
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI Lithuania 2024 logo"
+        }
+    ],
+    "source_links": {
+        "native_annotations": 0,
+        "internal_links": 0,
+        "native_uri_rectangles": 0,
+        "logical_external_links": 0,
+        "external_rectangle_groups": {},
+        "internal_anchor_counts": {},
+        "all_internal_targets_exist_once": true,
+        "wrapped_Picks_theorem_and_arxiv_URI_rectangles_collapsed_to_one_logical_link_each": true,
+        "records": []
+    },
+    "issues": [],
+    "review_notes": "Reviewed all three native BOI 2024 editorial pages. Source wording, apparent formula and grammar errors, credits, native title and day labels remain intact. Repeated publication headers and folios are represented once. Exact native vector-region renders preserve logos, diagrams, labels, colors and arrows with source URL, SHA-256 and physical page/box provenance. Prose, math identifiers/numbers and operator counts match an independent native glyph projection. Every formula typesets without MathML errors. Calligraphic collection I versus ordinary interval I, blackboard R, and native typewriter functions are checked separately. Jobs has an editable 22-cell table including the empty B(9) cell. Tiles has 21 editable algorithm rows with native indentation, numbered anchors and scope lines. Native footnote, algorithm, figure, line and bibliography references are checked separately. Credits with broken TeX accent mappings are decoded from the visible source glyphs. Original native PDFs and their unknown official/community classification remain unchanged."
+}

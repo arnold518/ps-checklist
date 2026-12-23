@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "5841f463-5b8e-4c4e-a609-94a6bd22d496",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12549&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "1979bdb7-2bc9-4fe0-994c-b26f9b52a456",
+        "source_sha256": "7f30a6a93f7f2a4d2a0db79e83f48087033135de9ada3ef1dd9739f8cc62792d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "7f30a6a93f7f2a4d2a0db79e83f48087033135de9ada3ef1dd9739f8cc62792d",
+    "markdown_sha256": "b01c4dbadbfde3220a27d4b777e903bb17d2ed1c755abb7952c74eef55bfb2a6",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/36fe6e763d57b3fe91393d1777fcae542a3b6388f5107ec36547bde32fcabb0a.svg",
+            "sha256": "36fe6e763d57b3fe91393d1777fcae542a3b6388f5107ec36547bde32fcabb0a",
+            "source_url": "https://qoj.ac/download.php?id=12549&type=statement",
+            "source_sha256": "7f30a6a93f7f2a4d2a0db79e83f48087033135de9ada3ef1dd9739f8cc62792d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    120,
+                    300,
+                    220,
+                    358
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The six numbered vertices of the first cactus",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/953332a068c2d41434b4ad62802e27468d768810fd3333f7e0d4d1999292d746.svg",
+            "sha256": "953332a068c2d41434b4ad62802e27468d768810fd3333f7e0d4d1999292d746",
+            "source_url": "https://qoj.ac/download.php?id=12549&type=statement",
+            "source_sha256": "7f30a6a93f7f2a4d2a0db79e83f48087033135de9ada3ef1dd9739f8cc62792d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    349,
+                    244,
+                    488,
+                    416
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All fifteen numbered vertices of the second cactus",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Cactus definition excludes loops and multiedges, all bounds and both path samples checked. The six-vertex and fifteen-vertex diagrams retain left/right order and every label. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "2635e725e2704429a65312a2a1a656167c4d3d9768256cba1948c8b0d220b789"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

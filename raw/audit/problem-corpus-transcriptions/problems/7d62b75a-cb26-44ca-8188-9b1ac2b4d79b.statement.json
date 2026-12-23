@@ -1,0 +1,64 @@
+{
+    "schema_version": 1,
+    "problem_id": "7d62b75a-cb26-44ca-8188-9b1ac2b4d79b",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12703&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e17eca92-8a8f-4120-a6dd-aeb5e3a4b61a",
+        "source_sha256": "962de1dcdbdd77b0c97631dc3ea46f762430a005527fe1835ef9a9bdb32fa8ef",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9cef8488-0d34-52bc-92dd-3fb245d6b52f",
+        "locator": null
+    },
+    "pdf_sha256": "962de1dcdbdd77b0c97631dc3ea46f762430a005527fe1835ef9a9bdb32fa8ef",
+    "markdown_sha256": "d59473b17e86cc798b741ffec93738cbb95a1855c8cc8623c7612e51353ec260",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8f5ab5067cf7644a9c219e7c2f3b02623b79e86bf4aef2effc7dbe5c812a0167.svg",
+            "sha256": "8f5ab5067cf7644a9c219e7c2f3b02623b79e86bf4aef2effc7dbe5c812a0167",
+            "source_url": "https://qoj.ac/download.php?id=12703&type=statement",
+            "source_sha256": "962de1dcdbdd77b0c97631dc3ea46f762430a005527fe1835ef9a9bdb32fa8ef",
+            "locator": {
+                "page": 1,
+                "box": [
+                    223,
+                    222,
+                    366,
+                    393
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete cactus with all fifteen vertex numbers and every edge",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Complete fifteen-label cactus, automorphism bijection/edge condition, prime-factor product with k and q_i indices, all bounds, three samples and full14! prime factorization checked. Source This graphs wording retained. All14 selected source pages and16 final preview pages inspected. Printed2013 context, file names, wording and source errors retained; no unprinted fields added.",
+    "source_render_review": {
+        "render_report_sha256": "92ffdf5132717a26786fda14f257a02eb2d08910d76b520dded3cac369e9c78c",
+        "native_comparison_sha256": "a6f02e0ea38ab71f54fdf2513653fb181493688d0baed89774bbb8c7e78a1cb4",
+        "corrections_sha256": "6fb48979b05d9891aaa351df97c56f955dd1954d8f8579ab007c9869ba50dc34",
+        "native_sample_profile_sha256": "8d70890d7ef45dd51927fd84682215e5c0fbbe13c9dcefb745dafc63f7dad896",
+        "native_source_pages": [
+            "4bfa398ca8fce1bb0a1dc154c475b89bce1b8015ceaf10e371b152ba53dbda15",
+            "0f132b703e37f085757353fd701ad6bd3f6178c612170bf74be7c9b1aa4373f1"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

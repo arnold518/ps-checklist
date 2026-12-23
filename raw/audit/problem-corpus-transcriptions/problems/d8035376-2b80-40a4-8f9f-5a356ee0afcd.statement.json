@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "d8035376-2b80-40a4-8f9f-5a356ee0afcd",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "0ec264f9-10c6-4d46-82e0-64becc5afee1",
+        "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+        "locator": {
+            "pages": [
+                1,
+                1
+            ],
+            "heading": "Problem A. ASCII Area"
+        }
+    },
+    "pdf_sha256": "f789fd2dfe9bdf0fc2c67c7ea26a1c4c04cd5c56498ec594c1d76f48a6c5080b",
+    "markdown_sha256": "2520f863c44ce638f43d99eecb1e880078c6a6d7e74b02b511e63a37a0a8cf2e",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/75ad0c6cc89fd936f669a30b1c23292a4f8afccb42fbc7746b13a66d6a550e32.svg",
+            "sha256": "75ad0c6cc89fd936f669a30b1c23292a4f8afccb42fbc7746b13a66d6a550e32",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+            "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    263,
+                    160,
+                    326,
+                    266
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete original ASCII cow illustration",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ca2e84565ebb1a2f6af26a97b636bb1deaa76537321b54d509ea66b494024dc2.svg",
+            "sha256": "ca2e84565ebb1a2f6af26a97b636bb1deaa76537321b54d509ea66b494024dc2",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+            "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    188,
+                    365,
+                    402,
+                    474
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete four-row ASCII polygon, conversion arrow, all grid lines and gray polygon fill",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Complete ASCII cow and four-row polygon, conversion arrow, gray fill and all grid lines retained. All eight literal backslash expansions and every sample character independently checked. Polygon uniqueness, no self-intersections/touches and both bounds checked. All sixteen selected source pages and seventeen final preview pages inspected; first ten final PNGs are byte-identical to the earlier inspected preview. Printed context, title, file names, headings, source wording and errors retained. Unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "1f436d12320cf9bb578a8826cf4c3952a18d518e572915eb088e0ef4c8d8bfaf",
+        "native_comparison_sha256": "655214b31d9c247c8545a3c6f88eb238c4c4f5a0515ea72be945742b712338c0",
+        "literal_data_comparison_sha256": "58cf43d1603ef69e09564f182d0cd2dba1af0e8e49cf4d32aa99e75b32ebc29b",
+        "source_profile_sha256": "2f1d415740fbaac4506fef14f4a1fa17f192abf2682ea73951be76390f66a99d",
+        "renderer_driver_sha256": "dbb78b51af017812c1412f78d5fced8c13c932839e1a228690773a24cc665bcd",
+        "native_source_pages": [
+            "f633b077d4e0447a3617c371344f6f6cfb39a2fa2f3bfe109e8bda439e208d76"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

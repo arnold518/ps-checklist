@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "problem_id": "36a86e9b-9228-4be5-85b6-2b06ddc9c45f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=18058&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "dfca25a4-fb68-46c6-afc2-06da12ec4e9e",
+        "source_sha256": "e2fe60a9f6a61fbee530cf92a244c2d837ec6cfc730394632b1ecd868de2c651",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8d03e891-f722-57a6-b943-184a0f639da4",
+        "locator": null
+    },
+    "pdf_sha256": "e2fe60a9f6a61fbee530cf92a244c2d837ec6cfc730394632b1ecd868de2c651",
+    "markdown_sha256": "134051f7f50f371ed9e7c06dd672baa9572a836bd7f6f4c385c99c5194352e07",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "review_notes": "Visually compared both complete PDF pages: publication header, register and operation limits, recursive input format, evaluation and register-reuse rules, sample files, both expression trees, cost equation, REGSCHECK correctness and error-message description, and printed pagination. Extractable text contains only diagram labels, so it cannot supply the statement. The named REGSCHECK program is mentioned by the paper; this transcription preserves that reference rather than claiming the program is packaged.",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/447b13b7beda521079363c59ec910f009dccaae60c42faf94e94149b4ba856ac.png",
+            "sha256": "447b13b7beda521079363c59ec910f009dccaae60c42faf94e94149b4ba856ac",
+            "source_url": "https://qoj.ac/download.php?id=18058&type=statement",
+            "source_sha256": "e2fe60a9f6a61fbee530cf92a244c2d837ec6cfc730394632b1ecd868de2c651",
+            "locator": {
+                "page": 2,
+                "box": [
+                    153,
+                    497,
+                    443,
+                    607
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two expression trees: operation costs on the left and node numbering on the right."
+        }
+    ],
+    "issues": []
+}

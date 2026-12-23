@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "32f81c70-d749-4dfc-a56a-3d64c24b2f51",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11785&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "66f459d2-f22a-494e-97ce-9589eacee045",
+        "source_sha256": "1c43a27b27ab603aac7c3d65477bc82ea835cf06a6988020c3c2ffe7fb58a325",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": null
+    },
+    "pdf_sha256": "1c43a27b27ab603aac7c3d65477bc82ea835cf06a6988020c3c2ffe7fb58a325",
+    "markdown_sha256": "9f406afe0d380f7243df9ff507d1fab5c6c8894be4ee80d1bf664f468b1672f5",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4deb96a7fa56bee01f0bb16ea3373ff933be92d325319b60ccd3868e3388d166.svg",
+            "sha256": "4deb96a7fa56bee01f0bb16ea3373ff933be92d325319b60ccd3868e3388d166",
+            "source_url": "https://qoj.ac/download.php?id=11785&type=statement",
+            "source_sha256": "1c43a27b27ab603aac7c3d65477bc82ea835cf06a6988020c3c2ffe7fb58a325",
+            "locator": {
+                "page": 1,
+                "box": [
+                    289,
+                    509,
+                    510,
+                    616
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Archery targets, shots and the complete coordinate axis",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Reviewed the complete selected native PDF pages, deterministic official TeX conversion and all seventeen combined rendered preview pages. Checked all formulas and source styles visually; literal prose and all nineteen input/output sample cases also pass row/token comparison. Eleven explicitly bound native SVG figures pass word/vector/bitmap crop guards and visual review, including all eleven Box nets and full coordinate axes. Preserved source quirks: Hack nine-line listing without a return, percent operators, interactive query formats and limits, Connections singular Example and Laminar Family strikethrough and original F_k notation. Native source archive alone did not establish PDF edition equivalence. Conversion/rendering use no model calls; interactive AI development and review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "archive_sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+        "member": "archive/archery/archery.tex",
+        "member_sha256": "662f8861dddc0629976910153936256445ca2735836fe9f9b205e0cb41ad1106",
+        "converter_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+        "conversion_receipt": {
+            "path": "native-tex-drafts/A.json",
+            "sha256": "d36174a64cbdb6244924dec80307aa7599ecf707744fdbf67ecab3b9c424115e"
+        },
+        "wording_comparison_sha256": "7a3ee8f9f76611197e4f2f913112c8ee8c06f705cf765a6f44a37d697ebc287b"
+    }
+}

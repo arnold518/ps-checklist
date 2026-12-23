@@ -1,0 +1,231 @@
+{
+    "schema_version": 1,
+    "problem_id": "a106895b-039e-40a8-9754-40875fc5a3b3",
+    "role": "editorial",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "497a401a-1995-43c6-b61f-a91b6930e402",
+        "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": {
+            "pages": [
+                8,
+                15
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "Problem G. Gomoku",
+            "navigation": "retained-source-named-beamer-v1",
+            "navigation_original_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44"
+        }
+    },
+    "pdf_sha256": "e9a14587df0525f5b24e128508ec227c2e234ce6f42a89fdc8d97c9c06409648",
+    "markdown_sha256": "a6090c92d8f9c9d5820e5063a255c5df4f49f1cc26026880944979175c3c6f6c",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ],
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0a672aeb59b85d116ed27b96f66543d6b9ec83896834d2efb33813cd84afbb2b.svg",
+            "sha256": "0a672aeb59b85d116ed27b96f66543d6b9ec83896834d2efb33813cd84afbb2b",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 8,
+                "box": [
+                    107,
+                    97.0,
+                    256,
+                    244.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 1, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1973bc8d0c88ca9aeccd2f54430c63680b6b58df1747ee4620c547a2645428fd.svg",
+            "sha256": "1973bc8d0c88ca9aeccd2f54430c63680b6b58df1747ee4620c547a2645428fd",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 9,
+                "box": [
+                    107,
+                    87.0,
+                    256,
+                    234.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 2, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6d0d246e4f91eb148a7a8c4409f544db5ad96b1af132735795bcb0ba36c75827.svg",
+            "sha256": "6d0d246e4f91eb148a7a8c4409f544db5ad96b1af132735795bcb0ba36c75827",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 10,
+                "box": [
+                    107,
+                    85.0,
+                    256,
+                    232.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 3, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa76cbe593c976eb710b46e69c5fb3866fb8b21113a9333123d95b92e22647ce.svg",
+            "sha256": "fa76cbe593c976eb710b46e69c5fb3866fb8b21113a9333123d95b92e22647ce",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 11,
+                "box": [
+                    107,
+                    85.0,
+                    256,
+                    232.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 4, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aa64927510afd9f06eab94cbfc01f16f5c4a7dd24fd4df8bb95c138aa0b4f7b.svg",
+            "sha256": "5aa64927510afd9f06eab94cbfc01f16f5c4a7dd24fd4df8bb95c138aa0b4f7b",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 12,
+                "box": [
+                    107,
+                    87.0,
+                    256,
+                    234.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 5, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9a2e8baeeaf46d69860c2d636b794d1ca1906ec589d3e1bc4f1dabda8020d84e.svg",
+            "sha256": "9a2e8baeeaf46d69860c2d636b794d1ca1906ec589d3e1bc4f1dabda8020d84e",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 13,
+                "box": [
+                    107,
+                    97.0,
+                    256,
+                    244.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 6, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c22bc4830551ccfd6d8c29b7be52f30aae427cb28d74c8e2f76163dd5b4ee53d.svg",
+            "sha256": "c22bc4830551ccfd6d8c29b7be52f30aae427cb28d74c8e2f76163dd5b4ee53d",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 14,
+                "box": [
+                    107,
+                    87.0,
+                    256,
+                    234.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 7, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/49a72b19dfa7382506de33c4b6878c487c035d552fedd25de9133d31f011f08f.svg",
+            "sha256": "49a72b19dfa7382506de33c4b6878c487c035d552fedd25de9133d31f011f08f",
+            "source_url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+            "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+            "locator": {
+                "page": 15,
+                "box": [
+                    107,
+                    105.0,
+                    256,
+                    252.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native Gomoku board state 8, including all coordinates and numbered stones.",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Native source pages and every final combined-preview page inspected. Exact title, author credit, date, source prose and printed errors retained. Nested bullets, editable mathematics, original native vector figures, labels, captions and all figure placement checked. A: floor/ceiling expressions and n-1 pair argument. B/D/I: complete vector, section and five-ship native figures with all labels. C: graph/range classes and source first-and-the-vertices wording. E: n^2/n FSM claims, all simulation/loop cases and printed FMS/stats in it first state. G: all eight native board states, coordinates and numbered stones; all continuations and final win heading. H: three full slides; printed d_i depth bound, arrow wording, positive delta in second summand, both Gamma recurrences and complexity claims. F/J/K: every native bullet and search/implementation instruction retained.",
+    "source_render_review": {
+        "source_scope_reconciliation": {
+            "all_problem_source_records_identical": true,
+            "all_complete_contest_records_identical": true,
+            "problems": 11,
+            "contests": 1,
+            "new_source_or_render_approvals_granted": 0
+        },
+        "source_scope_manifest_sha256": "ed5be8577ce9999ef7bb4c0fd1d8d66acc5bdf9f5449163f354372ed010de64d",
+        "native_conversion_sha256": "7ee9622e80fc2946f0d361981b4f8b48a7133161e65955f52bb2395e0ceacf66",
+        "native_content_comparison_sha256": "e0ea170c7b9764d7b75185d4311d84e8ae31f703fde6c639fd2785cabb109da8",
+        "native_source_review_sha256": "b525ea02677d9b835b2e5444b0ebdf30328f2c7563343c6d50705fa2cefa8a8b",
+        "native_source_PDF_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+        "render_report_sha256": "4e6988bfb0e638cfd846d04e45347082dcd043dc1907385f75f0180aad844fdf",
+        "viewed_preview_sha256": "f9a44aeebd4d94145de400c33a7db27618f42be19218c3ac123187b90f2d1651",
+        "source_profile_sha256": "f02ce15ed227130005c1846475474b0cb2c3f02626f5e097fa2044b9f43424d5",
+        "renderer_sha256": "d0d2083cd64dab799bbefbd7e7a23c147af41b2fa3975fd95488ba6aa6820a9f",
+        "source_and_render_review_uses_interactive_AI_tokens": true,
+        "converter_API_calls": 0
+    }
+}

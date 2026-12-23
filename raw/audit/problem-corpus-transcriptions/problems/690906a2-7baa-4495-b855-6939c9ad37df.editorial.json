@@ -1,0 +1,77 @@
+{
+    "schema_version": 1,
+    "problem_id": "690906a2-7baa-4495-b855-6939c9ad37df",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://sua.ac/wiki/2025-icpc-ecfinal/tutorial-sketch-zh.pdf",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "source_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 38,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 39,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 45,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                }
+            ]
+        }
+    },
+    "pdf_sha256": "81e7e19bbf233a23ad608eb0f30bd53e7bfc71227ada0547c29e1420592c0dc2",
+    "markdown_sha256": "a3dcf715ed0c4d42b5d5b565e238dc06f5e8c6a54bf820adda8a80882de57354",
+    "language": "zh-CN",
+    "task_mode": "interactive",
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected original PDF pages and actual Chromium body-page screenshots reviewed. Chinese prose and Chinese punctuation match the original on all 42 task slides; all 474 formulas rendered without errors and were visually compared. Running credits, H footnote, K complement bar and L native vector diagram are retained. Prose/math reflow and ordinary Markdown list styling are used; presentation gradients/bullet bitmaps remain in the original PDFs and pinned component inventory. Whole-page pixel identity between Markdown and PDF is not claimed. Source differences: The archived narrative says entire tree with n vertices; the current native booklet says entire graph. Both retain the same tree input contract. The native editorial complement bar, XOR, subscript-range notation and maximum-matching cut interpretation are retained. The statement is explicitly multi-pass and interactive. Its full prepare/play contract, random ordering, fixed shuffle and 50-test evaluation still need statement Markdown transcription. Native testing-tool retrieval was blocked by QOJ access; no testing tool has been recovered or executed. Exact current SUA publication/profile binding is now implemented and covered by its focused source/edition/excerpt tests; the scoped importer and independent checker still gate global installation.",
+    "all_source_CJK_text_checked_per_page": true,
+    "native_math_and_ascii_symbols_still_require_whole_rendered_visual_review": false,
+    "source_content_review_complete": true,
+    "rendered_native_body_pages_actually_reviewed": [
+        38,
+        39
+    ],
+    "status_not_ready_because_publication_binding_pending": false,
+    "publication_binding_profile": "sua-2025-ecfinal",
+    "publication_binding_sha256": "894461f5631bbcd840b434d925293a5435fb4758b90a42fe37ceb5ff5405041c"
+}

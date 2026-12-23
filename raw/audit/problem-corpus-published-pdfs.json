@@ -1,0 +1,3405 @@
+{
+    "schema_version": 1,
+    "sources": [
+        {
+            "binding_format": "boi-repository-pdf-v1",
+            "problem_id": "0c0b69dc-cdc6-47b0-92c4-2b1c25183035",
+            "contest_id": "f90d7830-fd34-514d-aa66-bfbb2449d87a",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2024/jobs.pdf",
+            "readme_file": "readme.md",
+            "year": 2024,
+            "day": 1,
+            "index": "A",
+            "catalog_title": "Jobs",
+            "catalog_lineup": [
+                "0c0b69dc-cdc6-47b0-92c4-2b1c25183035",
+                "d5e85a18-003a-462e-88a8-65f99c539fbc",
+                "219c14bf-f22e-44a6-8ce7-543e8f656544"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2024_day1.pdf",
+            "index_title": "Jobs",
+            "pdf_task": "Jobs",
+            "pages": 3,
+            "language": "en",
+            "kind": null,
+            "pdf_sha256": "a8e4c99044cda79ec007eabcd1e18bbbf5f5d60a31126b300af8fc8b8697be62",
+            "git_blob_sha1": "fa9bc19c8878c89e00f52e9d2e7080f64c94ce40",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "review_notes": "The pinned mirror README maps this exact year/day/task cell to this PDF. All three native PDF pages identify BOI 2024, the matching day and task; the text explains the published problem. The catalog title, index, complete day lineup and BOI archive statement URL are pinned. Fire is titled The Holy Fire in the native analysis; Wall is Flooding Wall in the catalog and PDF. The original publisher chain is not established here, so official/community classification stays unknown. Preserve all native bytes, figure/algorithm/citation/footnote links, references and source wording. The organizer solutions ZIP contains C++ implementations and is retained as separate discovery evidence, not substituted for an editorial."
+        },
+        {
+            "binding_format": "boi-repository-pdf-v1",
+            "problem_id": "d5e85a18-003a-462e-88a8-65f99c539fbc",
+            "contest_id": "f90d7830-fd34-514d-aa66-bfbb2449d87a",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2024/portal.pdf",
+            "readme_file": "readme.md",
+            "year": 2024,
+            "day": 1,
+            "index": "B",
+            "catalog_title": "Portal",
+            "catalog_lineup": [
+                "0c0b69dc-cdc6-47b0-92c4-2b1c25183035",
+                "d5e85a18-003a-462e-88a8-65f99c539fbc",
+                "219c14bf-f22e-44a6-8ce7-543e8f656544"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2024_day1.pdf",
+            "index_title": "Portal",
+            "pdf_task": "Portal",
+            "pages": 3,
+            "language": "en",
+            "kind": null,
+            "pdf_sha256": "148c27c458d10ea38306b0cd99bce128a9b750e9df0777b49c7add77772ae9f1",
+            "git_blob_sha1": "2d86fd35f094816e4d7f7738a2781d171eda1463",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "review_notes": "The pinned mirror README maps this exact year/day/task cell to this PDF. All three native PDF pages identify BOI 2024, the matching day and task; the text explains the published problem. The catalog title, index, complete day lineup and BOI archive statement URL are pinned. Fire is titled The Holy Fire in the native analysis; Wall is Flooding Wall in the catalog and PDF. The original publisher chain is not established here, so official/community classification stays unknown. Preserve all native bytes, figure/algorithm/citation/footnote links, references and source wording. The organizer solutions ZIP contains C++ implementations and is retained as separate discovery evidence, not substituted for an editorial."
+        },
+        {
+            "binding_format": "boi-repository-pdf-v1",
+            "problem_id": "219c14bf-f22e-44a6-8ce7-543e8f656544",
+            "contest_id": "f90d7830-fd34-514d-aa66-bfbb2449d87a",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2024/trains.pdf",
+            "readme_file": "readme.md",
+            "year": 2024,
+            "day": 1,
+            "index": "C",
+            "catalog_title": "Trains",
+            "catalog_lineup": [
+                "0c0b69dc-cdc6-47b0-92c4-2b1c25183035",
+                "d5e85a18-003a-462e-88a8-65f99c539fbc",
+                "219c14bf-f22e-44a6-8ce7-543e8f656544"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2024_day1.pdf",
+            "index_title": "Trains",
+            "pdf_task": "Trains",
+            "pages": 3,
+            "language": "en",
+            "kind": null,
+            "pdf_sha256": "40539b2783a9e3bd5ed711967f0241cb3026373066dfbd267b5f9db222c6d513",
+            "git_blob_sha1": "eb73a1f98ef6722abb1707ddccee8dfab71433b9",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "review_notes": "The pinned mirror README maps this exact year/day/task cell to this PDF. All three native PDF pages identify BOI 2024, the matching day and task; the text explains the published problem. The catalog title, index, complete day lineup and BOI archive statement URL are pinned. Fire is titled The Holy Fire in the native analysis; Wall is Flooding Wall in the catalog and PDF. The original publisher chain is not established here, so official/community classification stays unknown. Preserve all native bytes, figure/algorithm/citation/footnote links, references and source wording. The organizer solutions ZIP contains C++ implementations and is retained as separate discovery evidence, not substituted for an editorial."
+        },
+        {
+            "binding_format": "boi-repository-pdf-v1",
+            "problem_id": "956b84fa-5c5a-44b5-8495-8a57fa9c6071",
+            "contest_id": "5e9247eb-c8a8-5b64-8b0a-b8e03afb832d",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2024/fire.pdf",
+            "readme_file": "readme.md",
+            "year": 2024,
+            "day": 2,
+            "index": "A",
+            "catalog_title": "Fire",
+            "catalog_lineup": [
+                "956b84fa-5c5a-44b5-8495-8a57fa9c6071",
+                "e19b9f42-4a73-4db9-bff4-b041ba4152ce",
+                "03484205-5fc1-41aa-8319-4ea9bcadd42a"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2024_day2.pdf",
+            "index_title": "Fire",
+            "pdf_task": "The Holy Fire",
+            "pages": 3,
+            "language": "en",
+            "kind": null,
+            "pdf_sha256": "eafee0fd3ce2d765beae68948a50754d0ac49961ccfbda918c5de2c30242da23",
+            "git_blob_sha1": "38384ff7d04f01f9292d65ad8887f35024476f56",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "review_notes": "The pinned mirror README maps this exact year/day/task cell to this PDF. All three native PDF pages identify BOI 2024, the matching day and task; the text explains the published problem. The catalog title, index, complete day lineup and BOI archive statement URL are pinned. Fire is titled The Holy Fire in the native analysis; Wall is Flooding Wall in the catalog and PDF. The original publisher chain is not established here, so official/community classification stays unknown. Preserve all native bytes, figure/algorithm/citation/footnote links, references and source wording. The organizer solutions ZIP contains C++ implementations and is retained as separate discovery evidence, not substituted for an editorial."
+        },
+        {
+            "binding_format": "boi-repository-pdf-v1",
+            "problem_id": "e19b9f42-4a73-4db9-bff4-b041ba4152ce",
+            "contest_id": "5e9247eb-c8a8-5b64-8b0a-b8e03afb832d",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2024/tiles.pdf",
+            "readme_file": "readme.md",
+            "year": 2024,
+            "day": 2,
+            "index": "B",
+            "catalog_title": "Tiles",
+            "catalog_lineup": [
+                "956b84fa-5c5a-44b5-8495-8a57fa9c6071",
+                "e19b9f42-4a73-4db9-bff4-b041ba4152ce",
+                "03484205-5fc1-41aa-8319-4ea9bcadd42a"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2024_day2.pdf",
+            "index_title": "Tiles",
+            "pdf_task": "Tiles",
+            "pages": 3,
+            "language": "en",
+            "kind": null,
+            "pdf_sha256": "d50e63d0ac9f516fafb2d5f5767e973071e05d6cf4f702af31cf92f4704c50eb",
+            "git_blob_sha1": "9c7172f8cfda08a21fb5f5401dd03d4a2fc0206d",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "review_notes": "The pinned mirror README maps this exact year/day/task cell to this PDF. All three native PDF pages identify BOI 2024, the matching day and task; the text explains the published problem. The catalog title, index, complete day lineup and BOI archive statement URL are pinned. Fire is titled The Holy Fire in the native analysis; Wall is Flooding Wall in the catalog and PDF. The original publisher chain is not established here, so official/community classification stays unknown. Preserve all native bytes, figure/algorithm/citation/footnote links, references and source wording. The organizer solutions ZIP contains C++ implementations and is retained as separate discovery evidence, not substituted for an editorial."
+        },
+        {
+            "binding_format": "boi-repository-pdf-v1",
+            "problem_id": "03484205-5fc1-41aa-8319-4ea9bcadd42a",
+            "contest_id": "5e9247eb-c8a8-5b64-8b0a-b8e03afb832d",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2024/wall.pdf",
+            "readme_file": "readme.md",
+            "year": 2024,
+            "day": 2,
+            "index": "C",
+            "catalog_title": "Flooding Wall",
+            "catalog_lineup": [
+                "956b84fa-5c5a-44b5-8495-8a57fa9c6071",
+                "e19b9f42-4a73-4db9-bff4-b041ba4152ce",
+                "03484205-5fc1-41aa-8319-4ea9bcadd42a"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2024_day2.pdf",
+            "index_title": "Wall",
+            "pdf_task": "Flooding Wall",
+            "pages": 3,
+            "language": "en",
+            "kind": null,
+            "pdf_sha256": "03f9bfb4f73cf24b79b219bb45d708707342e2c90187357028936bde68488e00",
+            "git_blob_sha1": "596e77750f99b64b3e928aeab94e3e874f5807b6",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "review_notes": "The pinned mirror README maps this exact year/day/task cell to this PDF. All three native PDF pages identify BOI 2024, the matching day and task; the text explains the published problem. The catalog title, index, complete day lineup and BOI archive statement URL are pinned. Fire is titled The Holy Fire in the native analysis; Wall is Flooding Wall in the catalog and PDF. The original publisher chain is not established here, so official/community classification stays unknown. Preserve all native bytes, figure/algorithm/citation/footnote links, references and source wording. The organizer solutions ZIP contains C++ implementations and is retained as separate discovery evidence, not substituted for an editorial."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "55f0637c-1103-4ea7-855a-997a95371478",
+            "contest_id": "f9e048d5-da39-554c-92bc-f31e0f0f68d0",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2023/astronomer.pdf",
+            "readme_file": "readme.md",
+            "year": 2023,
+            "day": 1,
+            "index": "A",
+            "catalog_title": "Astronomer",
+            "catalog_lineup": [
+                "55f0637c-1103-4ea7-855a-997a95371478",
+                "219115b1-1ca0-4c45-b1d1-589382959ea6",
+                "202daec3-97f0-4f49-ad10-6b2c60e64367"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2023_day1.pdf",
+            "index_title": "Astronomer",
+            "pages": 16,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "beamer-presentation-v1",
+            "pdf_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "git_blob_sha1": "23ac8ef346515a054029a3bf0e285da776dd463b",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-slides",
+                "statement_url": "https://qoj.ac/download.php?id=8266&type=statement",
+                "statement_sha256": "793afab99fd22f87631ab0ebf33b2bd3b498272c42a31ebb0cb7b637779f5673",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8349914550781,
+                            272.1260070800781
+                        ],
+                        "text": "Astronomer Solution Sketch"
+                    },
+                    {
+                        "page": 2,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8349914550781,
+                            272.1260070800781
+                        ],
+                        "text": "minimum cost"
+                    }
+                ],
+                "differences": [],
+                "notes": "The slides explain exactly the published k-star circle objective: shifting the center costs s times its distance from the origin and radius r costs t times r. All 16 build pages, diagrams, portrait, credits and navigation are retained."
+            },
+            "review_notes": "The slides explain exactly the published k-star circle objective: shifting the center costs s times its distance from the origin and radius r costs t times r. All 16 build pages, diagrams, portrait, credits and navigation are retained. The pinned README year/day/task cell, Git revision/tree/blob, exact catalog title/index/three-task lineup and catalogued BOI statement publication are checked. All native pages were visually inspected. These sources lack uniform BOI year/day/task headers, so separate native anchors and a hash-bound comparison against the published statement are required. Original publisher provenance is not established from the mirror, so official/community classification remains unknown. Native bytes, images, links, inert presentation helpers, transitions and original source versions are preserved. Markdown remains partial until separately transcribed and reviewed."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "202daec3-97f0-4f49-ad10-6b2c60e64367",
+            "contest_id": "f9e048d5-da39-554c-92bc-f31e0f0f68d0",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2023/tycho.pdf",
+            "readme_file": "readme.md",
+            "year": 2023,
+            "day": 1,
+            "index": "C",
+            "catalog_title": "Tycho",
+            "catalog_lineup": [
+                "55f0637c-1103-4ea7-855a-997a95371478",
+                "219115b1-1ca0-4c45-b1d1-589382959ea6",
+                "202daec3-97f0-4f49-ad10-6b2c60e64367"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2023_day1.pdf",
+            "index_title": "Tycho",
+            "pages": 2,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "2e81f2e2d98b894d86c30ad392f203ffc17c39518b82d7727c93d9020d1aef6e",
+            "git_blob_sha1": "0dfd650456d2c4647f45077c288bf2f3eb87319d",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=8268&type=statement",
+                "statement_sha256": "b5f9f8deebe55725ef7b798e58f2ba3eb5fad86a1baff33478d29c27f9d22e5b",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ],
+                        "text": "Tycho"
+                    },
+                    {
+                        "page": 2,
+                        "box": [
+                            0.0,
+                            0.0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ],
+                        "text": "Full solution"
+                    }
+                ],
+                "differences": [],
+                "notes": "The analysis uses the published base b, radiation period p, damage d and shelter positions a_i, and develops the waiting/shelter dynamic programming and full data-structure solution. Both pages and all mathematical glyphs remain native."
+            },
+            "review_notes": "The analysis uses the published base b, radiation period p, damage d and shelter positions a_i, and develops the waiting/shelter dynamic programming and full data-structure solution. Both pages and all mathematical glyphs remain native. The pinned README year/day/task cell, Git revision/tree/blob, exact catalog title/index/three-task lineup and catalogued BOI statement publication are checked. All native pages were visually inspected. These sources lack uniform BOI year/day/task headers, so separate native anchors and a hash-bound comparison against the published statement are required. Original publisher provenance is not established from the mirror, so official/community classification remains unknown. Native bytes, images, links, inert presentation helpers, transitions and original source versions are preserved. Markdown remains partial until separately transcribed and reviewed."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "b01827f2-bb75-4be1-92f0-c87698cf6ab7",
+            "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2023/minequake.pdf",
+            "readme_file": "readme.md",
+            "year": 2023,
+            "day": 2,
+            "index": "A",
+            "catalog_title": "Minequake",
+            "catalog_lineup": [
+                "b01827f2-bb75-4be1-92f0-c87698cf6ab7",
+                "2fa5d22d-7bb6-4ea0-b046-08fa9cdd7931",
+                "688a1dc9-1ad0-4c0d-8778-d7db842428f7"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2023_day2.pdf",
+            "index_title": "Minequake",
+            "pages": 6,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "git_blob_sha1": "54e507238a92303b5d698c4b37707f81fb4af4f4",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-slides",
+                "statement_url": "https://qoj.ac/download.php?id=8269&type=statement",
+                "statement_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            453.5429992675781,
+                            255.1179962158203
+                        ],
+                        "text": "Minequake"
+                    },
+                    {
+                        "page": 4,
+                        "box": [
+                            0.0,
+                            0.0,
+                            453.5429992675781,
+                            255.1179962158203
+                        ],
+                        "text": "choice of starting hall matters."
+                    }
+                ],
+                "differences": [],
+                "notes": "The six slides solve the published tree traversal sum-of-shutoff-times task, including path/star cases, the pairwise spill proof and subtree-size rerooting recurrence. Preserve the author, mine photograph, build states, colored proof diagram and original page labels."
+            },
+            "review_notes": "The six slides solve the published tree traversal sum-of-shutoff-times task, including path/star cases, the pairwise spill proof and subtree-size rerooting recurrence. Preserve the author, mine photograph, build states, colored proof diagram and original page labels. The pinned README year/day/task cell, Git revision/tree/blob, exact catalog title/index/three-task lineup and catalogued BOI statement publication are checked. All native pages were visually inspected. These sources lack uniform BOI year/day/task headers, so separate native anchors and a hash-bound comparison against the published statement are required. Original publisher provenance is not established from the mirror, so official/community classification remains unknown. Native bytes, images, links, inert presentation helpers, transitions and original source versions are preserved. Markdown remains partial until separately transcribed and reviewed."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "2fa5d22d-7bb6-4ea0-b046-08fa9cdd7931",
+            "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2023/mineraldeposits.pdf",
+            "readme_file": "readme.md",
+            "year": 2023,
+            "day": 2,
+            "index": "B",
+            "catalog_title": "Mineral deposits",
+            "catalog_lineup": [
+                "b01827f2-bb75-4be1-92f0-c87698cf6ab7",
+                "2fa5d22d-7bb6-4ea0-b046-08fa9cdd7931",
+                "688a1dc9-1ad0-4c0d-8778-d7db842428f7"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2023_day2.pdf",
+            "index_title": "Mineral Deposits",
+            "pages": 19,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "beamer-presentation-v1",
+            "pdf_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "git_blob_sha1": "43d8fe14e4c70c0706ccbdf9eca964e1234f8862",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-slides",
+                "statement_url": "https://qoj.ac/download.php?id=8270&type=statement",
+                "statement_sha256": "0828ede49d90ab1276f8977908cbd3e80ee35a0f063e9e6403bec81d5a5b79dd",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8349914550781,
+                            272.1260070800781
+                        ],
+                        "text": "Mineral Deposits Solution Sketch"
+                    },
+                    {
+                        "page": 2,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8349914550781,
+                            272.1260070800781
+                        ],
+                        "text": "Determine the hidden points"
+                    }
+                ],
+                "differences": [],
+                "notes": "The 19 slides analyze the published interactive task: batched probes return an unassigned multiset of Manhattan distances to k hidden deposits, and the goal is to minimize probe waves. All build states, distance diagrams, nine-dot illustration, credits and native controls remain present."
+            },
+            "review_notes": "The 19 slides analyze the published interactive task: batched probes return an unassigned multiset of Manhattan distances to k hidden deposits, and the goal is to minimize probe waves. All build states, distance diagrams, nine-dot illustration, credits and native controls remain present. The pinned README year/day/task cell, Git revision/tree/blob, exact catalog title/index/three-task lineup and catalogued BOI statement publication are checked. All native pages were visually inspected. These sources lack uniform BOI year/day/task headers, so separate native anchors and a hash-bound comparison against the published statement are required. Original publisher provenance is not established from the mirror, so official/community classification remains unknown. Native bytes, images, links, inert presentation helpers, transitions and original source versions are preserved. Markdown remains partial until separately transcribed and reviewed."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "688a1dc9-1ad0-4c0d-8778-d7db842428f7",
+            "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2023/sequence.pdf",
+            "readme_file": "readme.md",
+            "year": 2023,
+            "day": 2,
+            "index": "C",
+            "catalog_title": "Sequence",
+            "catalog_lineup": [
+                "b01827f2-bb75-4be1-92f0-c87698cf6ab7",
+                "2fa5d22d-7bb6-4ea0-b046-08fa9cdd7931",
+                "688a1dc9-1ad0-4c0d-8778-d7db842428f7"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2023_day2.pdf",
+            "index_title": "Sequence",
+            "pages": 4,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "aff7154dd203e9bc9f5063935f10410fdd2207a3b253a502491dc9f978f78712",
+            "git_blob_sha1": "458d0e123f7a103d933a61079e121ffcad04a7a6",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "proposal-analysis",
+                "statement_url": "https://qoj.ac/download.php?id=8271&type=statement",
+                "statement_sha256": "63b86ecd7f62e33589ed04140eb70141541d93b5322436db338b9afb2577cbaf",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            595.2755737304688,
+                            841.8897705078125
+                        ],
+                        "text": "Task proposal from Poland: Sequence Construction"
+                    },
+                    {
+                        "page": 2,
+                        "box": [
+                            0.0,
+                            0.0,
+                            595.2755737304688,
+                            841.8897705078125
+                        ],
+                        "text": "Bonus: Complexity analysis"
+                    }
+                ],
+                "differences": [
+                    "The proposal suggests five scoring groups and different partial bounds/point weights; the final published statement has six groups. Only its applicable algorithmic analysis is used as editorial material; the canonical statement and scoring remain unchanged."
+                ],
+                "notes": "The proposal has the same positive-weight good-sequence transitions, all requested target weights and n<=30000 / w_i<=10^6 limits as the published task. Its set-state memoized algorithm, hashing optimization and full complexity proofs apply. Its proposed scoring is historical context and is not substituted for final statement rules."
+            },
+            "review_notes": "The proposal has the same positive-weight good-sequence transitions, all requested target weights and n<=30000 / w_i<=10^6 limits as the published task. Its set-state memoized algorithm, hashing optimization and full complexity proofs apply. Its proposed scoring is historical context and is not substituted for final statement rules. The pinned README year/day/task cell, Git revision/tree/blob, exact catalog title/index/three-task lineup and catalogued BOI statement publication are checked. All native pages were visually inspected. These sources lack uniform BOI year/day/task headers, so separate native anchors and a hash-bound comparison against the published statement are required. Original publisher provenance is not established from the mirror, so official/community classification remains unknown. Native bytes, images, links, inert presentation helpers, transitions and original source versions are preserved. Markdown remains partial until separately transcribed and reviewed."
+        },
+        {
+            "binding_format": "boi-repository-pdf-v1",
+            "problem_id": "d2b5657c-d467-4079-b90f-7b14bbbe1772",
+            "contest_id": "92149712-3abe-51e5-b0a3-287fdc35ccbf",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2022/island.pdf",
+            "readme_file": "readme.md",
+            "year": 2022,
+            "day": 2,
+            "index": "B",
+            "catalog_title": "Stranded Far From Home",
+            "catalog_lineup": [
+                "86267293-6d53-4886-949e-e4438386d272",
+                "d2b5657c-d467-4079-b90f-7b14bbbe1772",
+                "c2413faa-c871-4d3e-a4d3-0203ef546639"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2022_day2.pdf",
+            "index_title": "Island",
+            "pdf_task": "island",
+            "pages": 2,
+            "language": "en",
+            "kind": "official",
+            "pdf_sha256": "253e94aa78dd6ab0450421ab45330ee51feca01b0d89a830d7102df2fde21f66",
+            "git_blob_sha1": "2a9f8a15a4dd1075427b2ae00f68d0d7f78e8e89",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "review_notes": "Both native pages were visually reviewed. They identify BOI 2022, Day 2, Task: island, Stranded Far From Home, and authors tahvend uustalu and taavet kalda (the original accented author glyphs remain in the PDF). The five subtask analyses cover exactly the published weighted-village graph problem: small simulation, descending rooted tree, path, ten distinct populations, and general union-find or small-to-large component merging. The organizer tasks page https://www.boi2022.de/index.php/tasks/ links its Day 2 island spoiler at https://www.boi2022.de/wp-content/uploads/2022/05/boi2022-day2-island-spoiler.pdf. The downloaded organizer PDF is byte-identical to this pinned mirror blob, establishing official provenance; saved HTML, original PDF and download URL/hash receipts are in the boi-2022-island-source-correction/source evidence directory. The pinned README year/day/task cell, exact catalog title/index/three-task lineup and catalogued BOI archive statement URL are checked. Preserve both native pages, author credits, formulas and source wording. This replaces the incorrect cached QOJ 4209 communication editorial; Markdown stays partial until separately transcribed and reviewed."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "e55b5707-e553-4ed5-aca0-44f1c64db5db",
+            "contest_id": "1c6d92fc-c954-563b-ba26-90848df485ca",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2020/graph.pdf",
+            "readme_file": "readme.md",
+            "year": 2020,
+            "day": 2,
+            "index": "A",
+            "catalog_title": "Graph",
+            "index_title": "Graph",
+            "catalog_lineup": [
+                "e55b5707-e553-4ed5-aca0-44f1c64db5db",
+                "eff84b08-c9b5-4b7a-9f10-d08d5a59ee97",
+                "4f0fcbfb-f4ca-4e28-8e1a-238639c6039f"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2020_day2.pdf",
+            "pages": 2,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "03bc0c903413ab07fc37e45d5919b8383d6c3806158a19070d5d91fcfa869e61",
+            "git_blob_sha1": "af98198ce132d79bdf532c2c5f488805fa45fb14",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=5705&type=statement",
+                "statement_sha256": "10940e86725a32bec6d7dc0d7c67580543624dabafbf3c57bf34465e246281db",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            612.0,
+                            792.0
+                        ],
+                        "text": "Graph"
+                    },
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            612.0,
+                            792.0
+                        ],
+                        "text": "Reading the input carefully allows us to get rid of extraordinary situations:"
+                    }
+                ],
+                "differences": [],
+                "notes": "The analysis solves the final undirected black/red edge-sum assignment problem, including loops, parallel edges, isolated nodes, infeasibility and minimum absolute sum via the median. Keep all five subtask references and the published xval formula as printed, even where its variable names appear inconsistent."
+            },
+            "review_notes": "The analysis solves the final undirected black/red edge-sum assignment problem, including loops, parallel edges, isolated nodes, infeasibility and minimum absolute sum via the median. Keep all five subtask references and the published xval formula as printed, even where its variable names appear inconsistent. The exact README year/day/task cell, complete published lineup, statement archive hash, pinned commit/tree, Git blobs and native anchors establish applicability. Preserve all pages, credits, publication headers, graphics and formulas. The repository is a publication mirror; no successful byte comparison with the unavailable organizer host is claimed, and official/community classification remains unknown. Markdown is not ready until a separate complete transcription review."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "eff84b08-c9b5-4b7a-9f10-d08d5a59ee97",
+            "contest_id": "1c6d92fc-c954-563b-ba26-90848df485ca",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2020/village.pdf",
+            "readme_file": "readme.md",
+            "year": 2020,
+            "day": 2,
+            "index": "B",
+            "catalog_title": "Village",
+            "index_title": "Village",
+            "catalog_lineup": [
+                "e55b5707-e553-4ed5-aca0-44f1c64db5db",
+                "eff84b08-c9b5-4b7a-9f10-d08d5a59ee97",
+                "4f0fcbfb-f4ca-4e28-8e1a-238639c6039f"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2020_day2.pdf",
+            "pages": 1,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "d5174f83df428b7ef7198ff8bee15376f93e842377ae7af3bb7867a71f8e7edd",
+            "git_blob_sha1": "a55e2feeaefce4153a3dbf7d4a92014d973479fd",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=5706&type=statement",
+                "statement_sha256": "994ad2299f8e7fadce6cd70fba65ff11f5316e7ad22bced6d3043d95d616c497",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            612.0,
+                            792.0
+                        ],
+                        "text": "Village"
+                    },
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            612.0,
+                            792.0
+                        ],
+                        "text": "Minimal total distance."
+                    },
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            612.0,
+                            792.0
+                        ],
+                        "text": "Maximal total distance."
+                    }
+                ],
+                "differences": [],
+                "notes": "The analysis solves both final objectives, minimum and maximum total movement length, and explains constructing valid reassignment permutations using leaf swaps and a tree centroid. Preserve printed claculate and the maximal-distance description without adding missing factors or correcting its prose."
+            },
+            "review_notes": "The analysis solves both final objectives, minimum and maximum total movement length, and explains constructing valid reassignment permutations using leaf swaps and a tree centroid. Preserve printed claculate and the maximal-distance description without adding missing factors or correcting its prose. The exact README year/day/task cell, complete published lineup, statement archive hash, pinned commit/tree, Git blobs and native anchors establish applicability. Preserve all pages, credits, publication headers, graphics and formulas. The repository is a publication mirror; no successful byte comparison with the unavailable organizer host is claimed, and official/community classification remains unknown. Markdown is not ready until a separate complete transcription review."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "4f0fcbfb-f4ca-4e28-8e1a-238639c6039f",
+            "contest_id": "1c6d92fc-c954-563b-ba26-90848df485ca",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2020/viruses.pdf",
+            "readme_file": "readme.md",
+            "year": 2020,
+            "day": 2,
+            "index": "C",
+            "catalog_title": "Viruses",
+            "index_title": "Viruses",
+            "catalog_lineup": [
+                "e55b5707-e553-4ed5-aca0-44f1c64db5db",
+                "eff84b08-c9b5-4b7a-9f10-d08d5a59ee97",
+                "4f0fcbfb-f4ca-4e28-8e1a-238639c6039f"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2020_day2.pdf",
+            "pages": 3,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "96cae19af2a2130d25cbea6bc45240248c5fe5c6c2efbe0f982517e5822ebe9c",
+            "git_blob_sha1": "28d230ed5ce799a32a3dc7efc290c6ba5de5e835",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=5707&type=statement",
+                "statement_sha256": "3ac9746fa64512db601dce56898b98693768b6364d94d754479000d30362c445",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            612.0,
+                            792.0
+                        ],
+                        "text": "Viruses"
+                    },
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            612.0,
+                            792.0
+                        ],
+                        "text": "Subtask 1 (No antibodies (M = 0))"
+                    }
+                ],
+                "differences": [],
+                "notes": "The analysis covers exactly the final mutation-table and antibody detection task, derives the implicit G/N/M/k/l bounds, and explains shortest undetected lengths, deterministic mutations, KMP and Aho-Corasick states. Preserve its dp0/dp1 initialization values as printed, the original sum-letter notation, G=102 discussion, numbered equations and published Subtask 5 before Subtask 4 order. Final statement scoring and limits remain independent."
+            },
+            "review_notes": "The analysis covers exactly the final mutation-table and antibody detection task, derives the implicit G/N/M/k/l bounds, and explains shortest undetected lengths, deterministic mutations, KMP and Aho-Corasick states. Preserve its dp0/dp1 initialization values as printed, the original sum-letter notation, G=102 discussion, numbered equations and published Subtask 5 before Subtask 4 order. Final statement scoring and limits remain independent. The exact README year/day/task cell, complete published lineup, statement archive hash, pinned commit/tree, Git blobs and native anchors establish applicability. Preserve all pages, credits, publication headers, graphics and formulas. The repository is a publication mirror; no successful byte comparison with the unavailable organizer host is claimed, and official/community classification remains unknown. Markdown is not ready until a separate complete transcription review."
+        },
+        {
+            "binding_format": "boi-repository-selected-pdf-v1",
+            "problem_id": "2ba40da1-2d0b-49da-9028-edcd37a9f458",
+            "contest_id": "ca9fe545-bcc2-5deb-ac9e-35c93133d5d4",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2000/editorial.pdf",
+            "readme_file": "readme.md",
+            "year": 2000,
+            "day": 1,
+            "index": "A",
+            "catalog_title": "Honeycomb Problem",
+            "index_title": "Editorial",
+            "catalog_lineup": [
+                "2ba40da1-2d0b-49da-9028-edcd37a9f458",
+                "ed390ada-6f84-45fe-ace7-a62a2f454147",
+                "d76d2245-ba8e-459f-822e-07c99d05b1f1"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2000_day1.pdf",
+            "pages": 22,
+            "language": "lt",
+            "kind": null,
+            "navigation_policy": null,
+            "pdf_sha256": "7d3d633d1ee199579a3452305be44852fc9eeb8b7859c59284e375f1c9ad567c",
+            "git_blob_sha1": "7613f13f109c4b95acef7ed9a3a79ea30d66817a",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=678&type=statement",
+                "statement_sha256": "65afe37f68dea32df8fb51b4092ca6ded8f96eeb700e3679f498e73004424657",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            92.13998413085938,
+                            109.57726287841797,
+                            146.05999755859375,
+                            125.98670196533203
+                        ],
+                        "text": "KORYS"
+                    },
+                    {
+                        "page": 1,
+                        "box": [
+                            56.1400146484375,
+                            155.4479522705078,
+                            349.82000732421875,
+                            169.73194885253906
+                        ],
+                        "text": "sutalpinamas į dvimatę lentelę. Po to korys peržiūrimas iš"
+                    }
+                ],
+                "differences": [],
+                "notes": "Lithuanian KORYS solves the same top-to-bottom honeycomb route with at most one within-row swap, using no-swap/prior-swap/current-swap DP arrays; all worked row tables, diagrams and source colors are retained."
+            },
+            "review_notes": "Lithuanian KORYS solves the same top-to-bottom honeycomb route with at most one within-row swap, using no-swap/prior-swap/current-swap DP arrays; all worked row tables, diagrams and source colors are retained. Native source pages, task boundaries and final statement contents are reviewed. Complete original bytes and source language are retained. Publication authority has not been independently verified; kind remains unknown. PDF acquisition alone does not make Markdown ready.",
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 2,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 3,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 4,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 5,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 6,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 7,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            174.55723571777344
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "binding_format": "boi-repository-selected-pdf-v1",
+            "problem_id": "ed390ada-6f84-45fe-ace7-a62a2f454147",
+            "contest_id": "ca9fe545-bcc2-5deb-ac9e-35c93133d5d4",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2000/editorial.pdf",
+            "readme_file": "readme.md",
+            "year": 2000,
+            "day": 1,
+            "index": "B",
+            "catalog_title": "Time Zones",
+            "index_title": "Editorial",
+            "catalog_lineup": [
+                "2ba40da1-2d0b-49da-9028-edcd37a9f458",
+                "ed390ada-6f84-45fe-ace7-a62a2f454147",
+                "d76d2245-ba8e-459f-822e-07c99d05b1f1"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2000_day1.pdf",
+            "pages": 22,
+            "language": "lt",
+            "kind": null,
+            "navigation_policy": null,
+            "pdf_sha256": "7d3d633d1ee199579a3452305be44852fc9eeb8b7859c59284e375f1c9ad567c",
+            "git_blob_sha1": "7613f13f109c4b95acef7ed9a3a79ea30d66817a",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=679&type=statement",
+                "statement_sha256": "c87b4e998de4b70eb31ef4e55635132c3aa37e8fc4291e1cc32c9d88e05e794b",
+                "native_anchors": [
+                    {
+                        "page": 7,
+                        "box": [
+                            92.14004516601562,
+                            182.05723571777344,
+                            212.78009033203125,
+                            198.4666748046875
+                        ],
+                        "text": "LAIKO JUOSTOS"
+                    },
+                    {
+                        "page": 7,
+                        "box": [
+                            56.14007568359375,
+                            206.5679473876953,
+                            542.06005859375,
+                            220.85194396972656
+                        ],
+                        "text": "elemento len[pran, juosta] reikšmė lygi gavėjo juostos laikui, kada turėjo ateiti pranešimas, kurio"
+                    }
+                ],
+                "differences": [],
+                "notes": "Lithuanian LAIKO JUOSTOS solves the same one-message-per-time-zone reconstruction with sender local timestamps and unknown zones. The n-by-n candidate-time table, all pruning diagrams and final unique path are retained."
+            },
+            "review_notes": "Lithuanian LAIKO JUOSTOS solves the same one-message-per-time-zone reconstruction with sender local timestamps and unknown zones. The n-by-n candidate-time table, all pruning diagrams and final unique path are retained. Native source pages, task boundaries and final statement contents are reviewed. Complete original bytes and source language are retained. Publication authority has not been independently verified; kind remains unknown. PDF acquisition alone does not make Markdown ready.",
+            "selection": {
+                "regions": [
+                    {
+                        "page": 7,
+                        "box": [
+                            0,
+                            174.55723571777344,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 8,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 9,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 10,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 11,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            536.477294921875
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "binding_format": "boi-repository-selected-pdf-v1",
+            "problem_id": "d76d2245-ba8e-459f-822e-07c99d05b1f1",
+            "contest_id": "ca9fe545-bcc2-5deb-ac9e-35c93133d5d4",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2000/editorial.pdf",
+            "readme_file": "readme.md",
+            "year": 2000,
+            "day": 1,
+            "index": "C",
+            "catalog_title": "Electronical Plate",
+            "index_title": "Editorial",
+            "catalog_lineup": [
+                "2ba40da1-2d0b-49da-9028-edcd37a9f458",
+                "ed390ada-6f84-45fe-ace7-a62a2f454147",
+                "d76d2245-ba8e-459f-822e-07c99d05b1f1"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2000_day1.pdf",
+            "pages": 22,
+            "language": "lt",
+            "kind": null,
+            "navigation_policy": null,
+            "pdf_sha256": "7d3d633d1ee199579a3452305be44852fc9eeb8b7859c59284e375f1c9ad567c",
+            "git_blob_sha1": "7613f13f109c4b95acef7ed9a3a79ea30d66817a",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=680&type=statement",
+                "statement_sha256": "b4d53b8bc32116600c7e0fa15a4cf4c86aec57693cb30653020f7390b95a6233",
+                "native_anchors": [
+                    {
+                        "page": 11,
+                        "box": [
+                            92.13996887207031,
+                            543.977294921875,
+                            289.0999450683594,
+                            560.38671875
+                        ],
+                        "text": "ELEKTRONINĖ PLOKŠTELĖ"
+                    },
+                    {
+                        "page": 11,
+                        "box": [
+                            109.89999389648438,
+                            757.3679809570312,
+                            488.2999572753906,
+                            771.6519775390625
+                        ],
+                        "text": "Tinklelio su kontaktais pavyzdys(centre) ir to pavyzdžio sprendimas (dešinėje)"
+                    }
+                ],
+                "differences": [],
+                "notes": "Lithuanian ELEKTRONINĖ PLOKŠTELĖ solves the same grid-pin disjoint routing task via vertex-capacitated maximum flow, split vertices and source/sink construction. All drawings and Pascal memory-representation discussion remain."
+            },
+            "review_notes": "Lithuanian ELEKTRONINĖ PLOKŠTELĖ solves the same grid-pin disjoint routing task via vertex-capacitated maximum flow, split vertices and source/sink construction. All drawings and Pascal memory-representation discussion remain. Native source pages, task boundaries and final statement contents are reviewed. Complete original bytes and source language are retained. Publication authority has not been independently verified; kind remains unknown. PDF acquisition alone does not make Markdown ready.",
+            "selection": {
+                "regions": [
+                    {
+                        "page": 11,
+                        "box": [
+                            0,
+                            536.477294921875,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 12,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 13,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 14,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 15,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 16,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 17,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 18,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            712.877197265625
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "binding_format": "boi-repository-selected-pdf-v1",
+            "problem_id": "4f5ef9c2-6f30-4f22-b5f3-e166bfb0fb04",
+            "contest_id": "c6895af9-046e-516a-a9ce-0bffa0f907d2",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2000/editorial.pdf",
+            "readme_file": "readme.md",
+            "year": 2000,
+            "day": 2,
+            "index": "A",
+            "catalog_title": "Division Expression",
+            "index_title": "Editorial",
+            "catalog_lineup": [
+                "4f5ef9c2-6f30-4f22-b5f3-e166bfb0fb04",
+                "ed488c2d-77e7-40a1-af28-8bfe2bd74894",
+                "6f2c4c68-ddde-46e8-a243-53b01a0eb62d"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2000_day2.pdf",
+            "pages": 22,
+            "language": "lt",
+            "kind": null,
+            "navigation_policy": null,
+            "pdf_sha256": "7d3d633d1ee199579a3452305be44852fc9eeb8b7859c59284e375f1c9ad567c",
+            "git_blob_sha1": "7613f13f109c4b95acef7ed9a3a79ea30d66817a",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=681&type=statement",
+                "statement_sha256": "65af2e27dff850842befe2cbab3a15c40dd08547d1fe68191c86bf08374ecb60",
+                "native_anchors": [
+                    {
+                        "page": 20,
+                        "box": [
+                            92.13993835449219,
+                            257.65728759765625,
+                            266.53997802734375,
+                            274.06671142578125
+                        ],
+                        "text": "REIŠKINIAI SU DALYBA"
+                    },
+                    {
+                        "page": 20,
+                        "box": [
+                            56.139892578125,
+                            282.1679992675781,
+                            542.0598754882812,
+                            296.4519958496094
+                        ],
+                        "text": "dalyviai sakėsi ilgai sėdėję prie šio uždavinio ieškodami paslėptų kabliukų, netikėdami, kad gali būti"
+                    }
+                ],
+                "differences": [],
+                "notes": "Lithuanian REIŠKINIAI SU DALYBA solves the same parenthesized left-associative division expression integer-feasibility problem by placing later factors in the numerator and cancelling gcd factors from x2. Both worked formula diagrams and conclusions are retained."
+            },
+            "review_notes": "Lithuanian REIŠKINIAI SU DALYBA solves the same parenthesized left-associative division expression integer-feasibility problem by placing later factors in the numerator and cancelling gcd factors from x2. Both worked formula diagrams and conclusions are retained. Native source pages, task boundaries and final statement contents are reviewed. Complete original bytes and source language are retained. Publication authority has not been independently verified; kind remains unknown. PDF acquisition alone does not make Markdown ready.",
+            "selection": {
+                "regions": [
+                    {
+                        "page": 20,
+                        "box": [
+                            0,
+                            250.15728759765625,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 21,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            267.91729736328125
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "binding_format": "boi-repository-selected-pdf-v1",
+            "problem_id": "ed488c2d-77e7-40a1-af28-8bfe2bd74894",
+            "contest_id": "c6895af9-046e-516a-a9ce-0bffa0f907d2",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2000/editorial.pdf",
+            "readme_file": "readme.md",
+            "year": 2000,
+            "day": 2,
+            "index": "B",
+            "catalog_title": "Stickers",
+            "index_title": "Editorial",
+            "catalog_lineup": [
+                "4f5ef9c2-6f30-4f22-b5f3-e166bfb0fb04",
+                "ed488c2d-77e7-40a1-af28-8bfe2bd74894",
+                "6f2c4c68-ddde-46e8-a243-53b01a0eb62d"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2000_day2.pdf",
+            "pages": 22,
+            "language": "lt",
+            "kind": null,
+            "navigation_policy": null,
+            "pdf_sha256": "7d3d633d1ee199579a3452305be44852fc9eeb8b7859c59284e375f1c9ad567c",
+            "git_blob_sha1": "7613f13f109c4b95acef7ed9a3a79ea30d66817a",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=682&type=statement",
+                "statement_sha256": "573e9a50ef0dd07f8e8bc68247fa30b1610934814a5775d36a5a8b0f5135b698",
+                "native_anchors": [
+                    {
+                        "page": 18,
+                        "box": [
+                            92.14004516601562,
+                            720.377197265625,
+                            166.70005798339844,
+                            736.78662109375
+                        ],
+                        "text": "LIPDUKAI"
+                    },
+                    {
+                        "page": 18,
+                        "box": [
+                            56.140045166015625,
+                            744.8878784179688,
+                            542.0601196289062,
+                            759.171875
+                        ],
+                        "text": "skaičiais. Plačiau apie tai galite pasiskaityti 30–ame „Informatikos“ numeryje, J. Bulotaitės ir G."
+                    }
+                ],
+                "differences": [],
+                "notes": "Lithuanian LIPDUKAI solves the same maximal consecutive model labeling from identical digit stickers per box, including large-integer modeling and digit-count examples. Preserve printed numeric mistakes rather than correcting them."
+            },
+            "review_notes": "Lithuanian LIPDUKAI solves the same maximal consecutive model labeling from identical digit stickers per box, including large-integer modeling and digit-count examples. Preserve printed numeric mistakes rather than correcting them. Native source pages, task boundaries and final statement contents are reviewed. Complete original bytes and source language are retained. Publication authority has not been independently verified; kind remains unknown. PDF acquisition alone does not make Markdown ready.",
+            "selection": {
+                "regions": [
+                    {
+                        "page": 18,
+                        "box": [
+                            0,
+                            712.877197265625,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 19,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 20,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            250.15728759765625
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "binding_format": "boi-repository-selected-pdf-v1",
+            "problem_id": "6f2c4c68-ddde-46e8-a243-53b01a0eb62d",
+            "contest_id": "c6895af9-046e-516a-a9ce-0bffa0f907d2",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2000/editorial.pdf",
+            "readme_file": "readme.md",
+            "year": 2000,
+            "day": 2,
+            "index": "C",
+            "catalog_title": "Mutexes",
+            "index_title": "Editorial",
+            "catalog_lineup": [
+                "4f5ef9c2-6f30-4f22-b5f3-e166bfb0fb04",
+                "ed488c2d-77e7-40a1-af28-8bfe2bd74894",
+                "6f2c4c68-ddde-46e8-a243-53b01a0eb62d"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2000_day2.pdf",
+            "pages": 22,
+            "language": "lt",
+            "kind": null,
+            "navigation_policy": null,
+            "pdf_sha256": "7d3d633d1ee199579a3452305be44852fc9eeb8b7859c59284e375f1c9ad567c",
+            "git_blob_sha1": "7613f13f109c4b95acef7ed9a3a79ea30d66817a",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=683&type=statement",
+                "statement_sha256": "e4e08d885549cad0ebeff8ce59a1799c6cc7964b83d3c0f1485c44469dd4584b",
+                "native_anchors": [
+                    {
+                        "page": 21,
+                        "box": [
+                            92.13998413085938,
+                            275.41729736328125,
+                            169.35488891601562,
+                            291.82672119140625
+                        ],
+                        "text": "MUTEKSAI"
+                    },
+                    {
+                        "page": 21,
+                        "box": [
+                            56.139984130859375,
+                            299.9280090332031,
+                            542.0599975585938,
+                            314.2120056152344
+                        ],
+                        "text": "kaip muteksais sinchronizuojamas konvejerių veikimas. Panagrinėkime paprasčiausią atvejį. Skirtingi"
+                    }
+                ],
+                "differences": [],
+                "notes": "Lithuanian MUTEKSAI solves the same deadlock existence problem for up to five threads of ten instructions with shared mutexes. Preserve the paired thread example, state enumeration and packed visited-state bit analysis."
+            },
+            "review_notes": "Lithuanian MUTEKSAI solves the same deadlock existence problem for up to five threads of ten instructions with shared mutexes. Preserve the paired thread example, state enumeration and packed visited-state bit analysis. Native source pages, task boundaries and final statement contents are reviewed. Complete original bytes and source language are retained. Publication authority has not been independently verified; kind remains unknown. PDF acquisition alone does not make Markdown ready.",
+            "selection": {
+                "regions": [
+                    {
+                        "page": 21,
+                        "box": [
+                            0,
+                            267.91729736328125,
+                            595.0,
+                            842.0
+                        ]
+                    },
+                    {
+                        "page": 22,
+                        "box": [
+                            0,
+                            0,
+                            595.0,
+                            842.0
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "502699b6-3468-4228-b674-0661ba3ea2e9",
+            "contest_id": "634f336c-935d-59f2-a7a1-ab3e346a6c97",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2003/gems.pdf",
+            "readme_file": "readme.md",
+            "year": 2003,
+            "day": 1,
+            "index": "B",
+            "catalog_title": "Gems",
+            "index_title": "Gems",
+            "catalog_lineup": [
+                "52b001f4-2dd8-4490-af00-3f79ca966126",
+                "502699b6-3468-4228-b674-0661ba3ea2e9",
+                "fb5e508e-d469-497e-8d5c-95c9e89faeae"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2003_day1.pdf",
+            "pages": 1,
+            "language": "en",
+            "kind": null,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "50c98093e1bdefb180d063df253e93bf3ff01dbde4b98ef74708fee82be45016",
+            "git_blob_sha1": "a4b5ebceb9da2b3a20df642c14a255350644aa04",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "content_review": {
+                "status": "applicable",
+                "context": "proposal-analysis",
+                "statement_url": "https://qoj.ac/download.php?id=18054&type=statement",
+                "statement_sha256": "623af4edb972e4dc4d680a953267e99e23b456b1f63bd3df9644bae656f5b865",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            80,
+                            105,
+                            150,
+                            130
+                        ],
+                        "text": "����"
+                    },
+                    {
+                        "page": 1,
+                        "box": [
+                            80,
+                            596,
+                            530,
+                            640
+                        ],
+                        "text": "��������\n����\n����\n���\n�\n�\n����\n��\n�\n�\n�������\n������������\n,��\n��\n��\n��\n���\n����\n�\n�\n�\n��\n�����\n���\n��\n���\n���\n�\n��\n��\n�\n��\n���\n����\n�\n�\n���\n���\n����\n���\n����\n��\n�\n�\n��������\n������\n$\n��\n���\n�\n�\n�����\n�\n�\n������\n�������\n�\n�\n�\n���������\n���\n�\n��������\n��\n����\n��\n���\n���\n��\n�\n�����+"
+                    }
+                ],
+                "differences": [
+                    "The proposal uses standard input/output, while the published statement names GEMS.IN and GEMS.OUT.",
+                    "The final task requires different gems on every adjacent pair. The proposal appends an optional harder exception allowing one equal adjacent pair; that extension is not a rule of the final task."
+                ],
+                "notes": "The base tree-coloring objective, positive integer gem prices, N<=10000, eight-vertex sample and answer 11 match the final statement. The base two-best-subtree DP applies unchanged. Retain the whole proposal and its optional-extension paragraph, clearly separated by this version review. Type3 bitmap glyph encodings do not provide meaningful Unicode; native visual review establishes the words and a separate transcription review is required."
+            },
+            "review_notes": "The base tree-coloring objective, positive integer gem prices, N<=10000, eight-vertex sample and answer 11 match the final statement. The base two-best-subtree DP applies unchanged. Retain the whole proposal and its optional-extension paragraph, clearly separated by this version review. Type3 bitmap glyph encodings do not provide meaningful Unicode; native visual review establishes the words and a separate transcription review is required. Native source pages, task boundaries and final statement contents are reviewed. Complete original bytes and source language are retained. Publication authority has not been independently verified; kind remains unknown. PDF acquisition alone does not make Markdown ready."
+        },
+        {
+            "binding_format": "boi-repository-reviewed-pdf-v1",
+            "problem_id": "3cae2c20-f32d-4cb9-885d-bbda99da7024",
+            "contest_id": "95872bbb-c0cc-5f27-83dd-dd10c79e72d2",
+            "role": "editorial",
+            "repository_url": "https://github.com/Matistjati/BOI-editorials",
+            "revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+            "file": "editions/2005/camp.pdf",
+            "readme_file": "readme.md",
+            "year": 2005,
+            "day": 1,
+            "index": "A",
+            "catalog_title": "Camouflaged camp",
+            "index_title": "Camp",
+            "catalog_lineup": [
+                "3cae2c20-f32d-4cb9-885d-bbda99da7024",
+                "8ed8346d-0917-4c5b-8a03-a3437709d6bf",
+                "5d896c33-541c-4468-89a4-e26d24554372"
+            ],
+            "statement_url": "https://boi.cses.fi/files/boi2005_day1.pdf",
+            "language": "en",
+            "kind": null,
+            "git_blob_sha1": "d14947206e719ba546c98a67c76eb6b116a5a12d",
+            "readme_sha256": "18068832a138351de6f438a3c1f387d6a5b5d344bb6145c74d545d1665311325",
+            "readme_git_blob_sha1": "0bc13478271917e9900a8e6b53008dc229d9bc01",
+            "commit_sha256": "125cd8a12522ec729e6103c0b08bf92e88d0d4eb6d0376d3d0afcdb987b4926e",
+            "tree_sha256": "cba7951f82082b953eaa651cc1081efec838f28c4e469223ab58744db309bf99",
+            "pages": 1,
+            "navigation_policy": "resolved-within-selection-v1",
+            "pdf_sha256": "21732834bbb5a61a02ddd1c6a540c3d8d3fbca0a31e447426b6f66f1036bac54",
+            "content_review": {
+                "status": "applicable",
+                "context": "solution-notes",
+                "statement_url": "https://qoj.ac/download.php?id=17438&type=statement",
+                "statement_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+                "native_anchors": [
+                    {
+                        "page": 1,
+                        "box": [
+                            87,
+                            105,
+                            175,
+                            120
+                        ],
+                        "text": "Camping spoiler."
+                    },
+                    {
+                        "page": 1,
+                        "box": [
+                            87,
+                            607,
+                            491,
+                            622
+                        ],
+                        "text": "One more optimization that was mentioned earlier is possible. We are looking for the \nlocation where maximum altitude requirements of the characteristics are met. We can"
+                    }
+                ],
+                "differences": [],
+                "notes": "The complete Camping spoiler solves the final Camouflaged camp task: scan all valid camp locations, compute the differences of sums over equal-sized adjacent rectangles using a prefix-sum map, and prune remaining characteristics when they cannot beat the best count. The final statement allows a 1000-by-1000 map and 1000 characteristics, matching the editorial discussion. Preserve its entire colored six-rectangle diagram, red identifiers 0 through 5, complete expansion and pruning paragraph. Preserve the source wording including its military-academy remark and spelling/grammar. No alternate input/output or constraints are introduced."
+            },
+            "review_notes": "The complete Camping spoiler solves the final Camouflaged camp task: scan all valid camp locations, compute the differences of sums over equal-sized adjacent rectangles using a prefix-sum map, and prune remaining characteristics when they cannot beat the best count. The final statement allows a 1000-by-1000 map and 1000 characteristics, matching the editorial discussion. Preserve its entire colored six-rectangle diagram, red identifiers 0 through 5, complete expansion and pruning paragraph. Preserve the source wording including its military-academy remark and spelling/grammar. No alternate input/output or constraints are introduced. The exact final statement, full published lineup, README year/day/index cell and pinned repository commit/tree/blob establish the task relationship. Publisher authority has not been independently established; retain unknown kind rather than inferring official status."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "ceoi-2006",
+            "problem_id": "a8767bbf-d041-4a49-a426-6586db1fbdeb",
+            "contest_id": "ba58e5a0-bb9a-59fb-93d0-52644f5a7694",
+            "role": "editorial",
+            "catalog_title": "Antenna",
+            "catalog_lineup": [
+                "a8767bbf-d041-4a49-a426-6586db1fbdeb",
+                "eb601de1-6eb1-4fdb-88c4-824664b3b568",
+                "7c38187c-5a20-47ac-8f5e-a4a3751d290c"
+            ],
+            "index": "A",
+            "year": 2006,
+            "day": 1,
+            "language": "en",
+            "kind": "official",
+            "pdf_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+            "pages": 11,
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 2,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            526.4591064453125
+                        ]
+                    }
+                ]
+            },
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+                "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.original-response.json",
+                "sha256": "56e7d6be49c2abf7af1f7b81bd56d87597abce884bdd583a6e36c1f22153c6c2"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/response.json",
+                    "sha256": "ec2ddcfd286c5adf8a48b76889a34a0c5d8c3691077c316a3568b7f5e5b7a0db"
+                }
+            },
+            "statement": {
+                "url": "https://hsin.hr/ceoi2006/tasks/day1/antenna.pdf",
+                "catalog_url": "https://qoj.ac/download.php?id=17234&type=statement",
+                "original": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day1/antenna.pdf",
+                    "sha256": "ed6f6b2fa1e2f62e6a070a7df6e9a1c1f4e85ce82911d56efcb254847db2a658"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day1/antenna.pdf.json",
+                    "sha256": "beba82a2b354c734fe35646a42793f09e343ce454c2ba1ab805710a0e218db2b"
+                }
+            },
+            "excerpt": {
+                "path": "inputs/ceoi2006-official-source-recovery/reviewed-excerpts/a8767bbf-d041-4a49-a426-6586db1fbdeb.pdf",
+                "sha256": "7d297bef70b241f801fa5fc4634c99bd5396b9617c343996bfe7d11e63e81443"
+            },
+            "differences": [],
+            "review_notes": "Official CEOI2006 Scientific committee solutions, with original paper title, author and abstract retained as context. Exact native task section reviewed against its byte-identical current catalog statement. All original excerpt regions, glyphs, vector diagrams, source links and resulting pages reviewed. This is source applicability and fidelity review, not independent algorithm correctness or acceptance certification. Official source ZIP contains six C++ solutions although the native index advertises Pascal and C++; retain original files and this discrepancy. Full two-day packet stays separate from day-specific compiled booklets."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "ceoi-2006",
+            "problem_id": "eb601de1-6eb1-4fdb-88c4-824664b3b568",
+            "contest_id": "ba58e5a0-bb9a-59fb-93d0-52644f5a7694",
+            "role": "editorial",
+            "catalog_title": "Queue",
+            "catalog_lineup": [
+                "a8767bbf-d041-4a49-a426-6586db1fbdeb",
+                "eb601de1-6eb1-4fdb-88c4-824664b3b568",
+                "7c38187c-5a20-47ac-8f5e-a4a3751d290c"
+            ],
+            "index": "B",
+            "year": 2006,
+            "day": 1,
+            "language": "en",
+            "kind": "official",
+            "pdf_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+            "pages": 11,
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            304.589111328125
+                        ],
+                        "context": true,
+                        "column": 0
+                    },
+                    {
+                        "page": 2,
+                        "box": [
+                            0,
+                            526.4591064453125,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 3,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 4,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            378.9981689453125
+                        ]
+                    }
+                ]
+            },
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+                "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.original-response.json",
+                "sha256": "56e7d6be49c2abf7af1f7b81bd56d87597abce884bdd583a6e36c1f22153c6c2"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/response.json",
+                    "sha256": "ec2ddcfd286c5adf8a48b76889a34a0c5d8c3691077c316a3568b7f5e5b7a0db"
+                }
+            },
+            "statement": {
+                "url": "https://hsin.hr/ceoi2006/tasks/day1/queue.pdf",
+                "catalog_url": "https://qoj.ac/download.php?id=17235&type=statement",
+                "original": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day1/queue.pdf",
+                    "sha256": "1624128952ef8ea2cf5a650ca883f17a69ec019b1d0b3e135978456e71c2cf2c"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day1/queue.pdf.json",
+                    "sha256": "489aed74e1f673d1991dbedfd29bc23ba4545583f5b1164dc19cdcf246000ab2"
+                }
+            },
+            "excerpt": {
+                "path": "inputs/ceoi2006-official-source-recovery/reviewed-excerpts/eb601de1-6eb1-4fdb-88c4-824664b3b568.pdf",
+                "sha256": "430f7bb1bd1ece374bfdfa532e9dd613eaf1138f07cc7f246b54e85ba4f7a82b"
+            },
+            "differences": [],
+            "review_notes": "Official CEOI2006 Scientific committee solutions, with original paper title, author and abstract retained as context. Exact native task section reviewed against its byte-identical current catalog statement. All original excerpt regions, glyphs, vector diagrams, source links and resulting pages reviewed. This is source applicability and fidelity review, not independent algorithm correctness or acceptance certification. Official source ZIP contains six C++ solutions although the native index advertises Pascal and C++; retain original files and this discrepancy. Full two-day packet stays separate from day-specific compiled booklets."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "ceoi-2006",
+            "problem_id": "7c38187c-5a20-47ac-8f5e-a4a3751d290c",
+            "contest_id": "ba58e5a0-bb9a-59fb-93d0-52644f5a7694",
+            "role": "editorial",
+            "catalog_title": "Walk",
+            "catalog_lineup": [
+                "a8767bbf-d041-4a49-a426-6586db1fbdeb",
+                "eb601de1-6eb1-4fdb-88c4-824664b3b568",
+                "7c38187c-5a20-47ac-8f5e-a4a3751d290c"
+            ],
+            "index": "C",
+            "year": 2006,
+            "day": 1,
+            "language": "en",
+            "kind": "official",
+            "pdf_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+            "pages": 11,
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            304.589111328125
+                        ],
+                        "context": true,
+                        "column": 0
+                    },
+                    {
+                        "page": 4,
+                        "box": [
+                            0,
+                            378.9981689453125,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 5,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 6,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            501.20416259765625
+                        ]
+                    }
+                ]
+            },
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+                "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.original-response.json",
+                "sha256": "56e7d6be49c2abf7af1f7b81bd56d87597abce884bdd583a6e36c1f22153c6c2"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/response.json",
+                    "sha256": "ec2ddcfd286c5adf8a48b76889a34a0c5d8c3691077c316a3568b7f5e5b7a0db"
+                }
+            },
+            "statement": {
+                "url": "https://hsin.hr/ceoi2006/tasks/day1/walk.pdf",
+                "catalog_url": "https://qoj.ac/download.php?id=17236&type=statement",
+                "original": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day1/walk.pdf",
+                    "sha256": "27b4567f320a8dd97d3ad069a7d3647b7bc20c904fc04455bc504229af4e50ce"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day1/walk.pdf.json",
+                    "sha256": "90b7b493363cfbd3650268956d7260fd3d940b32d1146bd56be08d81f4ba24a5"
+                }
+            },
+            "excerpt": {
+                "path": "inputs/ceoi2006-official-source-recovery/reviewed-excerpts/7c38187c-5a20-47ac-8f5e-a4a3751d290c.pdf",
+                "sha256": "0b5a17e0c15423221b1171ff36cbade2f47c1380cae853a117a4d579bc278686"
+            },
+            "differences": [
+                "The original analysis uses y0/y1 in its prose and y1/y2 in Algorithm5; preserve both as published."
+            ],
+            "review_notes": "Official CEOI2006 Scientific committee solutions, with original paper title, author and abstract retained as context. Exact native task section reviewed against its byte-identical current catalog statement. All original excerpt regions, glyphs, vector diagrams, source links and resulting pages reviewed. This is source applicability and fidelity review, not independent algorithm correctness or acceptance certification. Official source ZIP contains six C++ solutions although the native index advertises Pascal and C++; retain original files and this discrepancy. Full two-day packet stays separate from day-specific compiled booklets."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "ceoi-2006",
+            "problem_id": "fdca1a94-2f34-479a-a519-951cc5efc3c3",
+            "contest_id": "07749be3-dc3e-5d57-8ca0-dd37183d99a7",
+            "role": "editorial",
+            "catalog_title": "Connect",
+            "catalog_lineup": [
+                "fdca1a94-2f34-479a-a519-951cc5efc3c3",
+                "94096066-1d8d-4cba-b660-d39c377c9ec0",
+                "8c407c00-2863-4000-905b-fb5a17099e38"
+            ],
+            "index": "A",
+            "year": 2006,
+            "day": 2,
+            "language": "en",
+            "kind": "official",
+            "pdf_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+            "pages": 11,
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            304.589111328125
+                        ],
+                        "context": true,
+                        "column": 0
+                    },
+                    {
+                        "page": 6,
+                        "box": [
+                            0,
+                            501.20416259765625,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 7,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 8,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            370.10113525390625
+                        ]
+                    }
+                ]
+            },
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+                "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.original-response.json",
+                "sha256": "56e7d6be49c2abf7af1f7b81bd56d87597abce884bdd583a6e36c1f22153c6c2"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/response.json",
+                    "sha256": "ec2ddcfd286c5adf8a48b76889a34a0c5d8c3691077c316a3568b7f5e5b7a0db"
+                }
+            },
+            "statement": {
+                "url": "https://hsin.hr/ceoi2006/tasks/day2/connect.pdf",
+                "catalog_url": "https://qoj.ac/download.php?id=17237&type=statement",
+                "original": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/connect.pdf",
+                    "sha256": "4a7313c375f9352d445611a26e33413b93004a86fd066ff273ee862531765058"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/connect.pdf.json",
+                    "sha256": "91e7a320866bf0b5970d67cba446bedf19a041e084eb66ee60a12bc9838a3e5b"
+                }
+            },
+            "excerpt": {
+                "path": "inputs/ceoi2006-official-source-recovery/reviewed-excerpts/fdca1a94-2f34-479a-a519-951cc5efc3c3.pdf",
+                "sha256": "48598a89e2fbd546b278dad0a611a6a79d229a8c0a5a9e9f61707d159760e7b8"
+            },
+            "differences": [],
+            "review_notes": "Official CEOI2006 Scientific committee solutions, with original paper title, author and abstract retained as context. Exact native task section reviewed against its byte-identical current catalog statement. All original excerpt regions, glyphs, vector diagrams, source links and resulting pages reviewed. This is source applicability and fidelity review, not independent algorithm correctness or acceptance certification. Official source ZIP contains six C++ solutions although the native index advertises Pascal and C++; retain original files and this discrepancy. Full two-day packet stays separate from day-specific compiled booklets."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "ceoi-2006",
+            "problem_id": "94096066-1d8d-4cba-b660-d39c377c9ec0",
+            "contest_id": "07749be3-dc3e-5d57-8ca0-dd37183d99a7",
+            "role": "editorial",
+            "catalog_title": "Link",
+            "catalog_lineup": [
+                "fdca1a94-2f34-479a-a519-951cc5efc3c3",
+                "94096066-1d8d-4cba-b660-d39c377c9ec0",
+                "8c407c00-2863-4000-905b-fb5a17099e38"
+            ],
+            "index": "B",
+            "year": 2006,
+            "day": 2,
+            "language": "en",
+            "kind": "official",
+            "pdf_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+            "pages": 11,
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            304.589111328125
+                        ],
+                        "context": true,
+                        "column": 0
+                    },
+                    {
+                        "page": 8,
+                        "box": [
+                            0,
+                            370.10113525390625,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 9,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 10,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            371.0421142578125
+                        ]
+                    }
+                ]
+            },
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+                "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.original-response.json",
+                "sha256": "56e7d6be49c2abf7af1f7b81bd56d87597abce884bdd583a6e36c1f22153c6c2"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/response.json",
+                    "sha256": "ec2ddcfd286c5adf8a48b76889a34a0c5d8c3691077c316a3568b7f5e5b7a0db"
+                }
+            },
+            "statement": {
+                "url": "https://hsin.hr/ceoi2006/tasks/day2/link.pdf",
+                "catalog_url": "https://qoj.ac/download.php?id=17238&type=statement",
+                "original": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/link.pdf",
+                    "sha256": "c2b0cbf11c5098d581ae69786091a8466038a474cb32889a8ff839944d7d4455"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/link.pdf.json",
+                    "sha256": "03097d8ed90e5c6a138ed8b4506ae63903aa68cdfc725659cacbe4467a6c4ebe"
+                }
+            },
+            "excerpt": {
+                "path": "inputs/ceoi2006-official-source-recovery/reviewed-excerpts/94096066-1d8d-4cba-b660-d39c377c9ec0.pdf",
+                "sha256": "82daa94b436344788c1efc5465914b7f671a359c18b377c7b49a6e76fe13a9fa"
+            },
+            "differences": [
+                "Algorithm8 says best ← max(best, curr), although the surrounding task minimizes added links; retain the original max."
+            ],
+            "review_notes": "Official CEOI2006 Scientific committee solutions, with original paper title, author and abstract retained as context. Exact native task section reviewed against its byte-identical current catalog statement. All original excerpt regions, glyphs, vector diagrams, source links and resulting pages reviewed. This is source applicability and fidelity review, not independent algorithm correctness or acceptance certification. Official source ZIP contains six C++ solutions although the native index advertises Pascal and C++; retain original files and this discrepancy. Full two-day packet stays separate from day-specific compiled booklets."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "ceoi-2006",
+            "problem_id": "8c407c00-2863-4000-905b-fb5a17099e38",
+            "contest_id": "07749be3-dc3e-5d57-8ca0-dd37183d99a7",
+            "role": "editorial",
+            "catalog_title": "Meandian",
+            "catalog_lineup": [
+                "fdca1a94-2f34-479a-a519-951cc5efc3c3",
+                "94096066-1d8d-4cba-b660-d39c377c9ec0",
+                "8c407c00-2863-4000-905b-fb5a17099e38"
+            ],
+            "index": "C",
+            "year": 2006,
+            "day": 2,
+            "language": "en",
+            "kind": "official",
+            "pdf_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+            "pages": 11,
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            304.589111328125
+                        ],
+                        "context": true,
+                        "column": 0
+                    },
+                    {
+                        "page": 10,
+                        "box": [
+                            0,
+                            371.0421142578125,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    },
+                    {
+                        "page": 11,
+                        "box": [
+                            0,
+                            0,
+                            595.2760009765625,
+                            841.8900146484375
+                        ]
+                    }
+                ]
+            },
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+                "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.original-response.json",
+                "sha256": "56e7d6be49c2abf7af1f7b81bd56d87597abce884bdd583a6e36c1f22153c6c2"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/response.json",
+                    "sha256": "ec2ddcfd286c5adf8a48b76889a34a0c5d8c3691077c316a3568b7f5e5b7a0db"
+                }
+            },
+            "statement": {
+                "url": "https://hsin.hr/ceoi2006/tasks/day2/meandian.pdf",
+                "catalog_url": "https://qoj.ac/download.php?id=17239&type=statement",
+                "original": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/meandian.pdf",
+                    "sha256": "ce0c59b121b59ffc27cde73692a5883bc263fd5e6a0e8852f938dc292f7f4a4f"
+                },
+                "capture": {
+                    "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/meandian.pdf.json",
+                    "sha256": "6dfd2d7b64df6861714171a3e0b5f656d9bc4c5b99706793dc6ab4ca6f0e2abe"
+                }
+            },
+            "excerpt": {
+                "path": "inputs/ceoi2006-official-source-recovery/reviewed-excerpts/8c407c00-2863-4000-905b-fb5a17099e38.pdf",
+                "sha256": "19158ab528be53f4eb8ea0e2c09b5a822583af331f53fbfa8cc174539a0ebb1f"
+            },
+            "differences": [
+                "Algorithm11 uses repeat/until without an explicit initial N=4 guard; retain the published pseudocode."
+            ],
+            "review_notes": "Official CEOI2006 Scientific committee solutions, with original paper title, author and abstract retained as context. Exact native task section reviewed against its byte-identical current catalog statement. All original excerpt regions, glyphs, vector diagrams, source links and resulting pages reviewed. This is source applicability and fidelity review, not independent algorithm correctness or acceptance certification. Official source ZIP contains six C++ solutions although the native index advertises Pascal and C++; retain original files and this discrepancy. Full two-day packet stays separate from day-specific compiled booklets."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "A",
+            "catalog_title": "Outstanding Outlines",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    3,
+                    4
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16328&type=statement",
+                "catalog_sha256": "5fc22bdf8e9672580d6dd4d46a637345921244be50588cb272889f09ce3cda58"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/d9c029cf-b408-4227-9b55-4003e5ac19f1/editorial.pdf",
+                "sha256": "dbf6d472b8a8c75502c301c6e7b9fbe48c81674b104ce93d60fa7460ad1ee4f5"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 3,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 4,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 5,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "Selected archived statement uses the original shorter floor-tile-boundary wording; current native booklet expands the shared-edge/corner description.",
+                "The selected archived statement and current native English statement both bound T by 10^3; the native Chinese editorial summary says 10^4. Both are retained as printed.",
+                "Current native editorial page 5 adds the fraction-scaling and non-angle-preservation caution absent from archived editorial page 4."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "C",
+            "catalog_title": "Potential Peak",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    7,
+                    8
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16330&type=statement",
+                "catalog_sha256": "b1e9e918c395d73bdc8ed7b7fc59772b5d2610a456e6b00670d03c5a648c4565"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30/editorial.pdf",
+                "sha256": "5c0b3044109a8b52dff165918c6334db260585475fb61bfb753ce7fc9e51bab8"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 9,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 10,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 11,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 12,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 13,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The current native editorial page 10 prints max over v in [l,r] even though its surrounding prose uses [v_l,v_r]. The draft preserves [l,r]."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "7c072762-c17a-49da-b537-ab9fc07df1f8",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "D",
+            "catalog_title": "Strategic Stones",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    9
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16331&type=statement",
+                "catalog_sha256": "e780721ae009fe3680a1515c46010cf8304b806396d79d5ced14186fc03476ad"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/7c072762-c17a-49da-b537-ab9fc07df1f8/editorial.pdf",
+                "sha256": "f1a663a5fb222127f26f9d83b37797d8b64bc7fd2057453918fcf701f2969411"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 14,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 15,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 16,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 17,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The source summary contains the literal italic em; the draft retains it.",
+                "The current native second method changes the archived all-interval wording to some-one-minimal-interval wording, clarifies intersections and adds O(n log n). The two editions are not treated as text-equivalent."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "903f9041-e3da-405f-9b7e-389ece21c007",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "G",
+            "catalog_title": "Revolver Roulette",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    15,
+                    16,
+                    17,
+                    18
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16334&type=statement",
+                "catalog_sha256": "84d2d42801109d5e35be65d5ac8c76ed4f4f1723da7594fc626a47b9aac93ba6"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/903f9041-e3da-405f-9b7e-389ece21c007/editorial.pdf",
+                "sha256": "134715a50cc96b55475899d5baed738c0027d8402e23269cfb51ff6bec5c7003"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 27,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 28,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 29,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 30,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The selected archived sample state line is 2 1 2 5 0 0 0 1 3 1 0 1 0; the current native booklet has 2 1 2 5 0 0 0 1 3 1 0 0 0. Neither sample trace is silently overwritten.",
+                "The full statement includes all item/reload rules, action/result codes, fixed-seed behavior, one program restart and flushing requirements; those still need statement Markdown transcription.",
+                "Native testing-tool retrieval was blocked by QOJ access; no testing tool has been recovered or executed."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "H",
+            "catalog_title": "Hextech High-roll",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    19,
+                    20
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16335&type=statement",
+                "catalog_sha256": "74a2ba00519c095b896df4fe2d149d78aa51fcd01da0e81020ba66e12f4212df"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/8f218c6e-75a3-4b89-ac29-1cc4d97eff4e/editorial.pdf",
+                "sha256": "148efdbf659419158d41a85b7e13d4d87e8695ca9e82ee4460c03998558a399d"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 31,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 32,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 33,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The superscript-1 distinct-b tie-break footnote stays with its native page-32 discussion, before page 33.",
+                "All binomial coefficients, probability recurrences, expected-value sums and epsilon precision statements are retained as printed; no independent numerical-correctness claim."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "I",
+            "catalog_title": "Redundancy Refrain",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    21
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16336&type=statement",
+                "catalog_sha256": "99b1a77a382a18f6e0fc258eb664550fb376b8a2c636370c5a603ab26f180a63"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/9806b636-55a8-46d6-a74f-9b6ed89a22b1/editorial.pdf",
+                "sha256": "6b52ad65f909742a9ada038e73604ebd200077b7434a584d2c456a46bf171cf3"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 34,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 35,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The native anagram, endpoint-coverage and O(n log^2 n) discussion is retained in source order."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "a699a715-bdd4-46a2-991d-8c9786987d4e",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "J",
+            "catalog_title": "Tree-mendous Transmission",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    23,
+                    24
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16337&type=statement",
+                "catalog_sha256": "dac4af3b02981b42980ab107bce562f850e80e38b753b4fead754571e3b1f21e"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/a699a715-bdd4-46a2-991d-8c9786987d4e/editorial.pdf",
+                "sha256": "945ad12cf042fbc2e7982cd7c6436cde9580e7dc836e8202127c6333ed613768"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 36,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 37,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The native edge-disjoint-path/LCA argument and both dynamic-programming/greedy closing alternatives are retained."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "690906a2-7baa-4495-b855-6939c9ad37df",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "K",
+            "catalog_title": "Magically Marked Matching Master",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    25,
+                    26
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16338&type=statement",
+                "catalog_sha256": "1896591a9febeae2b81bf763da32ab8a7c44b75564e3add405c773f48320c20c"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/690906a2-7baa-4495-b855-6939c9ad37df/editorial.pdf",
+                "sha256": "81e7e19bbf233a23ad608eb0f30bd53e7bfc71227ada0547c29e1420592c0dc2"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 38,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 39,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The archived narrative says entire tree with n vertices; the current native booklet says entire graph. Both retain the same tree input contract.",
+                "The native editorial complement bar, XOR, subscript-range notation and maximum-matching cut interpretation are retained.",
+                "The statement is explicitly multi-pass and interactive. Its full prepare/play contract, random ordering, fixed shuffle and 50-test evaluation still need statement Markdown transcription.",
+                "Native testing-tool retrieval was blocked by QOJ access; no testing tool has been recovered or executed."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "f42cecc9-9ab6-4f42-be19-3cf5faea724a",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "L",
+            "catalog_title": "Logical Resonance",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    27,
+                    28
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16339&type=statement",
+                "catalog_sha256": "055cb3f32a224481b1655c27d805297fddd717a38a5ed4cdb6c26bb682a71bed"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/f42cecc9-9ab6-4f42-be19-3cf5faea724a/editorial.pdf",
+                "sha256": "81deb922dabc87d67da93750622d4c902703ed2c991ff008da6b3e5618a3ce93"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 40,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 41,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 42,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 43,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 44,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The selected archived statement has a 2-second time limit; the current native English booklet has 4 seconds. The selected archive remains authoritative until an explicit version change.",
+                "The current native editorial adds the aggregate sum n^2<=10^7 bound to the older summary.",
+                "Both native construction methods and both mapping directions, boxed chains and the three native vector tree diagrams are retained.",
+                "QOJ default problem page additionally states that either run is evaluated as an interactive procedure. This primary-source web finding still needs a retained original-HTML capture before statement import; the AI-translated HTML is not used as a substitute.",
+                "Native testing-tool retrieval was blocked by QOJ access; no testing tool has been recovered or executed."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        },
+        {
+            "binding_format": "organizer-event-section-pdf-v1",
+            "profile": "sua-2025-ecfinal",
+            "problem_id": "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "index": "E",
+            "catalog_title": "Efficient Express",
+            "catalog_lineup": [
+                "d9c029cf-b408-4227-9b55-4003e5ac19f1",
+                "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+                "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+                "7c072762-c17a-49da-b537-ab9fc07df1f8",
+                "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+                "3b2e9807-3ff8-4a52-b6eb-ee774b4254f3",
+                "903f9041-e3da-405f-9b7e-389ece21c007",
+                "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+                "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+                "a699a715-bdd4-46a2-991d-8c9786987d4e",
+                "690906a2-7baa-4495-b855-6939c9ad37df",
+                "f42cecc9-9ab6-4f42-be19-3cf5faea724a"
+            ],
+            "catalog_year": "2025",
+            "native_edition_year": 2025,
+            "native_held_on": "2026-02-02",
+            "language": "zh-CN",
+            "kind": "official",
+            "pages": 45,
+            "pdf_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "original": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/tutorial-sketch-zh.pdf",
+                "sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c"
+            },
+            "capture": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/tutorial-sketch-zh.pdf.json",
+                "sha256": "542affa31e1370988175c8817b0a9a95733c1b0c9b5bce11cc0a262e51e0b205"
+            },
+            "publication_index": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/",
+                "snapshot": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/index.html",
+                    "sha256": "e179030cdce02949e0aba9227f296a5e3b00a606755738b51a173b78f13096ee"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/index.html.json",
+                    "sha256": "961a9f1b19bc5e30fcd14bb92c018c344311a630d24eb3bd44a0b513290f962a"
+                }
+            },
+            "statement": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/contest-en.pdf",
+                "original": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/native-originals/contest-en.pdf",
+                    "sha256": "14d6a5f33836c381019c725b739f0697119959a631287233a79533dc2ce0742a"
+                },
+                "capture": {
+                    "path": "inputs/sua2025-ecfinal-original-source-recovery/responses/contest-en.pdf.json",
+                    "sha256": "779de15d66ce6ebce5f5134fbc8e615c3eba513e926c51365ea04ca4ab984618"
+                },
+                "native_pages": [
+                    11,
+                    12
+                ],
+                "catalog_url": "https://qoj.ac/download.php?id=16332&type=statement",
+                "catalog_sha256": "982c08ee1460f04e9d48b2cba67900cd6c4099207f16114bf770578c42d85364"
+            },
+            "excerpt": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/native-excerpt-drafts-v1/pdf/problems/f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0/editorial.pdf",
+                "sha256": "459a705bae46940cdcda66f1d1bb1d759e9d21aa67d51452b29bed52866a6184"
+            },
+            "selection": {
+                "regions": [
+                    {
+                        "page": 1,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    },
+                    {
+                        "page": 18,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 19,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 20,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ]
+                    },
+                    {
+                        "page": 45,
+                        "box": [
+                            0.0,
+                            0.0,
+                            362.8299865722656,
+                            272.1300048828125
+                        ],
+                        "context": true
+                    }
+                ]
+            },
+            "applicability_review": {
+                "path": "inputs/sua2025-ecfinal-original-source-recovery/whole-native-source-review-v1.json",
+                "sha256": "cc58fd5fdab0942df3db27a78f28d1e903dc6e47702e69bf45441993b36099fd"
+            },
+            "differences": [
+                "The source summary first names the station-level upper bound t and later uses k; the analysis also reuses k for an enumerated threshold. Those native symbols are retained.",
+                "The existing partial QOJ discussion editorial and its issues/PDF remain unchanged; a future source reconciliation must retain that original version."
+            ],
+            "review_notes": "Current original SUA edition. All selected native source pages and actual rendered Markdown pages were read; source and catalog statement versions remain explicit. Exact native excerpt bytes, vector content, image placements and original-publication named-destination links were checked. No independent acceptance/correctness claim."
+        }
+    ]
+}

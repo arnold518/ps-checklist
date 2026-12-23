@@ -1,0 +1,104 @@
+{
+    "schema_version": 1,
+    "problem_id": "1573c9ef-8b57-4f67-a201-3d507029b041",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6097&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "23187a5c-b555-4bae-8ba6-e5d2e49126c1",
+        "source_sha256": "86012985e2fb01edebabfeb054631984db9b6f89596d06c3b4ecb124825c2e45",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": null
+    },
+    "pdf_sha256": "86012985e2fb01edebabfeb054631984db9b6f89596d06c3b4ecb124825c2e45",
+    "markdown_sha256": "0a3cab907974bdfcc6d5fddc316e3e03d982c4af1fbe68d44c3f7fdf572ce182",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9318f9abde8956f6ac77ce7fac73ce4332a01e13a2baed03c9a570e2135f21ed.svg",
+            "sha256": "9318f9abde8956f6ac77ce7fac73ce4332a01e13a2baed03c9a570e2135f21ed",
+            "source_url": "https://qoj.ac/download.php?id=6097&type=statement",
+            "source_sha256": "86012985e2fb01edebabfeb054631984db9b6f89596d06c3b4ecb124825c2e45",
+            "locator": {
+                "page": 2,
+                "box": [
+                    133,
+                    393,
+                    465,
+                    477
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All three sample mazes with circle hall labels, gray tunnels, square clue values and captions",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b461f9f55fc8458026aafa06f53fbcf50a36c704aa2c5d88420517d94a141966.svg",
+            "sha256": "b461f9f55fc8458026aafa06f53fbcf50a36c704aa2c5d88420517d94a141966",
+            "source_url": "https://qoj.ac/download.php?id=6097&type=statement",
+            "source_sha256": "86012985e2fb01edebabfeb054631984db9b6f89596d06c3b4ecb124825c2e45",
+            "locator": {
+                "page": 2,
+                "box": [
+                    81,
+                    551,
+                    510,
+                    596
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All six hall pairs and bold-framed median clues for the second maze",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6847d8f306af5e0a7cbb75057a617dd72c90f7b74565b625bdf1f7dcc6b46829.svg",
+            "sha256": "6847d8f306af5e0a7cbb75057a617dd72c90f7b74565b625bdf1f7dcc6b46829",
+            "source_url": "https://qoj.ac/download.php?id=6097&type=statement",
+            "source_sha256": "86012985e2fb01edebabfeb054631984db9b6f89596d06c3b4ecb124825c2e45",
+            "locator": {
+                "page": 2,
+                "box": [
+                    96,
+                    653,
+                    513,
+                    721
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All six hall pairs for the third maze, including both equally valid bold-framed median clues in the last diagram",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All randomized construction steps and stop condition, odd shortest paths, minute/half-minute timing, median and expectation rules checked. All15 maze diagrams retain labels, gray tunnels, clue squares and all bold median frames, including both valid medians in last diagram. All samples, both expectation formulas and error bound checked. All15 selected source pages and18 final MathJax preview pages inspected. Printed2014 context, file names, headings, source wording and errors retained; unprinted time field omitted. PDF ff ligature extraction issues are corrected only in comparison evidence.",
+    "source_render_review": {
+        "render_report_sha256": "1c39bc279c918a05c8b6d0c9bfda11717623ad3d6205f707c3f6e781e3391ce7",
+        "native_comparison_sha256": "02e51a571e19bde22719a8c5d991c3ed02da5f010291ae5f5e8b03537c5a9be7",
+        "source_profile_sha256": "55286d93c6bb17828b45c24cc4ab2f72a8511951611960feefe72169cd60cbc8",
+        "explicit_review_renderer_sha256": "f9ae30ece562cd1c9b27136eacf032086d3040b12aa1c93e290eb265bf94b1a4",
+        "native_source_pages": [
+            "4eaa5fa4bb50213ba49a81d160cc77292232b791d41555b5ec9e068237487ffe",
+            "692982fde1d3534b5da46f14b1046beae18d25401cdbf85fd9500d8016c3f9bd"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

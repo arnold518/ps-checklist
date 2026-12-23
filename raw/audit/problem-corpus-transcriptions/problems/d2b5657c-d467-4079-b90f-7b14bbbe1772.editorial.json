@@ -1,0 +1,82 @@
+{
+    "schema_version": 1,
+    "problem_id": "d2b5657c-d467-4079-b90f-7b14bbbe1772",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": "official",
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2022/island.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "253e94aa78dd6ab0450421ab45330ee51feca01b0d89a830d7102df2fde21f66",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "92149712-3abe-51e5-b0a3-287fdc35ccbf",
+        "locator": {
+            "pages": [
+                1,
+                2
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2022/island.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/d2b5657c-d467-4079-b90f-7b14bbbe1772/editorial.json",
+            "sha256": "934e34b446ca4179aae3a4a4f29016847f8b80b1038f424383ad60361c0d32fa"
+        }
+    },
+    "pdf_sha256": "253e94aa78dd6ab0450421ab45330ee51feca01b0d89a830d7102df2fde21f66",
+    "markdown_sha256": "639940c2f6d2435acafeeaf1eaeac815a1755e32f937b36792fbaf6b518996ed",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2022/island.pdf",
+            "source_sha256": "253e94aa78dd6ab0450421ab45330ee51feca01b0d89a830d7102df2fde21f66",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2022/island.pdf",
+            "source_sha256": "253e94aa78dd6ab0450421ab45330ee51feca01b0d89a830d7102df2fde21f66",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed every native PDF page, source wording, author credits, mathematical notation and physical reading order. Each page retains its publication header, exact source-bound BOI logo and original folio. Event Hopping keeps the native four-interval vector diagram and its mathematical endpoint labels. Mathematical identifiers/numbers and operator counts are independently compared per page; formulas typeset without MathML errors. Uplifting Excursion retains the calligraphic collections and its final time-limit note. Flight to the Ford retains the full journal citation, two-state case formula, rounding rules, lower-bound proof, grader remarks and its footnote split across two physical pages; the printed F_0=F_1=1 and missing n subscripts in parts of the state equation remain unchanged. Boarding Passes preserves the printed capital K in p(K), its stated complexities, and the footnote about two minimizing values. Apparent source mistakes are not silently corrected. Native image bounds, colors and diagram labels have full source URL/hash/page/box provenance; originals and contest packets are unchanged. The corrected Island source has proven organizer provenance; no official/community classification is inferred for the other five cached sources."
+}

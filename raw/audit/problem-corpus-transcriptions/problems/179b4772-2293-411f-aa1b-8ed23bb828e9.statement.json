@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "179b4772-2293-411f-aa1b-8ed23bb828e9",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15108&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "df30f8dc-f0a1-4e12-b418-36a47e9d29f5",
+        "source_sha256": "628ba2e203843056562105533f071c9c4a5288f693e2e92646c8df412d6e2b76",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "628ba2e203843056562105533f071c9c4a5288f693e2e92646c8df412d6e2b76",
+    "markdown_sha256": "ce51961631e3473715764402ed9f8197b3225bc1d7c9e1734291a6105769b283",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Monotone reroll costs, balance and skipped-round conditions, bounds, output indexing and all five arithmetic bullets reviewed.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    },
+    "source_render_review": {
+        "native_pages": [
+            "d6cd2e92e9089a980a74e8183bbbe184ba96abaf77e5a9d59d5101c8ea508e0c"
+        ],
+        "render_report_sha256": "d047966fb16bcd60e4462d26945b36db49588a6919db48ac1d5a84bcbabf389a",
+        "combined_preview_sha256": "fcccd9d16771a8b995591144ad1b80e85394c9868a3b7f851bf607ed44d1960e",
+        "prose_and_sample_comparison_sha256": "7e13c5b0ae5904026a201c030d6dbe881799cf58763a9a52621736007502ff98",
+        "all_combined_preview_pages_actually_viewed": 16,
+        "interactive_AI_authorship_and_visual_review_are_separate_costs": true
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "schema_version": 1,
+    "problem_id": "5c59e51a-e19d-4653-9df6-a1effed22211",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "8310e10d-19e8-4d4d-85b8-ae92271a0650",
+        "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        482.65
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        50
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0.0,
+                        152.29,
+                        595.0,
+                        800.0
+                    ]
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0,
+                        800,
+                        595.0,
+                        842.0
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem F. Fractions"
+        }
+    },
+    "pdf_sha256": "99967cbdc29f2852b55a37b7901812220781e6f1614ba7f114a08a73ec23c81c",
+    "markdown_sha256": "c04cf9bce1a8be20c6f4a53611192002c706086341efc0cfb2082062ddc56105",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5db6cdc02c88f83530c7116586a03bd3d4116bed9cf6e7e93e26a8d2c5b104ab.png",
+            "sha256": "5db6cdc02c88f83530c7116586a03bd3d4116bed9cf6e7e93e26a8d2c5b104ab",
+            "source_url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+            "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+            "locator": {
+                "page": 1,
+                "box": [
+                    46,
+                    236,
+                    549,
+                    480
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published NEERC 2018 problems summary table, including authors, developers and contest statistics."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/73025b93861aa9c411bed8bf2eacb76c0e0207d0c117350d26e0a7a528fd8c1f.png",
+            "sha256": "73025b93861aa9c411bed8bf2eacb76c0e0207d0c117350d26e0a7a528fd8c1f",
+            "source_url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+            "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+            "locator": {
+                "page": 5,
+                "box": [
+                    45,
+                    213.01,
+                    550,
+                    467.57
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published contest charts and statistics for Fractions, part 1 of 1."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed the complete source booklet and the full selected task content. Preserved publication/summary context, authors and test developers, task heading, statistics and charts, all algorithm prose, mathematical formulas, lists, and source page numbers. Charts and the shared summary table are exact source-region PNG renders with pinned physical page/bounds and hashes. Checked summation limits, fractions, exponents, subscripts, primes, logical quantifiers and negation bars against the rendered pages. Retained apparent source errors and inconsistencies as printed. Joined line/page-wrap hyphenation and listed printed page footers at the end. Normalized prose/math identifiers and numbers match the PDF text after font-encoding/read-order projection; operator counts also match."
+}

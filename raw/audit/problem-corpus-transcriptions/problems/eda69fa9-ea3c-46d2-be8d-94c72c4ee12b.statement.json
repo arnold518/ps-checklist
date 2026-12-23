@@ -1,0 +1,181 @@
+{
+    "schema_version": 1,
+    "problem_id": "eda69fa9-ea3c-46d2-be8d-94c72c4ee12b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                3,
+                4
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem B. Multi-Ladders"
+        }
+    },
+    "pdf_sha256": "e6e5d15f9ffac85c21441cea04940f344bea600d169cb1886745c498c24cb14f",
+    "markdown_sha256": "be7a227cd141f6af792562dba99c212d37d13313bef7c40c89691add1360c46b",
+    "source_links": [
+        {
+            "source_page": 3,
+            "box": [
+                505.40399169921875,
+                211.45404052734375,
+                512.8200073242188,
+                223.08099365234375
+            ],
+            "name": "figure.1",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 3,
+            "target_point": [
+                311.13800048828125,
+                332.0980224609375
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 3,
+            "box": [
+                296.1549987792969,
+                362.12701416015625,
+                303.5710144042969,
+                373.8160095214844
+            ],
+            "name": "figure.2",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 3,
+            "target_point": [
+                242.26800537109375,
+                601.9869995117188
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 3,
+            "box": [
+                536.60498046875,
+                362.12701416015625,
+                544.02099609375,
+                373.8160095214844
+            ],
+            "name": "figure.3",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 4,
+            "target_point": [
+                242.26800537109375,
+                226.29400634765625
+            ],
+            "zoom": 0.0
+        }
+    ],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1.png",
+            "sha256": "09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 3,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dbf19a77dd87909a92bdf4fc11054e72b4aec4d1f0f822ed03fe49b035b5d590.png",
+            "sha256": "dbf19a77dd87909a92bdf4fc11054e72b4aec4d1f0f822ed03fe49b035b5d590",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 3,
+                "box": [
+                    182.4949951171875,
+                    247.135009765625,
+                    407.4949951171875,
+                    322.135009765625
+                ],
+                "archive_member": null,
+                "xref": 33
+            },
+            "alt": "Original statement illustration 1 for Problem B, including all native labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/df44dcd1500a99e6feec2a0a25a7f4d73375bd71b46fe599004b496998b8900d.png",
+            "sha256": "df44dcd1500a99e6feec2a0a25a7f4d73375bd71b46fe599004b496998b8900d",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 3,
+                "box": [
+                    204.9949951171875,
+                    412.0240478515625,
+                    384.9949951171875,
+                    592.0240478515625
+                ],
+                "archive_member": null,
+                "xref": 37
+            },
+            "alt": "Original statement illustration 2 for Problem B, including all native labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/382665e173acce8070caace846f4d744d533eaea48ec9cc06c7ed09bb9d1c1e7.png",
+            "sha256": "382665e173acce8070caace846f4d744d533eaea48ec9cc06c7ed09bb9d1c1e7",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 4,
+                "box": [
+                    215.4949951171875,
+                    57.33203125,
+                    374.4949951171875,
+                    216.33203125
+                ],
+                "archive_member": null,
+                "xref": 38
+            },
+            "alt": "Original statement illustration 3 for Problem B, including all native labels."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained."
+}

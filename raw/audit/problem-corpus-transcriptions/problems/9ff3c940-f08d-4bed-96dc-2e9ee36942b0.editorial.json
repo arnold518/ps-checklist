@@ -1,0 +1,113 @@
+{
+    "schema_version": 1,
+    "problem_id": "9ff3c940-f08d-4bed-96dc-2e9ee36942b0",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2025/northern/tutorial.pdf",
+        "contest_id": "35e3607d-49fa-5979-9c03-fbbfde454a8b",
+        "source_sha256": "4cd0c751aa3bb59f039e6a3c6898ed6d343613fbe30fc5a13ec692088c3bd5a6",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        320.009,
+                        595.2760009765625,
+                        792.0
+                    ]
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        54.0,
+                        595.2760009765625,
+                        324.252
+                    ]
+                }
+            ],
+            "heading": "Problem D. Defense Distance"
+        }
+    },
+    "pdf_sha256": "2731558d462ad6f784634ec5c7af0120946564fa577a64cfdeb1be46487f3041",
+    "markdown_sha256": "03d0e38a87bdc9750b5d82c8854d3f70ed9023ce3e45a774ed6e00de8babd640",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All eight original native Russian source pages and all twelve current Chromium Markdown screenshots have actually been visually read and compared. All 339 rendered expressions, original prose/punctuation, credits and source section continuations were reviewed. All sixteen native PDF regions passed independent source CropBox text/link and three-scale pixel comparisons; the original PDF, fonts, vectors and source package remain untouched. The selected PDF and drafts match all 15,560 Cyrillic letters in source order and all Arabic digit frequencies (excluding only nonprinting TeX row-spacing dimensions). Authored native TeX assisted transcription, while the selected PDF remained authoritative. Full publication headers/footers remain in the native full booklet; Markdown and excerpts isolate task sections. Ordinary Markdown reflow/list styling is used and no Markdown-versus-PDF page-layout or pixel identity is claimed. No translation, wording/formula repair or independent algorithm correctness certification. Both native numbered systems (1) and (2), three block constructions and the zero-distance case retained.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2025/northern/archive.7z",
+        "archive_sha256": "81b2eb8075bd42ccd3da125596c24e2f3ff2e3479c30e772ecaf538177299e1c",
+        "member": "nwrrc-2025-archive/problems/distances/statements/english/tutorial.tex",
+        "member_sha256": "a57efc3805ca5261ad605914daf16dde39f332034cd6d4b531ee8ce162e9fe18",
+        "declared_package_language": "english",
+        "actual_body_language": "ru",
+        "native_names": {
+            "english": "Defense Distance"
+        },
+        "conversion_cache": "conversion-evidence-v1/D/051e0ae5dcc52cbc8612c77c76555c03a69d204bae16117ffb8fc04666e15e34",
+        "converter": "pandoc 3.8",
+        "transformations": [
+            {
+                "kind": "make-selected-PDF-equation-numbers-explicit",
+                "native_PDF_tags": [
+                    1,
+                    2
+                ]
+            }
+        ],
+        "math_expression_count": 62,
+        "all_math_AST_values_preserved_in_Markdown_roundtrip": true,
+        "all_Cyrillic_letters_in_source_order_preserved": true,
+        "package_TeX_matches_selected_PDF_not_yet_proven": false,
+        "standard_corpus_math": {
+            "native_reader_AST_reused_without_reparsing_source": true,
+            "writer": "markdown+tex_math_dollars+fenced_code_blocks+backtick_code_blocks",
+            "cache": "conversion-evidence-v2/D",
+            "outer_display_environment_adaptations": [
+                {
+                    "native_display_TeX": "\\begin{equation}\n\\left\\{ \\begin{aligned} \n  x + y &= a\\\\\n  x + z &= b\\\\\n  y + z &= c\n\\end{aligned} \\right.\n\\tag{1}\n\\end{equation}",
+                    "corpus_display_TeX": "\\left\\{ \\begin{aligned} \n  x + y &= a\\\\\n  x + z &= b\\\\\n  y + z &= c\n\\end{aligned} \\right.\n\\tag{1}",
+                    "only_outer_display_environment_adapted": true
+                },
+                {
+                    "native_display_TeX": "\\begin{equation}\n\\left\\{ \\begin{aligned} \n  x &= \\frac{a + b - c}{2}\\\\\n  y &= \\frac{a + c - b}{2}\\\\\n  z &= \\frac{b + c - a}{2}\n\\end{aligned} \\right.\n\\tag{2}\n\\end{equation}",
+                    "corpus_display_TeX": "\\left\\{ \\begin{aligned} \n  x &= \\frac{a + b - c}{2}\\\\\n  y &= \\frac{a + c - b}{2}\\\\\n  z &= \\frac{b + c - a}{2}\n\\end{aligned} \\right.\n\\tag{2}",
+                    "only_outer_display_environment_adapted": true
+                }
+            ],
+            "all_inner_native_math_and_explicit_PDF_equation_numbers_preserved": true,
+            "math_expression_count": 62,
+            "literal_code_preserved_exactly": true
+        },
+        "corpus_GFM_profile": {
+            "writer_and_roundtrip_reader": "gfm-tex_math_gfm+tex_math_dollars",
+            "cache": "conversion-evidence-v3/D",
+            "native_TeX_AST_reused": true,
+            "all_native_math_and_code_preserved": true,
+            "all_visible_nonmath_characters_preserved_ignoring_whitespace": true,
+            "every_native_math_payload_present_byte_exactly_in_emitted_dollar_delimiters": true,
+            "GFM_parser_display_line_indentation_normalization_reviewed": true,
+            "native_Unicode_punctuation_literal_without_smart_reader_expansion": true
+        },
+        "selected_PDF_content_equivalence_review_complete": true
+    },
+    "all_source_PDF_body_content_and_all_rendered_math_actually_visually_compared": true,
+    "native_source_page_numbers": [
+        2,
+        3
+    ],
+    "selected_PDF_transcription_language": "ru",
+    "source_publication_index_sha256": "ed857b0f1e031ee11938b3c4cad8c9a55a9e8b297a391b1f7fb3b9105fa7248f"
+}

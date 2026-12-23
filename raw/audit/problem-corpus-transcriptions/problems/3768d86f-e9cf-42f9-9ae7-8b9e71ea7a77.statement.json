@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "3768d86f-e9cf-42f9-9ae7-8b9e71ea7a77",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17443&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6d62548a-f139-4fc7-b29d-5dc380fe1b8b",
+        "source_sha256": "e34deddd522706abfba71e3cba245920b7638abcc399b011f75f03affced2c92",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c8b9d2c5-4394-52f5-bebb-7e1df1916c51",
+        "locator": null
+    },
+    "pdf_sha256": "e34deddd522706abfba71e3cba245920b7638abcc399b011f75f03affced2c92",
+    "markdown_sha256": "c15f7820c84a395385190b7dd8b927981f526a301b141f47cc00fa0c753187e2",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6.jpeg",
+            "sha256": "687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6",
+            "source_url": "https://qoj.ac/download.php?id=17443&type=statement",
+            "source_sha256": "e34deddd522706abfba71e3cba245920b7638abcc399b011f75f03affced2c92",
+            "locator": {
+                "page": 1,
+                "box": [
+                    273.3599853515625,
+                    38.91999053955078,
+                    340.79998779296875,
+                    91.239990234375
+                ],
+                "archive_member": null,
+                "xref": 9
+            },
+            "alt": "BOI 2005 Pasvalys event logo",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a293cbc5efbe449109bdb3c56c36351a0bff919aaf6e94ca1fe9cea94a0f1aca.png",
+            "sha256": "a293cbc5efbe449109bdb3c56c36351a0bff919aaf6e94ca1fe9cea94a0f1aca",
+            "source_url": "https://qoj.ac/download.php?id=17443&type=statement",
+            "source_sha256": "e34deddd522706abfba71e3cba245920b7638abcc399b011f75f03affced2c92",
+            "locator": {
+                "page": 1,
+                "box": [
+                    334,
+                    527,
+                    503,
+                    677
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The example convex polygon on a gray grid, including its axes and arrows"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed the complete native page and rendered Markdown, including source headers, logos, title, dates, language/version, exact wording, sample columns and remaining PDF spaces, full figures, all math, index scope, original emphasis, scoring/constraints and folio. Symbol-font pound extraction in Polygon is the source-visible less-or-equal sign; map only that font/source glyph. Sequence removes only three specifically reviewed typographic line-break hyphens. Polygon retains the strict less-than 0.001 tolerance, both coordinate orientations, side reordering and NO SOLUTION, italic source subscript ones and the complete vector grid/polygon/axis-arrow example. Sequence retains all four subtask weights/bounds/equal-element condition, complete sample explanation, event logo, illustration, English v1.0 and one-second/256 MB limits. Native images retain their exact embedded file bytes and decoded channels; the two vector regions are independently reproduced with white margins and no cut glyph. Original PDFs and editorial bodies remain untouched. Source prose/math/punctuation, native header/footer regions, bold/italic/monospace text, every subscript and exact sample grid are independently compared."
+}

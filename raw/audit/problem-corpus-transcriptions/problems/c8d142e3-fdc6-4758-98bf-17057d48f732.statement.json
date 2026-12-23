@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "c8d142e3-fdc6-4758-98bf-17057d48f732",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15472&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8b609bb4-e06b-4fc4-8ee6-46fe440345e3",
+        "source_sha256": "04df0b4a4c54e857402722db7eb678f371b03b6bab9496101afe5f97b7ae69ba",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e74ce028-76d9-5101-b1c9-3ae59bf7b909",
+        "locator": null
+    },
+    "pdf_sha256": "04df0b4a4c54e857402722db7eb678f371b03b6bab9496101afe5f97b7ae69ba",
+    "markdown_sha256": "cdc549db7e637920edb79b47cd04e1aa2f7223dc52d88c6adf0a66710a24247d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6.png",
+            "sha256": "2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6",
+            "source_url": "https://qoj.ac/download.php?id=15472&type=statement",
+            "source_sha256": "04df0b4a4c54e857402722db7eb678f371b03b6bab9496101afe5f97b7ae69ba",
+            "locator": {
+                "page": 1,
+                "box": [
+                    54.0,
+                    50.599998474121094,
+                    541.4500122070312,
+                    102.25
+                ],
+                "archive_member": null,
+                "xref": 42
+            },
+            "alt": "Original Seoul contest banner with all organizer and sponsor marks",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1f5812931d87c3a0c8501fa62fabca7330c2d20300ea5f428a411bdf2cd22e3f.png",
+            "sha256": "1f5812931d87c3a0c8501fa62fabca7330c2d20300ea5f428a411bdf2cd22e3f",
+            "source_url": "https://qoj.ac/download.php?id=15472&type=statement",
+            "source_sha256": "04df0b4a4c54e857402722db7eb678f371b03b6bab9496101afe5f97b7ae69ba",
+            "locator": {
+                "page": 1,
+                "box": [
+                    92.7750015258789,
+                    437.0899658203125,
+                    502.67498779296875,
+                    632.8299560546875
+                ],
+                "archive_member": null,
+                "xref": 44
+            },
+            "alt": "Complete original segment coordinate plot with all five segments, red x=11 query line, axes and tick labels",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native source pages and final browser renderings reviewed. Complete wording, emphasis, source scripts/math variants, titles, time limits, footers, literal sample/inline/block-code whitespace, all tables and native images are preserved. Every native nonspace glyph and drawing is accounted for. Dabi remains interactive with its full protocol, command limit, flush rules, resource assumptions, 19-row exchange, map, testing-tool commands and caveats. H retains all twelve nine-entry examples and 96 exact source spaces; H/M definitions remain separate. Dabi labels and Magic Door six panel labels retain source positions and emphasis as editable text. All native color/mask samples or original unmasked encoded image bytes, extracted components, raw PDF streams and source PDFs remain preserved. F keeps its own footer separator. Ordinary prose reflows; no source is rewritten, corrected or solved. No whole-page equivalence is claimed."
+}

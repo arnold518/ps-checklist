@@ -1,0 +1,99 @@
+{
+    "schema_version": 1,
+    "problem_id": "7c072762-c17a-49da-b537-ab9fc07df1f8",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://sua.ac/wiki/2025-icpc-ecfinal/tutorial-sketch-zh.pdf",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "source_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 14,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 15,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 16,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 17,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 45,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                }
+            ]
+        }
+    },
+    "pdf_sha256": "f1a663a5fb222127f26f9d83b37797d8b64bc7fd2057453918fcf701f2969411",
+    "markdown_sha256": "2a39a33a83c7c19d44ec76cb562752ad2cb82b76b3d53c0672e32ac9140300aa",
+    "language": "zh-CN",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected original PDF pages and actual Chromium body-page screenshots reviewed. Chinese prose and Chinese punctuation match the original on all 42 task slides; all 474 formulas rendered without errors and were visually compared. Running credits, H footnote, K complement bar and L native vector diagram are retained. Prose/math reflow and ordinary Markdown list styling are used; presentation gradients/bullet bitmaps remain in the original PDFs and pinned component inventory. Whole-page pixel identity between Markdown and PDF is not claimed. Source differences: The source summary contains the literal italic em; the draft retains it. The current native second method changes the archived all-interval wording to some-one-minimal-interval wording, clarifies intersections and adds O(n log n). The two editions are not treated as text-equivalent. Exact current SUA publication/profile binding is now implemented and covered by its focused source/edition/excerpt tests; the scoped importer and independent checker still gate global installation.",
+    "all_source_CJK_text_checked_per_page": true,
+    "native_math_and_ascii_symbols_still_require_whole_rendered_visual_review": false,
+    "source_content_review_complete": true,
+    "rendered_native_body_pages_actually_reviewed": [
+        14,
+        15,
+        16,
+        17
+    ],
+    "status_not_ready_because_publication_binding_pending": false,
+    "publication_binding_profile": "sua-2025-ecfinal",
+    "publication_binding_sha256": "dc43a6577a43161d364915f901770dbb5e50e62b38293b05ce9eced4e69662cd"
+}

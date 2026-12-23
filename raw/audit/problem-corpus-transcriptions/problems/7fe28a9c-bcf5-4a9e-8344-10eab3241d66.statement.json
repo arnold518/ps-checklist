@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "7fe28a9c-bcf5-4a9e-8344-10eab3241d66",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4207&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "00c86f27-76e8-41a9-bb41-184bb89848ff",
+        "source_sha256": "ec4b74977411540a94b87a7d2a279e475db562beca25eb3cd77342741e4e2880",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d76bd327-15e1-5789-a9bd-eae5dfcf4d99",
+        "locator": null
+    },
+    "pdf_sha256": "ec4b74977411540a94b87a7d2a279e475db562beca25eb3cd77342741e4e2880",
+    "markdown_sha256": "6e77e4e7fcf0323a691a87d91bf83ccbd55d7fb7b27920a53bf1fd03bd762b0e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4207&type=statement",
+            "source_sha256": "ec4b74977411540a94b87a7d2a279e475db562beca25eb3cd77342741e4e2880",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7e0577a3554a9f991f8be0906e9a89351c0affe150416d57a3376403b29c4c65.png",
+            "sha256": "7e0577a3554a9f991f8be0906e9a89351c0affe150416d57a3376403b29c4c65",
+            "source_url": "https://qoj.ac/download.php?id=4207&type=statement",
+            "source_sha256": "ec4b74977411540a94b87a7d2a279e475db562beca25eb3cd77342741e4e2880",
+            "locator": {
+                "page": 1,
+                "box": [
+                    351.9209899902344,
+                    232.2130126953125,
+                    522.0101318359375,
+                    370.85101318359375
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "A locked underwater art vault in rock, surrounded by fish",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4207&type=statement",
+            "source_sha256": "ec4b74977411540a94b87a7d2a279e475db562beca25eb3cd77342741e4e2880",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All physical statement pages and rendered content reviewed. Preserve source wording, language, formulas, variable case, bounds, subtasks, scoring, limits, function contracts, grader behavior, filenames, error messages, captions and footnotes. Per-page prose/math identifiers/numbers and operator counts are compared independently to native glyphs. All eleven sample pairs use an independently checked fixed-width glyph grid, preserving visible spaces, line breaks and the printed truncated fourth Boarding Passes input. All three interaction tables retain editable cells, original column labels and blank acceptance cells. The Flight scoring plot and Island village diagram retain exact source-native region renders, labels, colors and provenance; the score breakpoints and rounding statement are checked separately. Each original embedded illustration retains full native pixels and resolution; fifteen publication logos retain complete stroke tips and source folios. Nine footnote references remain navigable. Art is explicitly a communication task in the statement, so its previously inferred editorial task-mode metadata is reconciled without changing editorial content. Original PDFs and contest packets remain unchanged."
+}

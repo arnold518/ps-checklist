@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "problem_id": "aa7112af-fdbd-4321-a0f4-b7b0a6cf116b",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-tutorials.pdf",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "source_sha256": "19dae2c8666baa2a8295fa448cb921bb52d0c6a2140ee91b2aeceabc5836289c",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        342.877,
+                        595.280029296875,
+                        792.0
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        54.0,
+                        595.280029296875,
+                        272.94
+                    ]
+                }
+            ],
+            "heading": "Problem F. Foreach"
+        }
+    },
+    "pdf_sha256": "715cd040db0fb09e668ffdca4c8da1bd2a28383df98225d58ef93222f9758ade",
+    "markdown_sha256": "7ac20216e986b42bea11b04c125d4e3796af0083c4a3bcce5288136b6bf9cf66",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. All five native PHP code blocks and both sample pairs retain dollar signs, ampersands, angle placeholders and mandatory two spaces before $x in non-reference forms. Complete two-page statement and two-page editorial continuations preserved. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/foreach/statements/english/tutorial.tex",
+        "member_sha256": "fc1f9a37d8da10c785e0e631f57316d53f70daca7c33f2c9e3c2a288f4b2d2e1",
+        "conversion_cache": "conversion-evidence-v1/F-editorial/1ed33f1aa7d8e47bb2187dae14bbd22efec4ac22c2deb1cf9319d967647e1091",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [],
+        "math_expression_count": 14,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [],
+        "native_credits": [
+            [
+                "Идея задачи:",
+                "Павел Кунявский"
+            ],
+            [
+                "Условие:",
+                "Павел Кунявский"
+            ],
+            [
+                "Проверяющая программа:",
+                "Павел Кунявский"
+            ],
+            [
+                "Тесты:",
+                "Павел Кунявский"
+            ]
+        ],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

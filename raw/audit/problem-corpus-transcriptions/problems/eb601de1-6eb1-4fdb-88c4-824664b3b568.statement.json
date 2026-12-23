@@ -1,0 +1,151 @@
+{
+    "schema_version": 1,
+    "problem_id": "eb601de1-6eb1-4fdb-88c4-824664b3b568",
+    "role": "statement",
+    "status": "ready",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17235&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9b12c698-76b9-4fee-b2d4-8a958c80c028",
+        "source_sha256": "1624128952ef8ea2cf5a650ca883f17a69ec019b1d0b3e135978456e71c2cf2c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ba58e5a0-bb9a-59fb-93d0-52644f5a7694",
+        "locator": null
+    },
+    "pdf_sha256": "1624128952ef8ea2cf5a650ca883f17a69ec019b1d0b3e135978456e71c2cf2c",
+    "markdown_sha256": "d057944ac0dce7646a550b1226d089279e3fb1292ce40ef9ae5f72b6f2dcd01f",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0a5405f34c29ff7eee7d8c5d274362e17043b35ad7d78f9c70528d0b9e8e282d.png",
+            "sha256": "0a5405f34c29ff7eee7d8c5d274362e17043b35ad7d78f9c70528d0b9e8e282d",
+            "source_url": "https://qoj.ac/download.php?id=17235&type=statement",
+            "source_sha256": "1624128952ef8ea2cf5a650ca883f17a69ec019b1d0b3e135978456e71c2cf2c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    57.05999755859375,
+                    42.53965759277344,
+                    199.13999938964844,
+                    87.899658203125
+                ],
+                "archive_member": null,
+                "xref": 34
+            },
+            "alt": "CEOI logo"
+        }
+    ],
+    "resources": [
+        {
+            "kind": "native_attachment",
+            "role": "test-data",
+            "required": false,
+            "sha256": "bbe0fd810c9361a9e174db502e4b863bd25bc09bcdd3f419504126091c4e4e8f",
+            "path": "../attachments/bbe0fd810c9361a9e174db502e4b863bd25bc09bcdd3f419504126091c4e4e8f.zip",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/day1/queue_test.zip",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day1/queue_test.zip",
+                "sha256": "bbe0fd810c9361a9e174db502e4b863bd25bc09bcdd3f419504126091c4e4e8f"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day1/queue_test.zip.json",
+                "sha256": "73af65b1930a5dd60ec2efcca1aaea8bd756c98a8fd6434c6bdc773d4a80a511"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/day1/queue_test.zip",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            },
+            "selected_members": [
+                "queue.in.1",
+                "queue.in.10",
+                "queue.in.11",
+                "queue.in.12",
+                "queue.in.13",
+                "queue.in.14",
+                "queue.in.15",
+                "queue.in.16",
+                "queue.in.17",
+                "queue.in.18",
+                "queue.in.19",
+                "queue.in.2",
+                "queue.in.20",
+                "queue.in.21",
+                "queue.in.22",
+                "queue.in.23",
+                "queue.in.24",
+                "queue.in.25",
+                "queue.in.3",
+                "queue.in.4",
+                "queue.in.5",
+                "queue.in.6",
+                "queue.in.7",
+                "queue.in.8",
+                "queue.in.9",
+                "queue.out.1",
+                "queue.out.10",
+                "queue.out.11",
+                "queue.out.12",
+                "queue.out.13",
+                "queue.out.14",
+                "queue.out.15",
+                "queue.out.16",
+                "queue.out.17",
+                "queue.out.18",
+                "queue.out.19",
+                "queue.out.2",
+                "queue.out.20",
+                "queue.out.21",
+                "queue.out.22",
+                "queue.out.23",
+                "queue.out.24",
+                "queue.out.25",
+                "queue.out.3",
+                "queue.out.4",
+                "queue.out.5",
+                "queue.out.6",
+                "queue.out.7",
+                "queue.out.8",
+                "queue.out.9"
+            ]
+        },
+        {
+            "kind": "native_attachment",
+            "role": "contest-overview",
+            "required": false,
+            "sha256": "acd04be6574047aa582417cffff1e8f1345dc9c51e920eddbc9035ba85632a95",
+            "path": "../attachments/acd04be6574047aa582417cffff1e8f1345dc9c51e920eddbc9035ba85632a95.pdf",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/day1/overview.pdf",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day1/overview.pdf",
+                "sha256": "acd04be6574047aa582417cffff1e8f1345dc9c51e920eddbc9035ba85632a95"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day1/overview.pdf.json",
+                "sha256": "dfd36e9962af6544826ccb75a0da673cf64aca00984fd56c785e50bf8ab0e6f2"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/day1/overview.pdf",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            }
+        }
+    ],
+    "issues": [],
+    "review_notes": "Original official statement byte-identical to the existing archived QOJ PDF. Preserve native English, original limits/scoring/protocols, examples and source code. Physical repeated headers and table padding are layout; all code/sample interior spaces and blank rows are retained. Superscripts/subscripts explicitly represented. Original attachments appendix is separately identified archive navigation with exact native index labels. Full original PDFs and original attachment bytes retained. All actual Chromium Markdown screenshots were visually inspected in full: header/story, limits, output rules, complete grading/protocols, all examples and original image placements, code samples, and linked native attachments. Native source words and punctuation match in order after NFKC/layout whitespace/repeated header/native bullet normalization. All code/sample interior lines, indentation and blank rows are retained; display conversion omits only the terminal LF. This source-complete statement is staged and is not yet globally integrated."
+}

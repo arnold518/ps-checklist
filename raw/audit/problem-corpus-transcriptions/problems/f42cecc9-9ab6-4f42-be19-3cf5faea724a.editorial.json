@@ -1,0 +1,131 @@
+{
+    "schema_version": 1,
+    "problem_id": "f42cecc9-9ab6-4f42-be19-3cf5faea724a",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://sua.ac/wiki/2025-icpc-ecfinal/tutorial-sketch-zh.pdf",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "source_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 40,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 41,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 42,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 43,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 44,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 45,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                }
+            ]
+        }
+    },
+    "pdf_sha256": "81deb922dabc87d67da93750622d4c902703ed2c991ff008da6b3e5618a3ce93",
+    "markdown_sha256": "2e2fd312184c4ec12cee6306e7ba17fbe95c9e22bc21503647677f0c8343f308",
+    "language": "zh-CN",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a18ebdfe17f3bb5824451783b6fa7fcffb27e9f251ae8a252486913fd2449942.svg",
+            "sha256": "a18ebdfe17f3bb5824451783b6fa7fcffb27e9f251ae8a252486913fd2449942",
+            "source_url": "https://sua.ac/wiki/2025-icpc-ecfinal/tutorial-sketch-zh.pdf",
+            "source_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+            "locator": {
+                "page": 41,
+                "box": [
+                    40,
+                    162,
+                    343,
+                    243
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "原题解中的 Tree 1、Tree 2 和 Tree 2 (Updated) 三幅树图，保留节点颜色、标号、虚线、箭头和灰色变换箭头。",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All selected original PDF pages and actual Chromium body-page screenshots reviewed. Chinese prose and Chinese punctuation match the original on all 42 task slides; all 474 formulas rendered without errors and were visually compared. Running credits, H footnote, K complement bar and L native vector diagram are retained. Prose/math reflow and ordinary Markdown list styling are used; presentation gradients/bullet bitmaps remain in the original PDFs and pinned component inventory. Whole-page pixel identity between Markdown and PDF is not claimed. Source differences: The selected archived statement has a 2-second time limit; the current native English booklet has 4 seconds. The selected archive remains authoritative until an explicit version change. The current native editorial adds the aggregate sum n^2<=10^7 bound to the older summary. Both native construction methods and both mapping directions, boxed chains and the three native vector tree diagrams are retained. QOJ default problem page additionally states that either run is evaluated as an interactive procedure. This primary-source web finding still needs a retained original-HTML capture before statement import; the AI-translated HTML is not used as a substitute. Native testing-tool retrieval was blocked by QOJ access; no testing tool has been recovered or executed. Exact current SUA publication/profile binding is now implemented and covered by its focused source/edition/excerpt tests; the scoped importer and independent checker still gate global installation.",
+    "all_source_CJK_text_checked_per_page": true,
+    "native_math_and_ascii_symbols_still_require_whole_rendered_visual_review": false,
+    "source_content_review_complete": true,
+    "rendered_native_body_pages_actually_reviewed": [
+        40,
+        41,
+        42,
+        43,
+        44
+    ],
+    "status_not_ready_because_publication_binding_pending": false,
+    "publication_binding_profile": "sua-2025-ecfinal",
+    "publication_binding_sha256": "d5225b3db2f7bfad1936fb9176978680bceaa1cf65d2109107c31fc4571580bc"
+}

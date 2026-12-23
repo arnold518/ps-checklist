@@ -1,0 +1,88 @@
+{
+    "schema_version": 1,
+    "problem_id": "8f218c6e-75a3-4b89-ac29-1cc4d97eff4e",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://sua.ac/wiki/2025-icpc-ecfinal/tutorial-sketch-zh.pdf",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "source_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 31,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 32,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 33,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ]
+                },
+                {
+                    "page": 45,
+                    "box": [
+                        0.0,
+                        0.0,
+                        362.8299865722656,
+                        272.1300048828125
+                    ],
+                    "context": true
+                }
+            ]
+        }
+    },
+    "pdf_sha256": "148efdbf659419158d41a85b7e13d4d87e8695ca9e82ee4460c03998558a399d",
+    "markdown_sha256": "1a667750e56e13c3fdd035c71e51954d5c17e560bfae4c95a4dc003948123730",
+    "language": "zh-CN",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected original PDF pages and actual Chromium body-page screenshots reviewed. Chinese prose and Chinese punctuation match the original on all 42 task slides; all 474 formulas rendered without errors and were visually compared. Running credits, H footnote, K complement bar and L native vector diagram are retained. Prose/math reflow and ordinary Markdown list styling are used; presentation gradients/bullet bitmaps remain in the original PDFs and pinned component inventory. Whole-page pixel identity between Markdown and PDF is not claimed. Source differences: The superscript-1 distinct-b tie-break footnote stays with its native page-32 discussion, before page 33. All binomial coefficients, probability recurrences, expected-value sums and epsilon precision statements are retained as printed; no independent numerical-correctness claim. Exact current SUA publication/profile binding is now implemented and covered by its focused source/edition/excerpt tests; the scoped importer and independent checker still gate global installation.",
+    "all_source_CJK_text_checked_per_page": true,
+    "native_math_and_ascii_symbols_still_require_whole_rendered_visual_review": false,
+    "source_content_review_complete": true,
+    "rendered_native_body_pages_actually_reviewed": [
+        31,
+        32,
+        33
+    ],
+    "status_not_ready_because_publication_binding_pending": false,
+    "publication_binding_profile": "sua-2025-ecfinal",
+    "publication_binding_sha256": "8431d84437529b2d98c6730ad43c13e6c9f5c32f7edd405d19f23fd42a4d5642"
+}

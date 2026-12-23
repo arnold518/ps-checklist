@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "problem_id": "a8588f73-6cf3-4e4c-8b84-931a40aed725",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+        "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                1,
+                1
+            ],
+            "heading": "Problem A. Alignment of Code"
+        }
+    },
+    "pdf_sha256": "1772630347b97453277d2011eb082ef8168ede010d1538c0c3dd732332526cfb",
+    "markdown_sha256": "9898499cf72160a6376bb92a5e821c1613b9254f3416de1688a4b7eab5c7ce66",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/81c2ef7a40343054947f46af4161ed25b30ff606e0ce63375cf91a02b8d71b27.svg",
+            "sha256": "81c2ef7a40343054947f46af4161ed25b30ff606e0ce63375cf91a02b8d71b27",
+            "source_url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+            "locator": {
+                "page": 1,
+                "box": [
+                    46,
+                    480,
+                    545,
+                    575
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original sample caption and two-column table with every visible space marker",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Compared with the eight originally selected native statement PDF pages and all nine combined preview pages, including the intact original A/B/G native figures. The identical prose/sample token stream was cross-checked between editions; all current native crops pass word/vector/image boundary guards. Preserve 128 editable math expressions, all examples, explicit interaction and flushing instructions, source wording and apparent source mistakes. A visible-space-marker sample is retained as native SVG. Current PDF bytes, original URL/hash and root task metadata remain unchanged."
+}

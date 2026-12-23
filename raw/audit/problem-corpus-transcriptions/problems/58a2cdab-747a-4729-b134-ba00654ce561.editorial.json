@@ -1,0 +1,91 @@
+{
+    "schema_version": 1,
+    "problem_id": "58a2cdab-747a-4729-b134-ba00654ce561",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "69e65968-953e-43e3-8e04-7e749229f19c",
+        "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "84017be0-d323-59f6-b713-f14f38f88035",
+        "locator": {
+            "archive_member": "pipes-sol.pdf"
+        }
+    },
+    "pdf_sha256": "148cd9eabf822b9770068c29987c7f3fc2e11b9390a87868b69e5af64bca02d9",
+    "markdown_sha256": "8031c2576acc353d72b8daa81ec5f6a39443ea46b89f6ce5ecd240014e5bc64a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8cfee24a7953a96033adee8f0a95091e4d59f8c38359fa9ec0f0cab8cda24935.png",
+            "sha256": "8cfee24a7953a96033adee8f0a95091e4d59f8c38359fa9ec0f0cab8cda24935",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 2,
+                "box": [
+                    226,
+                    111,
+                    378,
+                    247
+                ],
+                "archive_member": "pipes-sol.pdf",
+                "xref": null
+            },
+            "alt": "Figure 1: alternating black and white edges in an even cycle."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/65ba466d2b04ee740f2dec9c9529c5fa2131ab1a96b2b775e7f41f16cc17ca70.png",
+            "sha256": "65ba466d2b04ee740f2dec9c9529c5fa2131ab1a96b2b775e7f41f16cc17ca70",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 3,
+                "box": [
+                    72,
+                    147,
+                    547,
+                    256
+                ],
+                "archive_member": "pipes-sol.pdf",
+                "xref": null
+            },
+            "alt": "Figure 2: the two weight perturbations for odd cycles connected by a path, including all signed edge labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e3f2ec1bde3d382764f3bb23f3f248109bbf4f1defe8cf3cb49851573a44a27.png",
+            "sha256": "4e3f2ec1bde3d382764f3bb23f3f248109bbf4f1defe8cf3cb49851573a44a27",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 3,
+                "box": [
+                    124,
+                    432,
+                    503,
+                    557
+                ],
+                "archive_member": "pipes-sol.pdf",
+                "xref": null
+            },
+            "alt": "Figure 3: the two drawings of three pairwise disjoint paths between x and y, including arrowheads and vertex labels."
+        }
+    ],
+    "issues": [],
+    "source_code": [],
+    "review_notes": "Visually reviewed every original page from the BOI 2013 organizer solution ZIP. Checked all source prose, identifiers, values, equations, list/section structure, source headers and printed page numerals. The Markdown has matching independently projected PDF text and operator counts; every formula typesets as MathML without an error, every figure reproduces its pinned source region, and native source-code members are checked against the visible listings. Joined typeset line wraps and code-page continuations. Preserved the source author, the n′-1 vertex-list endpoint, the unmatched parenthesis before Fig. 3, Refering, and the printed path of even length wording. Every original vector drawing and its signed weights, labels and arrowheads is retained as a checked source region."
+}

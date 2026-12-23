@@ -1,0 +1,202 @@
+{
+    "schema_version": 1,
+    "problem_id": "92976b26-784a-497d-8c09-fd5ed37d770a",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": "community",
+    "pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e275b721-478c-424d-8de6-f7705a9353db",
+        "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        67.5,
+                        595.2760009765625,
+                        581.26
+                    ]
+                }
+            ],
+            "heading": "Problem A: Riddle Of The Sphinx",
+            "source_index": "A",
+            "judge_url": "https://codeforces.com/gym/105255/problem/A"
+        }
+    },
+    "markdown_sha256": "c927c6d21f726e9567e5cfa96b34251224a5e92a9ef523ef58b56ed8c2430ea5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c6cac225c49131faebca837555f0bd77e9c8151eac67d61c737b88b901d5092d.png",
+            "sha256": "c6cac225c49131faebca837555f0bd77e9c8151eac67d61c737b88b901d5092d",
+            "source_url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+            "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    413.0724182128906,
+                    270.56146240234375,
+                    558.425048828125
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original problem submission statistics with every problem letter, numeric tick and AC/WA/TLE/RTE legend"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9efffff5a7195a2ac5da58fd5d73605ff1d64af7cdd0f4d4b0d9ac4596f6680d.png",
+            "sha256": "9efffff5a7195a2ac5da58fd5d73605ff1d64af7cdd0f4d4b0d9ac4596f6680d",
+            "source_url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+            "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+            "locator": {
+                "page": 1,
+                "box": [
+                    324.7130126953125,
+                    415.316162109375,
+                    523.271728515625,
+                    558.425048828125
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original programming-language submission statistics with cpp/other categories and every tick and legend"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/25d9f593a7c37cb325a1ed4b365e27639d07c70503cb5ba9f218899fbe58b614.png",
+            "sha256": "25d9f593a7c37cb325a1ed4b365e27639d07c70503cb5ba9f218899fbe58b614",
+            "source_url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+            "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+            "locator": {
+                "page": 2,
+                "box": [
+                    314.2250061035156,
+                    83.7738265991211,
+                    517.2996215820312,
+                    175.0980224609375
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original problem A team activity chart with every minute tick, accepted/rejected bar, color and AC/WA/TLE/RTE legend"
+        }
+    ],
+    "embedded_fonts": [
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 9,
+            "native_resource_xref_aliases": [
+                9
+            ],
+            "native_font_name": "NimbusSanL-Regu",
+            "source_font_program_sha256": "d4fbec3e0b5f71c7d1e7ee1df7832a0e59165df75dbe9087899b19e273a06913",
+            "embedded_browser_font_sha256": "758bee08519ec1d05de1effea190dee5328333f29727f2395b32c805e95233ea",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 15,
+            "native_resource_xref_aliases": [
+                15
+            ],
+            "native_font_name": "URWPalladioL-Bold",
+            "source_font_program_sha256": "5d868c7797325973847bb171806fdc56cbcaa9eb80f14efba624c827e2767fb7",
+            "embedded_browser_font_sha256": "d51dfa3123b5aac238895d159ac25c298676e696b757b4dab8213b41056c2231",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 20,
+            "native_resource_xref_aliases": [
+                20
+            ],
+            "native_font_name": "URWPalladioL-Ital",
+            "source_font_program_sha256": "2004a3889e4919b824c558767ea04299cb5943abb13396ed0e4800983dafcc56",
+            "embedded_browser_font_sha256": "d2b050120627ed42d20ff0edf4fdca809e25a9c1a73d57dace9da65b2b856b6c",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 25,
+            "native_resource_xref_aliases": [
+                25
+            ],
+            "native_font_name": "NimbusMonL-ReguObli",
+            "source_font_program_sha256": "7e83c9f3e94ed7b2a737f6c8aa9dd5df44c771236fbf8811950ed9757920dc76",
+            "embedded_browser_font_sha256": "1ef18d72b3e1d50d899a77071c6e201a3e01ecf4031d13d37a48fe893ab48fed",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 30,
+            "native_resource_xref_aliases": [
+                30
+            ],
+            "native_font_name": "URWPalladioL-Roma",
+            "source_font_program_sha256": "5fffbc391c248683318601c855c683dd3f21794e9ce4d052ae7e4266c34c0cbd",
+            "embedded_browser_font_sha256": "f5d594530c4b8897f00741c9310e98c84380bdb9c3f87bc0e0d4c7e40e2bb5cf",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 96,
+            "native_resource_xref_aliases": [
+                96
+            ],
+            "native_font_name": "CMSY10",
+            "source_font_program_sha256": "331f22ea0cc0cce23c30199adac517e5ad3301d2fa34f68ad7f0e851cf2b3ac6",
+            "embedded_browser_font_sha256": "c995ea5e74bae59c9197aa6e6d5f4cf983f9d41e3ff1f9e0dde91ff4fa35ebe5",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 101,
+            "native_resource_xref_aliases": [
+                101
+            ],
+            "native_font_name": "CMR10",
+            "source_font_program_sha256": "16b3fbdf80763f338893e9d86eac858ec5834a4fce21450ad3538a1ddf2798da",
+            "embedded_browser_font_sha256": "1e356ce09326cab6c0ceb5d59df48a88744f6062749f52300858cc226d0b19f4",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "83583d56c95771132309049cb1ec63bbc1aea33ded46c42d9588b142b5fd77a4",
+            "font_xref_in_selected_pdf": 106,
+            "native_resource_xref_aliases": [
+                106
+            ],
+            "native_font_name": "CMEX10",
+            "source_font_program_sha256": "2a90bd06a3d10c76a978dcbbf524d797751b26e4d0a9c186be07590e31448552",
+            "embedded_browser_font_sha256": "ed3650c3a9d39c3c7a74e8e74e7db92e744b74bad337225aa83f903ddb21b773",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        }
+    ],
+    "issues": [],
+    "review_notes": "All four native source pages and four current browser pages visually inspected. Every one of 5475 semantic source characters is accounted: 5353 remain editable as 5349 painted clusters (four expanded fi ligatures); 122 chart characters remain inside three complete original vector plots. Twenty native body-font programs have independently checked original glyph IDs, outlines, Unicode bindings and source notices. Two native TrueType header fonts retain their original units, metrics, glyph instructions and hint programs; required browser OS/2 metadata is added without changing shapes or hints. All source-region pixels, four source assets and 762 native drawing objects are checked. The statement preserves all 262 editable vector objects, native clip paths, both eleven-message interaction diagrams (five queries/read pairs and one final write each), exact literal sample whitespace, bounds, possible single lie, time limit, mythology, footers, copyright, the original 1036 by 2000 native JPEG painting and full Gustave Moreau/public-domain caption. Native lessequal and script-l glyphs are mapped to Unicode ≤ and ℓ using actual source outlines/names. The editorial preserves its complete introductory context, unofficial-analysis disclaimer, all four article authors, both summary plots, activity plot, problem authors, historical statistics, both fully editable 5-by-3 matrices and all 24 native parenthesis pieces, source errors and the full lie-detection and rejected-query arguments. All 31 legacy math-symbol instances are checked. The editorial is explicitly community material despite its ICPC hosting domain. The single canonical UUID keeps both A and W contest memberships and catalog capitalization; each source title retains its own printed capitalization. No flushing rule, additional proof, sample explanation or other unpublished material is invented."
+}

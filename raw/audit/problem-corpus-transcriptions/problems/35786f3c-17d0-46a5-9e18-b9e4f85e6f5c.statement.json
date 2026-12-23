@@ -1,0 +1,102 @@
+{
+    "schema_version": 1,
+    "problem_id": "35786f3c-17d0-46a5-9e18-b9e4f85e6f5c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                1,
+                2
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem A. Simplified Genome Translation"
+        }
+    },
+    "pdf_sha256": "7a039be2a70bda8136489a090e03fb196dd33af513eef1e9e2d19eb704d09a43",
+    "markdown_sha256": "d17ae87946df0f13f2be1e4b62ae546af4443ffcaadda3a9312c300d83f98902",
+    "source_links": [
+        {
+            "source_page": 1,
+            "box": [
+                83.63400268554688,
+                174.12701416015625,
+                91.05000305175781,
+                187.0260009765625
+            ],
+            "name": "table.1",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 1,
+            "target_point": [
+                276.31201171875,
+                501.2720031738281
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 1,
+            "box": [
+                45.965999603271484,
+                569.33203125,
+                53.38199996948242,
+                578.3280029296875
+            ],
+            "name": "table.1",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 1,
+            "target_point": [
+                276.31201171875,
+                501.2720031738281
+            ],
+            "zoom": 0.0
+        }
+    ],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2.png",
+            "sha256": "4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 1,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained."
+}

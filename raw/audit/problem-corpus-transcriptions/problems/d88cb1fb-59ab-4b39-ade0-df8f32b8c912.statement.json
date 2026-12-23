@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "d88cb1fb-59ab-4b39-ade0-df8f32b8c912",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12558&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e89776e5-439f-48d3-ab4a-77fbd4cced31",
+        "source_sha256": "36309688dc21c7b5bf44c38517ad64f2c3d56a9a18cf21e7b98168c0ee2ca8b4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "36309688dc21c7b5bf44c38517ad64f2c3d56a9a18cf21e7b98168c0ee2ca8b4",
+    "markdown_sha256": "2a8a228d730bbee00d92de7fcc4defa0e858c5edae4674c450ffb22d460dfc8b",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/20bee452449533d24901b426dc55d75291cc70cd8a443405f884590302ab7e31.svg",
+            "sha256": "20bee452449533d24901b426dc55d75291cc70cd8a443405f884590302ab7e31",
+            "source_url": "https://qoj.ac/download.php?id=12558&type=statement",
+            "source_sha256": "36309688dc21c7b5bf44c38517ad64f2c3d56a9a18cf21e7b98168c0ee2ca8b4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    111,
+                    295,
+                    231,
+                    359
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All eight columns of the existing landscape with square outlines and gray rock",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/01a67274be458365bdfa550ea3314df9f22180b8155420ed2ed564ba8b533321.svg",
+            "sha256": "01a67274be458365bdfa550ea3314df9f22180b8155420ed2ed564ba8b533321",
+            "source_url": "https://qoj.ac/download.php?id=12558&type=statement",
+            "source_sha256": "36309688dc21c7b5bf44c38517ad64f2c3d56a9a18cf21e7b98168c0ee2ca8b4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    358,
+                    289,
+                    480,
+                    367
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The improved landscape with all original gray and added white squares",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Both labeled landscape grids retain gray original and white added squares, source left/right order and captions. Stability condition, all bounds including 10^18, and both samples checked. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "4ac4a24fcf9a4117f452448ab8ec8b5e4ea17cb5358316e935b7be7329d3f246"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

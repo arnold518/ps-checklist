@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "e786cd67-7849-470a-820f-a50d2a301465",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "93da535a-dc2b-4f51-957a-d92e0d6f7bd4",
+        "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a4a97f73-33f5-5032-989e-dc19f2098e08",
+        "locator": {
+            "archive_member": "vim-sol.pdf"
+        }
+    },
+    "pdf_sha256": "a0b712ebab6b55aa433cf58af96dbe3405a9be2b06a07e08e789516740d2a502",
+    "markdown_sha256": "cfc83f089f5ecdc41a86e3f8655c5c9b4c04f80378b3b2210639737f7b0afdb0",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "source_code": [
+        {
+            "archive_member": "vim-sol.cpp",
+            "sha256": "1fb13b3923494b59dccdc056af3260e475defd894cffcca375e9f6f552740356",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip"
+        }
+    ],
+    "review_notes": "Visually reviewed every original page from the BOI 2013 organizer solution ZIP. Checked all source prose, identifiers, values, equations, list/section structure, source headers and printed page numerals. The Markdown has matching independently projected PDF text and operator counts; every formula typesets as MathML without an error, every figure reproduces its pinned source region, and native source-code members are checked against the visible listings. Joined typeset line wraps and code-page continuations. Preserved underlined letters and underbrace labels, all recurrence branches, the original Lemmas 1 and 2 placement and Lemma 3 self-reference, infinitly and ist. The original archived PDF refers to a following picture but contains no such picture on any of its four pages; this publication omission is recorded, and no replacement is invented. Its original native C++ member matches the PDF listing after typesetting whitespace and quote/minus font projection; tabs and blank lines are retained unchanged."
+}

@@ -1,0 +1,148 @@
+{
+    "schema_version": 1,
+    "problem_id": "86267293-6d53-4886-949e-e4438386d272",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "communication",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4208&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7c292280-b42c-4e58-a0c7-952beb14bee6",
+        "source_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "92149712-3abe-51e5-b0a3-287fdc35ccbf",
+        "locator": null
+    },
+    "pdf_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+    "markdown_sha256": "dc508935a28c9d265ce9bd5ef85d298c75d79ebbaa6c9b5ef3071cc3331713be",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4208&type=statement",
+            "source_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b12f19e3638ed2a140ab26f412732155b65fa30ec44b9617b461f1b128b4461b.png",
+            "sha256": "b12f19e3638ed2a140ab26f412732155b65fa30ec44b9617b461f1b128b4461b",
+            "source_url": "https://qoj.ac/download.php?id=4208&type=statement",
+            "source_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+            "locator": {
+                "page": 1,
+                "box": [
+                    351.9209899902344,
+                    257.426025390625,
+                    522.0018310546875,
+                    355.06500244140625
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "A submarine sending a visible signal from its torpedo tube",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4208&type=statement",
+            "source_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4208&type=statement",
+            "source_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+            "locator": {
+                "page": 3,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4208&type=statement",
+            "source_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+            "locator": {
+                "page": 4,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3ae83c4195a8f4a43315d675db734d2abcf88954a18dd52d056d3d719d9c66fe.png",
+            "sha256": "3ae83c4195a8f4a43315d675db734d2abcf88954a18dd52d056d3d719d9c66fe",
+            "source_url": "https://qoj.ac/download.php?id=4208&type=statement",
+            "source_sha256": "d2640e6cf584e5bbc85bb9206ea46e261c46a22e9938a77c09526252d20cde66",
+            "locator": {
+                "page": 2,
+                "box": [
+                    126,
+                    606,
+                    476,
+                    748
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published piecewise linear score against maximum signals sent, including points (100,85), (110,65), (140,35), (200,15), and (250,5)"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All physical statement pages and rendered content reviewed. Preserve source wording, language, formulas, variable case, bounds, subtasks, scoring, limits, function contracts, grader behavior, filenames, error messages, captions and footnotes. Per-page prose/math identifiers/numbers and operator counts are compared independently to native glyphs. All eleven sample pairs use an independently checked fixed-width glyph grid, preserving visible spaces, line breaks and the printed truncated fourth Boarding Passes input. All three interaction tables retain editable cells, original column labels and blank acceptance cells. The Flight scoring plot and Island village diagram retain exact source-native region renders, labels, colors and provenance; the score breakpoints and rounding statement are checked separately. Each original embedded illustration retains full native pixels and resolution; fifteen publication logos retain complete stroke tips and source folios. Nine footnote references remain navigable. Art is explicitly a communication task in the statement, so its previously inferred editorial task-mode metadata is reconciled without changing editorial content. Original PDFs and contest packets remain unchanged. Native-font fidelity audit: API names use regular italic, type keywords remain bold, signature delimiters retain normal weight, and message placeholders retain bold italic. Communication also restores the source italic words and three bold ordered-list markers with normal-weight contents. Native text, formulas, samples, protocols, captions, original PDFs, images, source bindings and editorial bodies are independently checked and preserved. Evidence is pinned in the BOI 2022 typography-review checkpoint. All three interaction tables also retain the native column proportions, normal-weight single-line headers, and unbroken call/return cells; text, source emphasis, empty cells and acceptance rows are unchanged. The six sample/grader calls also retain native regular Sans italic function names beside unchanged editable mathematical argument lists, avoiding the earlier serif mathit typesetting of API names."
+}

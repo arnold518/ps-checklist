@@ -1,0 +1,243 @@
+{
+    "schema_version": 1,
+    "problem_id": "2fa5d22d-7bb6-4ea0-b046-08fa9cdd7931",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+        "locator": {
+            "pages": [
+                1,
+                19
+            ],
+            "navigation": "beamer-presentation-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/2fa5d22d-7bb6-4ea0-b046-08fa9cdd7931/editorial.json",
+            "sha256": "b3b60a7e35c41d206c481f26024c2e9c69c114879bb6f3b4b1df2c0094c0825e"
+        },
+        "publication_context": {
+            "kind": "solution-slides",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=8270&type=statement",
+            "statement_sha256": "0828ede49d90ab1276f8977908cbd3e80ee35a0f063e9e6403bec81d5a5b79dd"
+        }
+    },
+    "pdf_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+    "markdown_sha256": "d6b67285b6d913d1e798f23417e24e89771e0178400253dd6cd201bd022168b4",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/01f9c49338776766eb1e8607076a1160048ad1697c5e8ab4ba24190f6eb1621d.png",
+            "sha256": "01f9c49338776766eb1e8607076a1160048ad1697c5e8ab4ba24190f6eb1621d",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 3,
+                "box": [
+                    135.49594116210938,
+                    155.6886444091797,
+                    227.33883666992188,
+                    241.3929443359375
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Native mineral diagram, source page 3",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/637f0a2cb4f1e685c8482a85af873b211b5667c8bd30b506dc49d5de474c6b30.png",
+            "sha256": "637f0a2cb4f1e685c8482a85af873b211b5667c8bd30b506dc49d5de474c6b30",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 6,
+                "box": [
+                    120.19000244140625,
+                    55.43091583251953,
+                    242.64759826660156,
+                    169.916015625
+                ],
+                "archive_member": null,
+                "xref": 45
+            },
+            "alt": "Native mineral diagram, source page 6"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/637f0a2cb4f1e685c8482a85af873b211b5667c8bd30b506dc49d5de474c6b30.png",
+            "sha256": "637f0a2cb4f1e685c8482a85af873b211b5667c8bd30b506dc49d5de474c6b30",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 7,
+                "box": [
+                    120.19000244140625,
+                    55.43091583251953,
+                    242.64759826660156,
+                    169.916015625
+                ],
+                "archive_member": null,
+                "xref": 45
+            },
+            "alt": "Native mineral diagram, source page 7"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bdc5fdec74183fecb48f4d94c948700ed796a9cc07176a82413a48a1e65cc98d.png",
+            "sha256": "bdc5fdec74183fecb48f4d94c948700ed796a9cc07176a82413a48a1e65cc98d",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 11,
+                "box": [
+                    135.49594116210938,
+                    112.52241516113281,
+                    227.3385009765625,
+                    204.36497497558594
+                ],
+                "archive_member": null,
+                "xref": 22
+            },
+            "alt": "Native mineral diagram, source page 11"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4a29445affe2939f1d5f3b0b9d0fef9a3466c202d4d3b9e428f0386acea0b254.png",
+            "sha256": "4a29445affe2939f1d5f3b0b9d0fef9a3466c202d4d3b9e428f0386acea0b254",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 12,
+                "box": [
+                    135.49594116210938,
+                    112.52241516113281,
+                    227.3385009765625,
+                    204.36497497558594
+                ],
+                "archive_member": null,
+                "xref": 26
+            },
+            "alt": "Native mineral diagram, source page 12",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d016624e544c2883bb981cbc56bb112e6fb8bc65a635bea72d9535e7774600af.png",
+            "sha256": "d016624e544c2883bb981cbc56bb112e6fb8bc65a635bea72d9535e7774600af",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 14,
+                "box": [
+                    120.18994903564453,
+                    128.63473510742188,
+                    242.64593505859375,
+                    216.60598754882812
+                ],
+                "archive_member": null,
+                "xref": 49
+            },
+            "alt": "Native mineral diagram, source page 14"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/53cb662b424e4a309015daa292a00fa9e720c41999446f4470b8ef5c1d20ec66.png",
+            "sha256": "53cb662b424e4a309015daa292a00fa9e720c41999446f4470b8ef5c1d20ec66",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 15,
+                "box": [
+                    89.5739974975586,
+                    35.275306701660156,
+                    273.26129150390625,
+                    104.86500549316406
+                ],
+                "archive_member": null,
+                "xref": 51
+            },
+            "alt": "Native mineral diagram, source page 15",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/53cb662b424e4a309015daa292a00fa9e720c41999446f4470b8ef5c1d20ec66.png",
+            "sha256": "53cb662b424e4a309015daa292a00fa9e720c41999446f4470b8ef5c1d20ec66",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 16,
+                "box": [
+                    89.5739974975586,
+                    35.275306701660156,
+                    273.26129150390625,
+                    104.86500549316406
+                ],
+                "archive_member": null,
+                "xref": 51
+            },
+            "alt": "Native mineral diagram, source page 16",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/53cb662b424e4a309015daa292a00fa9e720c41999446f4470b8ef5c1d20ec66.png",
+            "sha256": "53cb662b424e4a309015daa292a00fa9e720c41999446f4470b8ef5c1d20ec66",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/mineraldeposits.pdf",
+            "source_sha256": "c03db1eb92fdc06b03ff2c77f1abab159f39cf24508263968f8b5ec8ec859319",
+            "locator": {
+                "page": 17,
+                "box": [
+                    89.5739974975586,
+                    56.879310607910156,
+                    273.26129150390625,
+                    126.46900939941406
+                ],
+                "archive_member": null,
+                "xref": 51
+            },
+            "alt": "Native mineral diagram, source page 17",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and rendered content reviewed, including every slide build, repeated text, figure, formula, credit and footer. Editable narrative and mathematical identifiers/numbers plus operator counts are independently checked per native page. Native legacy font encodings are decoded using font-specific symbol mappings, and every formula typesets without MathML errors. All figures retain exact source URL/hash, physical page, full native bounds and embedded xref or region. Four slightly overflowing Astronomer images retain their complete native pixels and alpha masks at original resolution without overlaid viewer controls. The fully off-page Mineral Deposits image on page 13 remains hidden until its visible page 14 build; original PDF bytes retain that payload. Native PDF navigation, helpers and transitions remain preserved in the originals/contest packet. Source wording/grammar and apparent variable mistakes remain, including Astronomer closets/starring and Mineral Deposits c_s,d_t. Sequence retains its full proposal statement, five historical scoring groups, all complexity proofs, authors/affiliations, equations and footnotes, distinct from the six-group final statement. The native zeta footnote prints 1/x^n and is deliberately transcribed as printed, without mathematically correcting it. No official/community classification is inferred from the mirror. Image-only migration to copy version 2 preserves native RGB/gray and soft alpha exactly. Only image paths, image provenance and review hashes change; all source wording, mathematics, samples, layout attributes, bounds, alt text and original PDFs remain unchanged."
+}

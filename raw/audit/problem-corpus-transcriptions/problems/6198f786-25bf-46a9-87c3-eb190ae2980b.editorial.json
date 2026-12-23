@@ -1,0 +1,240 @@
+{
+    "schema_version": 1,
+    "problem_id": "6198f786-25bf-46a9-87c3-eb190ae2980b",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": "official",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10884&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7fae1727-1e3e-4ed0-a0b4-1e1da0bfe026",
+        "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f652f07b-a398-5f5e-b119-667a7c560ec4",
+        "locator": null
+    },
+    "pdf_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+    "markdown_sha256": "15a625f7feaafba0d58677276cc13c7658bd032db7b73d9680f0892c66200e33",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3.png",
+            "sha256": "13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    450.3030090332031,
+                    6.303947448730469,
+                    542.551513671875,
+                    99.84600830078125
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "BOI Toruń 2025 organizer logo from the original publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6fddfe1f680689fde82346407b6b1cf4c6ccf610400fad15d92b8f02955482bb.png",
+            "sha256": "6fddfe1f680689fde82346407b6b1cf4c6ccf610400fad15d92b8f02955482bb",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    116,
+                    174,
+                    482,
+                    243
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The two elevation profiles in the greedy counterexample, including every axis number and dashed segment."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9b7a25e6c2ed78977e8414919d5018274e293f9ec429bc0f2c12be6e07c7a86c.png",
+            "sha256": "9b7a25e6c2ed78977e8414919d5018274e293f9ec429bc0f2c12be6e07c7a86c",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    130,
+                    540,
+                    492,
+                    612
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 1: lowering an interior property in a peak, with the change arrow and all labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d597d74a890810c5bcdf9a43cae412383f804c5758865eb98f149fa471be40b6.png",
+            "sha256": "d597d74a890810c5bcdf9a43cae412383f804c5758865eb98f149fa471be40b6",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    94,
+                    693,
+                    529,
+                    780
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 2: changing four malicious interior properties, with all labels, levels, arrows and dashed profiles."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/171d81801b5dae0f26e6f5723b905ff14e7193561b49f703ec348d33ce3b3f8a.png",
+            "sha256": "171d81801b5dae0f26e6f5723b905ff14e7193561b49f703ec348d33ce3b3f8a",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    106,
+                    127,
+                    516,
+                    216
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 3: changing four properties at the start of a malicious peak, with all labels and arrows."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fcf99d8a65e8f7605b9f7f7053dc4f659bdd4c1b668510240003b911288c6fc2.png",
+            "sha256": "fcf99d8a65e8f7605b9f7f7053dc4f659bdd4c1b668510240003b911288c6fc2",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    130,
+                    273,
+                    492,
+                    362
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 4: raising a complete malicious peak, including both profiles and all arrows."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/465cad33a051c99f02dfbae4349aef4222c6144c60396e59ffe42accee8375c9.png",
+            "sha256": "465cad33a051c99f02dfbae4349aef4222c6144c60396e59ffe42accee8375c9",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    168,
+                    395,
+                    455,
+                    477
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 4: lowering a complete malicious peak, including both profiles and all arrows."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/289a9b7dc8dbc18e9cbc424248969ad2a104fe12fe577864bc10fe258373fbb9.png",
+            "sha256": "289a9b7dc8dbc18e9cbc424248969ad2a104fe12fe577864bc10fe258373fbb9",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    130,
+                    540,
+                    492,
+                    615
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 4: lowering the left endpoint of a malicious peak, including the neighboring property and all labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5c451ae99253746f75bb6fc92c20afcd13ebfb8ef778fbb6e6f281740bd9b867.png",
+            "sha256": "5c451ae99253746f75bb6fc92c20afcd13ebfb8ef778fbb6e6f281740bd9b867",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 3,
+                "box": [
+                    168,
+                    48,
+                    455,
+                    144
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 6: lowering an adjacent malicious peak and valley toward the original elevation, including all labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8323a2a799f0efbec5fd138df5311057cd633230247b0bdcb6655df7b452838a.png",
+            "sha256": "8323a2a799f0efbec5fd138df5311057cd633230247b0bdcb6655df7b452838a",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 3,
+                "box": [
+                    168,
+                    178,
+                    455,
+                    274
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 6: lowering both adjacent malicious properties to the neighboring level, including both arrows and all labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0df18a9ce4f32dc74682ff59e82de78951d3935bd1632e82bef9bf9df2a27972.png",
+            "sha256": "0df18a9ce4f32dc74682ff59e82de78951d3935bd1632e82bef9bf9df2a27972",
+            "source_url": "https://qoj.ac/download.php?id=10884&type=solution",
+            "source_sha256": "2a9e0f4ff50b5d2d5da2693794f93a47136ec7ca0de0abdc7d9b9d65be9bd95a",
+            "locator": {
+                "page": 3,
+                "box": [
+                    120,
+                    407,
+                    503,
+                    495
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Observation 7: the concluding profile of a malicious interval and its neighboring plateaus."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Reviewed every native BOI 2025 page. Preserved source wording, title case, author credits, publication context, apparent source errors, complete figures, sample whitespace, scoring tables and all interactive rules. Every prose/math identifier and numeric value matches an independent PDF glyph projection; operator counts match and every formula typesets as MathML without errors. All source images retain their original pixels or exact native vector-region render, original URL, SHA-256 and physical page/box locator. Sample columns and rows and the interactive sample cells are checked independently. Original PDFs remain retained. The day-two editorials print Day 1: Analysis and this source label remains unchanged. Developer uses the BOI archive statement variant with 512 MB; the QOJ 256 MB variant remains archived. No source wording is silently corrected."
+}

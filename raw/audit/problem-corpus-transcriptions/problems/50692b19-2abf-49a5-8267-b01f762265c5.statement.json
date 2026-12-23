@@ -1,0 +1,99 @@
+{
+    "schema_version": 1,
+    "problem_id": "50692b19-2abf-49a5-8267-b01f762265c5",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17155&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4e3f3289-4b08-4bc6-9bd0-dc4233c67ba7",
+        "source_sha256": "3847d57b907fd46167efd325f967d1f7260157e45f5fed0c3acc4ab57c1363ad",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "87fbe19e-4da0-5cde-b165-07f125239c9f",
+        "locator": null
+    },
+    "pdf_sha256": "3847d57b907fd46167efd325f967d1f7260157e45f5fed0c3acc4ab57c1363ad",
+    "markdown_sha256": "34a45fc0225713b21bf4cd1c1c7e12f1d7ab08eca7c2c267dbf5838de77b09fe",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e2de7bd3b674ab07b85100b1ea90bb68e8b411143d639b802f2af0a806d211a.svg",
+            "sha256": "4e2de7bd3b674ab07b85100b1ea90bb68e8b411143d639b802f2af0a806d211a",
+            "source_url": "https://qoj.ac/download.php?id=17155&type=statement",
+            "source_sha256": "3847d57b907fd46167efd325f967d1f7260157e45f5fed0c3acc4ab57c1363ad",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    29,
+                    565,
+                    100
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Foundation, EUC2026 Warsaw and host institution logos",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e199941e03654a6953ecbc8137d67dc762b33a1645e38b8901e7455da02d0c51.svg",
+            "sha256": "e199941e03654a6953ecbc8137d67dc762b33a1645e38b8901e7455da02d0c51",
+            "source_url": "https://qoj.ac/download.php?id=17155&type=statement",
+            "source_sha256": "3847d57b907fd46167efd325f967d1f7260157e45f5fed0c3acc4ab57c1363ad",
+            "locator": {
+                "page": 2,
+                "box": [
+                    220,
+                    433,
+                    382,
+                    541
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The complete six-vertex black and white example graph with labels and all seven edges",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1d8c593825565ddcae0f5afadfbd967466ea13d256b8693d13e2314f875ee401.svg",
+            "sha256": "1d8c593825565ddcae0f5afadfbd967466ea13d256b8693d13e2314f875ee401",
+            "source_url": "https://qoj.ac/download.php?id=17155&type=statement",
+            "source_sha256": "3847d57b907fd46167efd325f967d1f7260157e45f5fed0c3acc4ab57c1363ad",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    753,
+                    565,
+                    815
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native ICPC sponsor credits and logos",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Original text-case wording retained. Color/clique rules, bounds/sums, exact YES/NO/color strings, all six graph labels, black/white colors and seven edges checked. All selected native pages and combined preview pages inspected. Original EUC2026 header/date, printed limits, host artwork and sponsor credits retained; repeated identical artwork appears once.",
+    "source_render_review": {
+        "render_report_sha256": "ede97f6f259406a8714e4931b657714bdf9db135f4bd30c82a8b20382757ca9c",
+        "comparison_sha256": "2fdc563ae591ff02f8b49f2c353bea3f61b59e23085d48061e9991807e1e9901",
+        "native_source_pages": [
+            "857c406b8944b28b49f24ffe5b43f69bcbcd4e269bbdc0642b7c2fb645697f3c",
+            "0c502c14bcb46d8b9110f8f9d1dea9a40ffd08c7cc3fb694b29c71c5d2d3961c"
+        ],
+        "source_selection_changed": false,
+        "interactive_AI_authorship_and_review_use_tokens": true
+    }
+}

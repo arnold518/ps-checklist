@@ -1,0 +1,265 @@
+{
+    "schema_version": 1,
+    "problem_id": "9a641275-f186-4efa-8f53-786b3c222186",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b0c7990b-d0ff-4168-ab39-37d098c27283",
+        "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.411
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        52.411,
+                        595.2760009765625,
+                        474.73731994628906
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        797.3,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.411
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        153.8683319091797,
+                        595.2760009765625,
+                        797.3
+                    ]
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        797.3,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.411
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0,
+                        52.411,
+                        595.2760009765625,
+                        262.39927673339844
+                    ]
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0,
+                        797.3,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem F. The Final Level"
+        }
+    },
+    "pdf_sha256": "dc250684102cf737ebf4bf3af9c6db2127e81f3c098d7411f25bb99f20038624",
+    "markdown_sha256": "5a3216ac82b6d043b91f97a9b14fb86c4671cbf338f4a3cec8e2d518100eadf2",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e72a4eca6ca73a509ff66e21edfad1c30ee37388f78b263447f7401a6876784.svg",
+            "sha256": "4e72a4eca6ca73a509ff66e21edfad1c30ee37388f78b263447f7401a6876784",
+            "source_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "locator": {
+                "page": 1,
+                "box": [
+                    80,
+                    236,
+                    515,
+                    474
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original problem summary table, with authors, developers, acceptance statistics and shaded bars.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/561782587b0ad4c90c823721eb5f92d47ad2d30a916560e7563b287cb4d925ac.svg",
+            "sha256": "561782587b0ad4c90c823721eb5f92d47ad2d30a916560e7563b287cb4d925ac",
+            "source_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "locator": {
+                "page": 6,
+                "box": [
+                    140,
+                    241,
+                    451,
+                    465
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original The Final Level submission charts, language statistics and solution records.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c2cf8a3c6b2dcf44af1874d411588aa1eef93cf08cccbf9c9aef05d60b05d5e4.svg",
+            "sha256": "c2cf8a3c6b2dcf44af1874d411588aa1eef93cf08cccbf9c9aef05d60b05d5e4",
+            "source_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "locator": {
+                "page": 6,
+                "box": [
+                    46,
+                    539,
+                    549,
+                    627
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original case 1 corner constructions, including axes, marked cells and both empty-cell captions.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d7003dd787834cbe7e9d762aed8d153ae6d455c46dfc73ddc9f1914366d17c76.svg",
+            "sha256": "d7003dd787834cbe7e9d762aed8d153ae6d455c46dfc73ddc9f1914366d17c76",
+            "source_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "locator": {
+                "page": 6,
+                "box": [
+                    46,
+                    644,
+                    197,
+                    732
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original case 2 corner construction on the rectangular grid.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fbb7adcfe968cc927b4de049e2210d91c590dcd8952f145cd9d6b365f1f31363.svg",
+            "sha256": "fbb7adcfe968cc927b4de049e2210d91c590dcd8952f145cd9d6b365f1f31363",
+            "source_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "locator": {
+                "page": 7,
+                "box": [
+                    46,
+                    54,
+                    197,
+                    202
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original case 4 corner construction on the square grid.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All fourteen native source pages and all thirteen current combined-preview pages were actually viewed and compared. All twelve complete editorial bodies, 395 editable math expressions and 32 placements of 21 original native SVG assets were compared. The shared summary table and shaded bars, author/developer credits, statistics, charts, submission records, diagrams, labelled grids and their captions are retained. The dense Great Wall expansion remains a source-bound vector figure with its unlabelled final row; the enlarged native and current-preview versions were both actually viewed. Original SVG bytes remain unchanged in Markdown and assets. Preview PDFs use documented 4x PNG references at native SVG layout widths; the guard checks unchanged prose/math/code/figure-placement structure, allowing only outer display-math whitespace and image render attributes. Individual preview bodies use the same reviewed Markdown bytes; their successful renderer records and hashes are retained. Apparent source errors are preserved: pictures below despite the publication position, the reversed Great Wall segment range, mod n in Hack, Journey proof inequalities and l-k/i-x terms, Consder, Inrecemnting, inrease, legnth, less that, possilbe, and an random. No algorithmic claim or source probability bound was corrected or independently certified. Publication context appears once in each Markdown; native pagination stays in PDFs and locators. This approval is staged and source-bound; it does not install global corpus files.",
+    "source_capture_evidence": {
+        "path": "storage/output/problem-corpus-workflow/nerc2017-editorial-markdown-preparation/source-capture.json",
+        "sha256": "3b5796fb1c4fef30658593d373881e46674033cd2ed49fe1bf79aca174eb8796"
+    },
+    "native_figure_evidence": {
+        "path": "storage/output/problem-corpus-workflow/nerc2017-editorial-markdown-preparation/native-figure-assets.json",
+        "sha256": "5977f0a0a99996f74b41ec0312774f3925d5103402da6cb1481ec8418511f8f0"
+    },
+    "AI_work": {
+        "authorship": "interactive assistant source reading, transcription and visual comparison",
+        "provider_token_usage": "not exposed in local artifacts",
+        "not_a_zero_AI_work_claim": true
+    },
+    "source_render_review": {
+        "combined_preview_sha256": "be9042d3ab0ffbb41f8ddbbe9703e14357f3556da98dae997362fc486ee99454",
+        "combined_preview_pages_viewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+        ],
+        "individual_preview_sha256": "d000ab0a5fa08949059b5ef9300e01a0e390f115b9cd3349ac6c6edf04179511",
+        "math_expressions_compared": 24,
+        "native_SVG_assets_retained": true,
+        "preview_mode": "4x PNG references only; original source SVG assets unchanged",
+        "reviewed_at": "2026-12-06T11:47:50.091628+00:00"
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "ca9b6bd7-5c89-47c6-ba72-f502a5a24c32",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16937&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "1e0761d8-70bf-4716-9eca-da5f966efae3",
+        "source_sha256": "be1eddb5242083121b1fd01b1d93d734860a353ac3fdcdcd2226d7a72869fcf1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "66095f4e-8e04-535c-bc4d-f0d1970fa3fa",
+        "locator": null
+    },
+    "pdf_sha256": "be1eddb5242083121b1fd01b1d93d734860a353ac3fdcdcd2226d7a72869fcf1",
+    "markdown_sha256": "745cd7f9cdd09f033febc34190c6bf914a178a573deada7e037a4f9dab87774c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3023cfe87ebab6328fcf8222492d81b13e0ed035dd7f5b07901a7ca991c33c39.svg",
+            "sha256": "3023cfe87ebab6328fcf8222492d81b13e0ed035dd7f5b07901a7ca991c33c39",
+            "source_url": "https://qoj.ac/download.php?id=16937&type=statement",
+            "source_sha256": "be1eddb5242083121b1fd01b1d93d734860a353ac3fdcdcd2226d7a72869fcf1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    455,
+                    35,
+                    503,
+                    95
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original BOI 2008 Gdynia event logo, with its native gray color profile.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ef090eb5784c64fc5d5064467c52d3b926041f68b9cb667295d64a18463b394b.svg",
+            "sha256": "ef090eb5784c64fc5d5064467c52d3b926041f68b9cb667295d64a18463b394b",
+            "source_url": "https://qoj.ac/download.php?id=16937&type=statement",
+            "source_sha256": "be1eddb5242083121b1fd01b1d93d734860a353ac3fdcdcd2226d7a72869fcf1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    215,
+                    258.5,
+                    361,
+                    449
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original colored reservoir, channel and switch illustration with its native sRGB profile.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. Both source pages and current tiles compared: complete reservoir/channel/switch semantics and original colored illustration/caption; both operation modes, n250000/m500000/30percent40and20, all sa/sb/si conditions,0/1/IMPOSSIBLE output and both full samplepairs;96MB/4s/source version1.2 retained. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

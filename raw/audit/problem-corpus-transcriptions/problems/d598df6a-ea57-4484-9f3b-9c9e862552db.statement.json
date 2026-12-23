@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "problem_id": "d598df6a-ea57-4484-9f3b-9c9e862552db",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6c13613f-00f2-4aec-8c95-e4c5d082c64b",
+        "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e1da33f1-a737-5a95-b907-895c3d9d3c0a",
+        "locator": {
+            "pages": [
+                4,
+                4
+            ],
+            "heading": "Problem C. Clock"
+        }
+    },
+    "pdf_sha256": "63ab453417c924084a35b3ead22ec31347ea38182980c35180a7ffc40c143570",
+    "markdown_sha256": "4db1f57a59241ce9ce4a7503b12b5c655f596050dd948e556ede0aae423ab34a",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c6a9c1225ef0aceeb247e24f2ec486cc7b2338e7d9de68df34ca85c99e5798a7.svg",
+            "sha256": "c6a9c1225ef0aceeb247e24f2ec486cc7b2338e7d9de68df34ca85c99e5798a7",
+            "source_url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+            "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+            "locator": {
+                "page": 4,
+                "box": [
+                    116,
+                    343,
+                    494,
+                    444
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete original clock diagram, retaining all labels, lines, arrows and shaded regions",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All three clock-face diagrams and arrows retained with editable caption. Proportional slower-hand motion, stationary faster hands, both rotation directions, hand bounds, times below 2^63 and four-decimal accuracy checked. All selected native pages and sixteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "56b40809d542db1891606b4834d042e47765a27cd84597d9a51d60e65c48824e",
+        "native_comparison_sha256": "0b10cc4cd6e97be31a812f269fa6a762a33a4729a847cfafd4c21c9d0a95bcc9",
+        "native_math_comparison_sha256": "472ce796cc5c82959671fa9fe5b170e155675c68461c349080c5941bff7b26a6",
+        "source_profile_sha256": "76c6e63f3ecd288ab38a64b4b0b815d5669f2687c819b9e147e64b015687e393",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "589a25796b3297d97d400eb46bd78f4808434c677a4792e7eed67915701c9099"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

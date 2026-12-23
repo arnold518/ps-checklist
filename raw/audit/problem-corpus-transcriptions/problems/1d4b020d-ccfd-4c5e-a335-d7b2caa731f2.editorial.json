@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "1d4b020d-ccfd-4c5e-a335-d7b2caa731f2",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "027ef64d-4bc4-45eb-a0af-4d7cebe6aaba",
+        "source_sha256": "38a3b00d49decf2a08f25849524b274c4ee8af30b99f0969e17864bf7d306de4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "60f6388a-665f-5ec2-b2e1-b4418ee93057",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        402.02
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        215.21,
+                        595.2760009765625,
+                        579.55
+                    ]
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        750,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem C: Bride of Pipe Stream"
+        }
+    },
+    "pdf_sha256": "7aecb5013deb3b519b9abb53ab9e539c0e77c87b4267da2c4c6779c3872ea894",
+    "markdown_sha256": "6d90eff9750f0953d1834ea03ce110bbef7445a6ca0bc4f219639db36144690f",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed all source booklet pages 1–8 and the complete content selected for this task. Retained the full publication/disclaimer block, authors, congratulations, note about solution sizes, task heading, all published statistics, prose, numbered/bulleted lists, formulas, and apparent source errors. Checked fractions, powers, subscripts, inequalities and complexity bounds against the rendered pages. Joined line/page-wrap hyphenation; printed page numbers are retained in order at the end of the task body. The source declares itself unofficial, so the kind is community. There are no standalone figures in this booklet. Normalized prose, mathematical identifiers and numbers match the PDF text exactly; mathematical operator counts also match."
+}

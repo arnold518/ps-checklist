@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "956b84fa-5c5a-44b5-8495-8a57fa9c6071",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8710&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "af7f7c2d-9723-4518-80c4-5ace92757978",
+        "source_sha256": "3dc8c209d7c371db450c926a2af32c0a7bca6c1cc70afc6f73696327184cb18c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5e9247eb-c8a8-5b64-8b0a-b8e03afb832d",
+        "locator": null
+    },
+    "pdf_sha256": "3dc8c209d7c371db450c926a2af32c0a7bca6c1cc70afc6f73696327184cb18c",
+    "markdown_sha256": "b3205b9a23728ee0d00f09f8f0b3d7092d5b3890c8ed8e4b11c70ba636ce4fad",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c6dab3b8a4040542defbf28cef8150a0666d6347637b1c2763bcefb469ba769c.png",
+            "sha256": "c6dab3b8a4040542defbf28cef8150a0666d6347637b1c2763bcefb469ba769c",
+            "source_url": "https://qoj.ac/download.php?id=8710&type=statement",
+            "source_sha256": "3dc8c209d7c371db450c926a2af32c0a7bca6c1cc70afc6f73696327184cb18c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    52,
+                    54,
+                    105,
+                    106
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI Lithuania 2024 logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed every native English (HSC) BOI 2024 statement page and all rendered content. Preserved exact wording, source spelling, variable case, mathematical bounds/exponents, sample explanations, scoring, emphasis and publication context. Native glyphs were independently assigned to geometric baselines and x positions to reconstruct delayed KaTeX subscripts and exponents. All prose, math identifiers/numbers and operator counts match. Every formula typesets without MathML errors. Each subtask cell and sample explanation is checked independently against its physical source cell. Sample input/output preserves all visible monospace rows/columns and remaining source whitespace; zero-advance PDF spacing glyphs overlapping the first digit are recorded without shifting visible columns. Original embedded images retain their original pixels; complete vector-region renders preserve the logo and Portal grids, coordinates, arrows, legend and captions. All figures retain exact native bounds, page, xref if embedded, source URL and hashes; vector crops have white margins and cut no native glyph. Original PDFs remain retained. The separate contest packets are not claimed equivalent: their text matches but the existing strict full-page image comparison fails."
+}

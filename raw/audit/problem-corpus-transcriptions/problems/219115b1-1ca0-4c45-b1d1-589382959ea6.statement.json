@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "219115b1-1ca0-4c45-b1d1-589382959ea6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8267&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bacff80b-28ad-4614-9ab0-c77d868fbaf0",
+        "source_sha256": "26a1493c3d1f4bb1029c41834630d15bea16388933ac72f737a97f5bd7d85b48",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f9e048d5-da39-554c-92bc-f31e0f0f68d0",
+        "locator": null
+    },
+    "pdf_sha256": "26a1493c3d1f4bb1029c41834630d15bea16388933ac72f737a97f5bd7d85b48",
+    "markdown_sha256": "c62b602bd09b09a15ef57cc310fa60d361a8ed5cc000a7b3b0434e31e2e2735a",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f6afe5c9b8096f8cc12d7bb374c372bc35b9d96b93bb584578b3ad96adf040a1.png",
+            "sha256": "f6afe5c9b8096f8cc12d7bb374c372bc35b9d96b93bb584578b3ad96adf040a1",
+            "source_url": "https://qoj.ac/download.php?id=8267&type=statement",
+            "source_sha256": "26a1493c3d1f4bb1029c41834630d15bea16388933ac72f737a97f5bd7d85b48",
+            "locator": {
+                "page": 1,
+                "box": [
+                    352,
+                    125,
+                    540,
+                    242
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two competitors maintaining eye contact during a staring contest"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed all native BOI 2023 statement pages and the rendered Markdown. Preserved source wording and spelling, title/problem ID, all editable mathematics, variable indices and nested scripts, scoring/version rules, exact sample grids, chronological read/write interaction transcripts, emphasis, photograph credits and every diagram. Narrative prose/math, all scoring cells, the athlete example table, 14 sample input/output pairs and both interactive transcripts are independently compared against geometric native glyphs and physical source cells. Native line-end hyphenation is joined without changing source words. Sample grids retain their visible monospace columns, source spacing and the additional leading indentation in the Mineral deposits interaction. Every formula typesets without MathML errors. Embedded photographs retain their original bytes and resolution; vector regions retain complete axes, labels, colors, arrows, pulse markers and all panels. Figure metadata binds original URL/hash, page, bounds and embedded xref where present. Every vector crop has a white margin and cuts no native glyph. Both statements with interaction retain the final published rules, including Staring Contest scoring and the batched Mineral deposits protocol. Sequence keeps its six published scoring groups. Source typos minumum, ingenuinity and Switching off a machines remain. Original PDFs and existing editorial records remain unchanged."
+}

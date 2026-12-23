@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "problem_id": "401d5cdf-ca0d-4a41-a77b-0909ff76735b",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6c13613f-00f2-4aec-8c95-e4c5d082c64b",
+        "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e1da33f1-a737-5a95-b907-895c3d9d3c0a",
+        "locator": {
+            "pages": [
+                10,
+                10
+            ],
+            "heading": "Problem G. Giant Screen"
+        }
+    },
+    "pdf_sha256": "28321e21ac0c3d4d54575eaa4c7411cd6f12805de8cf4b64a97f86cb981db43a",
+    "markdown_sha256": "fc460c525475103e0f8819026aed29d5682c91ebeb1899aa8f9377e31c3d37cf",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/99a755bff190231cd70aa938193c5cccab01ef2ccf824780085ec0b47e798011.svg",
+            "sha256": "99a755bff190231cd70aa938193c5cccab01ef2ccf824780085ec0b47e798011",
+            "source_url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+            "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+            "locator": {
+                "page": 10,
+                "box": [
+                    200,
+                    322,
+                    389,
+                    418
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete original giant diagram, retaining all labels, lines, arrows and shaded regions",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Complete grid illustration retained. Four minimum requirements, one monitor type/orientation per result, allowed rotation, all bounds, objective and both samples checked; original Your are wording retained. All selected native pages and sixteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "56b40809d542db1891606b4834d042e47765a27cd84597d9a51d60e65c48824e",
+        "native_comparison_sha256": "0b10cc4cd6e97be31a812f269fa6a762a33a4729a847cfafd4c21c9d0a95bcc9",
+        "native_math_comparison_sha256": "472ce796cc5c82959671fa9fe5b170e155675c68461c349080c5941bff7b26a6",
+        "source_profile_sha256": "76c6e63f3ecd288ab38a64b4b0b815d5669f2687c819b9e147e64b015687e393",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "6a705395ebeef7c3015dbbbc57077b0921901bc29d8981923225cd09a639e212"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

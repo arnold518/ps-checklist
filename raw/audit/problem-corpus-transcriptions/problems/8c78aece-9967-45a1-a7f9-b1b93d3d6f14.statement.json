@@ -1,0 +1,91 @@
+{
+    "schema_version": 1,
+    "problem_id": "8c78aece-9967-45a1-a7f9-b1b93d3d6f14",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15469&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "462ccd36-2bd0-460c-990c-dfbf949078dc",
+        "source_sha256": "aa877d36b6315a6fa485507657ef5f574d9da96895caf27cca66fcfb785ea514",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e74ce028-76d9-5101-b1c9-3ae59bf7b909",
+        "locator": null
+    },
+    "pdf_sha256": "aa877d36b6315a6fa485507657ef5f574d9da96895caf27cca66fcfb785ea514",
+    "markdown_sha256": "ac7b789940af9bd414baece760bb58ffd1de64e07f9d4eee200e8011d277b315",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6.png",
+            "sha256": "2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6",
+            "source_url": "https://qoj.ac/download.php?id=15469&type=statement",
+            "source_sha256": "aa877d36b6315a6fa485507657ef5f574d9da96895caf27cca66fcfb785ea514",
+            "locator": {
+                "page": 1,
+                "box": [
+                    54.150001525878906,
+                    52.749961853027344,
+                    541.6000366210938,
+                    104.39996337890625
+                ],
+                "archive_member": null,
+                "xref": 57
+            },
+            "alt": "Original Seoul contest banner with all organizer and sponsor marks",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/99d268f74b24c8d9636e7ff5f91ea4f4cfd8fcf3e8403b5f8aadbc5dd1a9f564.jpeg",
+            "sha256": "99d268f74b24c8d9636e7ff5f91ea4f4cfd8fcf3e8403b5f8aadbc5dd1a9f564",
+            "source_url": "https://qoj.ac/download.php?id=15469&type=statement",
+            "source_sha256": "aa877d36b6315a6fa485507657ef5f574d9da96895caf27cca66fcfb785ea514",
+            "locator": {
+                "page": 1,
+                "box": [
+                    460.3999938964844,
+                    208.15000915527344,
+                    539.3499755859375,
+                    312.45001220703125
+                ],
+                "archive_member": null,
+                "xref": 59
+            },
+            "alt": "Original magic-door gem grid with every gem icon and colored border",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e71411fdcdb43051abd61fd94aadc0fe95b20569d2b88313922648dba668d326.png",
+            "sha256": "e71411fdcdb43051abd61fd94aadc0fe95b20569d2b88313922648dba668d326",
+            "source_url": "https://qoj.ac/download.php?id=15469&type=statement",
+            "source_sha256": "aa877d36b6315a6fa485507657ef5f574d9da96895caf27cca66fcfb785ea514",
+            "locator": {
+                "page": 2,
+                "box": [
+                    54.0,
+                    142.739990234375,
+                    541.4500122070312,
+                    240.989990234375
+                ],
+                "archive_member": null,
+                "xref": 67
+            },
+            "alt": "Complete original six-state chain-reaction grids, including every numeric cell, colored highlight and bomb beam; the native panel labels are retained separately below",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native source pages and final browser renderings reviewed. Complete wording, emphasis, source scripts/math variants, titles, time limits, footers, literal sample/inline/block-code whitespace, all tables and native images are preserved. Every native nonspace glyph and drawing is accounted for. Dabi remains interactive with its full protocol, command limit, flush rules, resource assumptions, 19-row exchange, map, testing-tool commands and caveats. H retains all twelve nine-entry examples and 96 exact source spaces; H/M definitions remain separate. Dabi labels and Magic Door six panel labels retain source positions and emphasis as editable text. All native color/mask samples or original unmasked encoded image bytes, extracted components, raw PDF streams and source PDFs remain preserved. F keeps its own footer separator. Ordinary prose reflows; no source is rewritten, corrected or solved. No whole-page equivalence is claimed."
+}

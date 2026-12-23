@@ -1,0 +1,73 @@
+{
+    "schema_version": 1,
+    "problem_id": "39da6dc0-ca5d-415f-924b-27f8fddc3cbf",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-tutorials.pdf",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "source_sha256": "19dae2c8666baa2a8295fa448cb921bb52d0c6a2140ee91b2aeceabc5836289c",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        165.032,
+                        595.280029296875,
+                        792.0
+                    ]
+                }
+            ],
+            "heading": "Problem D. Double Palindrome"
+        }
+    },
+    "pdf_sha256": "08ab73999a93b07a71f6aeca3402cc164b849a18b365ac26d16eb23ddb9f35c7",
+    "markdown_sha256": "010301dfedb176dbb5701d7bb38229dd5f26f6030f9f65f5ec9a8b800321c91c",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. Native example words, three sample pairs, complete 33-string note, ceiling exponents, modular subscripts, original recurrence and final double summation retained without correcting source mathematics. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/double-palindrome/statements/english/tutorial.tex",
+        "member_sha256": "e88bf2523e3a316f6edb9b052a9852757f03210be7d11087e4c613a3b4fe0641",
+        "conversion_cache": "conversion-evidence-v1/D-editorial/b3c1afc940c9797ef8d6a878608fd620c3a87af70c21e9837056bec88c46b7d0",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [],
+        "math_expression_count": 42,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [],
+        "native_credits": [
+            [
+                "Идея задачи:",
+                "Геннадий Короткевич"
+            ],
+            [
+                "Условие:",
+                "Геннадий Короткевич"
+            ],
+            [
+                "Проверяющая программа:",
+                "Геннадий Короткевич"
+            ],
+            [
+                "Тесты:",
+                "Геннадий Короткевич"
+            ]
+        ],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

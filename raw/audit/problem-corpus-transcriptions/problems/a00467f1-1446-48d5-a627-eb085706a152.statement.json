@@ -1,0 +1,28 @@
+{
+    "schema_version": 1,
+    "problem_id": "a00467f1-1446-48d5-a627-eb085706a152",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/103185/problem/N",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "acdae2e3-743b-41ec-98b5-37a9d0e5609e",
+        "source_sha256": "a633d7139dbbad23ee1e272af3a8b3bf22bf633c275eed0cf85bb7f0c96dbf32",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "22cdb27a-cde8-5517-b67c-263172db20c2",
+        "locator": null
+    },
+    "pdf_sha256": "a633d7139dbbad23ee1e272af3a8b3bf22bf633c275eed0cf85bb7f0c96dbf32",
+    "markdown_sha256": "21c5379ba145f6a45faffb6c830999aef0e2b6c55010b0c595f8160b133b267d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "review_notes": "Visually reviewed every physical source page, all wording, limits, formulas, input/output filenames, example cell boundaries and whitespace, and printed pagination. Preserved source wording rather than repairing it. Currency symbols remain literal dollars; the three $X.Y format occurrences and every sample amount were checked against the page. ",
+    "assets": [],
+    "issues": []
+}

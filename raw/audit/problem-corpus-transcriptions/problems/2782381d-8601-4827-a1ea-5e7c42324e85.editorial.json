@@ -1,0 +1,100 @@
+{
+    "schema_version": 1,
+    "problem_id": "2782381d-8601-4827-a1ea-5e7c42324e85",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "pdf_sha256": "b552b2621859a49982d467ac40a3c5f3ab84a525593015bf130ff5eb05628d1d",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=944&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "74f083f0-2070-4d9e-b25b-f6350afd633e",
+        "source_sha256": "b552b2621859a49982d467ac40a3c5f3ab84a525593015bf130ff5eb05628d1d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c2f599ac-4ea9-5be3-a113-8eb9ce06ed4a",
+        "locator": null
+    },
+    "markdown_sha256": "69579aa9aad220b5ca851a0eefd4ce74dedd6e0158541557419ce1ae485bd889",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/106e8f86507736a53ea5a616ed1e4894e75082c3ee9bd5773af36f32a0f0fe63.png",
+            "sha256": "106e8f86507736a53ea5a616ed1e4894e75082c3ee9bd5773af36f32a0f0fe63",
+            "source_url": "https://qoj.ac/download.php?id=944&type=solution",
+            "source_sha256": "b552b2621859a49982d467ac40a3c5f3ab84a525593015bf130ff5eb05628d1d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    60.86399841308594,
+                    27.09319305419922,
+                    556.9263916015625,
+                    64.43597412109375
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Original CEOI publication header with its dark blue ornamental lettering and horizontal rules",
+            "image_copy_version": 2
+        }
+    ],
+    "embedded_fonts": [
+        {
+            "source_font_xref": 5,
+            "native_font_name": "CMBX12",
+            "source_font_program_sha256": "e81052ac273f3221e8324187c23ad68508f58ad9203fb7bcaa6e15fe23b34983",
+            "embedded_browser_font_sha256": "d2b3d007c683179ee506e55d2c417ef314c878c12f1d4894e113ec19dc0a9a64",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 6,
+            "native_font_name": "CMR10",
+            "source_font_program_sha256": "fc52e391414566bde3a5a34aef95c45ce312e5aaae54e475578cd42269b2022c",
+            "embedded_browser_font_sha256": "5047320fb6046d651fb8cb986bd8ad34505c878c57830b26ea6c810e30ad3eb6",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 7,
+            "native_font_name": "CMMI10",
+            "source_font_program_sha256": "c02bea76217203a3d7cdc8fc89386cc3293f60b864f04eb9b595ba51dfcaedd1",
+            "embedded_browser_font_sha256": "98abbe0638d5588690f0c4c390eb0274bb5b96219d96e0f8ec8938548b224389",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 8,
+            "native_font_name": "CMBX10",
+            "source_font_program_sha256": "c04026a049f88eb488306876ffcbb25902664836c01a6891d38300530efd5149",
+            "embedded_browser_font_sha256": "d172c8ab9316ba5fe890de2964514d7da5ecb5938341a939be93049ad131250d",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 9,
+            "native_font_name": "CMSY10",
+            "source_font_program_sha256": "d310bffb2a63edcf0c0908a157ac9608797be1a136655700457f69cb1ee34780",
+            "embedded_browser_font_sha256": "ff34f0a4bb58c4dea47047e5fc8ca4894b328b2156daf419151a02b091a2a480",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 10,
+            "native_font_name": "CMR7",
+            "source_font_program_sha256": "ace13a277adcdafd4245eca012dcd69fe06f4baf596009b8844fbc07852c19ee",
+            "embedded_browser_font_sha256": "615996da6d67aa0576f07a840dc9c3f19c97ca81378b6f72258e757c84a99a8a",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 11,
+            "native_font_name": "CMSS10",
+            "source_font_program_sha256": "26edbd38c3b0c11dee1ddf7697f9c65467ea61a18ce729fef9692935b7ca60a4",
+            "embedded_browser_font_sha256": "45087913ddc2b6b4efa63704180d76cbe70618ff919acf71dfcf91944798c38f",
+            "native_glyph_outlines_independently_checked": true
+        }
+    ],
+    "issues": [],
+    "review_notes": "All original PDF and current browser pages visually compared. All original wording, paragraph order, headings, complete algorithm descriptions, proof arguments, complexity formulas, mathematical indices, nested scripts, notation, emphasis, monospaced tokens, source-language punctuation, publication headers and footers are retained. Across the four-editorial batch, all 17021 native nonspace glyphs remain editable. Every source span, literal space and native character origin is independently checked. Thirty-nine original native font programs are retained; self-contained browser wrappers preserve independently checked source glyph outlines and Unicode-to-glyph bindings. All 201 small mathematical glyphs, two original negation overlays and two large parentheses with broken PDF Unicode mappings retain their native shapes and positions. Explicit combining-mark entities prevent Markdown from joining a negation slash to an HTML tag boundary. All seven original rules and 108 vector-logo drawing objects are accounted. Five native raster publication-header placements preserve exact encoded file bytes and compressed streams. Two whole vector-logo crops match fresh original renders, retaining clipping; 32 original clipped registration marks remain retained in original PDFs and content streams. All catalog UUIDs, contest/index bindings, judge IDs, titles, source versions and original PDF bytes are unchanged. All four subtasks, reverse-word deduplication, state transitions, D-array product, tetrahedron explanation, all complexity powers, 48 cube symmetries and divisors 24 and 6 are preserved."
+}

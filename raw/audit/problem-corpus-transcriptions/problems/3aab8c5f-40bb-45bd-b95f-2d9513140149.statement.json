@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "3aab8c5f-40bb-45bd-b95f-2d9513140149",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "d33e686f067ef55b34c052885abda524195cf48a51ccd148b134e9e9bc97776a",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10471&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9a882716-4b2a-4408-a68a-2432d8abf1ec",
+        "source_sha256": "d33e686f067ef55b34c052885abda524195cf48a51ccd148b134e9e9bc97776a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": null
+    },
+    "markdown_sha256": "7b91c97a672143d53405b919c284da9602afa84d902f1af112acd2bbff22799a",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff.png",
+            "sha256": "7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff",
+            "source_url": "https://qoj.ac/download.php?id=10471&type=statement",
+            "source_sha256": "d33e686f067ef55b34c052885abda524195cf48a51ccd148b134e9e9bc97776a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    82,
+                    18,
+                    530,
+                    73
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2011 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Orlando ICPC 2011 logos"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1b29b99b3fbe8d9047bc988243c51a8e5f93093f5b1bac0a57b9629506782493.png",
+            "sha256": "1b29b99b3fbe8d9047bc988243c51a8e5f93093f5b1bac0a57b9629506782493",
+            "source_url": "https://qoj.ac/download.php?id=10471&type=statement",
+            "source_sha256": "d33e686f067ef55b34c052885abda524195cf48a51ccd148b134e9e9bc97776a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    198.0,
+                    378.552001953125,
+                    414.0,
+                    594.552001953125
+                ],
+                "archive_member": null,
+                "xref": 11
+            },
+            "alt": "Original complete Mummy Madness illustration, including all labels",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and current browser pages compared. The original 2011 World Finals publication header, problem letter, published English title and code, full body wording, mathematical bounds/indices, input/output rules, sample whitespace, figures and publication footers remain retained. All native nonspace glyphs are independently accounted once in editable text; source emphasis, mathematical italics and script offsets are checked. Computer Modern PDF text-layer errors are explicitly corrected to the printed symbols (56 less-or-equal signs, 9 multiplication signs and 8 right arrows across this batch), with glyph traces proving no mathematical symbols are lost as whitespace. All native image color/gray and separate alpha samples, compressed streams and source bounds remain retained; source vector graphics are checked separately. Catalog titles, including Korean and typographic-ligature variants, are preserved; the original English publication is identified by its problem letter/code/footer and exact catalog judge/download ID bindings. The original mummy-path grid, all labels and arrows, both footnote lines including Or had they?, and the native footnote marker/separator are retained."
+}

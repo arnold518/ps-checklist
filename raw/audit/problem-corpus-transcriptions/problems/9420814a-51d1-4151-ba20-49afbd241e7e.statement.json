@@ -1,0 +1,77 @@
+{
+    "schema_version": 1,
+    "problem_id": "9420814a-51d1-4151-ba20-49afbd241e7e",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17154&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "69d3e552-ad4f-43ac-b965-5e02250713aa",
+        "source_sha256": "cfcc6103793aa274eafe8566a2537b9a76118fec9c57a511972e2b44edbb9f27",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "87fbe19e-4da0-5cde-b165-07f125239c9f",
+        "locator": null
+    },
+    "pdf_sha256": "cfcc6103793aa274eafe8566a2537b9a76118fec9c57a511972e2b44edbb9f27",
+    "markdown_sha256": "3c89cc5cee0e43c9bd2ddfa418bd74697bae41b6cc01ed58f90c5008507f6d55",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/69ce4feb9262e316a31d7d36070dd8aec0efa2741d4e13e32214f210af3a0d04.svg",
+            "sha256": "69ce4feb9262e316a31d7d36070dd8aec0efa2741d4e13e32214f210af3a0d04",
+            "source_url": "https://qoj.ac/download.php?id=17154&type=statement",
+            "source_sha256": "cfcc6103793aa274eafe8566a2537b9a76118fec9c57a511972e2b44edbb9f27",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    29,
+                    565,
+                    100
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Foundation, EUC2026 Warsaw and host institution logos",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8ca908afe2a787e4e6ea0d992eb3ff4301f9a503fd464ca8f034a8c4aa3f6e7a.svg",
+            "sha256": "8ca908afe2a787e4e6ea0d992eb3ff4301f9a503fd464ca8f034a8c4aa3f6e7a",
+            "source_url": "https://qoj.ac/download.php?id=17154&type=statement",
+            "source_sha256": "cfcc6103793aa274eafe8566a2537b9a76118fec9c57a511972e2b44edbb9f27",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    753,
+                    565,
+                    815
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native ICPC sponsor credits and logos",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All nine displayed expressions and their ordered value sum, both moduli and one-to-nine digit range checked. All selected native pages and combined preview pages inspected. Original EUC2026 header/date, printed limits, host artwork and sponsor credits retained; repeated identical artwork appears once.",
+    "source_render_review": {
+        "render_report_sha256": "ede97f6f259406a8714e4931b657714bdf9db135f4bd30c82a8b20382757ca9c",
+        "comparison_sha256": "2fdc563ae591ff02f8b49f2c353bea3f61b59e23085d48061e9991807e1e9901",
+        "native_source_pages": [
+            "973d8f554425b939f093bf0f38d63bc0aa4d7d01a7471daf367af7a81f142f97"
+        ],
+        "source_selection_changed": false,
+        "interactive_AI_authorship_and_review_use_tokens": true
+    }
+}

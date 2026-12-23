@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "1c2354b2-eba0-4f24-a067-5fe2570bf233",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15278&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "73f5958b-6f61-44a7-a58d-ee5d9f3d713c",
+        "source_sha256": "3b1b082d3916b0ffc288bef00e60875dac9bf0d76da967cb9e7797e1302e0636",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0dafc784-5c22-5676-b9e2-00a9bd1a529e",
+        "locator": null
+    },
+    "pdf_sha256": "3b1b082d3916b0ffc288bef00e60875dac9bf0d76da967cb9e7797e1302e0636",
+    "markdown_sha256": "989cb6f50406a438aeca38d0581e3c5cef15c2977c8610f9489d9792bd483473",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72.png",
+            "sha256": "9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72",
+            "source_url": "https://qoj.ac/download.php?id=15278&type=statement",
+            "source_sha256": "3b1b082d3916b0ffc288bef00e60875dac9bf0d76da967cb9e7797e1302e0636",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    77,
+                    143,
+                    120
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2014 Palanga event logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f94e488a2e7692c979e1532a2ce82248b16b464e263a591b145512dc0da63d41.jpeg",
+            "sha256": "f94e488a2e7692c979e1532a2ce82248b16b464e263a591b145512dc0da63d41",
+            "source_url": "https://qoj.ac/download.php?id=15278&type=statement",
+            "source_sha256": "3b1b082d3916b0ffc288bef00e60875dac9bf0d76da967cb9e7797e1302e0636",
+            "locator": {
+                "page": 1,
+                "box": [
+                    408.614013671875,
+                    148.87112426757812,
+                    522.0064697265625,
+                    210.48101806640625
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Three friends illustration",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72.png",
+            "sha256": "9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72",
+            "source_url": "https://qoj.ac/download.php?id=15278&type=statement",
+            "source_sha256": "3b1b082d3916b0ffc288bef00e60875dac9bf0d76da967cb9e7797e1302e0636",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    77,
+                    143,
+                    120
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2014 Palanga event logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Both complete native and rendered pages are reviewed. Preserve all source wording and printed mistakes, publication/language/version/date/folio blocks on each physical page, all native emphasis/monospace, upright versus italic variables, sub/superscript identity and scope, math bounds, exact samples and remaining PDF spaces, scoring and limits. Font-scoped Symbol pound/private-use extraction is visually checked against less/greater-or-equal glyphs. Full-size lowered Word C1/C2 indices are independently assigned to their host baseline. Ancient keeps the four distinct V/C E/C subscripts and original grammatical mistakes, missing input-filename period, 64-bit guarantee and five sample pairs. Bus Trip keeps uncertain intervals, guaranteed connections and worst-case total waiting objective, all nine Time/Action rows with five bold waiting intervals and its sum. Magic keeps N=0 and M=0 bounds, multi-line input rule, all three grammar emphasis spans, bold magic bracket, C1/C2 lower bounds, exact sample and the two underlined closing-parenthesis groups plus underlined keyword. Three Friends keeps impossibility/non-uniqueness rules, all three samples and exact subtasks. Portals keeps all wall/portal/walking rules and literal character list, free firing versus unit movement, guaranteed reachability, source trademark superscript, all partial-score bounds and the complete layered six-by-six example including vector walls/portals/arrows/cake and original embedded runner. Native images retain original bytes; vector/layered regions have exact source pixels and unclipped complete components. Original PDFs and editorial bodies are retained. No universal-body rewrite or algorithm correction is introduced."
+}

@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "6c3f8fc5-5428-4299-8021-7abfb8b10eba",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "362b46488f7b1e9ce4a11f1c3ff762d4fb8f9166d4a0aaaa71d654a672e0004a",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10466&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "92f2f743-8a29-448e-a27c-eaf2f620e8af",
+        "source_sha256": "362b46488f7b1e9ce4a11f1c3ff762d4fb8f9166d4a0aaaa71d654a672e0004a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": null
+    },
+    "markdown_sha256": "ea0366922af1cd2c7dff23bf51bfbcc43326727af68dfed2dbfbdc23c10072c0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff.png",
+            "sha256": "7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff",
+            "source_url": "https://qoj.ac/download.php?id=10466&type=statement",
+            "source_sha256": "362b46488f7b1e9ce4a11f1c3ff762d4fb8f9166d4a0aaaa71d654a672e0004a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    82,
+                    18,
+                    530,
+                    73
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2011 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Orlando ICPC 2011 logos"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and current browser pages compared. The original 2011 World Finals publication header, problem letter, published English title and code, full body wording, mathematical bounds/indices, input/output rules, sample whitespace, figures and publication footers remain retained. All native nonspace glyphs are independently accounted once in editable text; source emphasis, mathematical italics and script offsets are checked. Computer Modern PDF text-layer errors are explicitly corrected to the printed symbols (56 less-or-equal signs, 9 multiplication signs and 8 right arrows across this batch), with glyph traces proving no mathematical symbols are lost as whitespace. All native image color/gray and separate alpha samples, compressed streams and source bounds remain retained; source vector graphics are checked separately. Catalog titles, including Korean and typographic-ligature variants, are preserved; the original English publication is identified by its problem letter/code/footer and exact catalog judge/download ID bindings. Both five-row chip-layout examples are literal code blocks retaining every original character and newline, alongside the complete paired sample."
+}

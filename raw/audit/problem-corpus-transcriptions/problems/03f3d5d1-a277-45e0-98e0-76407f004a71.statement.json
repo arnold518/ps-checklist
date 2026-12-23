@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "03f3d5d1-a277-45e0-98e0-76407f004a71",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11794&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d2300752-bb5c-4ccc-bb03-b1f476b0e1dd",
+        "source_sha256": "dde0aa8369953bf0e63eaa43996408acdf4f191b4950649aa0667b5a1e309dca",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": null
+    },
+    "pdf_sha256": "dde0aa8369953bf0e63eaa43996408acdf4f191b4950649aa0667b5a1e309dca",
+    "markdown_sha256": "6a7ac25f59fb4431fe761c0a5b5089c81cd9952a9193db6302f9a4019e6d3b64",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8e5a94c88e4348134f0913ee700022b3e2f0e29124c37700f3e3d5e70b78e64d.svg",
+            "sha256": "8e5a94c88e4348134f0913ee700022b3e2f0e29124c37700f3e3d5e70b78e64d",
+            "source_url": "https://qoj.ac/download.php?id=11794&type=statement",
+            "source_sha256": "dde0aa8369953bf0e63eaa43996408acdf4f191b4950649aa0667b5a1e309dca",
+            "locator": {
+                "page": 1,
+                "box": [
+                    276,
+                    593,
+                    526,
+                    696
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The first weighted road graph and highlighted route",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2296475021c7090a690a5d48a776794fcaee732c89d8993573b47fd567b90914.svg",
+            "sha256": "2296475021c7090a690a5d48a776794fcaee732c89d8993573b47fd567b90914",
+            "source_url": "https://qoj.ac/download.php?id=11794&type=statement",
+            "source_sha256": "dde0aa8369953bf0e63eaa43996408acdf4f191b4950649aa0667b5a1e309dca",
+            "locator": {
+                "page": 1,
+                "box": [
+                    276,
+                    713,
+                    526,
+                    769
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The second weighted road graph and highlighted route",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Reviewed the complete selected native PDF pages, deterministic official TeX conversion and all seventeen combined rendered preview pages. Checked all formulas and source styles visually; literal prose and all nineteen input/output sample cases also pass row/token comparison. Eleven explicitly bound native SVG figures pass word/vector/bitmap crop guards and visual review, including all eleven Box nets and full coordinate axes. Preserved source quirks: Hack nine-line listing without a return, percent operators, interactive query formats and limits, Connections singular Example and Laminar Family strikethrough and original F_k notation. Native source archive alone did not establish PDF edition equivalence. Conversion/rendering use no model calls; interactive AI development and review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "archive_sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+        "member": "archive/journey/journey.tex",
+        "member_sha256": "b4ee151030b2dcba9021935b45bb54a8749469e011d3ddbd131e5b95341f2506",
+        "converter_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+        "conversion_receipt": {
+            "path": "native-tex-drafts/J.json",
+            "sha256": "a6e3b44f98c92905ff73a1258c20a2d2cb4bd510de733b6477f4fbb232971afa"
+        },
+        "wording_comparison_sha256": "7a3ee8f9f76611197e4f2f913112c8ee8c06f705cf765a6f44a37d697ebc287b"
+    }
+}

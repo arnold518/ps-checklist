@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "ac988de1-6020-4a5c-80bf-f33f7166fb1e",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+        "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+        "locator": {
+            "regions": [
+                {
+                    "page": 8,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 8,
+                    "box": [
+                        0,
+                        92.5,
+                        595.2760009765625,
+                        484.5
+                    ]
+                },
+                {
+                    "page": 8,
+                    "box": [
+                        0,
+                        794,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem N. New Flat"
+        }
+    },
+    "pdf_sha256": "7b8423c436a95455573f1ac2fff107933a1e70184b60789160b8164db19a0393",
+    "markdown_sha256": "a935387ac056daa652d0345da2a6f5cac489c0585c7262a2264feba53ee5e465",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Complete native source and current rendered Markdown were actually compared. All21math and all6native solution-outline bullets compared with page8: every UV/UT/AB bound, VT distance criterion, reversed VU/TU equivalence, closure,90degree complete-equivalence case, neighboring-triangle method and final90degree clipping. Native tranformed/hordes/The-we wording and full GeorgiyKorneev/EgorKulikov credits retained. All330math expressions across16roles/19currenttiles were actually source-compared;11original source pages were actually read. All15existing editorial PDFs/60regions have exact native page Form streams/resource graphs and180/180exact RGB comparisons; fonts/encodings/metrics/CMaps/images/softmask/transparency and unit clip transforms are retained. Nstatement source PDF is byteexact. Both native source/browser asset pairs were actually viewed: Loriginal RGB/alpha samples exact; Nboth diagrams retain70native paths and outlined resources without redraw. All4Nsamplecells preserve characters/spaces/linebreaks/order. All23native editorial inline-code lexemes retained; statement sample-column headers repeat per pair in native monospace as context. All wording, source mathematical claims/algorithms/alternative methods, apparent errors, full credits, context and native source versions remain. Fkeeps q^{d_p}; Gkeeps original unparenthesized summation and boundary signs; Okeeps c_ij/dual indices/n-versus-m counts. The extra Gdraft grouping parentheses were removed after actual comparison; only Gwas rerendered,15completed previews reused, and the superseded draft/render remains. Source fidelity is not independent algorithm correctness certification. No native programs were executed. Current407test proof reused with146input hashes unchanged. All14already-ready statements, PDFs, source selectors, contest materials and root metadata/taskmodes/classifications remain unchanged. Native captures and prior successful proofs were reused; the explicitly recorded temporary-cache recovery reproduced original payload hashes without native PDF rasterization. See ready-transcription-source-review-v1.json and current-render-review-index-v2.json for complete source approval and retained evidence."
+}

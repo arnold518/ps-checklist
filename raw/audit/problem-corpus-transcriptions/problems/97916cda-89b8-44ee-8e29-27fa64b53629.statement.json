@@ -1,0 +1,97 @@
+{
+    "schema_version": 1,
+    "problem_id": "97916cda-89b8-44ee-8e29-27fa64b53629",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17151&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "74a0b30d-b6b6-425f-beb5-131460f9a7a9",
+        "source_sha256": "527a0c4b41069b47fac713125c3625bf64dd78041518268a2f9c04dcc6f3487a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "87fbe19e-4da0-5cde-b165-07f125239c9f",
+        "locator": null
+    },
+    "pdf_sha256": "527a0c4b41069b47fac713125c3625bf64dd78041518268a2f9c04dcc6f3487a",
+    "markdown_sha256": "4391febcfadbc2835a91729e3b7105db6c728d71672111c09faf448c8e6aeea5",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a5d47532b54bae3a2d7bfa05a00dfe04996e6fb1c9924a0914b4312e0d2a2acb.svg",
+            "sha256": "a5d47532b54bae3a2d7bfa05a00dfe04996e6fb1c9924a0914b4312e0d2a2acb",
+            "source_url": "https://qoj.ac/download.php?id=17151&type=statement",
+            "source_sha256": "527a0c4b41069b47fac713125c3625bf64dd78041518268a2f9c04dcc6f3487a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    29,
+                    565,
+                    100
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Foundation, EUC2026 Warsaw and host institution logos",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8fe0d5f8c1df08b62b004b2c673e8a9f22632904e17dbca44677f6c72a2dfa98.svg",
+            "sha256": "8fe0d5f8c1df08b62b004b2c673e8a9f22632904e17dbca44677f6c72a2dfa98",
+            "source_url": "https://qoj.ac/download.php?id=17151&type=statement",
+            "source_sha256": "527a0c4b41069b47fac713125c3625bf64dd78041518268a2f9c04dcc6f3487a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    260,
+                    578,
+                    344,
+                    663
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All sixteen shells and the horizontal and vertical zone boundaries",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/769803640fdd0f848ac28ea682a69097292f10c786e640ba43fbb4fe278e27e2.svg",
+            "sha256": "769803640fdd0f848ac28ea682a69097292f10c786e640ba43fbb4fe278e27e2",
+            "source_url": "https://qoj.ac/download.php?id=17151&type=statement",
+            "source_sha256": "527a0c4b41069b47fac713125c3625bf64dd78041518268a2f9c04dcc6f3487a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    753,
+                    565,
+                    815
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native ICPC sponsor credits and logos",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Native corrected row/column orientation retained. All sixteen shells, zone boundaries and xor arithmetic checked. All selected native pages and combined preview pages inspected. Original EUC2026 header/date, printed limits, host artwork and sponsor credits retained; repeated identical artwork appears once.",
+    "source_render_review": {
+        "render_report_sha256": "ede97f6f259406a8714e4931b657714bdf9db135f4bd30c82a8b20382757ca9c",
+        "comparison_sha256": "2fdc563ae591ff02f8b49f2c353bea3f61b59e23085d48061e9991807e1e9901",
+        "native_source_pages": [
+            "9557e1d4283b199bbf03f47999509e3de47f5d887d046aa5a5b441fe634cc6e3"
+        ],
+        "source_selection_changed": false,
+        "interactive_AI_authorship_and_review_use_tokens": true
+    }
+}

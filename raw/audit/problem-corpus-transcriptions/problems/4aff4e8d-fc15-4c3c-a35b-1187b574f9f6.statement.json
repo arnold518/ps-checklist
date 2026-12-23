@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "4aff4e8d-fc15-4c3c-a35b-1187b574f9f6",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11788&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c9e7accd-dfac-4759-ab79-ecddeea56220",
+        "source_sha256": "355f3734c791e7b39ae97f5426d35464ea20edbf07834f86d5f1e7b5d348da57",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": null
+    },
+    "pdf_sha256": "355f3734c791e7b39ae97f5426d35464ea20edbf07834f86d5f1e7b5d348da57",
+    "markdown_sha256": "2ff5a1cd19e9190873c1457444dc149ada17bfa62f69cc4e9f6f765a8fb3af6c",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/615499d9f0dc35b6f57d8507a47a9756b99242e678dacbacc57600389f1340c1.svg",
+            "sha256": "615499d9f0dc35b6f57d8507a47a9756b99242e678dacbacc57600389f1340c1",
+            "source_url": "https://qoj.ac/download.php?id=11788&type=statement",
+            "source_sha256": "355f3734c791e7b39ae97f5426d35464ea20edbf07834f86d5f1e7b5d348da57",
+            "locator": {
+                "page": 1,
+                "box": [
+                    168,
+                    342,
+                    422,
+                    598
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Voxels, axes and the three labelled orthogonal projections",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Reviewed the complete selected native PDF pages, deterministic official TeX conversion and all seventeen combined rendered preview pages. Checked all formulas and source styles visually; literal prose and all nineteen input/output sample cases also pass row/token comparison. Eleven explicitly bound native SVG figures pass word/vector/bitmap crop guards and visual review, including all eleven Box nets and full coordinate axes. Preserved source quirks: Hack nine-line listing without a return, percent operators, interactive query formats and limits, Connections singular Example and Laminar Family strikethrough and original F_k notation. Native source archive alone did not establish PDF edition equivalence. Conversion/rendering use no model calls; interactive AI development and review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "archive_sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+        "member": "archive/design/design.tex",
+        "member_sha256": "634000d1e813351661619b3258fdd3e3d5b32d1a35f623b78a2fc4873e8358af",
+        "converter_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+        "conversion_receipt": {
+            "path": "native-tex-drafts/D.json",
+            "sha256": "7dfcfa64737ae9dd3bc539a72b520b83e60b9d0e3a707088a229d67b174e2edb"
+        },
+        "wording_comparison_sha256": "7a3ee8f9f76611197e4f2f913112c8ee8c06f705cf765a6f44a37d697ebc287b"
+    }
+}

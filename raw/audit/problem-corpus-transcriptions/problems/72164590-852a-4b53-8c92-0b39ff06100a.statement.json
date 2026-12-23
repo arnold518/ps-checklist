@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "problem_id": "72164590-852a-4b53-8c92-0b39ff06100a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "output-only",
+    "kind": null,
+    "source": {
+        "url": "https://ioinformatics.org/files/ioi2012problem1.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4c297188-2e13-489b-ab3c-c2c29b9bdc40",
+        "source_sha256": "4ee48ec985908ba1a09360fd96f085e77031f29056996dca697cbc0bb386c2af",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c6d89f4c-316b-5651-a026-6dfbacde72a7",
+        "locator": null
+    },
+    "pdf_sha256": "4ee48ec985908ba1a09360fd96f085e77031f29056996dca697cbc0bb386c2af",
+    "markdown_sha256": "80ca57f260bc6e67d855b8f63c94e6dd11cc1e671d15ede10d573971b4d5e6ec",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/20d246ae0209743b583ece6eae67d22192c4af669acb955d66fc3fd171baa22f.png",
+            "sha256": "20d246ae0209743b583ece6eae67d22192c4af669acb955d66fc3fd171baa22f",
+            "source_url": "https://ioinformatics.org/files/ioi2012problem1.pdf",
+            "source_sha256": "4ee48ec985908ba1a09360fd96f085e77031f29056996dca697cbc0bb386c2af",
+            "locator": {
+                "page": 1,
+                "box": [
+                    57,
+                    73,
+                    122,
+                    138
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original IOI 2012 Italy logo, including the Vitruvian figure and all lettering"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native source pages and final Markdown browser renderings reviewed. Complete source wording, English version labels, publication block, original footers, Unicode math, emphasis and code formatting are preserved as editable text. Every nonspace glyph and native vector is accounted for. All fifteen subtask scores/conditions, logarithmic scoring bounds, odometer language and example programs, simulator options, exact C/C++/Pascal library signatures and sample-grader rules remain intact. Both walkthrough tables preserve every call, return, current text and blank cell. All code/internal whitespace remains literal, with native code-column advance preserved. Original logo vectors are retained through checked crops; both ring diagrams retain their original encoded bytes, labels and raw PDF streams. All five original image-link targets remain verbatim; PDFs retain the exact original rectangles. Native code/heading/title matches establish task identities despite two Korean catalog aliases, without translating or rewriting the English source. Apparent source wording errors, including laying and undo the the, remain as printed. Ordinary prose reflows and browser fonts may use local fallbacks; no whole-page pixel equivalence is claimed."
+}

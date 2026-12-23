@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "c5a3a263-6185-4692-8a52-251b1a7f2c85",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "communication",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4205&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2ee000e6-3b7e-491f-ab4c-2c913627037d",
+        "source_sha256": "3b3392e285d206866cd44a8b3792de7a868619d7cdd1da1b161d04c5f1d7edda",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d76bd327-15e1-5789-a9bd-eae5dfcf4d99",
+        "locator": null
+    },
+    "pdf_sha256": "3b3392e285d206866cd44a8b3792de7a868619d7cdd1da1b161d04c5f1d7edda",
+    "markdown_sha256": "42b54eba29e36b64ad01274c7b8d96b649b146641abd9ac91a87acbf1a0d52fc",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4205&type=solution",
+            "source_sha256": "3b3392e285d206866cd44a8b3792de7a868619d7cdd1da1b161d04c5f1d7edda",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4205&type=solution",
+            "source_sha256": "3b3392e285d206866cd44a8b3792de7a868619d7cdd1da1b161d04c5f1d7edda",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed every native PDF page, source wording, author credits, mathematical notation and physical reading order. Each page retains its publication header, exact source-bound BOI logo and original folio. Event Hopping keeps the native four-interval vector diagram and its mathematical endpoint labels. Mathematical identifiers/numbers and operator counts are independently compared per page; formulas typeset without MathML errors. Uplifting Excursion retains the calligraphic collections and its final time-limit note. Flight to the Ford retains the full journal citation, two-state case formula, rounding rules, lower-bound proof, grader remarks and its footnote split across two physical pages; the printed F_0=F_1=1 and missing n subscripts in parts of the state equation remain unchanged. Boarding Passes preserves the printed capital K in p(K), its stated complexities, and the footnote about two minimizing values. Apparent source mistakes are not silently corrected. Native image bounds, colors and diagram labels have full source URL/hash/page/box provenance; originals and contest packets are unchanged. The corrected Island source has proven organizer provenance; no official/community classification is inferred for the other five cached sources. Task-mode metadata is reconciled with the statement, which explicitly says This is a communication task. Editorial body, figures, PDF and all other review fields remain unchanged."
+}

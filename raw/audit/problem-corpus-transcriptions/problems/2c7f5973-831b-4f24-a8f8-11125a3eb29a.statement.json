@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "2c7f5973-831b-4f24-a8f8-11125a3eb29a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16185&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3bce7b78-5f90-4cf0-b013-6c611c28b2ef",
+        "source_sha256": "e39118d845e91b13827838fe777cf003f4c412e2f50b0a83ff3aa85ef713fee5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f3f1243c-7e7a-5578-9393-af5ebb359b21",
+        "locator": null
+    },
+    "pdf_sha256": "e39118d845e91b13827838fe777cf003f4c412e2f50b0a83ff3aa85ef713fee5",
+    "markdown_sha256": "8453b61829ce5c05c148bdd8d041f14287ba0efc4f02e86780ba4911c1f1d303",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b2b7250f7867d34a8582e0621d46f5b5cebf29066abfaa47d7f4499ce11feb27.png",
+            "sha256": "b2b7250f7867d34a8582e0621d46f5b5cebf29066abfaa47d7f4499ce11feb27",
+            "source_url": "https://qoj.ac/download.php?id=16185&type=statement",
+            "source_sha256": "e39118d845e91b13827838fe777cf003f4c412e2f50b0a83ff3aa85ef713fee5",
+            "locator": {
+                "page": 1,
+                "box": [
+                    185.6689910888672,
+                    382.35797119140625,
+                    409.60699462890625,
+                    623.43798828125
+                ],
+                "archive_member": null,
+                "xref": 20
+            },
+            "alt": "Original first-sample coordinate diagram with the den, radius-D circle, three solid boundary lines and the dashed fourth prediction, preserving all baked-in axis numbers and point labels",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native statement pages reviewed against editable text, punctuation, styles, scripts, samples and figures. Retain the publication header, exact printed title, all constraints, guarantees, protocol and sample explanations. No time/memory block or footer is printed in these individual PDFs. All thirteen tasks are batch input/output tasks. Roman prose and mathematical numerals share CMR fonts; source geometry and explicit math fonts determine scripts. Preserve W-squared-M, the complete centered-limit summation, tuple/inequality notation, numeral bases, literal feedback strings and all valid/invalid Latam++ expressions. Four reviewed discretionary line-break hyphens are joined; the lexical blue-marked hyphen is retained. Three native RGB/alpha figures retain every decoded sample and all six original color/mask files. The full 30-page contest original, including its cover, general conditions and intentional blank pages, remains preserved separately. Current browser rendering and scoped/global validation are required before installation."
+}

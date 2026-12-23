@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "1ec62751-64ad-4dc1-9ec5-f962c2d322f4",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12555&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d960f313-a08f-4e0f-b629-d193ddbef771",
+        "source_sha256": "f26782fbd71834fd67f7319ad39474fc6651ae924ded33223210bf43c77036ba",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "f26782fbd71834fd67f7319ad39474fc6651ae924ded33223210bf43c77036ba",
+    "markdown_sha256": "f1c34a92fb1d5e0babf3ea71dea7fc697f9b245097a88d2003fac3c4ace290a4",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Full trade-generation algorithm, price/priority tie breaks, every ID/volume subscript, updates and order sorting checked. All five editable order books retain every value, header, alignment, vertical separator and internal horizontal grouping. Sample blank output line verified from native baseline spacing. Native fol-/lowing extraction join documented; body unchanged. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "839e9afae3cfd52178f3a1a3fdb69df59803d57fd46bf8ab66e40fd3ada8ea19",
+            "285446572e0b7537d3f552bae597e192d0c73cab530e7a0d1546b21e46ea953a"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

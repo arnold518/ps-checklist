@@ -1,0 +1,32 @@
+{
+    "schema_version": 1,
+    "problem_id": "46603873-9da4-4a59-92c8-3259245300d1",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15105&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "52aaac2f-b68a-4cf1-bd5b-28b90218c9ec",
+        "source_sha256": "6c7fe9d99cde1dce48c1090875254b758b81f632cb338e30076aced39905d45d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "6c7fe9d99cde1dce48c1090875254b758b81f632cb338e30076aced39905d45d",
+    "markdown_sha256": "f6f56db9e44e50d2c970485284020a01077215aef6099817fec6cf6a8478069d",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Interactive AI transcription compared with the complete selected standalone source PDF page and all five current combined preview pages. Four-statement batch retains 84 editable math expressions and five sample cases. Literal prose and all sample rows/tokens match. Native title without problem letters/banner, regular time/memory fields, italic monospace file labels, superscripts/subscripts, sets and sum bounds, quoted code, source punctuation and antiprime note were checked. Source pages contain sample tables and footer rules with no other diagrams. The initial B this/that transcription typo was caught and corrected before approval; initial evidence retained. Renderer has no model calls, while this source transcription and visual review use the interactive AI session.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    }
+}

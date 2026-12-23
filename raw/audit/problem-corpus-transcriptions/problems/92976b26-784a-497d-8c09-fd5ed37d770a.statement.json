@@ -1,0 +1,185 @@
+{
+    "schema_version": 1,
+    "problem_id": "92976b26-784a-497d-8c09-fd5ed37d770a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8674&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "5614b965-b4e6-41e2-a8c2-d112233797b8",
+        "source_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "markdown_sha256": "ae645245e712ab840801556448d858f2a9283ddab48bac46f544768be19a9081",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/724961f90e6c588de6a1a6aa8cfc854366bfe9cb97657a6f7539c02f3611b0ac.jpeg",
+            "sha256": "724961f90e6c588de6a1a6aa8cfc854366bfe9cb97657a6f7539c02f3611b0ac",
+            "source_url": "https://qoj.ac/download.php?id=8674&type=statement",
+            "source_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "locator": {
+                "page": 1,
+                "box": [
+                    356.3059997558594,
+                    176.07699584960938,
+                    523.267822265625,
+                    498.3970031738281
+                ],
+                "archive_member": null,
+                "xref": 8
+            },
+            "alt": "Oedipus and the Sphinx by Gustave Moreau, 1864, public domain; complete native artwork",
+            "image_copy_version": 2
+        }
+    ],
+    "embedded_fonts": [
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 7,
+            "native_resource_xref_aliases": [
+                7
+            ],
+            "native_font_name": "NimbusSanL-Regu",
+            "source_font_program_sha256": "f2a359b867ab3d2eacf0085a1023bfe90b309f84ad0846f001f36da592fc2a78",
+            "embedded_browser_font_sha256": "5c62671acb182891e83504f92ff0b7a564176306cb9567239a8315e3b13689a6",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 9,
+            "native_resource_xref_aliases": [
+                9
+            ],
+            "native_font_name": "NimbusRomNo9L-Regu",
+            "source_font_program_sha256": "19e9b79361484aae8a7e7825c3ad15bebb4ebf6ccb4e3352c809db8a4db98691",
+            "embedded_browser_font_sha256": "0664eff4c839310fcfe43b7b1a2dc9487d03cd42eb6bf5d2174f3ed03a3701a8",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 10,
+            "native_resource_xref_aliases": [
+                10
+            ],
+            "native_font_name": "NimbusSanL-Bold",
+            "source_font_program_sha256": "fe1ad49e8b68ffe5514eecdba13c5a4a76b0e47959c2c35865a44eade8f335a6",
+            "embedded_browser_font_sha256": "1541165fff6685cfca6c4055ee030dc1bc48c2ec79cebdb6e2cc323e37cb4d32",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 11,
+            "native_resource_xref_aliases": [
+                11,
+                16
+            ],
+            "native_font_name": "CMMI10",
+            "source_font_program_sha256": "7ed405c1a3a7f8cc5713396fa7cb1221f0f4adf72b69511e0b6b9ca1820de040",
+            "embedded_browser_font_sha256": "a2727c19fa476c6e02804c9d11f061805d90e4fb1584c4bff7ad1c7197455be3",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 12,
+            "native_resource_xref_aliases": [
+                12
+            ],
+            "native_font_name": "CMR10",
+            "source_font_program_sha256": "3c35245d72cb54fd886b17cd77fd51b52634afbf7e3f7e949efa02dd7abeb160",
+            "embedded_browser_font_sha256": "caa35184bc5cb3f972b946ce731763b16b09d5c920573146d7e4ab0fe722ae16",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 14,
+            "native_resource_xref_aliases": [
+                14
+            ],
+            "native_font_name": "CMSY10",
+            "source_font_program_sha256": "27667dd58e7e3a6cd179da93a31de741ce2427f0b5e81c710592c966ff53ff90",
+            "embedded_browser_font_sha256": "e8e0eca7ed3e9bec76290b56c3616be73e0caa20fe49b6f1ea0689d52e0b4c7c",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 15,
+            "native_resource_xref_aliases": [
+                15
+            ],
+            "native_font_name": "CMR8",
+            "source_font_program_sha256": "d1d083a69aca6f6800624e3b5c7a49e5ccb60c23a2719caf38adde2968f6e49d",
+            "embedded_browser_font_sha256": "e25b60a00cd259e76f88b4bde34e9d8bc41b6b7525e50bf3158982e071186731",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 17,
+            "native_resource_xref_aliases": [
+                17
+            ],
+            "native_font_name": "CMMI8",
+            "source_font_program_sha256": "c96345bccb65795bd2c5a041bf6594283601e0d5c0ab17e6044e615ee87dc847",
+            "embedded_browser_font_sha256": "19b96c018d41a29461c40d533f045129b9ee765dcdfe62715479a15fc36042a3",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 18,
+            "native_resource_xref_aliases": [
+                18
+            ],
+            "native_font_name": "NimbusRomNo9L-ReguItal",
+            "source_font_program_sha256": "cbaba6b2bc04708313ac7cd7b61131ee4503b0dc4b316ff7d2a3b682e7d4bfa1",
+            "embedded_browser_font_sha256": "5c71bc28cc7dbda41cf2901f771301e7ddb07012a3c45e20ec56649df16715c8",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 21,
+            "native_resource_xref_aliases": [
+                21
+            ],
+            "native_font_name": "Helvetica-ICPCBold",
+            "source_font_program_sha256": "8a73ee8307aebc12cb711f7424f0997e53cc16166d373d045324a53a8640a9bc",
+            "embedded_browser_font_sha256": "31849146e87d9fb74fece5a519d5fe6bb7984ce476c1b8cfde2a806d934df4b3",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 23,
+            "native_resource_xref_aliases": [
+                23
+            ],
+            "native_font_name": "Helvetica-ICPCPlain",
+            "source_font_program_sha256": "90e7973091696138cb5affdff302c7a1660155f5592353f007bb07e2b0e0ef16",
+            "embedded_browser_font_sha256": "93e977e7a54ef7e1fa293b0b00177241778890801daa27cc574eefd8865d35ae",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        },
+        {
+            "font_pdf_sha256": "05177bc2dc7f221e495024db8812183df7994534b881d667b008e964e05ff9ab",
+            "font_xref_in_selected_pdf": 37,
+            "native_resource_xref_aliases": [
+                37
+            ],
+            "native_font_name": "NimbusMonL-Regu",
+            "source_font_program_sha256": "0885c2c42bfbb11f79e381464e6759130a3a2fc42eb2823fb334ff0307042646",
+            "embedded_browser_font_sha256": "be6c790fb48f465808a8ecef3a4a708b51b13553704df8ebf7801bde4f44ce9d",
+            "original_glyph_order_outlines_and_native_ttf_hinting_checked": true
+        }
+    ],
+    "issues": [],
+    "review_notes": "All four native source pages and four current browser pages visually inspected. Every one of 5475 semantic source characters is accounted: 5353 remain editable as 5349 painted clusters (four expanded fi ligatures); 122 chart characters remain inside three complete original vector plots. Twenty native body-font programs have independently checked original glyph IDs, outlines, Unicode bindings and source notices. Two native TrueType header fonts retain their original units, metrics, glyph instructions and hint programs; required browser OS/2 metadata is added without changing shapes or hints. All source-region pixels, four source assets and 762 native drawing objects are checked. The statement preserves all 262 editable vector objects, native clip paths, both eleven-message interaction diagrams (five queries/read pairs and one final write each), exact literal sample whitespace, bounds, possible single lie, time limit, mythology, footers, copyright, the original 1036 by 2000 native JPEG painting and full Gustave Moreau/public-domain caption. Native lessequal and script-l glyphs are mapped to Unicode ≤ and ℓ using actual source outlines/names. The editorial preserves its complete introductory context, unofficial-analysis disclaimer, all four article authors, both summary plots, activity plot, problem authors, historical statistics, both fully editable 5-by-3 matrices and all 24 native parenthesis pieces, source errors and the full lie-detection and rejected-query arguments. All 31 legacy math-symbol instances are checked. The editorial is explicitly community material despite its ICPC hosting domain. The single canonical UUID keeps both A and W contest memberships and catalog capitalization; each source title retains its own printed capitalization. No flushing rule, additional proof, sample explanation or other unpublished material is invented."
+}

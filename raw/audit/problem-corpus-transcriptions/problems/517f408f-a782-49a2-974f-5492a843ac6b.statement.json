@@ -1,0 +1,47 @@
+{
+    "schema_version": 1,
+    "problem_id": "517f408f-a782-49a2-974f-5492a843ac6b",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d3cfa67c-5e8e-4a29-a1b8-5275b7ccd7eb",
+        "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "29e26184-bbc2-5e02-ab0a-ffa8d9ceea21",
+        "locator": {
+            "pages": [
+                4,
+                4
+            ],
+            "heading": "Disjoint Regular Expressions"
+        }
+    },
+    "pdf_sha256": "3380f672caeb888b2c43064b1a2ff4ff384db1ed9cc72a089b8344a2dfa87360",
+    "markdown_sha256": "65f38f62134d03b49326d1183be0594f6255748623b648da04abcfed9058becc",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Every regex production/operator, nonempty/empty-string rule, precedence, parentheses and two exact literal regex samples checked. Misordered OCR paragraph restored to native order. All14nativePDFpages and17finalMathJaxpreviewpages inspected. Printed2012context, filenames, wording and source errors retained.",
+    "source_render_review": {
+        "render_report_sha256": "67b01389cecdebb9ab16af0c70abaec9d4bf1dab1c63c6d82839c6950e5e1aa0",
+        "native_comparison_sha256": "29e076b165bf928f5f493f0922a4d90d0fbcc7544aefb84a1ffb6a2b56076ccc",
+        "corrections_sha256": "f0a21e3da9f1cfaa6248ace9cb8395ffa8386a197f83cb43119886527cfa242d",
+        "native_sample_source_sha256": "d4354cd820d6e0b9e3a238a2c9715771d2bf26d3e4e95a24f7ab219f1e0c711f",
+        "native_source_pages": [
+            "c4355dcc26d2cbc62ed724cfef3cef529a7fbf404ab670493cba22418b7516b9"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

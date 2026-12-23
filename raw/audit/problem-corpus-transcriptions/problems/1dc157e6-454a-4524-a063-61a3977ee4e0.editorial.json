@@ -1,0 +1,73 @@
+{
+    "schema_version": 1,
+    "problem_id": "1dc157e6-454a-4524-a063-61a3977ee4e0",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-tutorials.pdf",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "source_sha256": "19dae2c8666baa2a8295fa448cb921bb52d0c6a2140ee91b2aeceabc5836289c",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        220.623,
+                        595.280029296875,
+                        447.828
+                    ]
+                }
+            ],
+            "heading": "Problem B. Bad Treap"
+        }
+    },
+    "pdf_sha256": "dc28e6699fdab78a9d627e85be3d5625700d35b74a8d362b59d939a8faa2c9db",
+    "markdown_sha256": "4cbf0595c5664da57f195a570158229698952f20eecaf055d21e5aef86cd4c5d",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. Both native treaps and captions, all negative node labels and integer bounds, sample key order, statement upright sin and editorial original italic sin notation, 710, epsilon and 50,001 sequence wording preserved. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/bad-treap/statements/english/tutorial.tex",
+        "member_sha256": "1a55cf21240bdd36ebfd4c5b0100d920db80676a7cf1a8d0bbeec2403198ab18",
+        "conversion_cache": "conversion-evidence-v1/B-editorial/3474f3b2cc40aad384806d79a6369aa2055a8060a642e9140c202ece0424dfbb",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [],
+        "math_expression_count": 16,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [],
+        "native_credits": [
+            [
+                "Идея задачи:",
+                "Михаил Дворкин"
+            ],
+            [
+                "Условие:",
+                "Михаил Дворкин"
+            ],
+            [
+                "Проверяющая программа:",
+                "Михаил Дворкин"
+            ],
+            [
+                "Тесты:",
+                "Михаил Дворкин"
+            ]
+        ],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

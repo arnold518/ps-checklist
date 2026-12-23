@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "c5ac74da-a464-4146-8801-5a61a3dc0263",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12707&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9afcf511-96a8-4068-9573-b97f639712d8",
+        "source_sha256": "d58592e3d64a10318e53fd434e2e8083ede985e1b2367053b34c44189602eb5e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9cef8488-0d34-52bc-92dd-3fb245d6b52f",
+        "locator": null
+    },
+    "pdf_sha256": "d58592e3d64a10318e53fd434e2e8083ede985e1b2367053b34c44189602eb5e",
+    "markdown_sha256": "f5f4a8ec77ca4bff2c7c5518abd3fb4060ed79fdd016bf193a669cf1496145e3",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dcccf068f7229b7048b3afbadf230c486a7d528fdeae5533564b3ba79f9c4e04.svg",
+            "sha256": "dcccf068f7229b7048b3afbadf230c486a7d528fdeae5533564b3ba79f9c4e04",
+            "source_url": "https://qoj.ac/download.php?id=12707&type=statement",
+            "source_sha256": "d58592e3d64a10318e53fd434e2e8083ede985e1b2367053b34c44189602eb5e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    74,
+                    313,
+                    519,
+                    448
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All three tower/landscape panels, sunlight arrows, angle marks, shadows, illuminated-length arrow and labels",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All three tower panels retain sunlight arrows, angles, shadow and illuminated labels. Every bound/power/precision, tower order and shared-point longest-tower rule checked. Source will be build wording retained. All14 selected source pages and16 final preview pages inspected. Printed2013 context, file names, wording and source errors retained; no unprinted fields added.",
+    "source_render_review": {
+        "render_report_sha256": "92ffdf5132717a26786fda14f257a02eb2d08910d76b520dded3cac369e9c78c",
+        "native_comparison_sha256": "a6f02e0ea38ab71f54fdf2513653fb181493688d0baed89774bbb8c7e78a1cb4",
+        "corrections_sha256": "6fb48979b05d9891aaa351df97c56f955dd1954d8f8579ab007c9869ba50dc34",
+        "native_sample_profile_sha256": "8d70890d7ef45dd51927fd84682215e5c0fbbe13c9dcefb745dafc63f7dad896",
+        "native_source_pages": [
+            "af23ae3c11a1946e9c01a52f747747885b56f79859a76a4a68932e5655ee3d9b"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

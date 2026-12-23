@@ -1,0 +1,164 @@
+{
+    "schema_version": 1,
+    "problem_id": "8e3951db-6d17-468a-9f3b-7ed43d67bbd2",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "official",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "adf5c0ca-d8de-40f4-b5d7-fce73c96b12c",
+        "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6b9220ac-ea7e-51b6-8292-b20715b9413d",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": false
+                },
+                {
+                    "page": 8,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": false
+                },
+                {
+                    "page": 34,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                }
+            ]
+        }
+    },
+    "pdf_sha256": "52ab0401ef305f0d6209ad5a9f618002e7615cd6796596a1352a7c03e427c7bd",
+    "markdown_sha256": "aa7dc2ea4d333e1c4ee177dc4d0ce5772d18e71b2464d73d6f1a5bb0dbe2cdb3",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/77d2666f829e5f1737a45bce4bd1c2b88f9cc147a2357c6a11e86cecb6b8afaf.svg",
+            "sha256": "77d2666f829e5f1737a45bce4bd1c2b88f9cc147a2357c6a11e86cecb6b8afaf",
+            "source_url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "locator": {
+                "page": 7,
+                "box": [
+                    190,
+                    0,
+                    425,
+                    35
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original per-problem colored submission chart from the slide header; all source bars and colors retained.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d7cede75d442af7a61a41abf6b134849dc37783c3cd02c9ef7cb0adff4da5a4a.svg",
+            "sha256": "d7cede75d442af7a61a41abf6b134849dc37783c3cd02c9ef7cb0adff4da5a4a",
+            "source_url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "locator": {
+                "page": 34,
+                "box": [
+                    28,
+                    50,
+                    427,
+                    205
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native language-statistics vector chart: six languages, 0 through 700 axis, and Accepted/Wrong Answer/Time Limit/Runtime Error legend.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "Every selected native task slide and shared title, jury, test-solver and final language-statistics page was compared with the full rendered Markdown. All 34 original pages and all 27 current rendered review tiles were actually read, covering 171 math expressions, 10 inline literal examples and 40 image placements. All 30 current figures were separately source/browser-compared; three original crops were expanded after a boundary audit, retaining the whole flag and rightmost strokes. Both original bitmap RGB components and both alpha masks were checked. The 11 native excerpts independently match 74 copied pages at three scales; derived PDFs were not separately visually viewed. All source credits, accents, wording, formula indices, claims, statistics and apparent inconsistencies remain. Each identical repeated per-problem header chart is retained once in its Markdown and at every source position in the native PDFs. The H sheared-profile figure includes its original overlapping first three bullets, also transcribed as Markdown text for accessibility. Native SVG drawings and font outlines are retained; XML-forbidden references in nonvisual glyph metadata are quoted without changing drawing paths. Markdown typography is not PDF pixel identity. Source fidelity is not independent algorithm correctness certification.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            34
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "every_selected_task_slide_and_common_context_transcribed_in_order": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 20,
+        "literal_inline_examples": [
+            "infinite",
+            "impossible",
+            "1708",
+            "17.8"
+        ],
+        "native_image_placements": 2,
+        "original_wording_math_statistics_credits_and_inconsistencies_preserved": true,
+        "native_ligatures_and_accented_names_resolved_from_actual_glyphs": true,
+        "native_header_chart_retained_once_per_problem": true,
+        "H_original_overlapping_bullets_preserved_in_figure_and_accessible_Markdown": false,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

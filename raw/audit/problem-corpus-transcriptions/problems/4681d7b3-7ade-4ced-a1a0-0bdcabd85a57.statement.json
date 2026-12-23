@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "problem_id": "4681d7b3-7ade-4ced-a1a0-0bdcabd85a57",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+        "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                2,
+                2
+            ],
+            "heading": "Problem B. Binary Operation"
+        }
+    },
+    "pdf_sha256": "7ae21d60c119a8ae1eba75c5874d5cb4fbee4acb0c10a076da36c2d5bfd9b16b",
+    "markdown_sha256": "c6a70d72479413fc956ccf331d745e6aac319b5d644a7b0a2113ce7e842a1903",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/405143ec3a759ad6635bf54a668aac05f6ca756e4ce50ccdf9c31838eba8ad67.svg",
+            "sha256": "405143ec3a759ad6635bf54a668aac05f6ca756e4ce50ccdf9c31838eba8ad67",
+            "source_url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+            "locator": {
+                "page": 2,
+                "box": [
+                    102,
+                    225,
+                    491,
+                    286
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native digit-wise operation illustration and its example caption",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Compared with the eight originally selected native statement PDF pages and all nine combined preview pages, including the intact original A/B/G native figures. The identical prose/sample token stream was cross-checked between editions; all current native crops pass word/vector/image boundary guards. Preserve 128 editable math expressions, all examples, explicit interaction and flushing instructions, source wording and apparent source mistakes. A visible-space-marker sample is retained as native SVG. Current PDF bytes, original URL/hash and root task metadata remain unchanged."
+}

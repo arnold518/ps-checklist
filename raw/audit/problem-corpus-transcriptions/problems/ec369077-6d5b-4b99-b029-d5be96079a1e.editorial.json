@@ -1,0 +1,116 @@
+{
+    "schema_version": 1,
+    "problem_id": "ec369077-6d5b-4b99-b029-d5be96079a1e",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+        "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+        "locator": {
+            "regions": [
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        607.5,
+                        595.2760009765625,
+                        794
+                    ]
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        794,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0,
+                        52,
+                        595.2760009765625,
+                        614.0
+                    ]
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0,
+                        794,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem L. Lookup Performance"
+        }
+    },
+    "pdf_sha256": "9b7ec884f448ce74088ad1bec8b7169383268e470b8ed293bd72d24159cd31c2",
+    "markdown_sha256": "47c63358db86e694741a133b2a4e077fac6da914ed943f3f3c1cfc83bdd7b0d4",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/42bd336f9164994e4cf9349ad370eb67bbf0f2384c94d0f3e0e717cae9fe0ce4.png",
+            "sha256": "42bd336f9164994e4cf9349ad370eb67bbf0f2384c94d0f3e0e717cae9fe0ce4",
+            "source_url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+            "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+            "locator": {
+                "page": 7,
+                "box": [
+                    224.1269989013672,
+                    57.33795166015625,
+                    365.8580017089844,
+                    292.9620361328125
+                ],
+                "archive_member": null,
+                "xref": 33
+            },
+            "alt": "Native call tree with green, blue and red nodes and labels A, B, C, L and R.",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and current rendered Markdown were actually compared. Complete nativepages6/7 and current tile actually compared: all36math, every full author/developer/tutorial credit, native green/blue/red/null distinctions, all A/B/C/L/R/S target/ancestor statements, original depth/LCA formula and corner cases. Both lookup calls keep native monospace and max/min upright math. Entire color tree/connecting arrows/labels/axis visually matches source; exact native RGB+softmask component proof retained. All330math expressions across16roles/19currenttiles were actually source-compared;11original source pages were actually read. All15existing editorial PDFs/60regions have exact native page Form streams/resource graphs and180/180exact RGB comparisons; fonts/encodings/metrics/CMaps/images/softmask/transparency and unit clip transforms are retained. Nstatement source PDF is byteexact. Both native source/browser asset pairs were actually viewed: Loriginal RGB/alpha samples exact; Nboth diagrams retain70native paths and outlined resources without redraw. All4Nsamplecells preserve characters/spaces/linebreaks/order. All23native editorial inline-code lexemes retained; statement sample-column headers repeat per pair in native monospace as context. All wording, source mathematical claims/algorithms/alternative methods, apparent errors, full credits, context and native source versions remain. Fkeeps q^{d_p}; Gkeeps original unparenthesized summation and boundary signs; Okeeps c_ij/dual indices/n-versus-m counts. The extra Gdraft grouping parentheses were removed after actual comparison; only Gwas rerendered,15completed previews reused, and the superseded draft/render remains. Source fidelity is not independent algorithm correctness certification. No native programs were executed. Current407test proof reused with146input hashes unchanged. All14already-ready statements, PDFs, source selectors, contest materials and root metadata/taskmodes/classifications remain unchanged. Native captures and prior successful proofs were reused; the explicitly recorded temporary-cache recovery reproduced original payload hashes without native PDF rasterization. See ready-transcription-source-review-v1.json and current-render-review-index-v2.json for complete source approval and retained evidence."
+}

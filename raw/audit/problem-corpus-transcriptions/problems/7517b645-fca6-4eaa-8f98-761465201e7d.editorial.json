@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "7517b645-fca6-4eaa-8f98-761465201e7d",
+    "role": "editorial",
+    "status": "ready",
+    "language": "ja",
+    "kind": "official",
+    "task_mode": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/joi/2007/2008-ho-prob_and_sol/2008-ho-review.pdf",
+        "language": "ja",
+        "material_id": null,
+        "archive_id": "502ac699-381f-47e2-b8ce-396e102fcbc7",
+        "source_sha256": "4c356d0bf13d6b64ae354d8936bdff0393e325fabeaff24a3be0b8180de5857d",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e65c3eda-bb94-5e59-96ba-5c36455a7d97",
+        "locator": {
+            "pages": [
+                12,
+                13
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "ペンキの色"
+        }
+    },
+    "pdf_sha256": "bf2f6c3de6d376edae115aa631f24ac981827917c501ca27635a19668412b48b",
+    "markdown_sha256": "0bd46d570df0a65664897fafbba8668039a567605c6c005f5b3684d4daaff7a7",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Actually viewed the entire current E tile against native cover/pages12/13. All40math expressions, c0..cn/0..n/c_(0···n),0≤i<n versus w,h≦100, interval c_i<a1,a2<c_(i+1),1,000,000/2n+2/30%, difference-array increments/decrements at a_i andc_i+1, exact m=sum m-prime recurrence, neighbors and all O(n^3)/O(n^2) bounds compared. Original breadth-first heading with recursive initial description, そのそれら wording, stack-overflow/explicit-stack/BFS advice and complete summary retained. Native official Japanese source selected; existing AtCoder editorial635 direct link remains an unreviewed separate source. No source algorithm repair. Complete cover/date/organizer/copyright retained. All17new excerpt page contents/native resource graphs/glyphs/RGB were exact; all13native source captures reused. Complete native source and all10current Markdown tiles/290math were actually read. All7176Japanese characters preserve source order; source ASCII/math/punctuation/tables/code were also actually compared. Native source version differences and apparent mistakes remain as printed. Vector figure keeps all769native page primitives behind an exact crop;46visible glyphs and one underline, all font outlines/paint/order exact, maximum crop serialization delta0.00006000000001904482point. This review establishes source fidelity, not independent algorithm correctness; no programs executed. Existing statements, catalog titles/memberships/root modes and registered AtCoder alternate source remain. See current-render-review-index-v2.json and ready-transcription-source-review-v1.json for complete source proof bindings."
+}

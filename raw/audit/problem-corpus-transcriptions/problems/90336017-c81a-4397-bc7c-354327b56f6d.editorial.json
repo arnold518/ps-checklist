@@ -1,0 +1,124 @@
+{
+    "schema_version": 1,
+    "problem_id": "90336017-c81a-4397-bc7c-354327b56f6d",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://scorelatam.naquadah.com.br/latam-2023/editorial.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6c2f0660-4bbe-4544-91ad-ad8139cc6da7",
+        "source_sha256": "346c0ea16c028738ef77f8a5dcce0ad2eefecd93967d8c347320c22e889a1b72",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "f3f1243c-7e7a-5578-9393-af5ebb359b21",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        273.66
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0.0,
+                        376.95,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                }
+            ],
+            "heading": "Problem K – Keen on Order"
+        }
+    },
+    "pdf_sha256": "fcce5852fbec3fd9aa32237dfbf6da5589db509d6c4487f4628be350c94d6497",
+    "markdown_sha256": "f23b393fbdb013d2cc4302231b0cf7308fa01fa9cd23e24dd7e8f924b495a2e5",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/05036e414f129b4f8684c1a88d16c69bc48e06c3f9c05daf029f312ecdf27e7b.png",
+            "sha256": "05036e414f129b4f8684c1a88d16c69bc48e06c3f9c05daf029f312ecdf27e7b",
+            "source_url": "https://scorelatam.naquadah.com.br/latam-2023/editorial.pdf",
+            "source_sha256": "346c0ea16c028738ef77f8a5dcce0ad2eefecd93967d8c347320c22e889a1b72",
+            "locator": {
+                "page": 1,
+                "box": [
+                    75.35700225830078,
+                    62.36334228515625,
+                    407.0069885253906,
+                    130.81500244140625
+                ],
+                "archive_member": null,
+                "xref": 7
+            },
+            "alt": "Published ICPC Latin America regional contest logo.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d51ede9097e398b8799aa647e70cf867c0f1207910ebd1e734d8ec42c63bec48.png",
+            "sha256": "d51ede9097e398b8799aa647e70cf867c0f1207910ebd1e734d8ec42c63bec48",
+            "source_url": "https://scorelatam.naquadah.com.br/latam-2023/editorial.pdf",
+            "source_sha256": "346c0ea16c028738ef77f8a5dcce0ad2eefecd93967d8c347320c22e889a1b72",
+            "locator": {
+                "page": 1,
+                "box": [
+                    410.64898681640625,
+                    63.49500274658203,
+                    463.47540283203125,
+                    130.81500244140625
+                ],
+                "archive_member": null,
+                "xref": 9
+            },
+            "alt": "Published ICPC global sponsor JetBrains logo and credit.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/692f14cbd90efb140b73d8e5bfffc1e60430484f9051b038dcfe1f6a4a4129e3.png",
+            "sha256": "692f14cbd90efb140b73d8e5bfffc1e60430484f9051b038dcfe1f6a4a4129e3",
+            "source_url": "https://scorelatam.naquadah.com.br/latam-2023/editorial.pdf",
+            "source_sha256": "346c0ea16c028738ef77f8a5dcce0ad2eefecd93967d8c347320c22e889a1b72",
+            "locator": {
+                "page": 1,
+                "box": [
+                    467.11199951171875,
+                    63.49500274658203,
+                    519.9185791015625,
+                    130.81500244140625
+                ],
+                "archive_member": null,
+                "xref": 10
+            },
+            "alt": "Published ICPC diamond sponsor Huawei logo and credit.",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed all twelve source booklet pages and the full selected task content. Preserved publication context, original embedded logos with transparency, task heading, author credits, all prose, formulas, source hyperlinks, lists, vector diagrams, and complete code listings. Vector diagrams are exact source-region PNG renders; logos retain the original embedded image pixels and soft masks. Code retains all numbered rows, including blanks, with glyph-grid indentation; printed line-number gutters remain in the retained PDF and are not prepended to executable Markdown code. Checked summation bounds, fractions, radicals, exponents, subscripts and floors against source page renders. Retained apparent source errors and joined line/page-wrap hyphenation. Normalized prose/math identifiers and numbers match the PDF text after font-encoding/read-order projection; operator counts match, and all three code blocks match independently reconstructed source listings exactly. Image-only migration to copy version 2 preserves native RGB/gray and soft alpha exactly. Only image paths, image provenance and review hashes change; all source wording, mathematics, samples, layout attributes, bounds, alt text and original PDFs remain unchanged."
+}

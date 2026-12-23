@@ -1,0 +1,88 @@
+{
+    "schema_version": 1,
+    "problem_id": "c1a46c04-0c3e-49a8-a57d-ea8f6d97cb05",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4206&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8dc83ffc-1a63-44c9-acbb-8e83fd7d9709",
+        "source_sha256": "e66f20b5c4fd55a3a3081a59857e99e7a01e9c333d517c83785d33077ed61c06",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d76bd327-15e1-5789-a9bd-eae5dfcf4d99",
+        "locator": null
+    },
+    "pdf_sha256": "e66f20b5c4fd55a3a3081a59857e99e7a01e9c333d517c83785d33077ed61c06",
+    "markdown_sha256": "8c392282a70e59651a1b54cf2c069a66f0533cca231770042c7cf99201454cce",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4206&type=solution",
+            "source_sha256": "e66f20b5c4fd55a3a3081a59857e99e7a01e9c333d517c83785d33077ed61c06",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/27d7fdb352680345f27abb207ba536ce4bfcc52977614c2475a1a2a719616e34.png",
+            "sha256": "27d7fdb352680345f27abb207ba536ce4bfcc52977614c2475a1a2a719616e34",
+            "source_url": "https://qoj.ac/download.php?id=4206&type=solution",
+            "source_sha256": "e66f20b5c4fd55a3a3081a59857e99e7a01e9c333d517c83785d33077ed61c06",
+            "locator": {
+                "page": 1,
+                "box": [
+                    154,
+                    587,
+                    449,
+                    685
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four event intervals with start and end labels for i_(j−2), i_(j−1), i_j and k, showing the predecessor replacement argument"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4206&type=solution",
+            "source_sha256": "e66f20b5c4fd55a3a3081a59857e99e7a01e9c333d517c83785d33077ed61c06",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed every native PDF page, source wording, author credits, mathematical notation and physical reading order. Each page retains its publication header, exact source-bound BOI logo and original folio. Event Hopping keeps the native four-interval vector diagram and its mathematical endpoint labels. Mathematical identifiers/numbers and operator counts are independently compared per page; formulas typeset without MathML errors. Uplifting Excursion retains the calligraphic collections and its final time-limit note. Flight to the Ford retains the full journal citation, two-state case formula, rounding rules, lower-bound proof, grader remarks and its footnote split across two physical pages; the printed F_0=F_1=1 and missing n subscripts in parts of the state equation remain unchanged. Boarding Passes preserves the printed capital K in p(K), its stated complexities, and the footnote about two minimizing values. Apparent source mistakes are not silently corrected. Native image bounds, colors and diagram labels have full source URL/hash/page/box provenance; originals and contest packets are unchanged. The corrected Island source has proven organizer provenance; no official/community classification is inferred for the other five cached sources."
+}

@@ -1,0 +1,66 @@
+{
+    "schema_version": 1,
+    "problem_id": "e76907f3-ea20-4d4e-9917-4d9a6b85b64f",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec19d474-b106-4b2c-8472-cd127b793833",
+        "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "aa763e22-6312-5e80-824c-745848259c98",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        562.81
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0.0,
+                        340.33,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                }
+            ],
+            "heading": "Problem H: Single Cut of Failure"
+        }
+    },
+    "pdf_sha256": "6bee1fcf073ef188d4fe54d595c9ee4e2acef5234139b79850f916b8774b061e",
+    "markdown_sha256": "637e1be4e4ebc3f188733ce62a2d5a655a63868e49b3b1f555ffd45d8fd54d20",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All 13 native source pages were actually read, with four magnified detail crops. All 18 current rendered Markdown tiles were actually read and compared, covering 377 math expressions and all five native asset placements. Original dense math pages 3, 4, 5, 6 and 10 were also reopened during the final comparison. Eleven existing PDF excerpts independently match 32 native regions in glyph/text identity and RGB at three scales, with geometry within 0.001 point; their bytes were not regenerated. Both original bitmap components preserve decoded RGB/alpha and encoded streams, and SVG placements preserve their native rotation. Every task retains the entire shared native title, explicit unofficial disclaimer, authors/contact, summary, statistics and solution-size caveat. Community classification follows the printed disclaimer. Both diagonal cuts, circular interval reduction, both pointers and numbered steps, all three wire states, different-door-sides caveat and original date typo remain. Native PDF pagination remains in the PDFs. Markdown typography is not PDF pixel identity. Source fidelity does not certify algorithm correctness. Existing statements, PDF payloads and root task-mode metadata stay unchanged.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            9
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 10,
+        "native_image_placements": 0,
+        "native_inline_glyphs": 0,
+        "source_wording_math_credits_and_inconsistencies_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

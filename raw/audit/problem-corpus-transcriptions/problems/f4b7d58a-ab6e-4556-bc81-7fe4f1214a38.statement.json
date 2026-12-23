@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "f4b7d58a-ab6e-4556-bc81-7fe4f1214a38",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5393&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "44952cb9-5a9f-4626-a3cf-98be9499ac42",
+        "source_sha256": "48092633f9657882746cfeeec49b7ad88f773f42f9bb3fd42452b4f50dd4bf62",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": null
+    },
+    "pdf_sha256": "48092633f9657882746cfeeec49b7ad88f773f42f9bb3fd42452b4f50dd4bf62",
+    "markdown_sha256": "e6695523a8f5f09bb6f8554e9465e5a759b6d62fcf498fbde54a761cdb88d5b8",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f4aa39635b9ee7c5b9bd8dca7494f48594188efb7576b35d210978d45aabb89f.png",
+            "sha256": "f4aa39635b9ee7c5b9bd8dca7494f48594188efb7576b35d210978d45aabb89f",
+            "source_url": "https://qoj.ac/download.php?id=5393&type=statement",
+            "source_sha256": "48092633f9657882746cfeeec49b7ad88f773f42f9bb3fd42452b4f50dd4bf62",
+            "locator": {
+                "page": 1,
+                "box": [
+                    334.10723876953125,
+                    339.5794982910156,
+                    513.3594970703125,
+                    522.858154296875
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete 8-by-8 chess board with coordinates, shading, rook route and arrowheads"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native pages and rendered pages reviewed. Preserve every source word, punctuation, original heading, publication/date/folio, time limit, italic/monospace styling, variable/index scope, formulas, sample columns and literal spaces, figures and notes. Original PDFs remain unchanged. Source font and position data preserve editable math, nested scripts and composed not-equal relations. Complete vector regions preserve original pixels, labels and stroke extents. Cactus Search retains the complete interactive protocol, query limit, all n rounds, flush instruction and aligned example with presentation-only empty lines. Fractions retains all three system rows, fraction orientation and summation limits. JS Minification retains lexical/longest-token and renaming rules and exact source code spacing. Minegraphed retains all movement rules, reachability requirement, layer order and blank lines. Harder Satisfiability retains all seven printed overbars, the printed s_i existential-quantifier wording, XOR expression and the inconsistent choices/explanations in its notes, without correcting source mistakes."
+}

@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "dc2ba8ae-4359-444e-8630-e50f879b73a1",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11792&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8952f62c-6d09-41f4-8ead-17d925416ef2",
+        "source_sha256": "74caa85bbf984958b8bfb3295002adea90989ba1f16f84436f5dabc53c9643f8",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": null
+    },
+    "pdf_sha256": "74caa85bbf984958b8bfb3295002adea90989ba1f16f84436f5dabc53c9643f8",
+    "markdown_sha256": "380a1e13fcbdde9d39c8b3f476c8dc29e5864d10c6a1a6f0845e65abf114b869",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Reviewed the complete selected native PDF pages, deterministic official TeX conversion and all seventeen combined rendered preview pages. Checked all formulas and source styles visually; literal prose and all nineteen input/output sample cases also pass row/token comparison. Eleven explicitly bound native SVG figures pass word/vector/bitmap crop guards and visual review, including all eleven Box nets and full coordinate axes. Preserved source quirks: Hack nine-line listing without a return, percent operators, interactive query formats and limits, Connections singular Example and Laminar Family strikethrough and original F_k notation. Native source archive alone did not establish PDF edition equivalence. Conversion/rendering use no model calls; interactive AI development and review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "archive_sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+        "member": "archive/hack/hack.tex",
+        "member_sha256": "048d1d9a64acbd3debf890a3b66730a864b4fd9f2d9472832848c28bf472a11d",
+        "converter_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+        "conversion_receipt": {
+            "path": "native-tex-drafts/H.json",
+            "sha256": "b9f912f3a5d53108e122159f630b7ea80c673847730dc5e2332991660b328c41"
+        },
+        "wording_comparison_sha256": "7a3ee8f9f76611197e4f2f913112c8ee8c06f705cf765a6f44a37d697ebc287b"
+    }
+}

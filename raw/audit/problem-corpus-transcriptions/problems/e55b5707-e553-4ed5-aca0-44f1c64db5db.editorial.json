@@ -1,0 +1,88 @@
+{
+    "schema_version": 1,
+    "problem_id": "e55b5707-e553-4ed5-aca0-44f1c64db5db",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2020/graph.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "03bc0c903413ab07fc37e45d5919b8383d6c3806158a19070d5d91fcfa869e61",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "1c6d92fc-c954-563b-ba26-90848df485ca",
+        "locator": {
+            "pages": [
+                1,
+                2
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2020/graph.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/e55b5707-e553-4ed5-aca0-44f1c64db5db/editorial.json",
+            "sha256": "631c64c10e80967d692028d4d61208074b5763c10ccf45a24bc74294d75a4d01"
+        },
+        "publication_context": {
+            "kind": "solution-notes",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=5705&type=statement",
+            "statement_sha256": "10940e86725a32bec6d7dc0d7c67580543624dabafbf3c57bf34465e246281db"
+        }
+    },
+    "pdf_sha256": "03bc0c903413ab07fc37e45d5919b8383d6c3806158a19070d5d91fcfa869e61",
+    "markdown_sha256": "f4b441e7afcf38afd3269ce15272f63dbc65b1f8f9c0cd21dd4cde8e8ef73d71",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/51fcf9cac12e8151d17841230cea0ba8ea775e157655000723c7661ff4f6c822.png",
+            "sha256": "51fcf9cac12e8151d17841230cea0ba8ea775e157655000723c7661ff4f6c822",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2020/graph.pdf",
+            "source_sha256": "03bc0c903413ab07fc37e45d5919b8383d6c3806158a19070d5d91fcfa869e61",
+            "locator": {
+                "page": 1,
+                "box": [
+                    421,
+                    37,
+                    542,
+                    82
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2020 Latvia logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/51fcf9cac12e8151d17841230cea0ba8ea775e157655000723c7661ff4f6c822.png",
+            "sha256": "51fcf9cac12e8151d17841230cea0ba8ea775e157655000723c7661ff4f6c822",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2020/graph.pdf",
+            "source_sha256": "03bc0c903413ab07fc37e45d5919b8383d6c3806158a19070d5d91fcfa869e61",
+            "locator": {
+                "page": 2,
+                "box": [
+                    421,
+                    37,
+                    542,
+                    82
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2020 Latvia logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native and rendered physical pages are reviewed. Preserve publication headers, exact native statement versions and limits, complete task idea/solutions/tests/text credits with accents, source wording and printed mistakes, mathematical variables/indices/primes/operators, all seven sample pairs with independently verified visible monospace spacing, thirteen source-bound logo/diagram placements and their full provenance. Village retains both requested assignments and its 50-percent partial-credit/output-validity rule. Viruses retains nine underlined mutation replacements, the statement ell versus editorial l notation, all three numbered cases equations, printed zero initialization, derived G=102 discussion and Subtask 5-before-4 order. Graph retains the printed xval formula variables. Printed claculate, Lets and other source prose are not corrected. Every sample, subtask, grading rule, version, figure caption and folio is retained. Original statement PDFs and mirrored editorial PDFs remain byte-identical; repository hashes/index/task lineups and source anchors bind the analyses to the final problems. Official/community classification remains unknown because the original publisher bytes could not be fetched. Source-faithful sections are reviewed before any universal layout is applied."
+}

@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "4022fb4c-a79e-4621-aadb-993c2c5bcb96",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "68ccbf108ffbe6b7969a99e99a5afdd1ba930f42be6836e4d97b130fa55bb3cb",
+    "source": {
+        "url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/jumps/en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e24fba41-2c38-42b8-ac38-6ce8a5dfe086",
+        "source_sha256": "68ccbf108ffbe6b7969a99e99a5afdd1ba930f42be6836e4d97b130fa55bb3cb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "73b8c25f-63ac-5d0d-b825-e4bf300fe060",
+        "locator": null
+    },
+    "markdown_sha256": "b8fdec8c003383fea67a37e4acd796010ac3a7a59b674eb5b1230d33ed5b1f2d",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ba54907e2f6723115933b99410ac0abeef6f237f5372f8f106461f8c0b9409cd.png",
+            "sha256": "ba54907e2f6723115933b99410ac0abeef6f237f5372f8f106461f8c0b9409cd",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/jumps/en.pdf",
+            "source_sha256": "68ccbf108ffbe6b7969a99e99a5afdd1ba930f42be6836e4d97b130fa55bb3cb",
+            "locator": {
+                "page": 1,
+                "box": [
+                    53,
+                    43,
+                    151,
+                    89
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original blue APIO 2021 publication logo with its native vector gradients and clipped letter and year shapes"
+        }
+    ],
+    "issues": [],
+    "review_notes": "All original PDF pages and current browser pages visually compared. Original publication header, English (ISC) language variant, date, source code, English title, every page footer, full wording, mathematical conditions, library procedure contracts, examples, constraints, subtask points and sample-grader formats are retained. Across the three-task batch, all 9679 native nonspace glyphs remain editable and are independently accounted once; all eleven code blocks and thirteen literal rows retain original leading, internal and trailing spaces. All four procedure signatures, seven example calls, 22 subtask allocations and three grader formats were checked. All five exponent offsets and 240 native vector paths, fill/stroke properties and stacking order are checked through Markdown conversion and browser rendering. All five actual raster diagrams preserve exact original native file bytes and compressed streams, with no separate alpha masks. Three complete original publication-logo crops match fresh source renders; all 33 original vector gradient pattern definitions and original content/clipping streams remain retained. The 36 image-like logo records exposed by the PDF renderer are gradient-paint reference rasters, not original inline bitmap images. Catalog Korean titles, problem UUIDs, contest membership, source version and original PDFs remain unchanged. Both init and minimum_jumps contracts, initialization-before-queries rule, exactly Q calls, nearest strictly higher trees, all four example calls and the impossible-case return of minus one remain complete."
+}

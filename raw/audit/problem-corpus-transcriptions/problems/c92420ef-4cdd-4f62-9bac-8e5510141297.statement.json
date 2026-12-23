@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "problem_id": "c92420ef-4cdd-4f62-9bac-8e5510141297",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "b7b8f77915125b7624607def51c16a2a9af9c67d1bae7f6b0af995afa121fe21",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10440&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f94cb8c9-4e4a-4d90-973c-464ad9988313",
+        "source_sha256": "b7b8f77915125b7624607def51c16a2a9af9c67d1bae7f6b0af995afa121fe21",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f8fb9e77-bfca-515e-af76-35142b5acb61",
+        "locator": null
+    },
+    "markdown_sha256": "65d5c4caffba7f3c6b76c0d8bbb7ff4faab780e6b3452c52f245634d1daf20de",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01.png",
+            "sha256": "599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01",
+            "source_url": "https://qoj.ac/download.php?id=10440&type=statement",
+            "source_sha256": "b7b8f77915125b7624607def51c16a2a9af9c67d1bae7f6b0af995afa121fe21",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    28.0718994140625,
+                    523.2830810546875,
+                    79.7623291015625
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2012 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Warsaw ICPC 2012 logos, retaining its original pixels and separate alpha mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01.png",
+            "sha256": "599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01",
+            "source_url": "https://qoj.ac/download.php?id=10440&type=statement",
+            "source_sha256": "b7b8f77915125b7624607def51c16a2a9af9c67d1bae7f6b0af995afa121fe21",
+            "locator": {
+                "page": 2,
+                "box": [
+                    72.0,
+                    28.0718994140625,
+                    523.2830810546875,
+                    79.7623291015625
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2012 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Warsaw ICPC 2012 logos, retaining its original pixels and separate alpha mask",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete original source and current browser pages compared. The publication headers, original English problem letter/title/code, all body wording, mathematical bounds and indices, input/output rules, literal paired sample whitespace and original footers are retained. Every nonspace source glyph is independently accounted once: prose, scripts, formulas and table values are editable; 107 native glyphs inside the complete original diagrams remain in source-region figures across this batch. All 85 editable subscript/superscript spans have checked native offsets. Explicit printed-symbol decoding corrects 76 less-or-equal signs, four floor delimiters, two theta symbols and four not-equal signs (each originally two overlapping glyphs); the native PDF bytes remain unchanged. The 23 embedded image placements retain original color/gray samples and 21 separate alpha masks without premultiplication, along with original compressed streams. The three complete vector-region illustrations preserve all labels and paths; the original vector PDFs remain archived. Catalog Korean titles and publication ligatures are preserved. Exact source/judge IDs, contest/problem letters and year/footer bindings are checked."
+}

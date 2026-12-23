@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "2fa5d22d-7bb6-4ea0-b046-08fa9cdd7931",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8270&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "5578aea8-9506-4a43-a68f-e478c43b8855",
+        "source_sha256": "0828ede49d90ab1276f8977908cbd3e80ee35a0f063e9e6403bec81d5a5b79dd",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+        "locator": null
+    },
+    "pdf_sha256": "0828ede49d90ab1276f8977908cbd3e80ee35a0f063e9e6403bec81d5a5b79dd",
+    "markdown_sha256": "3258fe73f971433b2c329a9bce69133ecad5b60e637067382db852612e35a124",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b4bc83fd5ac3bc41c70ac094be796c0e2582b96d0d7589c24abe74c8cf4eeb2f.jpeg",
+            "sha256": "b4bc83fd5ac3bc41c70ac094be796c0e2582b96d0d7589c24abe74c8cf4eeb2f",
+            "source_url": "https://qoj.ac/download.php?id=8270&type=statement",
+            "source_sha256": "0828ede49d90ab1276f8977908cbd3e80ee35a0f063e9e6403bec81d5a5b79dd",
+            "locator": {
+                "page": 1,
+                "box": [
+                    399.5989990234375,
+                    123.62960052490234,
+                    540.002197265625,
+                    228.9320068359375
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Eroding mud face exposing minerals"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0e67535cb60b09c134ccd9743dc4895e6d869f035ff3380af21bc19cef23aa2b.png",
+            "sha256": "0e67535cb60b09c134ccd9743dc4895e6d869f035ff3380af21bc19cef23aa2b",
+            "source_url": "https://qoj.ac/download.php?id=8270&type=statement",
+            "source_sha256": "0828ede49d90ab1276f8977908cbd3e80ee35a0f063e9e6403bec81d5a5b79dd",
+            "locator": {
+                "page": 2,
+                "box": [
+                    76,
+                    76,
+                    355,
+                    168
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three coordinate grids showing two red mineral deposits and both waves of black probe positions"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed all native BOI 2023 statement pages and the rendered Markdown. Preserved source wording and spelling, title/problem ID, all editable mathematics, variable indices and nested scripts, scoring/version rules, exact sample grids, chronological read/write interaction transcripts, emphasis, photograph credits and every diagram. Narrative prose/math, all scoring cells, the athlete example table, 14 sample input/output pairs and both interactive transcripts are independently compared against geometric native glyphs and physical source cells. Native line-end hyphenation is joined without changing source words. Sample grids retain their visible monospace columns, source spacing and the additional leading indentation in the Mineral deposits interaction. Every formula typesets without MathML errors. Embedded photographs retain their original bytes and resolution; vector regions retain complete axes, labels, colors, arrows, pulse markers and all panels. Figure metadata binds original URL/hash, page, bounds and embedded xref where present. Every vector crop has a white margin and cuts no native glyph. Both statements with interaction retain the final published rules, including Staring Contest scoring and the batched Mineral deposits protocol. Sequence keeps its six published scoring groups. Source typos minumum, ingenuinity and Switching off a machines remain. Original PDFs and existing editorial records remain unchanged."
+}

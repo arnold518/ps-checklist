@@ -1,0 +1,107 @@
+{
+    "schema_version": 1,
+    "problem_id": "b01827f2-bb75-4be1-92f0-c87698cf6ab7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8269&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "28fef89e-b099-46a9-ab82-fb7d5e38e4b5",
+        "source_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+        "locator": null
+    },
+    "pdf_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0",
+    "markdown_sha256": "a239171afb58556e26b9c311fa8207af816fb26462438c9f24eb4936ff2d2483",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f0623d5a4c1b570b76a86fb6f1b1b68c24638e56463c9a7f3966ca5c682c4f4b.jpeg",
+            "sha256": "f0623d5a4c1b570b76a86fb6f1b1b68c24638e56463c9a7f3966ca5c682c4f4b",
+            "source_url": "https://qoj.ac/download.php?id=8269&type=statement",
+            "source_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0",
+            "locator": {
+                "page": 1,
+                "box": [
+                    352.8030090332031,
+                    123.63227844238281,
+                    540.0010986328125,
+                    247.885009765625
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Passage of Goodluck Mine"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9ef84bec3de23255969ff3b8551e804ff3ee7b4b0c2068c6eee5bba1eac3ae5c.png",
+            "sha256": "9ef84bec3de23255969ff3b8551e804ff3ee7b4b0c2068c6eee5bba1eac3ae5c",
+            "source_url": "https://qoj.ac/download.php?id=8269&type=statement",
+            "source_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0",
+            "locator": {
+                "page": 1,
+                "box": [
+                    84,
+                    366,
+                    183,
+                    393
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three halls labeled 1, 2 and 3 joined by two tunnels"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bcf372412519259c544a6299bb2a53b4039380b312d53e2e77c16ce456b90144.png",
+            "sha256": "bcf372412519259c544a6299bb2a53b4039380b312d53e2e77c16ce456b90144",
+            "source_url": "https://qoj.ac/download.php?id=8269&type=statement",
+            "source_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0",
+            "locator": {
+                "page": 1,
+                "box": [
+                    82,
+                    441,
+                    279,
+                    491
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Starting in hall 2: red arrows follow halls 2, 1, 2, 3 with elapsed times 0, 1, 2 and 3"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4567cfb20feeee88ab869a4f271a910b69a159fc52df5ee6d83bf0f8382f5542.png",
+            "sha256": "4567cfb20feeee88ab869a4f271a910b69a159fc52df5ee6d83bf0f8382f5542",
+            "source_url": "https://qoj.ac/download.php?id=8269&type=statement",
+            "source_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0",
+            "locator": {
+                "page": 1,
+                "box": [
+                    82,
+                    509,
+                    279,
+                    559
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Starting in hall 1: red arrows follow halls 1, 2, 3 with elapsed times 0, 1 and 2"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed all native BOI 2023 statement pages and the rendered Markdown. Preserved source wording and spelling, title/problem ID, all editable mathematics, variable indices and nested scripts, scoring/version rules, exact sample grids, chronological read/write interaction transcripts, emphasis, photograph credits and every diagram. Narrative prose/math, all scoring cells, the athlete example table, 14 sample input/output pairs and both interactive transcripts are independently compared against geometric native glyphs and physical source cells. Native line-end hyphenation is joined without changing source words. Sample grids retain their visible monospace columns, source spacing and the additional leading indentation in the Mineral deposits interaction. Every formula typesets without MathML errors. Embedded photographs retain their original bytes and resolution; vector regions retain complete axes, labels, colors, arrows, pulse markers and all panels. Figure metadata binds original URL/hash, page, bounds and embedded xref where present. Every vector crop has a white margin and cuts no native glyph. Both statements with interaction retain the final published rules, including Staring Contest scoring and the batched Mineral deposits protocol. Sequence keeps its six published scoring groups. Source typos minumum, ingenuinity and Switching off a machines remain. Original PDFs and existing editorial records remain unchanged."
+}

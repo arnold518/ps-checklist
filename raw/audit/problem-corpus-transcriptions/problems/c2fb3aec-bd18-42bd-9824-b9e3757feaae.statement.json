@@ -1,0 +1,74 @@
+{
+    "schema_version": 1,
+    "problem_id": "c2fb3aec-bd18-42bd-9824-b9e3757feaae",
+    "role": "statement",
+    "source": {
+        "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+        "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                13,
+                13
+            ],
+            "heading": "Problem K. K-Graph Oddity"
+        }
+    },
+    "pdf_sha256": "3108675ac35e542d63bce41f90747f6d55e74608d80fc2625bf688d70092b72c",
+    "markdown_sha256": "93ca23c58c45926690b6cb49a275c2309972f97958a2454d58086f45da707059",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/86f08e90efd48694050828ee6f5aa9af4ca1ffc37e46c0a27ce08f8c407144af.svg",
+            "sha256": "86f08e90efd48694050828ee6f5aa9af4ca1ffc37e46c0a27ce08f8c407144af",
+            "source_url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+            "locator": {
+                "page": 13,
+                "box": [
+                    130,
+                    211,
+                    214,
+                    225
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Quoted native vertex-color symbols and connecting punctuation",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bd85d5a075cf94b43a7a6707b9485fcafbe0f58040a02d89f9676f6f591dbbfe.svg",
+            "sha256": "bd85d5a075cf94b43a7a6707b9485fcafbe0f58040a02d89f9676f6f591dbbfe",
+            "source_url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+            "locator": {
+                "page": 13,
+                "box": [
+                    140,
+                    230,
+                    445,
+                    305
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both complete example graphs with original vertex numbers and colors",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All 13 complete-edition native pages and all 14 combined preview pages compared, including all 202 editable formulae, 18 editable sample cases and 8 native vector assets. Native wording and apparent source mistakes retained. A sample remains native vector artwork to preserve every visible space marker. G outer table border crop expanded and rechecked; K legend excludes preceding-line glyph bounds. Initial and corrected receipts retained. Approval is source-bound to this staged alternate edition; it does not change global source selection."
+}

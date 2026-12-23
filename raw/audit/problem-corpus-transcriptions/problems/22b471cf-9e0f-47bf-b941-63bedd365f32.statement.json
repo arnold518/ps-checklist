@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "problem_id": "22b471cf-9e0f-47bf-b941-63bedd365f32",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+        "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                11,
+                11
+            ],
+            "heading": "Problem I. Ideal Path"
+        }
+    },
+    "pdf_sha256": "9b2705c81b22638d6736366f55ff349cea31b832b7c403b0e942dd1ec5b9c90a",
+    "markdown_sha256": "4b7ce8e615c2fae25e188d3250d7b3cb7eb43676f8845a2eeffb14e12217244e",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Compared with the eight originally selected native statement PDF pages and all nine combined preview pages, including the intact original A/B/G native figures. The identical prose/sample token stream was cross-checked between editions; all current native crops pass word/vector/image boundary guards. Preserve 128 editable math expressions, all examples, explicit interaction and flushing instructions, source wording and apparent source mistakes. A visible-space-marker sample is retained as native SVG. Current PDF bytes, original URL/hash and root task metadata remain unchanged."
+}

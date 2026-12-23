@@ -1,0 +1,585 @@
+[
+    {
+        "contest_id": "9ad41fe9-4db7-536f-b317-4a429d8a78fe",
+        "problem_id": "432d78f8-ac64-44db-afd0-cb82183fc843",
+        "catalog_index": "A",
+        "catalog_title": "동전 게임",
+        "source_title": "A Coin Game",
+        "problem_number": 6,
+        "problem_name": "xoinc",
+        "unit_sha256": "36d7d37264ab91d16595ff21e0853e95d52ca371115a873a6e14fad2b666b25e",
+        "review_note": "The Korean catalog title is a direct translation of Coin Game. Checked the qualified November 2009 Silver edition, first position, native task code, and both remaining matching peer titles. Preserve the printed English heading and author credit."
+    },
+    {
+        "contest_id": "5f79b286-e3fa-5948-b609-043ac2305712",
+        "problem_id": "fa714163-1594-4a00-ba54-c0650e10f447",
+        "catalog_index": "B",
+        "catalog_title": "택배 배송",
+        "source_title": "Package Delivery",
+        "problem_number": 7,
+        "problem_name": "packdel",
+        "unit_sha256": "e17fb2d58bac7c79c0f204ef683c420a64508902c1c5485e57581357fb0fb766",
+        "review_note": "The Korean catalog title means parcel delivery. Checked the qualified March 2011 Silver edition, second position, native task code, and both remaining matching peer titles. Preserve the printed English heading and author credit."
+    },
+    {
+        "contest_id": "b6d11075-f716-5e72-be1e-ad9b5f7fc581",
+        "problem_id": "bc4fbd46-1c40-4e00-9982-990e7113da9b",
+        "catalog_index": "C",
+        "catalog_title": "납땜하기",
+        "source_title": "Soldering",
+        "problem_number": 3,
+        "problem_name": "solder",
+        "unit_sha256": "d8875fd72ac7eeec6e4b3d0f485134678f98464a9bd5cfb824c75e436d82bfdb",
+        "review_note": "The Korean catalog title means soldering. Checked the qualified 2011 US Open Gold edition, third position, native task code, and both remaining matching peer titles. Preserve the printed English heading and author credit."
+    },
+    {
+        "contest_id": "037663e7-924b-5a80-b485-6e38f2526c4f",
+        "problem_id": "108be32a-b7af-42d6-adca-4e72e46ea2c7",
+        "catalog_index": "B",
+        "catalog_title": "완전 제곱수",
+        "source_title": "Perfect Squares",
+        "problem_number": 12,
+        "problem_name": "squares",
+        "unit_sha256": "9c92f7e794a1b1007a9845d2b17cd60c778e457b14d2cccc9208a7effb9eaef3",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6131",
+            "published_original_titles": [
+                "Perfect Squares"
+            ],
+            "sample_input_tokens_sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "sample_output_tokens_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "7656892d-c3ce-5f23-a6f5-0321f914853e",
+        "problem_id": "ff2d4c31-867a-42e8-8c68-34a0f88c409b",
+        "catalog_index": "A",
+        "catalog_title": "Dining Cows",
+        "source_title": "Dining Cows (Bronze)",
+        "problem_number": 11,
+        "problem_name": "diningb",
+        "unit_sha256": "f7f0966e5f0ca12eedd69f8e625b919738bb799bef92959d46f082e111a4925b",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6168",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "41e5e732bbcd13c3fc27b78dbabb7a5694e9e3307dc9312bf7177646424bee63",
+            "sample_output_tokens_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "7656892d-c3ce-5f23-a6f5-0321f914853e",
+        "problem_id": "350e2a1a-bfa0-40b6-8498-d569d84a3db3",
+        "catalog_index": "C",
+        "catalog_title": "이상한 곱셈",
+        "source_title": "Cow Multiplication",
+        "problem_number": 13,
+        "problem_name": "cowmult",
+        "unit_sha256": "b70a1a35b0dcc4b8c7467e404acec7b3037e1638cb79d89b0a84372742a843df",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1225",
+            "published_original_titles": [
+                "Cow Multiplication"
+            ],
+            "sample_input_tokens_sha256": "a1a425626b6be12ec6e7599464f2fa71d4664debf23ae45d57d16ce222c45d2d",
+            "sample_output_tokens_sha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "161e175f-043b-5497-b370-f02801588593",
+        "problem_id": "ed2392e9-4ee1-444e-809f-d5e6254287b8",
+        "catalog_index": "B",
+        "catalog_title": "달려달려",
+        "source_title": "Running",
+        "problem_number": 7,
+        "problem_name": "cowrun",
+        "unit_sha256": "200f79817923b0446d56dc844cf7310c52c9e388deb785af32a686392fd51d9e",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1757",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "39d91103dece48594402a0453411f95ade6304e8766984a4cf4ad3e6abdbce5b",
+            "sample_output_tokens_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "161e175f-043b-5497-b370-f02801588593",
+        "problem_id": "e2615f45-2efd-4680-8535-ef73b2379826",
+        "catalog_index": "C",
+        "catalog_title": "인터넷 설치",
+        "source_title": "Telephone Lines",
+        "problem_number": 8,
+        "problem_name": "phoneline",
+        "unit_sha256": "cfb6913dac0b29c7f8546d86bb44c3e833d4be0e5793913c889215588b5d969c",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1800",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "7bc5fa826aad17b2b6deb0415354ac6293a50920b95ab88e53c5b71907f70efc",
+            "sample_output_tokens_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "034fc9e6-d80b-5a9d-aa74-344b84e8ca5d",
+        "problem_id": "b6ee1844-f655-43d2-98fc-bacb334d95ae",
+        "catalog_index": "A",
+        "catalog_title": "단조수열 만들기",
+        "source_title": "Making the Grade",
+        "problem_number": 1,
+        "problem_name": "grading",
+        "unit_sha256": "10301ddfd02fba174ddc35521ff07162edc1131d2f432e61838889dc0735117f",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1209",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "0fcbd02d83292e28fb8ec7f0922ed6d44bb41c1ccd9a4759143cc239f9311f70",
+            "sample_output_tokens_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "a371cc90-f949-59ae-a26f-d19b20563e48",
+        "problem_id": "37230ec5-c6df-4866-8219-8d5970b0d4c4",
+        "catalog_index": "B",
+        "catalog_title": "농장 관리",
+        "source_title": "Guarding the Farm",
+        "problem_number": 12,
+        "problem_name": "guard",
+        "unit_sha256": "14b1beed5c22a4bac1f8a35a8ab68dd394382acbc6bff9182afabd4571abeb52",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1245",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "3a21e591b0ddc32a43b56c17a138b9fc932359ab07aac276a42417785060f45d",
+            "sample_output_tokens_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "a371cc90-f949-59ae-a26f-d19b20563e48",
+        "problem_id": "6bd04c42-a298-4e3c-96e2-da88c06fb19e",
+        "catalog_index": "C",
+        "catalog_title": "온라인 판매",
+        "source_title": "Going Once, Going Twice, Gone!",
+        "problem_number": 13,
+        "problem_name": "auction",
+        "unit_sha256": "0a09c4f4b25373e87aab6f2f0beb620b32ec946819c06ddb844f224e6301534a",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1246",
+            "published_original_titles": [
+                "Going Once, Going Twice, Gone!"
+            ],
+            "sample_input_tokens_sha256": "44b2e580d47893215d9f9421c36f75790a3eb994c729909d877ca162643d29e8",
+            "sample_output_tokens_sha256": "bbef13c0a3013ded5c9d4e0b46d978798203a3cc8710f8d394e0388279dcf2ff",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "483c9a6d-c152-5181-b3aa-1a51a4d1117e",
+        "problem_id": "579f1a29-2cbe-4a96-8048-290fe31f6b4a",
+        "catalog_index": "B",
+        "catalog_title": "컴백홈",
+        "source_title": "Back to the Barn",
+        "problem_number": 12,
+        "problem_name": "backbarn",
+        "unit_sha256": "f5a25c3326e2fca54d407ee2225835af78ac3788a2a680cd797668cc4972732c",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1189",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "920ebded60cbf1c8e31793930a58b64f7e42424b119d24efb96b99437dfed0f1",
+            "sample_output_tokens_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "483c9a6d-c152-5181-b3aa-1a51a4d1117e",
+        "problem_id": "748b2bb9-647a-467f-8fd0-74e8f2886ae8",
+        "catalog_index": "C",
+        "catalog_title": "노래 악보",
+        "source_title": "Music Notes",
+        "problem_number": 13,
+        "problem_name": "mnoteb",
+        "unit_sha256": "256821c86f22aa04fc9511c23305e70e38cb31decdb4585d5d564148441e6bbf",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1392",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "8883ed74c4b0827200cc766443fa7086cef872ba25b01bc25a9f8a19d9a3f0f9",
+            "sample_output_tokens_sha256": "7b3ba8228f5e2794799e24c339bb7763bcbe52126684279632ed8b0764173a4c",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "68d66eb5-54d8-5d82-91ad-5ebeb88ef492",
+        "problem_id": "3d841d56-2475-4f00-85ad-0f95a2b4f2e6",
+        "catalog_index": "A",
+        "catalog_title": "Cruel Math Teacher",
+        "source_title": "Cruel Math Teacher, I",
+        "problem_number": 11,
+        "problem_name": "cruel1",
+        "unit_sha256": "abc76c2c7a2e04cefeacdb9addfb96690f16b46b4cf90379123173ff5960a3cc",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6097",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "165ce23062f3b069b6bfcae58e9b97d2fac7778cb5f63c59c8394fa12f6428c4",
+            "sample_output_tokens_sha256": "d196d59bf4f8f8d25291f2f0bc606158638bea3fcb582b52481df2063480af60",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "c093bc8d-faf9-5c43-ac09-5a096920b0d3",
+        "problem_id": "756cc389-f486-466c-a529-37f40d9a4235",
+        "catalog_index": "C",
+        "catalog_title": "시간 여행",
+        "source_title": "Time Travel",
+        "problem_number": 8,
+        "problem_name": "ttravel",
+        "unit_sha256": "fc3c339dfefc1756b6a8ccc1f91fd54b70a5e2a3bce88d226ff460c5a87d313b",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6051",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "7cdc5a680dc0fbcf71ea4a92e1ed2cf3e5d396cc1bb33e2e6b0ba6e5a2e8b350",
+            "sample_output_tokens_sha256": "ba7dc422b38bf84318742407ba6a6082419eb177590cbad3391fc273dec15145",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "95ed2c62-8fdd-5a46-be18-a252c6d51b1c",
+        "problem_id": "26e9f507-a98d-4f3f-baec-d00617733b77",
+        "catalog_index": "C",
+        "catalog_title": "시간 관리하기",
+        "source_title": "Time Management",
+        "problem_number": 8,
+        "problem_name": "mtime",
+        "unit_sha256": "24c5f88c7694816d7879a1d1dd22bda4dbcd042352146a117c628c263b20fdd6",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6068",
+            "published_original_titles": [
+                "Time Management"
+            ],
+            "sample_input_tokens_sha256": "5391004168b2ea6685588fb44004de68bd64d03d3b4ce95ce34cbb6d64b9fb0c",
+            "sample_output_tokens_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "5f5a8573-cdb8-5acf-8003-7a230d5c870e",
+        "problem_id": "2ead1781-9485-4686-b01d-d0af8a705f43",
+        "catalog_index": "B",
+        "catalog_title": "최대 유량",
+        "source_title": "Total Flow",
+        "problem_number": 7,
+        "problem_name": "flow",
+        "unit_sha256": "a002870a7cefe901a431ae4b42ebc363ca79c22b774d03a6ace45c3c0d401025",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6086",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "1a70db8b3a55cb5df72c62a758579c610fd077534a2eece71ac733677009494d",
+            "sample_output_tokens_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "5f5a8573-cdb8-5acf-8003-7a230d5c870e",
+        "problem_id": "0f61e2af-a7dd-4f8e-aab2-aad916300bea",
+        "catalog_index": "C",
+        "catalog_title": "레이저 통신",
+        "source_title": "Laserphones",
+        "problem_number": 8,
+        "problem_name": "lphone",
+        "unit_sha256": "a26f50d617d931e7065688659166f456ea5acb34aa3dac2bb40716cc3112ac04",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6087",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "b72e7125cb769adba2317eab043c15e440459c0549c9f787e9f0827c7c075b39",
+            "sample_output_tokens_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "8aa3c9fd-9c24-5685-85c4-69630bd61e0e",
+        "problem_id": "6c51bece-f2b6-4854-b132-b0eb59fe2671",
+        "catalog_index": "C",
+        "catalog_title": "문자열 생성",
+        "source_title": "Best Cow Line",
+        "problem_number": 8,
+        "problem_name": "bcl",
+        "unit_sha256": "80065cf98549841ede10ff135b9d0b086371208d1efbdca82b1c66f57f04c1c1",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6137",
+            "published_original_titles": [
+                "Best Cow Line"
+            ],
+            "sample_input_tokens_sha256": "ccdfd1262cd6cc34b156931517b60c9fb5ff8c70834f6ec6d7a7b2cb8ce13c5c",
+            "sample_output_tokens_sha256": "a479042d6d4268e0af49c335b401f112be887095bdc7fa4121f75c0e849c434b",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "0e04ae03-9650-5355-8cb4-c5eb0260ff67",
+        "problem_id": "fad3b229-1a8e-4a68-a9c3-254fbce48c63",
+        "catalog_index": "B",
+        "catalog_title": "우주신과의 교감",
+        "source_title": "Building Roads",
+        "problem_number": 7,
+        "problem_name": "roads",
+        "unit_sha256": "45838890f4535977055b05728956b380aeba95245630b71ee4bfba3e07d4c1cf",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1774",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "9e2e4750d9bcefe9ba78a22a369ee5eedf4a243cddbbced055b64e99663e7ac4",
+            "sample_output_tokens_sha256": "8c9d9d6d5ec9619db9289351778798376a2475205c101c71c09610fdf3fd313b",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "9c6e115e-563d-5542-8187-6a04b4e56984",
+        "problem_id": "d3c50993-b391-498b-bb67-00108bf9120e",
+        "catalog_index": "B",
+        "catalog_title": "주식왕 동호",
+        "source_title": "Stock Market",
+        "problem_number": 2,
+        "problem_name": "stock",
+        "unit_sha256": "ee8e98b30cce45c90cd93bdc55e127a31d78a7c3e555d97e92c44a5ec4d7d4e5",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1231",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "2d51f3ef6552a8b7066874ee7d046361043d61a3ffc60b085c23344890bdc332",
+            "sample_output_tokens_sha256": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "9c6e115e-563d-5542-8187-6a04b4e56984",
+        "problem_id": "84ee52f6-74de-40e5-923d-35fb58c830fb",
+        "catalog_index": "C",
+        "catalog_title": "도로포장",
+        "source_title": "Revamping Trails",
+        "problem_number": 3,
+        "problem_name": "revamp",
+        "unit_sha256": "e34811c81854183dfbf6b2e483d46b2de501bd4f921c9122b3eb7a38b091d4aa",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1162",
+            "published_original_titles": [
+                "Revamping Trails"
+            ],
+            "sample_input_tokens_sha256": "17c59515744f168da20c2c13b5ea2b74342edf3eb58cb2fceda0343174e5f63d",
+            "sample_output_tokens_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "316d60dd-465c-5abc-bbf6-6955662d761e",
+        "problem_id": "eb5a50fe-194a-47be-875d-835d29754564",
+        "catalog_index": "A",
+        "catalog_title": "전화선",
+        "source_title": "Telephone Wire",
+        "problem_number": 1,
+        "problem_name": "telewire",
+        "unit_sha256": "d73dcbbb54e023caecd89fcaf2f2abc1adc699fc5a46e6783ef1bd4de9a469ae",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6132",
+            "published_original_titles": [
+                "Telephone Wire"
+            ],
+            "sample_input_tokens_sha256": "b8709df13cab7994d525089bd43830c2ff029088cafd2708a3ec14b33f6ff5d5",
+            "sample_output_tokens_sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "665d394f-50c4-5d8f-b2db-f23c5984bd8f",
+        "problem_id": "3f093d95-6b5e-4aa0-9068-72d4dae9fe6d",
+        "catalog_index": "C",
+        "catalog_title": "문자열 생성 2",
+        "source_title": "Best Cow Line, Gold",
+        "problem_number": 3,
+        "problem_name": "bclgold",
+        "unit_sha256": "02aeb4ff5989a167167eb9e423c73c110d22ac62c0abd89da1f33b2ff76632ad",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6143",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "ccdfd1262cd6cc34b156931517b60c9fb5ff8c70834f6ec6d7a7b2cb8ce13c5c",
+            "sample_output_tokens_sha256": "a479042d6d4268e0af49c335b401f112be887095bdc7fa4121f75c0e849c434b",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "54868b9f-366c-5ccb-88d6-e85ecc18172d",
+        "problem_id": "f641efc8-6d23-44b1-9071-5b00378f23ae",
+        "catalog_index": "A",
+        "catalog_title": "땅따먹기",
+        "source_title": "Land Acquisition",
+        "problem_number": 1,
+        "problem_name": "acquire",
+        "unit_sha256": "4e27d51e98e438b815dd5add95bc1e5d011252082dbdbdbed784cb155676fd3f",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6171",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "efb3de212e97be6420e3e34de438f6a535c736e8e243c1e2ee0af0c661f0036e",
+            "sample_output_tokens_sha256": "0604cd3138feed202ef293e062da2f4720f77a05d25ee036a7a01c9cfcdd1f0a",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "255af9fc-a248-5a86-a482-2121cd237f60",
+        "problem_id": "b9241ca0-b82b-42f2-b457-1d77e35417bd",
+        "catalog_index": "A",
+        "catalog_title": "숨바꼭질",
+        "source_title": "Hide and Seek",
+        "problem_number": 6,
+        "problem_name": "hideseek",
+        "unit_sha256": "578dbdcf8754881b6b998674cbc478d8a53d9114179f3dd809e13d028cdee54a",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/6118",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "a9f3d640c7fce7f0e0e96025af362cfe734aa14742d66f8927dbb4e846dbaf55",
+            "sample_output_tokens_sha256": "e330ddbf789573f384e440a5435d9c999a5c3d4c796b1d8072fd53af8ff0e33b",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "78b2c401-a84c-5338-9545-6dd6a86db4c5",
+        "problem_id": "286cc395-0056-4c6c-a39d-985ca17845fb",
+        "catalog_index": "C",
+        "catalog_title": "스위치",
+        "source_title": "Light Switching",
+        "problem_number": 3,
+        "problem_name": "lites",
+        "unit_sha256": "7ca66ac1af847e65fcda5f069994b9586bd78a8c84e32946693a2f027e324e34",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1395",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "cf12d1713b862a1314720cb74d74b06514a4cf3cdd747e29a1730e41cbfb3d76",
+            "sample_output_tokens_sha256": "f71998fe363b9c29116c80b5eecf33a2fedca3b6159724384485804b71651029",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "78b2c401-a84c-5338-9545-6dd6a86db4c5",
+        "problem_id": "e6697b27-c07a-4564-93c6-5983a744a8f6",
+        "catalog_index": "D",
+        "catalog_title": "장난감",
+        "source_title": "Toys",
+        "problem_number": 4,
+        "problem_name": "toy",
+        "unit_sha256": "6f55b6282557152877d0b2cc11145945972cef9324c945c3cc24a2e077fcf6a6",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1156",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "115dcaff66187eab37c328246b2f14082818d94f6ebaf233051ec6e993896276",
+            "sample_output_tokens_sha256": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "58c0c9e4-8c4a-591c-b996-5a16e4c461c6",
+        "problem_id": "06caecd7-3024-425d-95ad-358eb9d6d6f9",
+        "catalog_index": "C",
+        "catalog_title": "물대기",
+        "source_title": "Watering Hole",
+        "problem_number": 3,
+        "problem_name": "water",
+        "unit_sha256": "b248f40a02d9ec2a77f36a179e1c6b8019b4469f35de76ef45d0fbe61623f71e",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1368",
+            "published_original_titles": [
+                "Watering Hole"
+            ],
+            "sample_input_tokens_sha256": "c6141803169548be199ae3d368a88002ca48984c4300574e81e1817ecd123ab9",
+            "sample_output_tokens_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "58c0c9e4-8c4a-591c-b996-5a16e4c461c6",
+        "problem_id": "feb15395-a77e-4efa-9a78-134ba537a807",
+        "catalog_index": "F",
+        "catalog_title": "발전소 설치",
+        "source_title": "Power Failure",
+        "problem_number": 6,
+        "problem_name": "pwrfail",
+        "unit_sha256": "00d4c60bb3ee58341b945431c0058ffb9382a077e89549aeb2a81983110b2ab2",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/1277",
+            "published_original_titles": [
+                "Power Failure"
+            ],
+            "sample_input_tokens_sha256": "e5186679a722e8f9d2334b2b4d498477ca7cde4279ce3c7a51bd1590df4c382c",
+            "sample_output_tokens_sha256": "a754049ffb01baaea795203c823895120373619b79ac87fee9351ad3dea41064",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The judge also publishes the identical original English title. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    },
+    {
+        "contest_id": "66cdf28e-9a59-5383-bd39-e4db2702b924",
+        "problem_id": "bd078d82-01e9-4b05-96e5-12eac245e46b",
+        "catalog_index": "A",
+        "catalog_title": "홀수일까 짝수일까",
+        "source_title": "Even? Odd?",
+        "problem_number": 1,
+        "problem_name": "evenodd",
+        "unit_sha256": "8722f93ab88a8ab86f570c28d2ddd1b983f9b1920184cda03fcfb353a4569e87",
+        "identity_evidence": {
+            "judge_url": "https://acmicpc.net/problem/5988",
+            "published_original_titles": [],
+            "sample_input_tokens_sha256": "efb58b4f9144db80adb84211e98fe2e5948bdb09bff1b71a898c1e2b153e7b51",
+            "sample_output_tokens_sha256": "c61d4651cc80a1bcffbbd2dd3407fba3c64002dc48ec3394e3060fea47207b69",
+            "evidence_file": "storage/output/problem-corpus/inputs/tjsct-usaco-recovery-next/identity-research/boj-sample-evidence.json",
+            "evidence_sha256": "6645fd49c5d89dd1e669c4b9c2d883ddbae69b3277b07ad4037a5345cbe66990"
+        },
+        "review_note": "Reviewed against the catalog-linked primary BOJ page: its complete first sample input and output uniquely match this native source unit within the dated edition and division. The reviewed alias pins the UUID, catalog index/title, native title/code/number and complete source-unit hash. Retain the historical source heading, wording, limits, credits and layout; do not substitute judge adaptations."
+    }
+]

@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "problem_id": "5ee89260-9406-4dd2-baa3-a02a4fdcb1ec",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "d9e8fc51-a727-4eab-a0ea-f42224fcc8f6",
+        "source_sha256": "3ebbf6b6882cd85b8156fd12cec612fd3e71ee5a01552eb920bb8156c82ef345",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        50
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        232.59,
+                        595.2760009765625,
+                        790.0
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        790,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem M. Connectivity Problem"
+        }
+    },
+    "pdf_sha256": "002d6cac5aa43667cb7d70648d958af2cf196f86927bec602d69a7888032a471",
+    "markdown_sha256": "32ccd0bf07e2a637f31c402b63e836bb9e0f7ea1dcfe9b65fd87687acf619ca0",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2.png",
+            "sha256": "4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=1&type=attachments",
+            "source_sha256": "3ebbf6b6882cd85b8156fd12cec612fd3e71ee5a01552eb920bb8156c82ef345",
+            "locator": {
+                "page": 4,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every source page, task boundary, formula, diagram and publication block. Preserved native headings, source wording and apparent source errors, credits, author links, references, all formulas and subtask/algorithm structure. Retained source logos as original embedded-image pixels or an exact vector-region render; retained the author table and task diagrams with pinned source bounds and hashes. Joined line/page wraps, omitted repeated running headers after retaining publication context, and retained printed footer text/numerals at the end. Normalized source and Markdown prose/math identifiers and numbers match after font-encoding/read-order projection; mathematical operator counts match. Original PDFs remain unchanged. "
+}

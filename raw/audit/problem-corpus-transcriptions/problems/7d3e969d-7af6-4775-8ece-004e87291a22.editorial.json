@@ -1,0 +1,88 @@
+{
+    "schema_version": 1,
+    "problem_id": "7d3e969d-7af6-4775-8ece-004e87291a22",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec19d474-b106-4b2c-8472-cd127b793833",
+        "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "aa763e22-6312-5e80-824c-745848259c98",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        562.81
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        602.15,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                }
+            ],
+            "heading": "Problem C: Conquer the World"
+        }
+    },
+    "pdf_sha256": "e90c87e9e9e031ab43f376af0b8acbce4b80fe96a01167d4297fe803062bb158",
+    "markdown_sha256": "acf71558b130138db511306762ff602f1315033c42ccdfb6c93f2f5deecce0e6",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All 13 native source pages were actually read, with four magnified detail crops. All 18 current rendered Markdown tiles were actually read and compared, covering 377 math expressions and all five native asset placements. Original dense math pages 3, 4, 5, 6 and 10 were also reopened during the final comparison. Eleven existing PDF excerpts independently match 32 native regions in glyph/text identity and RGB at three scales, with geometry within 0.001 point; their bytes were not regenerated. Both original bitmap components preserve decoded RGB/alpha and encoded streams, and SVG placements preserve their native rotation. Every task retains the entire shared native title, explicit unofficial disclaimer, authors/contact, summary, statistics and solution-size caveat. Community classification follows the printed disclaimer. All tree transformations, factor four, negative demand, extend and join identities, c/f/b functions, Minkowski argument, shifts, two sets/heaps and running times are preserved. The printed extend primes/arguments, Theta then Omega, identies/identites spellings, second split wording and unclosed max parenthesis remain exactly as published; no algorithm repair was added. Native PDF pagination remains in the PDFs. Markdown typography is not PDF pixel identity. Source fidelity does not certify algorithm correctness. Existing statements, PDF payloads and root task-mode metadata stay unchanged.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 99,
+        "native_image_placements": 0,
+        "native_inline_glyphs": 0,
+        "source_wording_math_credits_and_inconsistencies_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

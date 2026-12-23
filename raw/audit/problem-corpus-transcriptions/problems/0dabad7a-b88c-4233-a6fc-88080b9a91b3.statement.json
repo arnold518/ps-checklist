@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "0dabad7a-b88c-4233-a6fc-88080b9a91b3",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "0ec264f9-10c6-4d46-82e0-64becc5afee1",
+        "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+        "locator": {
+            "pages": [
+                3,
+                4
+            ],
+            "heading": "Problem C. Caption"
+        }
+    },
+    "pdf_sha256": "e538300d7518c483e887ba5eac7bf0b1a77a636411ef64d7e70789e2e3591111",
+    "markdown_sha256": "ba1146974e211b98f85f3280dc5ec2a205f733e9389d90a08516af492e15e966",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Both five-by-fifty-three pixel grids retain every one of their 530 literal characters. The complete font sample preserves its two leading spaces on the four continuation lines and all repeated interior spaces. All energy counts, widths, permitted spacing, font ordering, string constraints and output freedom checked. All sixteen selected source pages and seventeen final preview pages inspected; first ten final PNGs are byte-identical to the earlier inspected preview. Printed context, title, file names, headings, source wording and errors retained. Unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "1f436d12320cf9bb578a8826cf4c3952a18d518e572915eb088e0ef4c8d8bfaf",
+        "native_comparison_sha256": "655214b31d9c247c8545a3c6f88eb238c4c4f5a0515ea72be945742b712338c0",
+        "literal_data_comparison_sha256": "58cf43d1603ef69e09564f182d0cd2dba1af0e8e49cf4d32aa99e75b32ebc29b",
+        "source_profile_sha256": "2f1d415740fbaac4506fef14f4a1fa17f192abf2682ea73951be76390f66a99d",
+        "renderer_driver_sha256": "dbb78b51af017812c1412f78d5fced8c13c932839e1a228690773a24cc665bcd",
+        "native_source_pages": [
+            "89495a7d711acaea16d69d5aa32fc54e2513455871cd33175ff3732a818506da",
+            "6ee3cf078dee4ea8a4ed03e8f43e9273f4b78a4e68366abafddb5fd193081e92"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

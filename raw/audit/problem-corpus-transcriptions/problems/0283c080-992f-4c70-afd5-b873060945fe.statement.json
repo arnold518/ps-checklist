@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "0283c080-992f-4c70-afd5-b873060945fe",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16940&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f67a8b8c-7ec0-4178-bd34-3a04775c49ea",
+        "source_sha256": "715e658cfff6ba0146b4449250f0bccd8c52f3cde7708cca221655e0563c53f8",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "668aa3e2-5396-507f-9bc2-9a0bec3c29f2",
+        "locator": null
+    },
+    "pdf_sha256": "715e658cfff6ba0146b4449250f0bccd8c52f3cde7708cca221655e0563c53f8",
+    "markdown_sha256": "e67001d472f47630d28dd0ee129360af31390fbb824001f37faff1bb77aa9b54",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2563319afe4357ed9d6fc27c26204f679aec5bfa361b858cbe45189346d9b59b.svg",
+            "sha256": "2563319afe4357ed9d6fc27c26204f679aec5bfa361b858cbe45189346d9b59b",
+            "source_url": "https://qoj.ac/download.php?id=16940&type=statement",
+            "source_sha256": "715e658cfff6ba0146b4449250f0bccd8c52f3cde7708cca221655e0563c53f8",
+            "locator": {
+                "page": 1,
+                "box": [
+                    455,
+                    35,
+                    503,
+                    95
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original BOI 2008 Gdynia event logo, with its native gray color profile.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/074cc77f69e86e9e81356d0920260528259399c2fecba5c7f34f390c2cf5e1f7.svg",
+            "sha256": "074cc77f69e86e9e81356d0920260528259399c2fecba5c7f34f390c2cf5e1f7",
+            "source_url": "https://qoj.ac/download.php?id=16940&type=statement",
+            "source_sha256": "715e658cfff6ba0146b4449250f0bccd8c52f3cde7708cca221655e0563c53f8",
+            "locator": {
+                "page": 2,
+                "box": [
+                    286,
+                    89,
+                    479,
+                    260
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original seven-by-eight sample grid, all exterior row/column labels, values and heavy cut lines.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. Both source pages and current tiles actually compared: complete weatherprocessor/grid/parallel/meridian/indexing objective and Task/Input/Output; exactr<n<=18/s<m<=18/cij<=2million/40percent10 bounds, allsamplematrixcells/result31, native7x8diagramwithexteriorlabels/heavycuts andfull21,13,27,27,17,31caption;32MB8s/v1.4 retained. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

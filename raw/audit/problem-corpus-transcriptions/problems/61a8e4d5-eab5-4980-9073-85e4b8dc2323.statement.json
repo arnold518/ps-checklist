@@ -1,0 +1,29 @@
+{
+    "schema_version": 1,
+    "problem_id": "61a8e4d5-eab5-4980-9073-85e4b8dc2323",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16184&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "93482f75-2224-4427-9508-f885c8f6e7ea",
+        "source_sha256": "0529083e5348917fb77f00bacf96bcae57872e83bf8b48a57394ec5f0a850eb0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f3f1243c-7e7a-5578-9393-af5ebb359b21",
+        "locator": null
+    },
+    "pdf_sha256": "0529083e5348917fb77f00bacf96bcae57872e83bf8b48a57394ec5f0a850eb0",
+    "markdown_sha256": "2645b268c189848d8385a606ee6c3147e8294cfea056313c04563b77c8bfc00a",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native statement pages reviewed against editable text, punctuation, styles, scripts, samples and figures. Retain the publication header, exact printed title, all constraints, guarantees, protocol and sample explanations. No time/memory block or footer is printed in these individual PDFs. All thirteen tasks are batch input/output tasks. Roman prose and mathematical numerals share CMR fonts; source geometry and explicit math fonts determine scripts. Preserve W-squared-M, the complete centered-limit summation, tuple/inequality notation, numeral bases, literal feedback strings and all valid/invalid Latam++ expressions. Four reviewed discretionary line-break hyphens are joined; the lexical blue-marked hyphen is retained. Three native RGB/alpha figures retain every decoded sample and all six original color/mask files. The full 30-page contest original, including its cover, general conditions and intentional blank pages, remains preserved separately. Current browser rendering and scoped/global validation are required before installation."
+}

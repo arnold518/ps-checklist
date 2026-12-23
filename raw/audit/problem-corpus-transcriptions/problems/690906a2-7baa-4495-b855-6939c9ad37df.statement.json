@@ -1,0 +1,92 @@
+{
+    "schema_version": 1,
+    "problem_id": "690906a2-7baa-4495-b855-6939c9ad37df",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16338&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b6387ec8-19f6-496e-bf17-e679b179ceb7",
+        "source_sha256": "1896591a9febeae2b81bf763da32ab8a7c44b75564e3add405c773f48320c20c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "locator": null
+    },
+    "pdf_sha256": "1896591a9febeae2b81bf763da32ab8a7c44b75564e3add405c773f48320c20c",
+    "markdown_sha256": "fd3bcfc2ce2d175a64f4d2ec491a9b618bd93a509f60053e9b69b19f2da463b9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8735ac18f9adb3e613c0f93d67a31a816a4191876753d9750f1a3c536db8383b.svg",
+            "sha256": "8735ac18f9adb3e613c0f93d67a31a816a4191876753d9750f1a3c536db8383b",
+            "source_url": "https://qoj.ac/download.php?id=16338&type=statement",
+            "source_sha256": "1896591a9febeae2b81bf763da32ab8a7c44b75564e3add405c773f48320c20c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dcfbfbd3c45f59fd6cb84875ae00d5b02146d06254aa7933475f98c1a0bfd2eb.jpeg",
+            "sha256": "dcfbfbd3c45f59fd6cb84875ae00d5b02146d06254aa7933475f98c1a0bfd2eb",
+            "source_url": "https://qoj.ac/download.php?id=16338&type=statement",
+            "source_sha256": "1896591a9febeae2b81bf763da32ab8a7c44b75564e3add405c773f48320c20c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    330.427001953125,
+                    175.97703552246094,
+                    543.0338134765625,
+                    318.61199951171875
+                ],
+                "archive_member": null,
+                "xref": 63
+            },
+            "alt": "The complete native Magically Marked Matching Master concept illustration, credited in the statement to ChatGPT.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b681c79258b8b440180ad7d6ff61e6687720c7943d408f0ccc601eb6ed08cec9.svg",
+            "sha256": "b681c79258b8b440180ad7d6ff61e6687720c7943d408f0ccc601eb6ed08cec9",
+            "source_url": "https://qoj.ac/download.php?id=16338&type=statement",
+            "source_sha256": "1896591a9febeae2b81bf763da32ab8a7c44b75564e3add405c773f48320c20c",
+            "locator": {
+                "page": 2,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "resources": [],
+    "issues": [],
+    "review_notes": "Every complete selected archived source page and every corresponding current rendered Markdown screenshot were actually visually read and compared, including short words, punctuation, scripts/operators, native figures and protocols. The ordered automated prose projection checks words with at least three letters and excludes math-font spans, sample cells and copied vector regions; it does not certify short words, punctuation or math, which were checked visually. All math rendered without MathJax errors. Exact original monospaced rows/spaces match the editable samples; read/write exchange cell order and pass labels are preserved. Native sample cell border validation accounts for the half-stroke difference between horizontal and vertical endpoints; paired sample columns use actual text origins because L right-aligns its output heading. Native header SVGs retain the printed event title/edition/dates, ICPC Foundation and both host logos. Publication footers, native page numbers, captions and illustration credits are retained. Original bitmaps use native source image xrefs/resolution and soft masks; native vectors retain source paths/styles and font outlines. The full original PDFs and frozen encoded/mask/page-stream and decoder component evidence remain retained. Image display size, prose line reflow, headings/bullets and sample table layout are representation changes; no source/browser pixel or page-layout identity is claimed. The source edition remains the exact selected individual PDF, distinct from newer native booklets and archived UCup packets. Retain the complete native image and ChatGPT credit. Keep the selected entire-tree wording rather than the newer entire-graph wording. Preserve every flush call, assistant/magician roles, interactive evaluation of both rounds, restart, exact n-1 hint-bit length, prepare/play/take/ignore/Wrong Answer literals, edge ordering and uniform permutations, invalid-format termination, maximum-matching equality, 50-tests requirement, fixed-before-output seeds and all six alternating read/write cells. The supplementary testing tool remains unrecovered; no tool link is present in the PDF and no native program was executed. No independent solution correctness or acceptance certification. Ready here means a source-faithful staged PDF transcription; no global import or full native download-package completeness is claimed."
+}

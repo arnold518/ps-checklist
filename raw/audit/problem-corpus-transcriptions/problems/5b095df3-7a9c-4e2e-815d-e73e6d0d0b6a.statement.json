@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "5b095df3-7a9c-4e2e-815d-e73e6d0d0b6a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://ioinformatics.org/files/ioi2012problem6.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "488d1666-5108-4e17-93a3-deadcf2cd417",
+        "source_sha256": "ec46dfdbb54477db2191350162cd2327487820ab67c40ff1ef942a0320d0ff9a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "461c6a14-d9e9-5d95-871d-f0becc48484c",
+        "locator": null
+    },
+    "pdf_sha256": "ec46dfdbb54477db2191350162cd2327487820ab67c40ff1ef942a0320d0ff9a",
+    "markdown_sha256": "12769e895c2d21b6ee8d981ddf5e3c423eddbe8d5f5b2359129b68abe2699b78",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/20d246ae0209743b583ece6eae67d22192c4af669acb955d66fc3fd171baa22f.png",
+            "sha256": "20d246ae0209743b583ece6eae67d22192c4af669acb955d66fc3fd171baa22f",
+            "source_url": "https://ioinformatics.org/files/ioi2012problem6.pdf",
+            "source_sha256": "ec46dfdbb54477db2191350162cd2327487820ab67c40ff1ef942a0320d0ff9a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    57,
+                    73,
+                    122,
+                    138
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original IOI 2012 Italy logo, including the Vitruvian figure and all lettering"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All thirteen native source pages and final Markdown browser sections reviewed. Original English 1.2 names, publication blocks, source emphasis, inline/code whitespace, numeric examples and footers remain intact; Korean catalog aliases are not translated into the source. Every source nonspace glyph and vector is accounted for independently. Thirty-three detached subscript lines and both superscripts are reattached as 35 editable scripts with native font sizes and baseline offsets, verified from PDF geometry and measured in the browser. Native Unicode script variants remain as printed. All twelve subtask scores/conditions, city coordinate bound, pairwise distance/modulus/example, tournament indexing/tie break, and complete Last Supper two-program advice protocol are retained. Both 16-bit advice sequences, all sixteen WriteAdvice calls, no-call table hyphen, strict request/PutBack conditions, advice-length partial scoring, C/C++/Pascal signatures, supporting files/build scripts, grader R/P/E output and terminator 2 remain exact. Twelve code blocks/eighteen lines and inline code literals keep source whitespace; native code-column advance is preserved. Both city diagrams keep original encoded bytes, labels and raw PDF streams. Three checked vector-logo crops preserve the shifted Supper logo; all four original header separators remain. Five original image-link targets remain verbatim; original PDF rectangles are unchanged. Ordinary prose reflows and browser fonts may use local fallbacks; no whole-page equivalence is claimed."
+}

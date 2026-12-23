@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "problem_id": "dbd0c59d-e47b-43f2-bd89-b8a09631b8f1",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12544&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "46fbaed1-8ec5-4b4a-b613-a575d56cefe7",
+        "source_sha256": "9ce3d98751428d219412c4a470e739f29d4275cfcabb5d419660b3e1ab5b0791",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "9ce3d98751428d219412c4a470e739f29d4275cfcabb5d419660b3e1ab5b0791",
+    "markdown_sha256": "7c0c5cf74b433bab7b8e2ec26a61658ef976d50fd92d57b3bee3ca67ad52b7ce",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Reviewed the complete selected native PDF page and every page of the six-page combined preview. Compared all 99 editable math expressions in this five-statement batch, literal filenames, typography, source wording and all seven sample cases, including the full freckle grids and prefix-code leading zeroes. Preserved source grammar and Foreign Postcards bold whole-stack condition. The source prints input/output filenames, so the unprinted TeX time-limit argument is not added to the body. These exact source members were captured by version-checked HTTP ranges and ZIP CRC validation; the whole archive SHA is unknown. No source-edition or editorial replacement is implied. Conversion/rendering use no model calls; interactive AI development and visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_downloaded": false,
+        "complete_archive_sha256": null,
+        "capture_receipt_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/kids/statement/kids.tex",
+        "member_sha256": "e96c705b8a372255407b01f635c3791c214dd5ad781aa1aad00440942cc02f40",
+        "converter_sha256": "299cb2c45a8fa403e3d2ddb89ba824745fb329bbae0c75ebf2c9c07b66e0bf78"
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "085b3704-dbfe-4467-b783-7cf76c1fefcc",
+    "role": "editorial",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2012/neerc-2012-review.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "1d30c6a1-21a9-5e73-a89e-45a174f4d817",
+        "source_sha256": "75117f08ba6a48a238ed6b74f590deb28e91e8c81b36b1da1e872f106095485e",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "29e26184-bbc2-5e02-ab0a-ffa8d9ceea21",
+        "locator": {
+            "pages": [
+                8,
+                8
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ]
+        }
+    },
+    "pdf_sha256": "ce928037f8eb44a85016a27cb2050f895a0501f153f98b6be24e2b83baea46ff",
+    "markdown_sha256": "e79349aa84770ce7ec8cfe1ce7e5fa7d8e81ed3fe7e258f3e2fd0aa1c714c603",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Every digit subscript, zero placeholder and quoted pattern, powers of k, both m/2 and m/2-2exponents, conditional a_(m-1)>0and b_(m-2) term checked at native2xzoom. Printed up to k and asymmetric quote glyphs retained. All13original editorial pages and4finalMathJaxpreviewpages inspected. Original nested hierarchy, word order, capitalization, source errors, editable title and ©RomanElizarovcredit retained. WordArt headings remain byte-preserved in original PDFs and native source captures.",
+    "source_render_review": {
+        "native_source_manifest_sha256": "f2de54e77b947c62c761ff29834601181de0e6313f2e69134b95722422e773cb",
+        "native_conversion_sha256": "c67bc1fd02b47bc99277e73f1a9f71c0fef516cfed6c3546c675db309ed6df92",
+        "native_comparison_sha256": "c8e4db49b85cdfce9a6c4e070e96fe4cfe1303feb3de99208964b2bf44df24e0",
+        "render_report_sha256": "5e6db70c4f66ea7aee6c6a1df13df2663e712bea478b5192d9f3fdd8f061bd05",
+        "full_original_source_sha256": "75117f08ba6a48a238ed6b74f590deb28e91e8c81b36b1da1e872f106095485e",
+        "native_source_page": 8,
+        "heading_source_mapping_sha256": "5bf46bb93627924762d2a492661eba316acf770a6cc79a41b567d7923143f1af",
+        "converter_model_calls": 0,
+        "converter_network_requests": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

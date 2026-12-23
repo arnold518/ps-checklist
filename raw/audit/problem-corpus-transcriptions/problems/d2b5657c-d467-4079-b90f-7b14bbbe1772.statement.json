@@ -1,0 +1,108 @@
+{
+    "schema_version": 1,
+    "problem_id": "d2b5657c-d467-4079-b90f-7b14bbbe1772",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4209&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "371421b7-3070-4ff8-9d75-475b7754551d",
+        "source_sha256": "6050d1ddb21660d9fa0b76f964b7627b54112c0f11372951a77df758a9bf6e08",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "92149712-3abe-51e5-b0a3-287fdc35ccbf",
+        "locator": null
+    },
+    "pdf_sha256": "6050d1ddb21660d9fa0b76f964b7627b54112c0f11372951a77df758a9bf6e08",
+    "markdown_sha256": "695b16742c3fcb6c2de5440fccc167204391c8f30bc82526ad5f6e0a6ffa75ae",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4209&type=statement",
+            "source_sha256": "6050d1ddb21660d9fa0b76f964b7627b54112c0f11372951a77df758a9bf6e08",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b19d553607c808c80fce6b6ac448307a5e3c6943a063233c2cca860effb703dc.png",
+            "sha256": "b19d553607c808c80fce6b6ac448307a5e3c6943a063233c2cca860effb703dc",
+            "source_url": "https://qoj.ac/download.php?id=4209&type=statement",
+            "source_sha256": "6050d1ddb21660d9fa0b76f964b7627b54112c0f11372951a77df758a9bf6e08",
+            "locator": {
+                "page": 1,
+                "box": [
+                    411.75,
+                    213.06581115722656,
+                    522.0017700195312,
+                    363.8890075683594
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "An islander wearing many ties with different colors and patterns",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4209&type=statement",
+            "source_sha256": "6050d1ddb21660d9fa0b76f964b7627b54112c0f11372951a77df758a9bf6e08",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cda6ad019ed5141f21deb389a900f339a2dfd5684b1f37f47e0e1b9b30ef1514.png",
+            "sha256": "cda6ad019ed5141f21deb389a900f339a2dfd5684b1f37f47e0e1b9b30ef1514",
+            "source_url": "https://qoj.ac/download.php?id=4209&type=statement",
+            "source_sha256": "6050d1ddb21660d9fa0b76f964b7627b54112c0f11372951a77df758a9bf6e08",
+            "locator": {
+                "page": 2,
+                "box": [
+                    239,
+                    452,
+                    364,
+                    521
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four villages numbered 1 to 4 with populations 2, 2, 4, and 3, connected by roads 1–2, 1–3, 2–3, and 3–4"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All physical statement pages and rendered content reviewed. Preserve source wording, language, formulas, variable case, bounds, subtasks, scoring, limits, function contracts, grader behavior, filenames, error messages, captions and footnotes. Per-page prose/math identifiers/numbers and operator counts are compared independently to native glyphs. All eleven sample pairs use an independently checked fixed-width glyph grid, preserving visible spaces, line breaks and the printed truncated fourth Boarding Passes input. All three interaction tables retain editable cells, original column labels and blank acceptance cells. The Flight scoring plot and Island village diagram retain exact source-native region renders, labels, colors and provenance; the score breakpoints and rounding statement are checked separately. Each original embedded illustration retains full native pixels and resolution; fifteen publication logos retain complete stroke tips and source folios. Nine footnote references remain navigable. Art is explicitly a communication task in the statement, so its previously inferred editorial task-mode metadata is reconciled without changing editorial content. Original PDFs and contest packets remain unchanged."
+}

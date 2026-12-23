@@ -1,0 +1,145 @@
+{
+    "schema_version": 1,
+    "problem_id": "65127c20-9801-4b3a-818c-1b18ef7ebaa5",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "8310e10d-19e8-4d4d-85b8-ae92271a0650",
+        "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        482.65
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        50
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        716.41,
+                        595.0,
+                        800.0
+                    ]
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        800,
+                        595.0,
+                        842.0
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        50
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        50.0,
+                        595.0,
+                        467.05
+                    ]
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        800,
+                        595.0,
+                        842.0
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem C. Cactus Search"
+        }
+    },
+    "pdf_sha256": "28aad0b6dc05fc6b60034f665cdde16fae633afc8145a707270b5d864743edf6",
+    "markdown_sha256": "16ab071ac66f0fe12eeb272f7b1654f6069f137ca16e73d53e3c390bcc8acfd9",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5db6cdc02c88f83530c7116586a03bd3d4116bed9cf6e7e93e26a8d2c5b104ab.png",
+            "sha256": "5db6cdc02c88f83530c7116586a03bd3d4116bed9cf6e7e93e26a8d2c5b104ab",
+            "source_url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+            "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+            "locator": {
+                "page": 1,
+                "box": [
+                    46,
+                    236,
+                    549,
+                    480
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published NEERC 2018 problems summary table, including authors, developers and contest statistics."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e6ebda7b8ef490ca32b49a12bbc385b4dc22bc4f8658fdf344b3f6a0bbc598af.png",
+            "sha256": "e6ebda7b8ef490ca32b49a12bbc385b4dc22bc4f8658fdf344b3f6a0bbc598af",
+            "source_url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+            "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+            "locator": {
+                "page": 3,
+                "box": [
+                    45,
+                    50,
+                    550,
+                    291.17
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published contest charts and statistics for Cactus Search, part 1 of 1."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed the complete source booklet and the full selected task content. Preserved publication/summary context, authors and test developers, task heading, statistics and charts, all algorithm prose, mathematical formulas, lists, and source page numbers. Charts and the shared summary table are exact source-region PNG renders with pinned physical page/bounds and hashes. Checked summation limits, fractions, exponents, subscripts, primes, logical quantifiers and negation bars against the rendered pages. Retained apparent source errors and inconsistencies as printed. Joined line/page-wrap hyphenation and listed printed page footers at the end. Normalized prose/math identifiers and numbers match the PDF text after font-encoding/read-order projection; operator counts also match."
+}

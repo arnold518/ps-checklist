@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "problem_id": "88e1c95f-038e-453d-a10f-54387fc4da2c",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12535&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "dab04023-900f-4e68-bcaf-d0ff3b6cc7eb",
+        "source_sha256": "039765c7375848baa333459dd22c81afff777e2792bf0fdc6d80c4da172d3ee4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "039765c7375848baa333459dd22c81afff777e2792bf0fdc6d80c4da172d3ee4",
+    "markdown_sha256": "e956f04c7b941c0e4bbc309fdc89af980e7e36ef4b90e15a918ebb4dfa678867",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Reviewed the complete selected native PDF page and every page of the six-page combined preview. Compared all 99 editable math expressions in this five-statement batch, literal filenames, typography, source wording and all seven sample cases, including the full freckle grids and prefix-code leading zeroes. Preserved source grammar and Foreign Postcards bold whole-stack condition. The source prints input/output filenames, so the unprinted TeX time-limit argument is not added to the body. These exact source members were captured by version-checked HTTP ranges and ZIP CRC validation; the whole archive SHA is unknown. No source-edition or editorial replacement is implied. Conversion/rendering use no model calls; interactive AI development and visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_downloaded": false,
+        "complete_archive_sha256": null,
+        "capture_receipt_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/binary/statement/binary.tex",
+        "member_sha256": "d971cf571ff76c8542824f4154b4129c840c676c33ead76b30a44bfdb92efcac",
+        "converter_sha256": "299cb2c45a8fa403e3d2ddb89ba824745fb329bbae0c75ebf2c9c07b66e0bf78"
+    }
+}

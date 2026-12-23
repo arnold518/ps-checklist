@@ -1,0 +1,31 @@
+{
+    "schema_version": 1,
+    "problem_id": "5dc67969-40be-4645-95e0-be3996f3ce04",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=18999&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bfe79893-091a-4ea0-a0bb-968e39aca178",
+        "source_sha256": "ea5cf70eac29c0e9eb711de8528af2608183f970c9ff56f6e6887fedc4173639",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9040594d-132c-5e26-a5e6-1b1e109e02d1",
+        "locator": null
+    },
+    "pdf_sha256": "ea5cf70eac29c0e9eb711de8528af2608183f970c9ff56f6e6887fedc4173639",
+    "markdown_sha256": "874fdc6746a4d719b6ef9928aefdca6bbebaf44f7ab66505a35f83f231bcf0d3",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native source and final browser renderings reviewed, including original headers/folios, printed limits, source wording and emphasis, all math scripts/accents/fractions, subtask/scoring details, code and sample whitespace, editable walkthrough tables and complete native diagrams with exact RGB/gray/alpha samples. Treasure Hunt retains its interactive library API, no-standard-I/O rule, all score formulas and original unsubscripted t in the last case, plus source trasures spelling. Birdwatchers retains all twelve hats and input obfuscation. DFS retains full pseudocode indentation and literal d/v strings. Day 2 Type3 bullet mappings are scoped to the source font, and all original bytes remain preserved. Five discretionary line-break hyphens are joined with exact glyph records. No source task is rewritten or solved."
+}

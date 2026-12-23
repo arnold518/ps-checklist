@@ -1,0 +1,228 @@
+{
+    "schema_version": 1,
+    "problem_id": "c17ec57a-993f-436b-b0c2-f76e1147927f",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "official",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2b6e06f7-9f8e-46c9-8eea-0d18b1923565",
+        "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "8e787f6b-519c-55df-ba9a-ff63f5fe345d",
+        "locator": {
+            "pages": [
+                59,
+                74
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ]
+        }
+    },
+    "pdf_sha256": "2cfde35504ac72f4771a888f1e3b686df69ebc79a5d0a5617ea63e866d186dc8",
+    "markdown_sha256": "1eb6f3b2e30ea62db72d703f57aa9a90fe8e8a47c72c3aa0140df971a8ee6588",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/76f44982133e7c9f7f48e12cf3b850335faf09503dbe35b2cb4d3a4fb54a439d.svg",
+            "sha256": "76f44982133e7c9f7f48e12cf3b850335faf09503dbe35b2cb4d3a4fb54a439d",
+            "source_url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "locator": {
+                "page": 1,
+                "box": [
+                    0,
+                    0,
+                    362.8349914550781,
+                    42.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original ICPC 2024–2025 Latin America Championship header artwork, foundation and sponsor marks, with native colors and alpha-bearing image retained.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/617e28ca16a3b7c6ad23a71b1754223f953799d01dbdf587645aca8dab0b7760.jpeg",
+            "sha256": "617e28ca16a3b7c6ad23a71b1754223f953799d01dbdf587645aca8dab0b7760",
+            "source_url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "locator": {
+                "page": 66,
+                "box": [
+                    28.34600067138672,
+                    114.0360107421875,
+                    284.34600830078125,
+                    239.0360107421875
+                ],
+                "archive_member": null,
+                "xref": 469
+            },
+            "alt": "Original handwritten fixed-points and circle-center-direction diagram with brackets, points and blue arrow.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/36cf7431b0d8b0529a750b7b2c851af9f219043fcddabb89a2bbd0333ab64a87.jpeg",
+            "sha256": "36cf7431b0d8b0529a750b7b2c851af9f219043fcddabb89a2bbd0333ab64a87",
+            "source_url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "locator": {
+                "page": 67,
+                "box": [
+                    28.34600067138672,
+                    115.43400573730469,
+                    284.34600830078125,
+                    213.4340057373047
+                ],
+                "archive_member": null,
+                "xref": 475
+            },
+            "alt": "Original handwritten green circles through two fixed points, blue direction arrow and radius/left-part/right-part annotations.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ce72fd844987578a3316e5689092ff2f04e7b71f61a3db113797dae97188fb48.jpeg",
+            "sha256": "ce72fd844987578a3316e5689092ff2f04e7b71f61a3db113797dae97188fb48",
+            "source_url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "locator": {
+                "page": 68,
+                "box": [
+                    28.34600067138672,
+                    113.67400360107422,
+                    284.34600830078125,
+                    216.07400512695312
+                ],
+                "archive_member": null,
+                "xref": 482
+            },
+            "alt": "Original handwritten right-hand point upper-bounds-the-radius diagram with green and red circles and blue arrow.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/16bb6fdf1f43d58abc646c6ef85eaa00cb016e9a84c41a9b2fb0c6f19ed55bf2.jpeg",
+            "sha256": "16bb6fdf1f43d58abc646c6ef85eaa00cb016e9a84c41a9b2fb0c6f19ed55bf2",
+            "source_url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "locator": {
+                "page": 69,
+                "box": [
+                    28.34600067138672,
+                    114.71400451660156,
+                    284.34600830078125,
+                    214.51400756835938
+                ],
+                "archive_member": null,
+                "xref": 488
+            },
+            "alt": "Original handwritten left-hand point lower-bounds-the-radius diagram with green and red circles and blue arrow.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e03bf890d38193fac5a0974bb46de34ac274d40e34b026c99931c8758c04a85f.jpeg",
+            "sha256": "e03bf890d38193fac5a0974bb46de34ac274d40e34b026c99931c8758c04a85f",
+            "source_url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "locator": {
+                "page": 70,
+                "box": [
+                    28.34600067138672,
+                    113.59400177001953,
+                    284.34600830078125,
+                    216.19400024414062
+                ],
+                "archive_member": null,
+                "xref": 494
+            },
+            "alt": "Original handwritten answer-for-pair largest-circle-in-range diagram, retaining both red bounds, green circles, points and blue direction arrow.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9264b59f4657e19b39cda5633f5f23c4286bbd5269d2dc9d5667ca044845150d.jpeg",
+            "sha256": "9264b59f4657e19b39cda5633f5f23c4286bbd5269d2dc9d5667ca044845150d",
+            "source_url": "https://scorelatam.naquadah.com.br/pda25/editorial.pdf",
+            "source_sha256": "80e9c4ab39b74a0c31267f4244c36a26191bfd405323b4f2c17c9256b9fbfaad",
+            "locator": {
+                "page": 71,
+                "box": [
+                    169.01300048828125,
+                    94.5050048828125,
+                    329.01300048828125,
+                    242.7050018310547
+                ],
+                "archive_member": null,
+                "xref": 500
+            },
+            "alt": "Original handwritten sphere diagram with black outline and dashed sections, green circles, red point and blue arrow.",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "The complete selected native PDF content, every overlay build and every source body were actually visually compared with the full rendered Markdown. All 83 original pages and all 28 rendered review tiles were read, covering 155 math expressions, 22 literal inline examples and 28 figure placements. All 17 figure assets were separately source/browser-compared; all 18 original bitmap RGB components and 12 alpha masks were checked. The 12 native excerpts independently match 94 copied pages at three scales; derived PDFs were not separately visually viewed. Original author credits, accents, quantifier emphasis, apparent typos, statistics/question marks, continuation pages and all source formulas are retained. Full native F artwork is preserved even where the printed page clips its bottom. Common identical header artwork is retained once with the common cover in each Markdown; the native PDFs and component receipts retain its original repeated positions. Source transcription fidelity is not independent algorithm correctness certification.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+        ],
+        "original_source_pages_actually_visually_read": true,
+        "every_native_task_slide_and_build_transcribed_in_order": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 4,
+        "literal_inline_examples": [],
+        "native_image_placements": 7,
+        "original_wording_math_statistics_credits_and_source_errors_preserved": true,
+        "small_cap_degree_operators_rendered_as_small_upright_INDEG_OUTDEG": false,
+        "native_ligature_glyphs_in_headers_transcribed_as_letters": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

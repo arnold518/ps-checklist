@@ -1,0 +1,104 @@
+{
+    "schema_version": 1,
+    "problem_id": "cc9d9ae1-54a7-452c-8bbb-ab3186a5728d",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "communication",
+    "kind": "official",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2425&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d9da6eb8-caee-49bf-88d4-2c1edc06b37e",
+        "source_sha256": "37a9a6fe81dac4769cb3de3d344d08e6eaef01f16a8e267469c15d7287492024",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "106e7433-19e9-58b2-86d6-bf17c8889321",
+        "locator": null
+    },
+    "pdf_sha256": "37a9a6fe81dac4769cb3de3d344d08e6eaef01f16a8e267469c15d7287492024",
+    "markdown_sha256": "8438abf9f5ca80a295b7ff1b63dfca271d478402ac1fae9e5132e1acd7c8889e",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2425&type=solution",
+            "source_sha256": "37a9a6fe81dac4769cb3de3d344d08e6eaef01f16a8e267469c15d7287492024",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2425&type=solution",
+            "source_sha256": "37a9a6fe81dac4769cb3de3d344d08e6eaef01f16a8e267469c15d7287492024",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2425&type=solution",
+            "source_sha256": "37a9a6fe81dac4769cb3de3d344d08e6eaef01f16a8e267469c15d7287492024",
+            "locator": {
+                "page": 3,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        }
+    ],
+    "source_links": [
+        "https://en.wikipedia.org/wiki/Odd-even_sort",
+        "https://en.wikipedia.org/wiki/Sorting_network",
+        "https://en.wikipedia.org/wiki/Bitonic_sorter",
+        "https://en.wikipedia.org/wiki/Batcher_odd-even_mergesort",
+        "https://en.wikipedia.org/wiki/Pairwise_sorting_network",
+        "https://en.wikipedia.org/wiki/Sorting_network"
+    ],
+    "issues": [],
+    "organizer_publication": {
+        "tasks_page": "https://www.boi2021.de/index.php/tasks/",
+        "tasks_page_sha256": "c1e3095d9a3334833a1a002cea446bca585001a4ed9c57d8a660bc30f579d484",
+        "official_url": "https://www.boi2021.de/wp-content/uploads/2021/04/swaps-spoiler.pdf",
+        "sha256": "37a9a6fe81dac4769cb3de3d344d08e6eaef01f16a8e267469c15d7287492024",
+        "bytes": 67314,
+        "matches_cached_pdf_exactly": true
+    },
+    "review_notes": "Reviewed every native and rendered editorial page, source wording, author credits, formulas, physical reading order and folios. All six cached task PDFs match the organizer publication bytes exactly. Every page retains its source-bound logo; Watchmen retains the seven-corner diagram with directional footprints and all three proof-end squares across Watchmen and Prison are preserved. Mathematical identifiers, numbers and operator counts are compared independently per page. Typewriter words, bold operation initials, function-name italics, overbars and DP indices remain source-faithful. Watchmen retains its six-page derivation and footnote; Swaps retains five footnotes, six logical external links and three source folio links. The wrapped Batcher hyperlink is represented by one logical anchor. Printed source mistakes are preserved, including Books K<2i, the Watchmen lemma N bound, Prison repeated left-of-n wording and X/bar-X usage, and Xanadu tmp indices and final lookup order. No algorithmic corrections or universal body restructuring is introduced. Statements, native PDFs and published-order contest packets remain unchanged."
+}

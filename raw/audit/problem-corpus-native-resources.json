@@ -1,0 +1,14 @@
+{
+    "schema_version": 1,
+    "problems": [
+        {
+            "problem_id": "8c407c00-2863-4000-905b-fb5a17099e38",
+            "role": "statement",
+            "pdf_sha256": "ce0c59b121b59ffc27cde73692a5883bc263fd5e6a0e8852f938dc292f7f4a4f",
+            "required_resources": [
+                "4eec3ca7c1b02cf70fee66b8b5b6ca399c6828eca7049d1e15732fc4b4701b6a"
+            ],
+            "review_notes": "The original statement explicitly requires the sample library published on its Tasks page. Retain all original C/C++ and Pascal files, API examples, zero-indexed result array and query limit."
+        }
+    ]
+}

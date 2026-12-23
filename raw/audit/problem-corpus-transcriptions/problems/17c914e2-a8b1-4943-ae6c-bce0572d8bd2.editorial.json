@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "17c914e2-a8b1-4943-ae6c-bce0572d8bd2",
+    "role": "editorial",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "960d977a-af30-51fb-9b31-56fbae635f6c",
+        "source_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+        "locator": {
+            "pages": [
+                5,
+                5
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ]
+        }
+    },
+    "pdf_sha256": "6846f4b2ace8689e0d5cabdc1accc769976a47eb7c92c2b05446fc09097d2ca4",
+    "markdown_sha256": "ad77833e9c4ee3084b88424d4733d661688d3a757afc679651ccfb103c448b1b",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Both trie constructions, reversed suffix order, a-to-z suffix counts, prefix continuation condition and both final counting terms checked. Native Build a two tries wording retained. All13original editorial pages and4finalMathJaxpreviewpages inspected. Original nested hierarchy, word order, capitalization, source errors, editable title and ©RomanElizarovcredit retained. WordArt headings and nonpainted ActualText metadata remain byte-preserved in original PDFs; the latter is excluded from editable slide bodies using the explicit native extraction flag.",
+    "source_render_review": {
+        "native_source_manifest_sha256": "6b24e86e82615d5d0d1a78a7158f36fb70495cff5c25191ed3d484f39154aedc",
+        "native_conversion_sha256": "22386b5dc76d9275d5ba7e45000966f479c579a0465ab00af217c5a2888683e6",
+        "native_comparison_sha256": "6a538547c19cd74161d53e11fdff3920bdeb76697a786264018b156d873f6ecf",
+        "render_report_sha256": "8f9d2659774b24c2c848c9009d9cc39ae7082029b8209268084ea2141a33a382",
+        "full_original_source_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+        "native_source_page": 5,
+        "heading_source_mapping_sha256": "0e260d9f1f535257fb5d66133e83b1c174915a1ad639854b9bd6fc5baeb7363e",
+        "converter_model_calls": 0,
+        "converter_network_requests": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "schema_version": 1,
+    "problem_id": "d87a4211-d4d7-4741-8754-7829ba622900",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://apio2021.toki.id/assets/APIO_2021_Problem_Discussions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "8b9a7242-d7c4-4740-9133-f55ec781d9a8",
+        "source_sha256": "ec4bc12f1610f599c35875003e7c78ebf9f691ce7b56799e03d083aa7158c86a",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "73b8c25f-63ac-5d0d-b825-e4bf300fe060",
+        "locator": {
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "pages": [
+                2,
+                5
+            ]
+        }
+    },
+    "pdf_sha256": "db501e8e45c9b76c273bb5c3cd67ecb274fb7340f1e3fbe014b0ed18f6cd89d6",
+    "markdown_sha256": "7c1d0c9e947b13d2f1fb38ff0dc5790039e45833a323af5e8bbeabb7929c5cd3",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6c064432ff18249003a82cf6df20ba4d578313bdccdacb73752babf03ca1e708.png",
+            "sha256": "6c064432ff18249003a82cf6df20ba4d578313bdccdacb73752babf03ca1e708",
+            "source_url": "https://apio2021.toki.id/assets/APIO_2021_Problem_Discussions.pdf",
+            "source_sha256": "ec4bc12f1610f599c35875003e7c78ebf9f691ce7b56799e03d083aa7158c86a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    185.99899291992188,
+                    393.552001953125,
+                    425.9990234375,
+                    513.552001953125
+                ],
+                "archive_member": null,
+                "xref": 39
+            },
+            "alt": "Original APIO 2021 logo."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/57423a7a374cc55f399abd6eb96d57e7ee93266f9354bdd86a3ab47be750e683.png",
+            "sha256": "57423a7a374cc55f399abd6eb96d57e7ee93266f9354bdd86a3ab47be750e683",
+            "source_url": "https://apio2021.toki.id/assets/APIO_2021_Problem_Discussions.pdf",
+            "source_sha256": "ec4bc12f1610f599c35875003e7c78ebf9f691ce7b56799e03d083aa7158c86a",
+            "locator": {
+                "page": 4,
+                "box": [
+                    130,
+                    342,
+                    482,
+                    568
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published blue and green hexagonal-column examples with their original distance labels."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every source page, task boundary, formula, diagram and publication block. Preserved native headings, source wording and apparent source errors, credits, author links, references, all formulas and subtask/algorithm structure. Retained source logos as original embedded-image pixels or an exact vector-region render; retained the author table and task diagrams with pinned source bounds and hashes. Joined line/page wraps, omitted repeated running headers after retaining publication context, and retained printed footer text/numerals at the end. Normalized source and Markdown prose/math identifiers and numbers match after font-encoding/read-order projection; mathematical operator counts match. Original PDFs remain unchanged. The source explicitly calls these the official solutions of the APIO 2021 Scientific Committee."
+}

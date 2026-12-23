@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "b5bde97b-6cb4-4d69-901a-0cb965dd8c43",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12552&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "21ccd239-8266-4400-af3b-7101498fbd2f",
+        "source_sha256": "a1bef8eb9982a4653a32c4de45cf74375bd504c388ecc4cb42a5fe68e9e0abb1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "a1bef8eb9982a4653a32c4de45cf74375bd504c388ecc4cb42a5fe68e9e0abb1",
+    "markdown_sha256": "25004f6fde9437a28dcaa3dd425ab26818ebc774c0d0977dad9598b1d42655df",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b44fbce6124096912946dceeb4bffad19d8b8609c5f6964d31f6c741f128f8fa.svg",
+            "sha256": "b44fbce6124096912946dceeb4bffad19d8b8609c5f6964d31f6c741f128f8fa",
+            "source_url": "https://qoj.ac/download.php?id=12552&type=statement",
+            "source_sha256": "a1bef8eb9982a4653a32c4de45cf74375bd504c388ecc4cb42a5fe68e9e0abb1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    66,
+                    198,
+                    275,
+                    347
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both river shores, all seven numbered stones and the optimal route",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0076c97a4e7c99e5c1f00c9242f289acdb3035c1abfcf3bacc97f6168a57d06b.svg",
+            "sha256": "0076c97a4e7c99e5c1f00c9242f289acdb3035c1abfcf3bacc97f6168a57d06b",
+            "source_url": "https://qoj.ac/download.php?id=12552&type=statement",
+            "source_sha256": "a1bef8eb9982a4653a32c4de45cf74375bd504c388ecc4cb42a5fe68e9e0abb1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    316,
+                    198,
+                    523,
+                    347
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both shores, all seven stones, added stone plus sign and improved route",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Original wording than to the second one retained. Both river diagrams, plus sign, all seven labels and both captions keep left/right order. Exact cubic stroke extrema and caps checked by six positive/negative boundary probes. Coordinate bounds, coinciding-stone option and precision requirement checked. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "6b36cde2a637ffa5cf6354fa5d540a333cbe992882bca257791f31fac0d0290f"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

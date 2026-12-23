@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "b783afc6-460f-4831-8593-70764be1cc1b",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "0ec264f9-10c6-4d46-82e0-64becc5afee1",
+        "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+        "locator": {
+            "pages": [
+                13,
+                13
+            ],
+            "heading": "Problem J. Journey"
+        }
+    },
+    "pdf_sha256": "64b8780527e330b8e956baae927913aa740901c0e0799d20dddce2c9e79ee171",
+    "markdown_sha256": "94cd5f2196e3d4718f21bf85790b6c39aa7b531276c8abe25e7a391dbe582dfe",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/540a214fc8eac301ce888f712095622c5efb7297e4254b18b7a23f89aca601e0.svg",
+            "sha256": "540a214fc8eac301ce888f712095622c5efb7297e4254b18b7a23f89aca601e0",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+            "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+            "locator": {
+                "page": 13,
+                "box": [
+                    409,
+                    292,
+                    538,
+                    341
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete robot journey with origin label and every directed segment and turn",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All four command forms, three editable function definitions and full directed diagram including origin checked. Initial position, recursive/nonterminating cases, Manhattan-distance objective, Infinity spelling, command/function bounds and three exact sample pairs checked. All sixteen selected source pages and seventeen final preview pages inspected; first ten final PNGs are byte-identical to the earlier inspected preview. Printed context, title, file names, headings, source wording and errors retained. Unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "1f436d12320cf9bb578a8826cf4c3952a18d518e572915eb088e0ef4c8d8bfaf",
+        "native_comparison_sha256": "655214b31d9c247c8545a3c6f88eb238c4c4f5a0515ea72be945742b712338c0",
+        "literal_data_comparison_sha256": "58cf43d1603ef69e09564f182d0cd2dba1af0e8e49cf4d32aa99e75b32ebc29b",
+        "source_profile_sha256": "2f1d415740fbaac4506fef14f4a1fa17f192abf2682ea73951be76390f66a99d",
+        "renderer_driver_sha256": "dbb78b51af017812c1412f78d5fced8c13c932839e1a228690773a24cc665bcd",
+        "native_source_pages": [
+            "528313dbd7e769064809dc9e889bc6f1f36f95abb081280cb7e2c5b184a0e146"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

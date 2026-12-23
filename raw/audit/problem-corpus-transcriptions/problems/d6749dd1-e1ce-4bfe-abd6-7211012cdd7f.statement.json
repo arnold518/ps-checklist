@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "problem_id": "d6749dd1-e1ce-4bfe-abd6-7211012cdd7f",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "0ec264f9-10c6-4d46-82e0-64becc5afee1",
+        "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+        "locator": {
+            "pages": [
+                12,
+                12
+            ],
+            "heading": "Problem I. Interactive Permutation Guessing"
+        }
+    },
+    "pdf_sha256": "d60ccaf1579a9242b61d296dfa963cd37392d916515076f7831444e1d021f094",
+    "markdown_sha256": "ee491e96b1e4cca6223a02e181a492c4f3b1fdedf13b459eea02b31c8bc393d6",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Interactive statement, subsequence response, stop-on-n rule, 5n^2 query bound, flushing and no further output checked. Five native input rows and four queries remain paired, with the final blank output row preserved through guarded HTML serialization. Native Your can typo and original catalog metadata retained. All sixteen selected source pages and seventeen final preview pages inspected; first ten final PNGs are byte-identical to the earlier inspected preview. Printed context, title, file names, headings, source wording and errors retained. Unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "1f436d12320cf9bb578a8826cf4c3952a18d518e572915eb088e0ef4c8d8bfaf",
+        "native_comparison_sha256": "655214b31d9c247c8545a3c6f88eb238c4c4f5a0515ea72be945742b712338c0",
+        "literal_data_comparison_sha256": "58cf43d1603ef69e09564f182d0cd2dba1af0e8e49cf4d32aa99e75b32ebc29b",
+        "source_profile_sha256": "2f1d415740fbaac4506fef14f4a1fa17f192abf2682ea73951be76390f66a99d",
+        "renderer_driver_sha256": "dbb78b51af017812c1412f78d5fced8c13c932839e1a228690773a24cc665bcd",
+        "native_source_pages": [
+            "ca33bb10d4ba9fe96406f135484058ea1e8b3fc223588169a084a27d9fe68c26"
+        ],
+        "native_task_mode": "interactive",
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

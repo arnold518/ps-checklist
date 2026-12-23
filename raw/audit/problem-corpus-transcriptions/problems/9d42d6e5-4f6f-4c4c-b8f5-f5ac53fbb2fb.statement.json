@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "9d42d6e5-4f6f-4c4c-b8f5-f5ac53fbb2fb",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=19000&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "693507e7-9847-4a79-885c-cc7f290d6ddb",
+        "source_sha256": "cc518f10509ccb0ab939e23a7599ac871c85732ad1879ecd45ac977be91b509b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "6fce7769-ab9d-5f57-833c-8f481537dcd7",
+        "locator": null
+    },
+    "pdf_sha256": "cc518f10509ccb0ab939e23a7599ac871c85732ad1879ecd45ac977be91b509b",
+    "markdown_sha256": "4599d331542aa14c1e1478174e4dedf5a52c3f75ed2405edca7e8c979aaaf3a9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/19b3647dfa935a849e3ddc7852609abf6d61db642b7b52876469e45c73ca9671.png",
+            "sha256": "19b3647dfa935a849e3ddc7852609abf6d61db642b7b52876469e45c73ca9671",
+            "source_url": "https://qoj.ac/download.php?id=19000&type=statement",
+            "source_sha256": "cc518f10509ccb0ab939e23a7599ac871c85732ad1879ecd45ac977be91b509b",
+            "locator": {
+                "page": 2,
+                "box": [
+                    203.7239990234375,
+                    452.06207275390625,
+                    391.55010986328125,
+                    551.9229736328125
+                ],
+                "archive_member": null,
+                "xref": 606
+            },
+            "alt": "Complete original flower-root graph before cutting, including all numbered vertices, black edges and red marked roots",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/00a23a9a5744c84a0b7eb7b2de9eb99d3ac04fe4210550a5bc7544cd06520bdd.png",
+            "sha256": "00a23a9a5744c84a0b7eb7b2de9eb99d3ac04fe4210550a5bc7544cd06520bdd",
+            "source_url": "https://qoj.ac/download.php?id=19000&type=statement",
+            "source_sha256": "cc518f10509ccb0ab939e23a7599ac871c85732ad1879ecd45ac977be91b509b",
+            "locator": {
+                "page": 2,
+                "box": [
+                    203.7239990234375,
+                    617.9260864257812,
+                    391.55010986328125,
+                    717.7869873046875
+                ],
+                "archive_member": null,
+                "xref": 608
+            },
+            "alt": "Complete original flower-root graph after cutting, including all numbered vertices, edges and original color distinctions",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native source and final browser renderings reviewed, including original headers/folios, printed limits, source wording and emphasis, all math scripts/accents/fractions, subtask/scoring details, code and sample whitespace, editable walkthrough tables and complete native diagrams with exact RGB/gray/alpha samples. Treasure Hunt retains its interactive library API, no-standard-I/O rule, all score formulas and original unsubscripted t in the last case, plus source trasures spelling. Birdwatchers retains all twelve hats and input obfuscation. DFS retains full pseudocode indentation and literal d/v strings. Day 2 Type3 bullet mappings are scoped to the source font, and all original bytes remain preserved. Five discretionary line-break hyphens are joined with exact glyph records. No source task is rewritten or solved."
+}

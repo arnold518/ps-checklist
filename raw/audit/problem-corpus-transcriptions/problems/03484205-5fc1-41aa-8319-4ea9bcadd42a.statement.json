@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "problem_id": "03484205-5fc1-41aa-8319-4ea9bcadd42a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8712&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3a369968-6d23-4b58-bf59-22d3b2a1c14d",
+        "source_sha256": "b8c7c8884faa566f581d6fbab849f81af34ba55d4a80ace8ef0b87e531a1ae08",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5e9247eb-c8a8-5b64-8b0a-b8e03afb832d",
+        "locator": null
+    },
+    "pdf_sha256": "b8c7c8884faa566f581d6fbab849f81af34ba55d4a80ace8ef0b87e531a1ae08",
+    "markdown_sha256": "abc919460aaf63781e54817a185479533d6664bed5a7a38a62a639d17529aa2a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f47b2aed3abc0cebff2598ef7cb1f05d9fe8ba4890f52228dbff0ecda6154452.png",
+            "sha256": "f47b2aed3abc0cebff2598ef7cb1f05d9fe8ba4890f52228dbff0ecda6154452",
+            "source_url": "https://qoj.ac/download.php?id=8712&type=statement",
+            "source_sha256": "b8c7c8884faa566f581d6fbab849f81af34ba55d4a80ace8ef0b87e531a1ae08",
+            "locator": {
+                "page": 1,
+                "box": [
+                    52,
+                    54,
+                    105,
+                    106
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI Lithuania 2024 logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/adbc31c804a0ecf5e025722e48da99842e3c69144c65c7476397fa570cbffc7b.jpeg",
+            "sha256": "adbc31c804a0ecf5e025722e48da99842e3c69144c65c7476397fa570cbffc7b",
+            "source_url": "https://qoj.ac/download.php?id=8712&type=statement",
+            "source_sha256": "b8c7c8884faa566f581d6fbab849f81af34ba55d4a80ace8ef0b87e531a1ae08",
+            "locator": {
+                "page": 1,
+                "box": [
+                    185.31739807128906,
+                    534.00146484375,
+                    447.95220947265625,
+                    738.8565673828125
+                ],
+                "archive_member": null,
+                "xref": 10
+            },
+            "alt": "Brick wall and collected blue water for the ten-segment example"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed every native English (HSC) BOI 2024 statement page and all rendered content. Preserved exact wording, source spelling, variable case, mathematical bounds/exponents, sample explanations, scoring, emphasis and publication context. Native glyphs were independently assigned to geometric baselines and x positions to reconstruct delayed KaTeX subscripts and exponents. All prose, math identifiers/numbers and operator counts match. Every formula typesets without MathML errors. Each subtask cell and sample explanation is checked independently against its physical source cell. Sample input/output preserves all visible monospace rows/columns and remaining source whitespace; zero-advance PDF spacing glyphs overlapping the first digit are recorded without shifting visible columns. Original embedded images retain their original pixels; complete vector-region renders preserve the logo and Portal grids, coordinates, arrows, legend and captions. All figures retain exact native bounds, page, xref if embedded, source URL and hashes; vector crops have white margins and cut no native glyph. Original PDFs remain retained. The separate contest packets are not claimed equivalent: their text matches but the existing strict full-page image comparison fails."
+}

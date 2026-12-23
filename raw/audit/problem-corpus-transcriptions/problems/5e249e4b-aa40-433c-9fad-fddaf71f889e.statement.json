@@ -1,0 +1,111 @@
+{
+    "schema_version": 1,
+    "problem_id": "5e249e4b-aa40-433c-9fad-fddaf71f889e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15463&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "15593613-66e0-4623-abb5-78c70b753269",
+        "source_sha256": "97bdfe36b11bb6a533de4daa045327b2b36158fa62e8d3eabd21915b7c4678aa",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e74ce028-76d9-5101-b1c9-3ae59bf7b909",
+        "locator": null
+    },
+    "pdf_sha256": "97bdfe36b11bb6a533de4daa045327b2b36158fa62e8d3eabd21915b7c4678aa",
+    "markdown_sha256": "3ba82e1aa9a09cfdd93aa40e8dbc1cb7aedfb0ff1497ebbdb9ab88894a802dd3",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6.png",
+            "sha256": "2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6",
+            "source_url": "https://qoj.ac/download.php?id=15463&type=statement",
+            "source_sha256": "97bdfe36b11bb6a533de4daa045327b2b36158fa62e8d3eabd21915b7c4678aa",
+            "locator": {
+                "page": 1,
+                "box": [
+                    54.0,
+                    55.300010681152344,
+                    541.4500122070312,
+                    106.95001220703125
+                ],
+                "archive_member": null,
+                "xref": 38
+            },
+            "alt": "Original Seoul contest banner with all organizer and sponsor marks",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f02ea578b0e7066dc32481caaef8fb1c69343d8774046d25e4fa33091c3d4453.png",
+            "sha256": "f02ea578b0e7066dc32481caaef8fb1c69343d8774046d25e4fa33091c3d4453",
+            "source_url": "https://qoj.ac/download.php?id=15463&type=statement",
+            "source_sha256": "97bdfe36b11bb6a533de4daa045327b2b36158fa62e8d3eabd21915b7c4678aa",
+            "locator": {
+                "page": 1,
+                "box": [
+                    138.72000122070312,
+                    271.16998291015625,
+                    456.2200012207031,
+                    421.91998291015625
+                ],
+                "archive_member": null,
+                "xref": 40
+            },
+            "alt": "Complete original Figure 1 with both numbered grid graphs G(5,5) and G(7,7)",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0f3864687e48bffa181963662185eb02b0695b289e4f6a5048ad292f9dd85209.png",
+            "sha256": "0f3864687e48bffa181963662185eb02b0695b289e4f6a5048ad292f9dd85209",
+            "source_url": "https://qoj.ac/download.php?id=15463&type=statement",
+            "source_sha256": "97bdfe36b11bb6a533de4daa045327b2b36158fa62e8d3eabd21915b7c4678aa",
+            "locator": {
+                "page": 1,
+                "box": [
+                    119.72000122070312,
+                    561.8899536132812,
+                    475.7200012207031,
+                    724.5899658203125
+                ],
+                "archive_member": null,
+                "xref": 42
+            },
+            "alt": "Complete original Figure 2 with the spanning tree and both colored bays, including every vertex and u,v,p,q label",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8a79f06a1c2147c467e9b5984545cd6d0a16b0c5a8813619f180ddaf7db18ea2.png",
+            "sha256": "8a79f06a1c2147c467e9b5984545cd6d0a16b0c5a8813619f180ddaf7db18ea2",
+            "source_url": "https://qoj.ac/download.php?id=15463&type=statement",
+            "source_sha256": "97bdfe36b11bb6a533de4daa045327b2b36158fa62e8d3eabd21915b7c4678aa",
+            "locator": {
+                "page": 2,
+                "box": [
+                    164.97000122070312,
+                    278.6299743652344,
+                    430.44000244140625,
+                    378.72998046875
+                ],
+                "archive_member": null,
+                "xref": 62
+            },
+            "alt": "Complete original Figure 3 with both blue spanning trees corresponding to the two samples",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native source pages and final browser renderings reviewed. Complete wording, emphasis, source scripts/math variants, titles, time limits, footers, literal sample/inline/block-code whitespace, all tables and native images are preserved. Every native nonspace glyph and drawing is accounted for. Dabi remains interactive with its full protocol, command limit, flush rules, resource assumptions, 19-row exchange, map, testing-tool commands and caveats. H retains all twelve nine-entry examples and 96 exact source spaces; H/M definitions remain separate. Dabi labels and Magic Door six panel labels retain source positions and emphasis as editable text. All native color/mask samples or original unmasked encoded image bytes, extracted components, raw PDF streams and source PDFs remain preserved. F keeps its own footer separator. Ordinary prose reflows; no source is rewritten, corrected or solved. No whole-page equivalence is claimed. Three source compound-word continuations retain their native lexical hyphens without an inserted PDF line-break space; each is glyph-anchored and appears unsplit elsewhere in the same source."
+}

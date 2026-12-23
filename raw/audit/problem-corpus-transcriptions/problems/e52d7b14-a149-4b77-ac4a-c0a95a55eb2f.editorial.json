@@ -1,0 +1,94 @@
+{
+    "schema_version": 1,
+    "problem_id": "e52d7b14-a149-4b77-ac4a-c0a95a55eb2f",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "official",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2023/nef-2023-tutorial.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ed685cf9-ac00-492f-b114-131f2f4d07ee",
+        "source_sha256": "76fb5dc1e138d8f8d5560b99cdc9457b6f711e8fcb193f5f701acb702aa545d7",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "9c59ec38-5f2c-5cae-9bef-9e0655b73046",
+        "locator": {
+            "regions": [
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        0,
+                        595.280029296875,
+                        52
+                    ],
+                    "column": 0,
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        735,
+                        595.280029296875,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        0,
+                        595.280029296875,
+                        296
+                    ]
+                }
+            ]
+        }
+    },
+    "pdf_sha256": "f5a62f0365f64434b784bb6119747a97e6634fcdff184fdbf45ea49093ab3521",
+    "markdown_sha256": "470bd2327a388c22aad0f29134bc2f3a88d7458c06302f811296216276a6c0d8",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All 15 native source pages and all 24 current rendered Markdown tiles were actually read and compared, covering 554 rendered math expressions, 31 inline literals, 14 sample literal blocks and all five diagram placements. Native editorial excerpts independently preserve 29 source regions at three render scales; their glyph/page geometry differs by less than 0.001 point and text/RGB are exact. Derived PDFs were not separately visually viewed. All five current native figures were separately source/Chromium compared; original rainfall bitmap samples, opaque alpha and encoded stream were checked. Native vector paths and glyph outlines were copied, including every wrapping arrow segment, and no figure cuts a glyph or path. Common contest/places/date context is kept once per editorial; original pagination remains in the PDFs. All wording, mathematical indices, credits, accents, claims, apparent mistakes and special creature symbols remain. Page-3 heading/credit retained; all exact literal expressions, signs, parity/trailing-zero construction, p-based length bound and alternative approaches compared. Markdown typography is not PDF pixel identity. Source fidelity is not independent algorithm correctness certification.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            3,
+            4
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 25,
+        "literal_inline_examples": [
+            "X+X-0",
+            "0-rev(X)+rev(X)=0",
+            "f(X)",
+            "f(X)",
+            "rev(f(X))",
+            "f(X)",
+            "0-|X|-|X|",
+            "12+",
+            "+1",
+            "+x",
+            "+1",
+            "12-4*4+5",
+            "xx..xx",
+            "xx..xy..yy",
+            "9*9*...*9*x"
+        ],
+        "sample_literal_blocks": [],
+        "native_image_placements": 0,
+        "original_wording_math_samples_credits_and_inconsistencies_preserved": true,
+        "native_ligatures_accents_and_special_glyphs_resolved_from_actual_source": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

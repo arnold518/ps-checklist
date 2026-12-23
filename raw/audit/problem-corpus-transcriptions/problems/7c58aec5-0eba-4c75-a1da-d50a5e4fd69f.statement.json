@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "problem_id": "7c58aec5-0eba-4c75-a1da-d50a5e4fd69f",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2009/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "82938d56-3a3c-43a9-ba69-9f5cd67cc29c",
+        "source_sha256": "aa34ab5ac00c3fb79e207f6393a9b5d525fbb19db690189d182a82364ce39ada",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a176db81-6b98-577e-9cde-fcfe926326e9",
+        "locator": {
+            "pages": [
+                10,
+                10
+            ],
+            "heading": "Problem H. Headshot"
+        }
+    },
+    "pdf_sha256": "f9eacc2c4da0f550fbe494bb708bf8e4dc05d4d73c25043557565146a08a44b9",
+    "markdown_sha256": "c82f57c8c778fe0994fc1eadcba7026eaa0b08a6d564eae4927b3a5916203337",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a2bcf2757a19a39b5586f961d75985544789c981fe04bfb596ffaf1ec964d7fe.svg",
+            "sha256": "a2bcf2757a19a39b5586f961d75985544789c981fe04bfb596ffaf1ec964d7fe",
+            "source_url": "https://nerc.itmo.ru/archive/2009/problems.pdf",
+            "source_sha256": "aa34ab5ac00c3fb79e207f6393a9b5d525fbb19db690189d182a82364ce39ada",
+            "locator": {
+                "page": 10,
+                "box": [
+                    172,
+                    204,
+                    418,
+                    298
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original revolver illustration as painted and clipped in the selected PDF",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Complete native PDF painting and clipping retained, independently confirmed with Poppler. Next chamber to the right, circular order, at least one zero, all three output meanings and samples checked; archived drawing source retained separately. All selected native pages and fourteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f9bf10f0b603d099d4190739fc605e01659a38869a161bb5d78d2aeecffbc008",
+        "native_comparison_sha256": "d7cc05e06a0b9606732e7758be821b12c59cc9a130b5db1599b95e69cb7eb415",
+        "native_math_comparison_sha256": "3bf5a3d7270fbd69489c161a23b86cdd9fe8d7c97a6d80c6737b22ebe6c1355b",
+        "source_profile_sha256": "a4432184aa19934776a6445c90c421181c09b49c567dbe8bc187ae5fee4dde73",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "c59a7235c8a7c4ada11dde8e593d289e68101c2e6f8cec3cbcc6a2fa866588fe"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "schema_version": 1,
+    "problem_id": "b79e2f5e-2676-4d30-97a6-8d07b82cecbf",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16189&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c5c29ec1-019f-4228-a09e-6867afc98367",
+        "source_sha256": "7f6fc58c363c341d0d6f9dff39eff52485c6d48eda35c10a3bc6430b8d40d9ba",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f3f1243c-7e7a-5578-9393-af5ebb359b21",
+        "locator": null
+    },
+    "pdf_sha256": "7f6fc58c363c341d0d6f9dff39eff52485c6d48eda35c10a3bc6430b8d40d9ba",
+    "markdown_sha256": "c0ad247e312e6d24f2b4c43ed7bb31b66ef743e70b05e90895e0a907fa9de590",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native statement pages reviewed against editable text, punctuation, styles, scripts, samples and figures. Retain the publication header, exact printed title, all constraints, guarantees, protocol and sample explanations. No time/memory block or footer is printed in these individual PDFs. All thirteen tasks are batch input/output tasks. Roman prose and mathematical numerals share CMR fonts; source geometry and explicit math fonts determine scripts. Preserve W-squared-M, the complete centered-limit summation, tuple/inequality notation, numeral bases, literal feedback strings and all valid/invalid Latam++ expressions. Four reviewed discretionary line-break hyphens are joined; the lexical blue-marked hyphen is retained. Three native RGB/alpha figures retain every decoded sample and all six original color/mask files. The full 30-page contest original, including its cover, general conditions and intentional blank pages, remains preserved separately. Current browser rendering and scoped/global validation are required before installation."
+}

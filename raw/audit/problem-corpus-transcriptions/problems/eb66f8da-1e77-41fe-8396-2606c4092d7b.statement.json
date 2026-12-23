@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "eb66f8da-1e77-41fe-8396-2606c4092d7b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10883&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "48ff9e21-08cf-4e99-9696-5698cef156eb",
+        "source_sha256": "b13a222176630ace396a5bf1c56eda1bbc774ce62ded4834fff4438d82e4b41f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ccc9c491-b10d-5ba0-b0a7-dfa5d24015b0",
+        "locator": null
+    },
+    "pdf_sha256": "b13a222176630ace396a5bf1c56eda1bbc774ce62ded4834fff4438d82e4b41f",
+    "markdown_sha256": "3f73e263eace1ee75fcd641c78be4f36caf8864d6f60d453503bdfa0ec164a8c",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3.png",
+            "sha256": "13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3",
+            "source_url": "https://qoj.ac/download.php?id=10883&type=statement",
+            "source_sha256": "b13a222176630ace396a5bf1c56eda1bbc774ce62ded4834fff4438d82e4b41f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    450.3030090332031,
+                    1.9999313354492188,
+                    542.551513671875,
+                    95.5419921875
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "BOI Toruń 2025 organizer logo from the original publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/97dd765ec779ff152e0237c7f42b12c71e95193868568e36f34322354fd2d4e3.png",
+            "sha256": "97dd765ec779ff152e0237c7f42b12c71e95193868568e36f34322354fd2d4e3",
+            "source_url": "https://qoj.ac/download.php?id=10883&type=statement",
+            "source_sha256": "b13a222176630ace396a5bf1c56eda1bbc774ce62ded4834fff4438d82e4b41f",
+            "locator": {
+                "page": 2,
+                "box": [
+                    85,
+                    321,
+                    512,
+                    448
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The three regular hexagons showing the closest door pairs for all three sample queries, including every door number and bold triangle edge."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Reviewed every native BOI 2025 page. Preserved source wording, title case, author credits, publication context, apparent source errors, complete figures, sample whitespace, scoring tables and all interactive rules. Every prose/math identifier and numeric value matches an independent PDF glyph projection; operator counts match and every formula typesets as MathML without errors. All source images retain their original pixels or exact native vector-region render, original URL, SHA-256 and physical page/box locator. Sample columns and rows and the interactive sample cells are checked independently. Original PDFs remain retained. The day-two editorials print Day 1: Analysis and this source label remains unchanged. Developer uses the BOI archive statement variant with 512 MB; the QOJ 256 MB variant remains archived. No source wording is silently corrected."
+}

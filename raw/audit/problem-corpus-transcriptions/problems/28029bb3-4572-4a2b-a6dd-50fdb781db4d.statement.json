@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "28029bb3-4572-4a2b-a6dd-50fdb781db4d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                25,
+                32
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem L. Programmable Virus"
+        }
+    },
+    "pdf_sha256": "be0e78178bb3436acb2614a21b4cee31e5b71ccc4cc9cbed5e79a51182b2a671",
+    "markdown_sha256": "03f667ce94ed4b79f0db4a066f8c995e50870ba0501dc2059b6eacc4b4e232aa",
+    "source_links": [
+        {
+            "source_page": 26,
+            "box": [
+                100.95899963378906,
+                418.91802978515625,
+                122.83899688720703,
+                428.42401123046875
+            ],
+            "name": null,
+            "uri": "https://domjudge.qoj.ac/team/problems",
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[0 1 1]",
+                "H": "/I"
+            }
+        }
+    ],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2.png",
+            "sha256": "4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 25,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained. The simulator appendix is now editable C: 155 source lines, two blank lines, and all 1,989 visible glyphs were checked against original pages 27-29. Forward rendering with the native SFRM1095 metrics reproduces every horizontal glyph position within 0.03 PDF points after one constant page-margin translation, including indentation and literal-string spaces. The ASCII C characters *, - and ' are the editable counterparts of the original listings font glyphs. This is a reviewed PDF transcription, not a claim of identity with the unavailable original .c bytes. The borderless editable trace retains all 65 cells and every native program-character color, including all 11 red active-command highlights. The four replaced native-region image files and their previous source/page/hash metadata remain retained."
+}

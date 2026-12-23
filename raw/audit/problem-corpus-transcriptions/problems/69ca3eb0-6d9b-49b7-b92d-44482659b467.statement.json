@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "69ca3eb0-6d9b-49b7-b92d-44482659b467",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2009/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "82938d56-3a3c-43a9-ba69-9f5cd67cc29c",
+        "source_sha256": "aa34ab5ac00c3fb79e207f6393a9b5d525fbb19db690189d182a82364ce39ada",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a176db81-6b98-577e-9cde-fcfe926326e9",
+        "locator": {
+            "pages": [
+                2,
+                2
+            ],
+            "heading": "Problem B. Business Center"
+        }
+    },
+    "pdf_sha256": "210ac7fb000dadc29f949307bb9f7921ba8594550bbb797c453c8873a9856e82",
+    "markdown_sha256": "2b2ada0496e492ff77ee1279feacf612923c3ec1029e32d394c1f342c44a85d2",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Single elevator choice, ground-floor boundary, exactly n presses, positive final floor, n/m and both direction bounds checked; catalog Korean alias retained. All selected native pages and fourteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f9bf10f0b603d099d4190739fc605e01659a38869a161bb5d78d2aeecffbc008",
+        "native_comparison_sha256": "d7cc05e06a0b9606732e7758be821b12c59cc9a130b5db1599b95e69cb7eb415",
+        "native_math_comparison_sha256": "3bf5a3d7270fbd69489c161a23b86cdd9fe8d7c97a6d80c6737b22ebe6c1355b",
+        "source_profile_sha256": "a4432184aa19934776a6445c90c421181c09b49c567dbe8bc187ae5fee4dde73",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "fdd598eb57753d35fce6ef8fa2445a85e4ea845194051d7f5515adaf77b24fa2"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

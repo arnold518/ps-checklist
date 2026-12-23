@@ -1,0 +1,152 @@
+{
+    "schema_version": 1,
+    "problem_id": "74486654-d712-40a7-9efe-89bc104fb724",
+    "role": "editorial",
+    "status": "ready",
+    "language": "ja",
+    "task_mode": null,
+    "kind": "official",
+    "pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+    "source": {
+        "url": "https://www2.ioi-jp.org/joi/2008/2009-ho-prob_and_sol/2009-ho-review.pdf",
+        "language": "ja",
+        "material_id": null,
+        "archive_id": "e346e413-6c10-40f0-ba5e-d062b211b80a",
+        "source_sha256": "db7996cbbcd2b3acf2104d25af36f4e84e875471657542122d8f302a8a1e8a5c",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "b37bc622-1690-5a71-8ff5-e1ec896cfed9",
+        "locator": {
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "pages": [
+                5,
+                6
+            ],
+            "heading": "あみだくじ"
+        }
+    },
+    "markdown_sha256": "f87c70aab7d22f9472e4ab84e75396163ac03d9cf5603de078ef38644450a563",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "embedded_fonts": [
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 5,
+            "native_font_name": "Ryumin-Light-Identity-H",
+            "program_origin": "reference-viewer-fallback",
+            "program_sha256": "ee38813ea00c3e32add4268fff7fff9e39417b4913cb13be2415164a47807cc2",
+            "embedded_browser_font_sha256": "5d0040cc4be9d4f76ef37b82939b0ce7cc5b5d1638543a9096ef4eeb88c02fa0",
+            "original_PDF_font_is_not_embedded": true
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 8,
+            "native_font_name": "TKGBXF+CMR17",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "66d2a5adc1c10879b29ff9580b72300db6b3f2db12859b492d9173ba069f8b83",
+            "embedded_browser_font_sha256": "966cc00b9bdef9e14d5c575153f66013580d39cb7e7745531a1409b44914506b",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 12,
+            "native_font_name": "JNUDSV+CMR17",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "898448725bf57a700fc408ca2a46ec2d3537d3b45706a9f76381cc4a5a3b8fca",
+            "embedded_browser_font_sha256": "91ace6c47e2d24a365aa4fec81ddac828bf31ac5de21d527334f55223545c4dd",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 15,
+            "native_font_name": "UJNCDJ+CMR17",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "59f58aaf2344e0174cae582956365a9ccf38f48a3f257d8bbcd8e5f3cf8171db",
+            "embedded_browser_font_sha256": "a20d35a528df5b41624f2b6a5fc3dc8752039e183b71ab95d8d062b9c67ff1c8",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 19,
+            "native_font_name": "EQVXSE+CMR7",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "66947a698a08ec5eba2147deaf90ba086e65b8f2b8ffbdace8d1c97f12c54779",
+            "embedded_browser_font_sha256": "df0596077dbf93a2ff8f19e0fdb7238e13c4d964b7cd91d6b4f2a9496209db45",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 23,
+            "native_font_name": "AJKXTK+CMR10",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "87fe7d65872137f34fadea8d2aae1985fbe409976866c1a3eb201191d567226a",
+            "embedded_browser_font_sha256": "cdf0ef7e29256f2cf7bc08a465d51c750cdc1403621e31df21684d05d86acdeb",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 27,
+            "native_font_name": "QFUUFN+CMSY10",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "b467b72cecfdf50b11f4436ebd32727831e5432f7d39abb898ff3620aa4b13dc",
+            "embedded_browser_font_sha256": "4ec61a8270d79e56cc29f0c6deb403215277a179f02d881ee5affff56f2340d2",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 35,
+            "native_font_name": "CDXTTU+CMBX12",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "18a2ab15fa7f7edf6466ed58e4ed355eb3607750967d0be6eddd3a8d7d56f161",
+            "embedded_browser_font_sha256": "a6bebf3b8b0e9465b213bed5489d767f6452c5ee582760abe90cdb537a69ed34",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 39,
+            "native_font_name": "GothicBBB-Medium-Identity-H",
+            "program_origin": "reference-viewer-fallback",
+            "program_sha256": "ee38813ea00c3e32add4268fff7fff9e39417b4913cb13be2415164a47807cc2",
+            "embedded_browser_font_sha256": "b525d13c2895ce218a66fbfda538b4955f7c4a4e09a5eaa35d53c125ed5788cc",
+            "original_PDF_font_is_not_embedded": true
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 42,
+            "native_font_name": "RTLWOY+CMR12",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "1599c1ef09a4c7941a7d8cdff7fb9b88760cba75fca177a9788e9ce800aaa796",
+            "embedded_browser_font_sha256": "ae9701c3c968bf864ac635df275a8c3430f7aa89a6da55a60b6fcd864c345d4e",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 46,
+            "native_font_name": "OETCYJ+CMMI12",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "84545bd84a17c170cf6d0321b8a79ff422ebe03d44f6bb693a791187d4823086",
+            "embedded_browser_font_sha256": "787133bbc5fbb0d131a8cb97d9c6d6b8ab59baad707ed33133c07133ebe85def",
+            "original_PDF_font_is_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "0472cf4b53c37d39faaecafa417fdc7c8b96d7ea2919d04ac0994aae659bec49",
+            "font_xref_in_selected_pdf": 50,
+            "native_font_name": "NQEVEO+CMSY10",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "75b82e7e772b13e1e5e5c102891310fd30c33188f5a461bea953986b89ea9963",
+            "embedded_browser_font_sha256": "b24cc6be88cccd5fe58cf2b0c428e7ecfb9c1d4f712a9464463dd94fcfd3a166",
+            "original_PDF_font_is_not_embedded": false
+        }
+    ],
+    "issues": [],
+    "review_notes": "All eighteen unique original source pages and all twenty-four current browser pages were visually compared. Every selected page also independently matches its pinned original PDF page. All 12710 nonspace source glyph IDs are accounted: 12706 remain editable text characters and four IOIOI underbrace fragments remain editable vector font-glyph paths, preserving their original shapes instead of exposing the PDF extraction’s unrelated ASCII |/{/z/} or replacement codes. All 312 native vector objects preserve their endpoints/curves, fills, gray shading, alpha, stroke widths, dash patterns, caps, joins and actual painting layers. Text runs crossing painting operations are split without losing source characters or literal whitespace; explicit space entities prevent Markdown from collapsing the two IOIOI figure gaps. All positions, source font flags, colors, sizes and glyph IDs survive Pandoc and Chromium, with origin error below 0.002 pt. Thirteen native vertical-brace pieces are mapped by actual glyph names to standard Unicode components. The source preserves all figures, tables/cells, highlighted/dashed routes, arrows, shaded grids, sample columns, file-based input.txt/output.txt protocols, constraints/scoring, formulas, source claims, errors, captions and footers. No time limit, protocol advice, correction, proof or missing explanation is invented. One hundred one actual font resources are bound by full native names and native font-program buffers, including same-name subsets. Seventy-three native embedded CFF resources retain exact glyph outlines, charstring programs, subroutine bytes and Private hint values. A lossless CFF real-number encoder preserves original dictionary values without font-library rounding. Twenty-eight nonembedded reference resources (sixteen Japanese and twelve Base14) are explicitly identified as reference-viewer fonts, not original publisher embeddings. Their exact MuPDF program bytes and upstream notices are pinned, and required notices/modification descriptions remain in the self-contained browser fonts. All 10226 relevant program glyph outlines are independently checked; 2439 Japanese reference glyph shapes independently match native source SVGs with cyclic-contour-start normalization. All original publication PDF objects and compressed/decoded streams are retained. The 2009 statement cover and printed 2010 editorial cover, committee credits/copyright, historical instructions, original problem indices, Japanese headings, Korean catalog-title variants and canonical UUIDs/memberships remain unchanged. All four editorials are official Japanese committee publications. Existing PDFs and image assets are unchanged; no full-page screenshot is used as Markdown content. Keep all native ladder segments and labels, three figures, thick traced routes, dashed deletion trace and cross mark, two complete column-aligned samples, no-deletion option and 20/30/60-percent subtask descriptions. Printed statement bound is n <= 1000 (verified in extracted text), m <= 100000, h <= 1000 and total scores <= 2000000000 = 2*10^9. Preserve actual source values. The editorial includes an annotated ladder and a complete ten-row test-data table. Preserve every cell, deletion-free notes and final n-k-small note, plus all printed O(mk)/O(m) claims without adding an algorithm correction."
+}

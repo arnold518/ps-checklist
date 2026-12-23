@@ -1,0 +1,108 @@
+{
+    "schema_version": 1,
+    "problem_id": "2c057edd-060e-48ae-ae03-85d4151ba6ce",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15282&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "aa19251a-de62-4452-b617-d5a7948718d2",
+        "source_sha256": "3a15c871212a8fb328835c82bb42984d8970b2a13adba9ac9ec6a69288bc9bf6",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8a95af65-931d-504a-b04f-5e0dba1cf104",
+        "locator": null
+    },
+    "pdf_sha256": "3a15c871212a8fb328835c82bb42984d8970b2a13adba9ac9ec6a69288bc9bf6",
+    "markdown_sha256": "86bcdab83a5b97033f92c6705b0f60fe01c82de8079f0a11606006065571a03c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bac8ee23c96945a5becda09d63173ed30d1a56dddb4ac320210e4bd1e7783a7a.png",
+            "sha256": "bac8ee23c96945a5becda09d63173ed30d1a56dddb4ac320210e4bd1e7783a7a",
+            "source_url": "https://qoj.ac/download.php?id=15282&type=statement",
+            "source_sha256": "3a15c871212a8fb328835c82bb42984d8970b2a13adba9ac9ec6a69288bc9bf6",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    79,
+                    143,
+                    122
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2014 Palanga event logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/595f2821ffe6d76f6493ad6e51f0a6ceecad3281c9e01f846e05c872bc81959c.jpeg",
+            "sha256": "595f2821ffe6d76f6493ad6e51f0a6ceecad3281c9e01f846e05c872bc81959c",
+            "source_url": "https://qoj.ac/download.php?id=15282&type=statement",
+            "source_sha256": "3a15c871212a8fb328835c82bb42984d8970b2a13adba9ac9ec6a69288bc9bf6",
+            "locator": {
+                "page": 1,
+                "box": [
+                    408.614013671875,
+                    154.32923889160156,
+                    522.0064697265625,
+                    262.6190185546875
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Senior postman illustration",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72.png",
+            "sha256": "9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72",
+            "source_url": "https://qoj.ac/download.php?id=15282&type=statement",
+            "source_sha256": "3a15c871212a8fb328835c82bb42984d8970b2a13adba9ac9ec6a69288bc9bf6",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    77,
+                    143,
+                    120
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2014 Palanga event logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6ff2480e425e0a92194d7f108cc2b9d0d6764a5f02bab62f796566bd91963660.png",
+            "sha256": "6ff2480e425e0a92194d7f108cc2b9d0d6764a5f02bab62f796566bd91963660",
+            "source_url": "https://qoj.ac/download.php?id=15282&type=statement",
+            "source_sha256": "3a15c871212a8fb328835c82bb42984d8970b2a13adba9ac9ec6a69288bc9bf6",
+            "locator": {
+                "page": 2,
+                "box": [
+                    309,
+                    353,
+                    509,
+                    516
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete three-panel sample graph with all original junction labels and highlighted edge-disjoint senior-compatible tours"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and current rendered bodies were reviewed. Preserve every source word/punctuation, original case, publication/date/language/version/folio blocks, bold/italic/monospace styles, variable/index scope, ordinal superscripts, sample columns and remaining PDF spaces, full comments/routes, figures, scoring and constraints. Original PDF bytes remain unchanged. Source-specific Symbol and Wingdings glyphs and the overprinted not-equal relation are visually checked and mapped only with their original fonts/geometry. Camp keeps all three altitude-map panels, original shading/bold numbers and captions, location (3,2) in the illustration versus (3,1) in the sample, and all characteristic flags. Maze keeps alternate-circle/first-move rules, coordinate indices and bounds, exact n/w/b notation, both full route sequences and their original example illustrations. Senior Postmen keeps every graph rule, guarantee, arbitrary valid solution, starting junction printed once, all three graph panels, 38/17/45 subtask weights, 0.5-second and 256-MB limits. Native image bytes and color/alpha samples are exact; complete vector regions retain original pixels, labels and stroke extents. No source error is silently corrected and no universal-body rewrite is introduced."
+}

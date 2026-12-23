@@ -1,0 +1,114 @@
+{
+    "schema_version": 1,
+    "problem_id": "81276fb8-724e-43ac-af43-26e155e7ee87",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15461&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "62b64be0-41e0-4d31-9bd8-cd61650234be",
+        "source_sha256": "353667cd935ab7164d6dc4bfb823c7398f69f4eaadace4afa36202de1aa6ebf9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e74ce028-76d9-5101-b1c9-3ae59bf7b909",
+        "locator": null
+    },
+    "pdf_sha256": "353667cd935ab7164d6dc4bfb823c7398f69f4eaadace4afa36202de1aa6ebf9",
+    "markdown_sha256": "e3d3ccfd214eacaaa5fdffb367dbaecbb46001a437451b7ddcad92c32f1dce08",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6.png",
+            "sha256": "2f88add7d8dc78be10507c7593bc0775e4ed679069c5c13e0891445a7dddf7a6",
+            "source_url": "https://qoj.ac/download.php?id=15461&type=statement",
+            "source_sha256": "353667cd935ab7164d6dc4bfb823c7398f69f4eaadace4afa36202de1aa6ebf9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    54.150001525878906,
+                    52.649986267089844,
+                    541.6000366210938,
+                    104.29998779296875
+                ],
+                "archive_member": null,
+                "xref": 57
+            },
+            "alt": "Original Seoul contest banner with all organizer and sponsor marks",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5230aa36fc59fda0493183526d8aedc8534479bbd379003792ce87b3fc0ff376.jpeg",
+            "sha256": "5230aa36fc59fda0493183526d8aedc8534479bbd379003792ce87b3fc0ff376",
+            "source_url": "https://qoj.ac/download.php?id=15461&type=statement",
+            "source_sha256": "353667cd935ab7164d6dc4bfb823c7398f69f4eaadace4afa36202de1aa6ebf9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    172.97000122070312,
+                    537.47998046875,
+                    422.4700012207031,
+                    733.8199462890625
+                ],
+                "archive_member": null,
+                "xref": 59
+            },
+            "alt": "Complete original underground-city configuration with all walls, portal labels, Dabi, key and treasure",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b29bdb6762f3d1b4b7ec24d60c0966c212f46520b2116142541c17e45cb09628.jpeg",
+            "sha256": "b29bdb6762f3d1b4b7ec24d60c0966c212f46520b2116142541c17e45cb09628",
+            "source_url": "https://qoj.ac/download.php?id=15461&type=statement",
+            "source_sha256": "353667cd935ab7164d6dc4bfb823c7398f69f4eaadace4afa36202de1aa6ebf9",
+            "locator": {
+                "page": 2,
+                "box": [
+                    54.875,
+                    278.2599792480469,
+                    291.4049987792969,
+                    464.7599792480469
+                ],
+                "archive_member": null,
+                "xref": 75
+            },
+            "alt": "Original Figure 2(a) city configuration before entering portal A",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c73d8fb198322aa6b1683edcd896563ecb1e35ce1ad8266c83c093b0c1e7f1dd.jpeg",
+            "sha256": "c73d8fb198322aa6b1683edcd896563ecb1e35ce1ad8266c83c093b0c1e7f1dd",
+            "source_url": "https://qoj.ac/download.php?id=15461&type=statement",
+            "source_sha256": "353667cd935ab7164d6dc4bfb823c7398f69f4eaadace4afa36202de1aa6ebf9",
+            "locator": {
+                "page": 2,
+                "box": [
+                    303.54998779296875,
+                    278.2599792480469,
+                    540.0799560546875,
+                    464.7599792480469
+                ],
+                "archive_member": null,
+                "xref": 74
+            },
+            "alt": "Original Figure 2(b) city configuration after teleportation and the additional step",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native source pages and final browser renderings reviewed. Complete wording, emphasis, source scripts/math variants, titles, time limits, footers, literal sample/inline/block-code whitespace, all tables and native images are preserved. Every native nonspace glyph and drawing is accounted for. Dabi remains interactive with its full protocol, command limit, flush rules, resource assumptions, 19-row exchange, map, testing-tool commands and caveats. H retains all twelve nine-entry examples and 96 exact source spaces; H/M definitions remain separate. Dabi labels and Magic Door six panel labels retain source positions and emphasis as editable text. All native color/mask samples or original unmasked encoded image bytes, extracted components, raw PDF streams and source PDFs remain preserved. F keeps its own footer separator. Ordinary prose reflows; no source is rewritten, corrected or solved. No whole-page equivalence is claimed."
+}

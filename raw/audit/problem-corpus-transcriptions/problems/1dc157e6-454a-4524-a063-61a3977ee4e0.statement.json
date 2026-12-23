@@ -1,0 +1,91 @@
+{
+    "schema_version": 1,
+    "problem_id": "1dc157e6-454a-4524-a063-61a3977ee4e0",
+    "role": "statement",
+    "status": "ready",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16790&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3b6847be-3058-4e0a-bbac-147857678a43",
+        "source_sha256": "03cae28f6d4672a45455db5464248c3b56dafbb204dc1384eb61a64bce273acb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "locator": null
+    },
+    "pdf_sha256": "03cae28f6d4672a45455db5464248c3b56dafbb204dc1384eb61a64bce273acb",
+    "markdown_sha256": "054cadd2a8162f2eddcc0c3f14f7ecbd9a99cb6a25f1fe5cf3d6ae6a8261f7ca",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0e6156ad5c863ba3eff8a91f48b74c9513656bcabd6bc64e579c1f1c0226163b.svg",
+            "sha256": "0e6156ad5c863ba3eff8a91f48b74c9513656bcabd6bc64e579c1f1c0226163b",
+            "source_url": "https://qoj.ac/download.php?id=16790&type=statement",
+            "source_sha256": "03cae28f6d4672a45455db5464248c3b56dafbb204dc1384eb61a64bce273acb",
+            "locator": {
+                "page": 1,
+                "box": [
+                    65,
+                    300,
+                    527,
+                    418
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both native treaps, retaining every (x, y) node label, negative values, edges and both captions about height 4 and the sample test.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. Both native treaps and captions, all negative node labels and integer bounds, sample key order, statement upright sin and editorial original italic sin notation, 710, epsilon and 50,001 sequence wording preserved. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/bad-treap/statements/english/problem.tex",
+        "member_sha256": "8142a7abaaffc7ec86b4364de093f6cfe914513caf9a3877db902f4e2b44aa80",
+        "conversion_cache": "conversion-evidence-v1/B-statement/57975e38352128b58acdfc17170eaddd4606a33676cb77ec16a7265fb08eb086",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [
+            {
+                "kind": "native-vector-group-and-all-captions-retained-in-one-SVG-placement",
+                "group": 3,
+                "original_printing_TeX": "\\begin{center}\n\\begin{tabular}{c@{\\hspace{5em}}c}\n\\includegraphics{treap-1.ps} & \\includegraphics{treap-2.ps}\\\\\nA treap with 7 nodes; its height is 4 & A treap for the sample test below\\\\\n\\end{tabular}\n\\end{center}",
+                "asset_sha256": "0e6156ad5c863ba3eff8a91f48b74c9513656bcabd6bc64e579c1f1c0226163b"
+            }
+        ],
+        "math_expression_count": 26,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [
+            {
+                "sample_number": 1,
+                "input": {
+                    "member": "problems/problems/bad-treap/statements/english/example.01",
+                    "sha256": "7c468f5e59f2871b946e051445493bbcace531d597edbbcc9935e7d02d025114",
+                    "native_terminal_newline": true,
+                    "visible_text": "4"
+                },
+                "output": {
+                    "member": "problems/problems/bad-treap/statements/english/example.01.a",
+                    "sha256": "a0109d8d1fded2596180a920f1fd76673392cc95cfd3f15f071598b399cd9a06",
+                    "native_terminal_newline": true,
+                    "visible_text": "-2\n0\n-1\n-4"
+                }
+            }
+        ],
+        "native_credits": [],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

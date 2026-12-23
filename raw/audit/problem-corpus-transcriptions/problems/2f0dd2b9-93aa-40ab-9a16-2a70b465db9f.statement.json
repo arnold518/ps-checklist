@@ -1,0 +1,227 @@
+{
+    "schema_version": 1,
+    "problem_id": "2f0dd2b9-93aa-40ab-9a16-2a70b465db9f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                10,
+                12
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem E. Printing Stickers"
+        }
+    },
+    "pdf_sha256": "5907059ddcc8290aa39a5b99a119a6c42157fe0a8de76a03d8dcc3aa66e91172",
+    "markdown_sha256": "a51dcf00093fb7814d8abf0a7d33e75f4ddbaffce2f5118e452fee4a9be58b09",
+    "source_links": [
+        {
+            "source_page": 10,
+            "box": [
+                151.04100036621094,
+                215.4410400390625,
+                158.45700073242188,
+                227.0679931640625
+            ],
+            "name": "figure.8",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 10,
+            "target_point": [
+                150.8719940185547,
+                327.3590087890625
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 10,
+            "box": [
+                536.60498046875,
+                439.1980285644531,
+                544.02099609375,
+                450.82501220703125
+            ],
+            "name": "figure.9",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 10,
+            "target_point": [
+                160.36300659179688,
+                564.666015625
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 10,
+            "box": [
+                80.16600036621094,
+                717.1530151367188,
+                93.00499725341797,
+                728.7789916992188
+            ],
+            "name": "figure.10",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 11,
+            "target_point": [
+                100.80999755859375,
+                146.95098876953125
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 10,
+            "box": [
+                149.9219970703125,
+                717.1530151367188,
+                162.76199340820312,
+                728.7789916992188
+            ],
+            "name": "figure.11",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 11,
+            "target_point": [
+                100.01499938964844,
+                336.3190002441406
+            ],
+            "zoom": 0.0
+        }
+    ],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1.png",
+            "sha256": "09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 10,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1d9740bcf5ed98bc62bce252c96318c45cbe422d8c4e6a4fd4091135a6f8a95c.png",
+            "sha256": "1d9740bcf5ed98bc62bce252c96318c45cbe422d8c4e6a4fd4091135a6f8a95c",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 10,
+                "box": [
+                    205.8730010986328,
+                    238.02340698242188,
+                    384.11553955078125,
+                    317.39703369140625
+                ],
+                "archive_member": null,
+                "xref": 102
+            },
+            "alt": "Original statement illustration 1 for Problem E, including all native labels.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4290bb0ea0b63419e98d27667b2ae03090fa137a49dc77f69a46e50f8d6a21b9.png",
+            "sha256": "4290bb0ea0b63419e98d27667b2ae03090fa137a49dc77f69a46e50f8d6a21b9",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 10,
+                "box": [
+                    93.0790023803711,
+                    475.3293762207031,
+                    496.9097900390625,
+                    554.7030029296875
+                ],
+                "archive_member": null,
+                "xref": 104
+            },
+            "alt": "Original statement illustration 2 for Problem E, including all native labels.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4371331af20929efb4c314441cdbb5bc21c7e27717dfc64e5b1a875bebaed073.png",
+            "sha256": "4371331af20929efb4c314441cdbb5bc21c7e27717dfc64e5b1a875bebaed073",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 11,
+                "box": [
+                    188.32699584960938,
+                    57.334434509277344,
+                    401.66009521484375,
+                    136.988037109375
+                ],
+                "archive_member": null,
+                "xref": 107
+            },
+            "alt": "Original statement illustration 3 for Problem E, including all native labels.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0afb85b882ba731c2daf4b23762057669f6f1a7069919e839cfb0b64a77f7915.png",
+            "sha256": "0afb85b882ba731c2daf4b23762057669f6f1a7069919e839cfb0b64a77f7915",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 11,
+                "box": [
+                    145.70700073242188,
+                    212.9676513671875,
+                    444.2824401855469,
+                    326.35699462890625
+                ],
+                "archive_member": null,
+                "xref": 108
+            },
+            "alt": "Original statement illustration 4 for Problem E, including all native labels.",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained. Image-only migration to copy version 2 preserves native RGB/gray and soft alpha exactly. Only image paths, image provenance and review hashes change; all source wording, mathematics, samples, layout attributes, bounds, alt text and original PDFs remain unchanged."
+}

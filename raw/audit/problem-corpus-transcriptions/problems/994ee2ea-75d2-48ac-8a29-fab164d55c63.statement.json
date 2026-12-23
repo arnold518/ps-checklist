@@ -1,0 +1,94 @@
+{
+    "schema_version": 1,
+    "problem_id": "994ee2ea-75d2-48ac-8a29-fab164d55c63",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": "official",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10429&type=statement",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ab4ae3b8-6727-4e97-aa93-e9a9746c1ee6",
+        "source_sha256": "b17c3b5de24bafcb68d8ceabe4cf9e16fac6734dd0cb55d8d90d56a4b29ad83d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9c59ec38-5f2c-5cae-9bef-9e0655b73046",
+        "locator": null
+    },
+    "pdf_sha256": "b17c3b5de24bafcb68d8ceabe4cf9e16fac6734dd0cb55d8d90d56a4b29ad83d",
+    "markdown_sha256": "06eb104f48bd34571358b202c88717837f59228a04cb563c0ba47e6be5fa8fd9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9b12f9022b7dae90fc08882ee831f02dff74d353893dd26108bd61918f9a14cf.svg",
+            "sha256": "9b12f9022b7dae90fc08882ee831f02dff74d353893dd26108bd61918f9a14cf",
+            "source_url": "https://qoj.ac/download.php?id=10429&type=statement",
+            "source_sha256": "b17c3b5de24bafcb68d8ceabe4cf9e16fac6734dd0cb55d8d90d56a4b29ad83d",
+            "locator": {
+                "page": 2,
+                "box": [
+                    350,
+                    95,
+                    575,
+                    197
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original first sample illustration: all four numbered graph states and all three transformation arrows, including the arrows wrapping between rows.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ecb57a58c235aaac68b55b9999c847edfd25354a3439d74652c91cf567fa388e.svg",
+            "sha256": "ecb57a58c235aaac68b55b9999c847edfd25354a3439d74652c91cf567fa388e",
+            "source_url": "https://qoj.ac/download.php?id=10429&type=statement",
+            "source_sha256": "b17c3b5de24bafcb68d8ceabe4cf9e16fac6734dd0cb55d8d90d56a4b29ad83d",
+            "locator": {
+                "page": 2,
+                "box": [
+                    370,
+                    249,
+                    552,
+                    309
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original second sample illustration: both numbered graphs and the crossed arrow showing that the transformation is impossible.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All 15 native source pages and all 24 current rendered Markdown tiles were actually read and compared, covering 554 rendered math expressions, 31 inline literals, 14 sample literal blocks and all five diagram placements. Native editorial excerpts independently preserve 29 source regions at three render scales; their glyph/page geometry differs by less than 0.001 point and text/RGB are exact. Derived PDFs were not separately visually viewed. All five current native figures were separately source/Chromium compared; original rainfall bitmap samples, opaque alpha and encoded stream were checked. Native vector paths and glyph outlines were copied, including every wrapping arrow segment, and no figure cuts a glyph or path. Common contest/places/date context is kept once per editorial; original pagination remains in the PDFs. All wording, mathematical indices, credits, accents, claims, apparent mistakes and special creature symbols remain. Both mandatory actions, cactus/equality definitions, 15000 cap, graph/input bounds, both exact samples, all six illustration graph states and impossible-arrow slash retained. Markdown typography is not PDF pixel identity. Source fidelity is not independent algorithm correctness certification.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            2
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 24,
+        "literal_inline_examples": [
+            "NO",
+            "YES"
+        ],
+        "sample_literal_blocks": [
+            "5 5\n1 2\n3 1\n2 4\n3 4\n4 5\n1 2\n3 2\n3 1\n4 1\n3 5",
+            "YES\n3\n3 4 2 3\n5 4 3 5\n2 4 1 4",
+            "5 6\n1 2\n2 3\n1 3\n4 3\n3 5\n5 4\n1 2\n2 4\n4 1\n4 3\n3 5\n4 5",
+            "NO"
+        ],
+        "native_image_placements": 2,
+        "original_wording_math_samples_credits_and_inconsistencies_preserved": true,
+        "native_ligatures_accents_and_special_glyphs_resolved_from_actual_source": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

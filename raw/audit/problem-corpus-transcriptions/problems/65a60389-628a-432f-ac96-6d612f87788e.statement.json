@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "65a60389-628a-432f-ac96-6d612f87788e",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6c13613f-00f2-4aec-8c95-e4c5d082c64b",
+        "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e1da33f1-a737-5a95-b907-895c3d9d3c0a",
+        "locator": {
+            "pages": [
+                14,
+                14
+            ],
+            "heading": "Problem K. KINA Is Not Abbreviation"
+        }
+    },
+    "pdf_sha256": "9dea07e6984592ae287b62931d3bf11e1928591d522417034ef4871e0f6cdd03",
+    "markdown_sha256": "2265d863d56314aa4b4a007a291356cb5b45610f2aa63e781ef3a2d33aaedf90",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Both unambiguity conditions, introduction parentheses, overlap rule, case-insensitive word comparison and letter-only effectiveness checked. Literal ASCII tilde, quoted examples, all three exact sample pairs, maximum-effectiveness tie freedom and final notes retained. All selected native pages and sixteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "56b40809d542db1891606b4834d042e47765a27cd84597d9a51d60e65c48824e",
+        "native_comparison_sha256": "0b10cc4cd6e97be31a812f269fa6a762a33a4729a847cfafd4c21c9d0a95bcc9",
+        "native_math_comparison_sha256": "472ce796cc5c82959671fa9fe5b170e155675c68461c349080c5941bff7b26a6",
+        "source_profile_sha256": "76c6e63f3ecd288ab38a64b4b0b815d5669f2687c819b9e147e64b015687e393",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "e7239a0b7a80c748d6075b6ab58af974a9310ae817cea3d793f31c3a96197cda"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

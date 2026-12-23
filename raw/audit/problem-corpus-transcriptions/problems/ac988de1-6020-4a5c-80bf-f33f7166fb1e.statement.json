@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "ac988de1-6020-4a5c-80bf-f33f7166fb1e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16963&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9ed5ecf0-085f-4a0f-828b-0202ebab7c6e",
+        "source_sha256": "619753cf076fc09f69e0b6dd6f9598ea54916d63d6e17d0b74d219cd59b60fef",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+        "locator": null
+    },
+    "pdf_sha256": "619753cf076fc09f69e0b6dd6f9598ea54916d63d6e17d0b74d219cd59b60fef",
+    "markdown_sha256": "5e8d81a4ac88e08bdbbc0297c78fd03d6ee4638a0466b9d69fd195eebdc80d80",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2ae3bbac794a6404a046305fbbb54f88d530ff1e7f71cd4c59b958224f0104a5.svg",
+            "sha256": "2ae3bbac794a6404a046305fbbb54f88d530ff1e7f71cd4c59b958224f0104a5",
+            "source_url": "https://qoj.ac/download.php?id=16963&type=statement",
+            "source_sha256": "619753cf076fc09f69e0b6dd6f9598ea54916d63d6e17d0b74d219cd59b60fef",
+            "locator": {
+                "page": 2,
+                "box": [
+                    42,
+                    106,
+                    510,
+                    340
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native diagrams for both samples showing the initial and final couch positions.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and current rendered Markdown were actually compared. Both current tiles and both exact native QOJstatement pages actually compared: all31math expressions, full story/formal continuous f/g reachability/length and line-angle definition, n3..50/coordinates+-15000/CCW convex polygon/endpoints,2s/512MB/stdin/stdout, absolute-or-relative10^-6 tolerance,4complete native sample cells including exact36.86989764584401285674, full Note and both original sample diagrams with all axes/grid/polygon/couch segments. Monospace sample headers repeat per pair as context; no bold or source wording correction added. All70native vector figureshapes preserved in one SVG, without redrawing. All330math expressions across16roles/19currenttiles were actually source-compared;11original source pages were actually read. All15existing editorial PDFs/60regions have exact native page Form streams/resource graphs and180/180exact RGB comparisons; fonts/encodings/metrics/CMaps/images/softmask/transparency and unit clip transforms are retained. Nstatement source PDF is byteexact. Both native source/browser asset pairs were actually viewed: Loriginal RGB/alpha samples exact; Nboth diagrams retain70native paths and outlined resources without redraw. All4Nsamplecells preserve characters/spaces/linebreaks/order. All23native editorial inline-code lexemes retained; statement sample-column headers repeat per pair in native monospace as context. All wording, source mathematical claims/algorithms/alternative methods, apparent errors, full credits, context and native source versions remain. Fkeeps q^{d_p}; Gkeeps original unparenthesized summation and boundary signs; Okeeps c_ij/dual indices/n-versus-m counts. The extra Gdraft grouping parentheses were removed after actual comparison; only Gwas rerendered,15completed previews reused, and the superseded draft/render remains. Source fidelity is not independent algorithm correctness certification. No native programs were executed. Current407test proof reused with146input hashes unchanged. All14already-ready statements, PDFs, source selectors, contest materials and root metadata/taskmodes/classifications remain unchanged. Native captures and prior successful proofs were reused; the explicitly recorded temporary-cache recovery reproduced original payload hashes without native PDF rasterization. See ready-transcription-source-review-v1.json and current-render-review-index-v2.json for complete source approval and retained evidence."
+}

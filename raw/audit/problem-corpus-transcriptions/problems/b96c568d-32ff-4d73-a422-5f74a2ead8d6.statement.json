@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "b96c568d-32ff-4d73-a422-5f74a2ead8d6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16938&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4b040bb6-47e2-4a52-8b68-51c8c7e15669",
+        "source_sha256": "8608f398b0930fedf7b36bae76a3120999fb40e2a11575bab2fc1e954bf04ab0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "66095f4e-8e04-535c-bc4d-f0d1970fa3fa",
+        "locator": null
+    },
+    "pdf_sha256": "8608f398b0930fedf7b36bae76a3120999fb40e2a11575bab2fc1e954bf04ab0",
+    "markdown_sha256": "76ecce1871c50a1e842d752f5d7958dc94cb5a07e2acdfcaab7edfd20f8baeae",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d47d007978b9bec02083a3e97677c0f9dff2c90ba32001f3fba2a98def66d873.svg",
+            "sha256": "d47d007978b9bec02083a3e97677c0f9dff2c90ba32001f3fba2a98def66d873",
+            "source_url": "https://qoj.ac/download.php?id=16938&type=statement",
+            "source_sha256": "8608f398b0930fedf7b36bae76a3120999fb40e2a11575bab2fc1e954bf04ab0",
+            "locator": {
+                "page": 1,
+                "box": [
+                    455,
+                    88,
+                    503,
+                    148
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original BOI 2008 Gdynia event logo, with its native gray color profile.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/44b2f60a5d7502a3b8808ce4820fe8928cfe2290ce1356a385df80268c28b47c.svg",
+            "sha256": "44b2f60a5d7502a3b8808ce4820fe8928cfe2290ce1356a385df80268c28b47c",
+            "source_url": "https://qoj.ac/download.php?id=16938&type=statement",
+            "source_sha256": "8608f398b0930fedf7b36bae76a3120999fb40e2a11575bab2fc1e954bf04ab0",
+            "locator": {
+                "page": 1,
+                "box": [
+                    217,
+                    255,
+                    359,
+                    273
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original framed inscriptions IXXIIXXX and XXXIIXXI, in their original order.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. Both source pages and revised native-footnote tiles actually compared: all canonical/reversal/lexicographic definitions, both framedinscriptions/caption, all six illustrative stones, fullasterisk definition afterInput with no numericmarker or backarrow, n/k/i bounds and both samples/NO SUCH STONE; native ordinals/day/date/32MB/no inventedtime/v2.0 retained. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

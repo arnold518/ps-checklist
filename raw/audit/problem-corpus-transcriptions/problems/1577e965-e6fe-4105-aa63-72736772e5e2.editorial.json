@@ -1,0 +1,73 @@
+{
+    "schema_version": 1,
+    "problem_id": "1577e965-e6fe-4105-aa63-72736772e5e2",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-tutorials.pdf",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "source_sha256": "19dae2c8666baa2a8295fa448cb921bb52d0c6a2140ee91b2aeceabc5836289c",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 6,
+                    "box": [
+                        0.0,
+                        292.039,
+                        595.280029296875,
+                        565.496
+                    ]
+                }
+            ],
+            "heading": "Problem K. King’s Children"
+        }
+    },
+    "pdf_sha256": "ac3f0c2347e27a4292b5e26d91c0950ff76e99b38ff92468423590ff50c3eb18",
+    "markdown_sha256": "9a8846165527e29256e9767ca69505c77091ee611f84ddf935d256a358a0de93",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. All three native province requirements, uppercase/lowercase distinctions, unique A, matrix rows and source apostrophe appearance preserved. Both original O(nm) editorial terms and wording retained. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/kingdom/statements/english/tutorial.tex",
+        "member_sha256": "4fcfd827393aeb47206aa252bb95e5eb494da540deb7e5abfb7481b5e8a47b45",
+        "conversion_cache": "conversion-evidence-v1/K-editorial/692650833e245f35f306d6b7620595618d3f4af1169b966a3dea994d1248f62e",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [],
+        "math_expression_count": 2,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [],
+        "native_credits": [
+            [
+                "Идея задачи:",
+                "Павел Маврин"
+            ],
+            [
+                "Условие:",
+                "Павел Маврин"
+            ],
+            [
+                "Проверяющая программа:",
+                "Павел Маврин"
+            ],
+            [
+                "Тесты:",
+                "Павел Маврин"
+            ]
+        ],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

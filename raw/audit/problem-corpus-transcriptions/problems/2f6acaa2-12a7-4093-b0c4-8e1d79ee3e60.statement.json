@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "2f6acaa2-12a7-4093-b0c4-8e1d79ee3e60",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6090&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d55c2b81-3bfd-4288-818d-20c80860d9b8",
+        "source_sha256": "1d2e549789df768ea65c18e82c30cfa45b8fac78a047e69eedbf3f68dc3799b7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": null
+    },
+    "pdf_sha256": "1d2e549789df768ea65c18e82c30cfa45b8fac78a047e69eedbf3f68dc3799b7",
+    "markdown_sha256": "891c7dd7a0df947d9604658e8c405109fe718f344c8b1bd82e07619c44401263",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Chessboard inversion definition, shared-side condition, opposite-corner output convention, bounds and sample checked. All15 selected source pages and18 final MathJax preview pages inspected. Printed2014 context, file names, headings, source wording and errors retained; unprinted time field omitted. PDF ff ligature extraction issues are corrected only in comparison evidence.",
+    "source_render_review": {
+        "render_report_sha256": "1c39bc279c918a05c8b6d0c9bfda11717623ad3d6205f707c3f6e781e3391ce7",
+        "native_comparison_sha256": "02e51a571e19bde22719a8c5d991c3ed02da5f010291ae5f5e8b03537c5a9be7",
+        "source_profile_sha256": "55286d93c6bb17828b45c24cc4ab2f72a8511951611960feefe72169cd60cbc8",
+        "explicit_review_renderer_sha256": "f9ae30ece562cd1c9b27136eacf032086d3040b12aa1c93e290eb265bf94b1a4",
+        "native_source_pages": [
+            "9128e435dc246da38a10a99864b846860cc8909152c751c633690855e90091bd"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

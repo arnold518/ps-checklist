@@ -1,0 +1,95 @@
+{
+    "schema_version": 1,
+    "problem_id": "a8767bbf-d041-4a49-a426-6586db1fbdeb",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://hsin.hr/ceoi2006/tasks/solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ba58e5a0-bb9a-59fb-93d0-52644f5a7694",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        526.4591064453125
+                    ]
+                }
+            ]
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+        "publication_original": {
+            "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+            "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+        },
+        "publication_context": {
+            "kind": "organizer-solution-notes",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=17234&type=statement",
+            "statement_sha256": "ed6f6b2fa1e2f62e6a070a7df6e9a1c1f4e85ce82911d56efcb254847db2a658"
+        },
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/a8767bbf-d041-4a49-a426-6586db1fbdeb/editorial.json",
+            "sha256": "5bf1659af873c8c63bbe47b6cd30ecd092c74daedb2fc44dbd6e92264c8a8fde"
+        }
+    },
+    "pdf_sha256": "7d297bef70b241f801fa5fc4634c99bd5396b9617c343996bfe7d11e63e81443",
+    "markdown_sha256": "9e6dd2687fb20b61f92f96d8868b9bf45bf38cba73bc4bc4877105867d54a829",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "resources": [
+        {
+            "kind": "native_attachment",
+            "role": "solution-code",
+            "required": false,
+            "sha256": "40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac",
+            "path": "../attachments/40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac.zip",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/solutions.zip",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/solutions.zip",
+                "sha256": "40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/solutions.zip.json",
+                "sha256": "d359ce4486fc2245e61af74a79b84a7008caefc14b6cd0f042912c31a39e3c96"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/solutions.zip",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            },
+            "selected_members": [
+                "antenna.cpp"
+            ]
+        }
+    ],
+    "issues": [],
+    "review_notes": "Official CEOI2006 Scientific committee solution, retaining original title/byline/abstract and target section only. Native text/punctuation match in order under NFKC and layout whitespace normalization; only physical page-number footers omitted. All original variables, mathematical operators, sub/superscripts, pseudocode line numbering and control structure retained. Original attachments appendix is separate archive navigation. Full source PDF and original six-C++ source ZIP retained; selected member identifies this task. This is source fidelity review, not independent acceptance or algorithm correctness certification. Visual comparison identified the original geometric overline on segment CA; explicit inline overline styling restores that native mathematical notation without changing source text. Both final actual Chromium screenshots and the full native source pages were visually reviewed. Original formulas, all sub/superscripts, every numbered pseudocode line/control block, all explanatory paragraphs, scientific committee credits and native source archive link are complete. Geometry segment overline restored where present. Staged source-complete Markdown has not yet been integrated globally."
+}

@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "problem_id": "c0191ba0-bbed-4f7f-a306-59da85fc4896",
+    "role": "statement",
+    "source": {
+        "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+        "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                12,
+                12
+            ],
+            "heading": "Problem J. Jungle Outpost"
+        }
+    },
+    "pdf_sha256": "ef819c53445b9dc59341569025271e2295a0b275ab1efdfd0a916da2ecc7cf4a",
+    "markdown_sha256": "1e9154d656c69c5338448f63a526cea65d513edde72743a62e52edd4b0ce85ad",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d51161f65d8b5f8c76dfb789d28902182f73197a310f0d70d046f41d84f43573.svg",
+            "sha256": "d51161f65d8b5f8c76dfb789d28902182f73197a310f0d70d046f41d84f43573",
+            "source_url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+            "locator": {
+                "page": 12,
+                "box": [
+                    60,
+                    225,
+                    530,
+                    390
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete before and after diagrams showing destroyed watchtowers",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All 13 complete-edition native pages and all 14 combined preview pages compared, including all 202 editable formulae, 18 editable sample cases and 8 native vector assets. Native wording and apparent source mistakes retained. A sample remains native vector artwork to preserve every visible space marker. G outer table border crop expanded and rechecked; K legend excludes preceding-line glyph bounds. Initial and corrected receipts retained. Approval is source-bound to this staged alternate edition; it does not change global source selection."
+}

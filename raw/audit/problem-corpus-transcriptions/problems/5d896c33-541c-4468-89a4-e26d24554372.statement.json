@@ -1,0 +1,111 @@
+{
+    "schema_version": 1,
+    "problem_id": "5d896c33-541c-4468-89a4-e26d24554372",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17440&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "567e06ba-8a5b-4a21-b3ac-f43ae0a14aad",
+        "source_sha256": "54a100ba1bfb7163a90ce7f2ab0df708b1c6e34619638f186088ae3755d8e6f8",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "95872bbb-c0cc-5f27-83dd-dd10c79e72d2",
+        "locator": null
+    },
+    "pdf_sha256": "54a100ba1bfb7163a90ce7f2ab0df708b1c6e34619638f186088ae3755d8e6f8",
+    "markdown_sha256": "82574cb4dd98229c806342b0b2f6d24b6e1d75a35136d1d775e63937201769ff",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6.jpeg",
+            "sha256": "687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6",
+            "source_url": "https://qoj.ac/download.php?id=17440&type=statement",
+            "source_sha256": "54a100ba1bfb7163a90ce7f2ab0df708b1c6e34619638f186088ae3755d8e6f8",
+            "locator": {
+                "page": 1,
+                "box": [
+                    273.3599853515625,
+                    38.91999053955078,
+                    340.79998779296875,
+                    91.239990234375
+                ],
+                "archive_member": null,
+                "xref": 9
+            },
+            "alt": "BOI 2005 Pasvalys event logo",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c251aed4b634146745151a17fa3b7bc6b973911fd2d70fd1a5260568a666a842.png",
+            "sha256": "c251aed4b634146745151a17fa3b7bc6b973911fd2d70fd1a5260568a666a842",
+            "source_url": "https://qoj.ac/download.php?id=17440&type=statement",
+            "source_sha256": "54a100ba1bfb7163a90ce7f2ab0df708b1c6e34619638f186088ae3755d8e6f8",
+            "locator": {
+                "page": 1,
+                "box": [
+                    162.9600067138672,
+                    169.239990234375,
+                    450.96002197265625,
+                    298.1199951171875
+                ],
+                "archive_member": null,
+                "xref": 10
+            },
+            "alt": "Complete triangular maze with black/white circles and original coordinate labels",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6.jpeg",
+            "sha256": "687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6",
+            "source_url": "https://qoj.ac/download.php?id=17440&type=statement",
+            "source_sha256": "54a100ba1bfb7163a90ce7f2ab0df708b1c6e34619638f186088ae3755d8e6f8",
+            "locator": {
+                "page": 2,
+                "box": [
+                    273.3599853515625,
+                    38.91999053955078,
+                    340.79998779296875,
+                    91.239990234375
+                ],
+                "archive_member": null,
+                "xref": 9
+            },
+            "alt": "BOI 2005 Pasvalys event logo",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/911bb89a5a4b2c767e56329bf9d21374dccec096c3442806cde5507689c0a381.jpeg",
+            "sha256": "911bb89a5a4b2c767e56329bf9d21374dccec096c3442806cde5507689c0a381",
+            "source_url": "https://qoj.ac/download.php?id=17440&type=statement",
+            "source_sha256": "54a100ba1bfb7163a90ce7f2ab0df708b1c6e34619638f186088ae3755d8e6f8",
+            "locator": {
+                "page": 2,
+                "box": [
+                    293.760009765625,
+                    364.1199951171875,
+                    419.760009765625,
+                    434.20001220703125
+                ],
+                "archive_member": null,
+                "xref": 23
+            },
+            "alt": "Complete sample triangular maze and red directed shortest-path arrows",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and current rendered bodies were reviewed. Preserve every source word/punctuation, original case, publication/date/language/version/folio blocks, bold/italic/monospace styles, variable/index scope, ordinal superscripts, sample columns and remaining PDF spaces, full comments/routes, figures, scoring and constraints. Original PDF bytes remain unchanged. Source-specific Symbol and Wingdings glyphs and the overprinted not-equal relation are visually checked and mapped only with their original fonts/geometry. Camp keeps all three altitude-map panels, original shading/bold numbers and captions, location (3,2) in the illustration versus (3,1) in the sample, and all characteristic flags. Maze keeps alternate-circle/first-move rules, coordinate indices and bounds, exact n/w/b notation, both full route sequences and their original example illustrations. Senior Postmen keeps every graph rule, guarantee, arbitrary valid solution, starting junction printed once, all three graph panels, 38/17/45 subtask weights, 0.5-second and 256-MB limits. Native image bytes and color/alpha samples are exact; complete vector regions retain original pixels, labels and stroke extents. No source error is silently corrected and no universal-body rewrite is introduced."
+}

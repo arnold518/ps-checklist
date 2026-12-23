@@ -1,0 +1,183 @@
+{
+    "schema_version": 1,
+    "problem_id": "fdca1a94-2f34-479a-a519-951cc5efc3c3",
+    "role": "statement",
+    "status": "ready",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17237&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4204747d-c098-4516-8a12-82dff43674be",
+        "source_sha256": "4a7313c375f9352d445611a26e33413b93004a86fd066ff273ee862531765058",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "07749be3-dc3e-5d57-8ca0-dd37183d99a7",
+        "locator": null
+    },
+    "pdf_sha256": "4a7313c375f9352d445611a26e33413b93004a86fd066ff273ee862531765058",
+    "markdown_sha256": "1c8b1a6cc725533dd04ed1e3dff0aeb87365f6d51e20ab56a280c20339414168",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0a5405f34c29ff7eee7d8c5d274362e17043b35ad7d78f9c70528d0b9e8e282d.png",
+            "sha256": "0a5405f34c29ff7eee7d8c5d274362e17043b35ad7d78f9c70528d0b9e8e282d",
+            "source_url": "https://qoj.ac/download.php?id=17237&type=statement",
+            "source_sha256": "4a7313c375f9352d445611a26e33413b93004a86fd066ff273ee862531765058",
+            "locator": {
+                "page": 1,
+                "box": [
+                    57.05999755859375,
+                    42.53965759277344,
+                    199.13999938964844,
+                    87.899658203125
+                ],
+                "archive_member": null,
+                "xref": 44
+            },
+            "alt": "CEOI logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d1923499afd10a601471d3b2c747c5c60d14a62d03d2c4953a99376195b4c635.svg",
+            "sha256": "d1923499afd10a601471d3b2c747c5c60d14a62d03d2c4953a99376195b4c635",
+            "source_url": "https://qoj.ac/download.php?id=17237&type=statement",
+            "source_sha256": "4a7313c375f9352d445611a26e33413b93004a86fd066ff273ee862531765058",
+            "locator": {
+                "page": 1,
+                "box": [
+                    188.74000549316406,
+                    500.4002380371094,
+                    264.71649169921875,
+                    658.4492797851562
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The starting Connect board.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/85d31131c0343a9103ccf817dc1302a6cbf8ef382aa4d00517b5473ccf6b2d71.svg",
+            "sha256": "85d31131c0343a9103ccf817dc1302a6cbf8ef382aa4d00517b5473ccf6b2d71",
+            "source_url": "https://qoj.ac/download.php?id=17237&type=statement",
+            "source_sha256": "4a7313c375f9352d445611a26e33413b93004a86fd066ff273ee862531765058",
+            "locator": {
+                "page": 1,
+                "box": [
+                    330.5198669433594,
+                    500.3962097167969,
+                    406.49615478515625,
+                    658.4452514648438
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A completed Connect game.",
+            "vector_copy_version": 1
+        }
+    ],
+    "resources": [
+        {
+            "kind": "native_attachment",
+            "role": "test-data",
+            "required": false,
+            "sha256": "91148bfd9baa90dbe632c1783555c2f1ff8a61a84a817a2543d625d60964a1c7",
+            "path": "../attachments/91148bfd9baa90dbe632c1783555c2f1ff8a61a84a817a2543d625d60964a1c7.zip",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/day2/connect_test.zip",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/connect_test.zip",
+                "sha256": "91148bfd9baa90dbe632c1783555c2f1ff8a61a84a817a2543d625d60964a1c7"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/connect_test.zip.json",
+                "sha256": "e503501018f4e3dcc16c92f7b101c8a3ebc78f554f14b8ff5e244804ff5b2c5b"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/day2/connect_test.zip",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            },
+            "selected_members": [
+                "check.cpp",
+                "connect.in.1",
+                "connect.in.10",
+                "connect.in.11",
+                "connect.in.12",
+                "connect.in.13",
+                "connect.in.14",
+                "connect.in.15",
+                "connect.in.16",
+                "connect.in.17",
+                "connect.in.18",
+                "connect.in.19",
+                "connect.in.2",
+                "connect.in.20",
+                "connect.in.3",
+                "connect.in.4",
+                "connect.in.5",
+                "connect.in.6",
+                "connect.in.7",
+                "connect.in.8",
+                "connect.in.9",
+                "connect.out.1",
+                "connect.out.10",
+                "connect.out.11",
+                "connect.out.12",
+                "connect.out.13",
+                "connect.out.14",
+                "connect.out.15",
+                "connect.out.16",
+                "connect.out.17",
+                "connect.out.18",
+                "connect.out.19",
+                "connect.out.2",
+                "connect.out.20",
+                "connect.out.3",
+                "connect.out.4",
+                "connect.out.5",
+                "connect.out.6",
+                "connect.out.7",
+                "connect.out.8",
+                "connect.out.9"
+            ]
+        },
+        {
+            "kind": "native_attachment",
+            "role": "contest-overview",
+            "required": false,
+            "sha256": "1efa903893a7d9b2d8109c677a46c1fc827ef7765c2b3d0d271aa89ca29c1710",
+            "path": "../attachments/1efa903893a7d9b2d8109c677a46c1fc827ef7765c2b3d0d271aa89ca29c1710.pdf",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/day2/overview.pdf",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/overview.pdf",
+                "sha256": "1efa903893a7d9b2d8109c677a46c1fc827ef7765c2b3d0d271aa89ca29c1710"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/overview.pdf.json",
+                "sha256": "0c571a476c443aac8724e57625184d79ecceefb29ed623c6b03aa874456d6721"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/day2/overview.pdf",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            }
+        }
+    ],
+    "issues": [],
+    "review_notes": "Original official statement byte-identical to the existing archived QOJ PDF. Preserve native English, original limits/scoring/protocols, examples and source code. Physical repeated headers and table padding are layout; all code/sample interior spaces and blank rows are retained. Superscripts/subscripts explicitly represented. Original attachments appendix is separately identified archive navigation with exact native index labels. Full original PDFs and original attachment bytes retained. The two original vector board figures display at width228px for readable outlined glyphs, preserving their aspect ratio and exact retained SVG bytes. All actual Chromium Markdown screenshots were visually inspected in full: header/story, limits, output rules, complete grading/protocols, all examples and original image placements, code samples, and linked native attachments. Native source words and punctuation match in order after NFKC/layout whitespace/repeated header/native bullet normalization. All code/sample interior lines, indentation and blank rows are retained; display conversion omits only the terminal LF. This source-complete statement is staged and is not yet globally integrated. Two native vector board figures retain all34original glyph rows in reviewed SVGs, so the diagram text is not duplicated in prose. All four sample boards have the specified row counts and exact C-character widths, including internal blanks. Native historical gets(s) example and original minus-character spelling remain as published. All80% partial-credit conditions retained."
+}

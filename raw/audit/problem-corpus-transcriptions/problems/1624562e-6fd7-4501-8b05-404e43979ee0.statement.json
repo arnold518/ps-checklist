@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "1624562e-6fd7-4501-8b05-404e43979ee0",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "866eb98a3bc704f26803ebdbfea185aaad76c2fa4b63076b69f9bacf0ac571a3",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16966&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b6656154-4efc-4977-83bb-a2c7fd299748",
+        "source_sha256": "866eb98a3bc704f26803ebdbfea185aaad76c2fa4b63076b69f9bacf0ac571a3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": null
+    },
+    "markdown_sha256": "75aee1c846bfad9cb144b66f75526abaeb5f95d8ad35736a2dbaf23c394ac4eb",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a.jpeg",
+            "sha256": "fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a",
+            "source_url": "https://qoj.ac/download.php?id=16966&type=statement",
+            "source_sha256": "866eb98a3bc704f26803ebdbfea185aaad76c2fa4b63076b69f9bacf0ac571a3",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    35.99996566772461,
+                    523.3599853515625,
+                    60.5999755859375
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 1",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323.jpeg",
+            "sha256": "cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323",
+            "source_url": "https://qoj.ac/download.php?id=16966&type=statement",
+            "source_sha256": "866eb98a3bc704f26803ebdbfea185aaad76c2fa4b63076b69f9bacf0ac571a3",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    60.60002517700195,
+                    523.3599853515625,
+                    85.1400146484375
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 2",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b26d4d5ae2b859d92aec532b6ee95b3545e1a808fefe04d159bfd4e142c18e58.png",
+            "sha256": "b26d4d5ae2b859d92aec532b6ee95b3545e1a808fefe04d159bfd4e142c18e58",
+            "source_url": "https://qoj.ac/download.php?id=16966&type=statement",
+            "source_sha256": "866eb98a3bc704f26803ebdbfea185aaad76c2fa4b63076b69f9bacf0ac571a3",
+            "locator": {
+                "page": 1,
+                "box": [
+                    98.4,
+                    241.0,
+                    495.6,
+                    365.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1: Circuit with 2 gates. Figure 2: Circuit with 4 gates. Complete original side-by-side circuit diagrams, labels, gates and captions."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and browser pages reviewed. All body wording, publication header tiles, titles, input filenames, mathematical bounds/indices, explanations, native illustrations and captions, paired samples and literal whitespace retained. Every nonspace glyph is independently covered once, either in editable text or in the complete composite circuit figure. Font emphasis and all 46 native script positions are checked. Original link annotations remain recorded and back-reference the exact retained source PDF pages. All original encoded image components and compressed streams remain retained. The complete circuit composition retains all 27 tiny embedded image placements, native vectors, labels and both printed captions as one checked source-region illustration."
+}

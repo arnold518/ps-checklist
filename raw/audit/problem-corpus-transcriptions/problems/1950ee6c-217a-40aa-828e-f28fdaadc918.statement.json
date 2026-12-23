@@ -1,0 +1,100 @@
+{
+    "schema_version": 1,
+    "problem_id": "1950ee6c-217a-40aa-828e-f28fdaadc918",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11786&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "78fb567f-139c-4bd2-a9e8-dcbe49c332a8",
+        "source_sha256": "de298d57991994d36d9ade8e790424fca52aefb6b046bb6f7d7cde8d7fb31a25",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": null
+    },
+    "pdf_sha256": "de298d57991994d36d9ade8e790424fca52aefb6b046bb6f7d7cde8d7fb31a25",
+    "markdown_sha256": "4880d76520b9a2b359af9593eb3530ee3776cdfb5329253b537303b0fcd1ec98",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6a723817fbe7bba13b6488996a771c18a3a9817164a31df760a08d8b5c9da5f0.svg",
+            "sha256": "6a723817fbe7bba13b6488996a771c18a3a9817164a31df760a08d8b5c9da5f0",
+            "source_url": "https://qoj.ac/download.php?id=11786&type=statement",
+            "source_sha256": "de298d57991994d36d9ade8e790424fca52aefb6b046bb6f7d7cde8d7fb31a25",
+            "locator": {
+                "page": 1,
+                "box": [
+                    143,
+                    181,
+                    245,
+                    265
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The first box-net example",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8d7528d1deb04367bf5eede68e871787960152a9edecee763e5208e19082ec83.svg",
+            "sha256": "8d7528d1deb04367bf5eede68e871787960152a9edecee763e5208e19082ec83",
+            "source_url": "https://qoj.ac/download.php?id=11786&type=statement",
+            "source_sha256": "de298d57991994d36d9ade8e790424fca52aefb6b046bb6f7d7cde8d7fb31a25",
+            "locator": {
+                "page": 1,
+                "box": [
+                    296,
+                    201,
+                    496,
+                    245
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The third box-net example",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/14b924da1597186148af45a205bab27c2944a39695df85025ba7c97638042064.svg",
+            "sha256": "14b924da1597186148af45a205bab27c2944a39695df85025ba7c97638042064",
+            "source_url": "https://qoj.ac/download.php?id=11786&type=statement",
+            "source_sha256": "de298d57991994d36d9ade8e790424fca52aefb6b046bb6f7d7cde8d7fb31a25",
+            "locator": {
+                "page": 1,
+                "box": [
+                    102,
+                    643,
+                    490,
+                    777
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All eleven distinct cube nets",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Reviewed the complete selected native PDF pages, deterministic official TeX conversion and all seventeen combined rendered preview pages. Checked all formulas and source styles visually; literal prose and all nineteen input/output sample cases also pass row/token comparison. Eleven explicitly bound native SVG figures pass word/vector/bitmap crop guards and visual review, including all eleven Box nets and full coordinate axes. Preserved source quirks: Hack nine-line listing without a return, percent operators, interactive query formats and limits, Connections singular Example and Laminar Family strikethrough and original F_k notation. Native source archive alone did not establish PDF edition equivalence. Conversion/rendering use no model calls; interactive AI development and review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "archive_sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+        "member": "archive/box/box.tex",
+        "member_sha256": "8ff17222cb6ed4a979fe431c1309e6e0c3d3248dc66cd2cd47e0ad6a191a2de9",
+        "converter_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+        "conversion_receipt": {
+            "path": "native-tex-drafts/B.json",
+            "sha256": "8fcf8e31345bcb88ce644b43351a4042b76aa40b54d72b6f5ea9c566c1b1f2c9"
+        },
+        "wording_comparison_sha256": "7a3ee8f9f76611197e4f2f913112c8ee8c06f705cf765a6f44a37d697ebc287b"
+    }
+}

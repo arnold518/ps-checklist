@@ -1,0 +1,68 @@
+{
+    "schema_version": 1,
+    "problem_id": "eff84b08-c9b5-4b7a-9f10-d08d5a59ee97",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2020/village.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "d5174f83df428b7ef7198ff8bee15376f93e842377ae7af3bb7867a71f8e7edd",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "1c6d92fc-c954-563b-ba26-90848df485ca",
+        "locator": {
+            "pages": [
+                1,
+                1
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2020/village.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/eff84b08-c9b5-4b7a-9f10-d08d5a59ee97/editorial.json",
+            "sha256": "aa3ce4850ebb5ffb423bf83d3cf13430851f783cf2532852841273a837953298"
+        },
+        "publication_context": {
+            "kind": "solution-notes",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=5706&type=statement",
+            "statement_sha256": "994ad2299f8e7fadce6cd70fba65ff11f5316e7ad22bced6d3043d95d616c497"
+        }
+    },
+    "pdf_sha256": "d5174f83df428b7ef7198ff8bee15376f93e842377ae7af3bb7867a71f8e7edd",
+    "markdown_sha256": "25f86d2adfbcfda45e1f96435c4c26a72e1358f00668de88d381019da87e3d83",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/51fcf9cac12e8151d17841230cea0ba8ea775e157655000723c7661ff4f6c822.png",
+            "sha256": "51fcf9cac12e8151d17841230cea0ba8ea775e157655000723c7661ff4f6c822",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2020/village.pdf",
+            "source_sha256": "d5174f83df428b7ef7198ff8bee15376f93e842377ae7af3bb7867a71f8e7edd",
+            "locator": {
+                "page": 1,
+                "box": [
+                    421,
+                    37,
+                    542,
+                    82
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2020 Latvia logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native and rendered physical pages are reviewed. Preserve publication headers, exact native statement versions and limits, complete task idea/solutions/tests/text credits with accents, source wording and printed mistakes, mathematical variables/indices/primes/operators, all seven sample pairs with independently verified visible monospace spacing, thirteen source-bound logo/diagram placements and their full provenance. Village retains both requested assignments and its 50-percent partial-credit/output-validity rule. Viruses retains nine underlined mutation replacements, the statement ell versus editorial l notation, all three numbered cases equations, printed zero initialization, derived G=102 discussion and Subtask 5-before-4 order. Graph retains the printed xval formula variables. Printed claculate, Lets and other source prose are not corrected. Every sample, subtask, grading rule, version, figure caption and folio is retained. Original statement PDFs and mirrored editorial PDFs remain byte-identical; repository hashes/index/task lineups and source anchors bind the analyses to the final problems. Official/community classification remains unknown because the original publisher bytes could not be fetched. Source-faithful sections are reviewed before any universal layout is applied."
+}

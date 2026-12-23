@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "77011d6f-f04b-4db9-96b3-5da777a0d704",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6091&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "072ddb11-2027-485e-8b49-d113253a6f97",
+        "source_sha256": "6a7964361e53396b170eb97f0cd9c0c49394cb59126c6a1280fc817cacb873a9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": null
+    },
+    "pdf_sha256": "6a7964361e53396b170eb97f0cd9c0c49394cb59126c6a1280fc817cacb873a9",
+    "markdown_sha256": "da6b5230c87a15f17e46e55af095313fa48389062f09392a64ff5dde0368a44b",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Both displayed sums retain their full limits and clear surrounding prose. All real/integer quantities, joy/unhappiness constraints, minus-one pair, 10^-8 error and both samples checked. All15 selected source pages and18 final MathJax preview pages inspected. Printed2014 context, file names, headings, source wording and errors retained; unprinted time field omitted. PDF ff ligature extraction issues are corrected only in comparison evidence.",
+    "source_render_review": {
+        "render_report_sha256": "1c39bc279c918a05c8b6d0c9bfda11717623ad3d6205f707c3f6e781e3391ce7",
+        "native_comparison_sha256": "02e51a571e19bde22719a8c5d991c3ed02da5f010291ae5f5e8b03537c5a9be7",
+        "source_profile_sha256": "55286d93c6bb17828b45c24cc4ab2f72a8511951611960feefe72169cd60cbc8",
+        "explicit_review_renderer_sha256": "f9ae30ece562cd1c9b27136eacf032086d3040b12aa1c93e290eb265bf94b1a4",
+        "native_source_pages": [
+            "dffda7161c353e2abe7a9954045f0687b3be5cd47fea15ba83fd52a68b0f3592"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

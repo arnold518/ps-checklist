@@ -1,0 +1,87 @@
+{
+    "schema_version": 1,
+    "problem_id": "dd360597-5112-4770-b535-f73d14673d92",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "b8bbc05f4f57d761a8b8f8d4a40132a099b0bcce518ac028c0b75eb0ef9fdf11",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=14601&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e3ab574d-1c91-4940-a4f0-79e005bfc675",
+        "source_sha256": "b8bbc05f4f57d761a8b8f8d4a40132a099b0bcce518ac028c0b75eb0ef9fdf11",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "60f6388a-665f-5ec2-b2e1-b4418ee93057",
+        "locator": null
+    },
+    "markdown_sha256": "8ae1b53d998788e9da7253bdec312ffc9bf27d78c837e96c853b69e0871ea8f9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01.png",
+            "sha256": "6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01",
+            "source_url": "https://qoj.ac/download.php?id=14601&type=statement",
+            "source_sha256": "b8bbc05f4f57d761a8b8f8d4a40132a099b0bcce518ac028c0b75eb0ef9fdf11",
+            "locator": {
+                "page": 1,
+                "box": [
+                    87.84986877441406,
+                    25.189804077148438,
+                    508.11419677734375,
+                    73.71440887451172
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2025 ICPC World Finals Baku publication header, foundation logo, event dates and ADA University host credit"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6388db8247d10e66aea58ccd11cfe65a51bc7e387bb7c48df4ac5eca391b54eb.png",
+            "sha256": "6388db8247d10e66aea58ccd11cfe65a51bc7e387bb7c48df4ac5eca391b54eb",
+            "source_url": "https://qoj.ac/download.php?id=14601&type=statement",
+            "source_sha256": "b8bbc05f4f57d761a8b8f8d4a40132a099b0bcce518ac028c0b75eb0ef9fdf11",
+            "locator": {
+                "page": 1,
+                "box": [
+                    118,
+                    369,
+                    478,
+                    527
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original before/after skew-heap insertion diagrams with all integer node labels, child links and blue/red highlighting"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01.png",
+            "sha256": "6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01",
+            "source_url": "https://qoj.ac/download.php?id=14601&type=statement",
+            "source_sha256": "b8bbc05f4f57d761a8b8f8d4a40132a099b0bcce518ac028c0b75eb0ef9fdf11",
+            "locator": {
+                "page": 2,
+                "box": [
+                    87.84986877441406,
+                    25.189804077148438,
+                    508.11419677734375,
+                    73.71440887451172
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2025 ICPC World Finals Baku publication header, foundation logo, event dates and ADA University host credit"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete original source and browser pages visually compared. Original publication headers, English title, problem letter, time limit, complete body wording, mathematical bounds and indices, input/output or interaction requirements, full literal samples, explanations, captions and copyright footers are retained. All 28,064 printed source glyph records and seven extracted nonpainting semantic replacements are independently accounted across the batch. Prose, math scripts, captions and samples remain editable; 138 original diagram glyphs remain inside complete source-region figures. All 92 editable scripts retain checked offsets. Every one of 4,037 native drawings is represented, including 400 editable border/fill objects for sample tables and dialogue boxes. All 38 original image placements have preserved native components: 17 inline images, 21 xref placements and 19 separate alpha masks. The six directly copied image placements preserve exact original files or native unassociated color and alpha samples. Six complete illustrations and 23 headers are checked against fresh original source-region renders; original vector PDFs and compressed component/content streams remain archived. Catalog identities, judge/download IDs, original wording, emphasis, colors, language and source version are preserved."
+}

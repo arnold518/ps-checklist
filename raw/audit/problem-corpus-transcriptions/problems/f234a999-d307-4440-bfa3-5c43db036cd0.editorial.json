@@ -1,0 +1,66 @@
+{
+    "schema_version": 1,
+    "problem_id": "f234a999-d307-4440-bfa3-5c43db036cd0",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec19d474-b106-4b2c-8472-cd127b793833",
+        "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "aa763e22-6312-5e80-824c-745848259c98",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        562.81
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        225.6,
+                        595.2760009765625,
+                        602.15
+                    ]
+                }
+            ],
+            "heading": "Problem B: Comma Sprinkler"
+        }
+    },
+    "pdf_sha256": "e82d2206085ff6361e740657224565e79a5293b57aa8a679078373115debd519",
+    "markdown_sha256": "046a6774f64c322447998d121855d65f0fa431306018b1a0443f8dd10600a8f5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All 13 native source pages were actually read, with four magnified detail crops. All 18 current rendered Markdown tiles were actually read and compared, covering 377 math expressions and all five native asset placements. Original dense math pages 3, 4, 5, 6 and 10 were also reopened during the final comparison. Eleven existing PDF excerpts independently match 32 native regions in glyph/text identity and RGB at three scales, with geometry within 0.001 point; their bytes were not regenerated. Both original bitmap components preserve decoded RGB/alpha and encoded streams, and SVG placements preserve their native rotation. Every task retains the entire shared native title, explicit unofficial disclaimer, authors/contact, summary, statistics and solution-size caveat. Community classification follows the printed disclaimer. The complete beginning/end graph, connected-component/BFS reconstruction and exact comma-heavy closing sentence are preserved. Native PDF pagination remains in the PDFs. Markdown typography is not PDF pixel identity. Source fidelity does not certify algorithm correctness. Existing statements, PDF payloads and root task-mode metadata stay unchanged.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            2
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 17,
+        "native_image_placements": 0,
+        "native_inline_glyphs": 0,
+        "source_wording_math_credits_and_inconsistencies_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

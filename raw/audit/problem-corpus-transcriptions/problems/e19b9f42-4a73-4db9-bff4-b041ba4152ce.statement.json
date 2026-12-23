@@ -1,0 +1,90 @@
+{
+    "schema_version": 1,
+    "problem_id": "e19b9f42-4a73-4db9-bff4-b041ba4152ce",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8711&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "09ace01c-2eb7-4ac1-8b9c-49effc67c8ed",
+        "source_sha256": "014a9815ffe5bb76ceb67d68d4366e627b814afd4167c3f9c2a9bc255d00d35a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5e9247eb-c8a8-5b64-8b0a-b8e03afb832d",
+        "locator": null
+    },
+    "pdf_sha256": "014a9815ffe5bb76ceb67d68d4366e627b814afd4167c3f9c2a9bc255d00d35a",
+    "markdown_sha256": "501f16e6bbda3458365aa5ed7f261d082ebae489c6f847eafe121175ec0bafab",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c6dab3b8a4040542defbf28cef8150a0666d6347637b1c2763bcefb469ba769c.png",
+            "sha256": "c6dab3b8a4040542defbf28cef8150a0666d6347637b1c2763bcefb469ba769c",
+            "source_url": "https://qoj.ac/download.php?id=8711&type=statement",
+            "source_sha256": "014a9815ffe5bb76ceb67d68d4366e627b814afd4167c3f9c2a9bc255d00d35a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    52,
+                    54,
+                    105,
+                    106
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI Lithuania 2024 logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/585593e2380bc7e38190e950d627713a4ce779a938484b3d4bc5c729e359c136.png",
+            "sha256": "585593e2380bc7e38190e950d627713a4ce779a938484b3d4bc5c729e359c136",
+            "source_url": "https://qoj.ac/download.php?id=8711&type=statement",
+            "source_sha256": "014a9815ffe5bb76ceb67d68d4366e627b814afd4167c3f9c2a9bc255d00d35a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    212.83689880371094,
+                    397.6369323730469,
+                    475.067626953125,
+                    701.0753173828125
+                ],
+                "archive_member": null,
+                "xref": 17
+            },
+            "alt": "Cathedral example covering, including axes, coordinates, vertices, hatched tiles and the vertical boundary"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2cb4a75d1cd95902399b5e46f665949a6dc6d4b0ea6c071fe878f374c04e0c64.png",
+            "sha256": "2cb4a75d1cd95902399b5e46f665949a6dc6d4b0ea6c071fe878f374c04e0c64",
+            "source_url": "https://qoj.ac/download.php?id=8711&type=statement",
+            "source_sha256": "014a9815ffe5bb76ceb67d68d4366e627b814afd4167c3f9c2a9bc255d00d35a",
+            "locator": {
+                "page": 3,
+                "box": [
+                    175.37539672851562,
+                    180.36000061035156,
+                    512.5291748046875,
+                    431.352294921875
+                ],
+                "archive_member": null,
+                "xref": 24
+            },
+            "alt": "Cathedral example covering, including axes, coordinates, vertices, hatched tiles and the vertical boundary"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed every native English (HSC) BOI 2024 statement page and all rendered content. Preserved exact wording, source spelling, variable case, mathematical bounds/exponents, sample explanations, scoring, emphasis and publication context. Native glyphs were independently assigned to geometric baselines and x positions to reconstruct delayed KaTeX subscripts and exponents. All prose, math identifiers/numbers and operator counts match. Every formula typesets without MathML errors. Each subtask cell and sample explanation is checked independently against its physical source cell. Sample input/output preserves all visible monospace rows/columns and remaining source whitespace; zero-advance PDF spacing glyphs overlapping the first digit are recorded without shifting visible columns. Original embedded images retain their original pixels; complete vector-region renders preserve the logo and Portal grids, coordinates, arrows, legend and captions. All figures retain exact native bounds, page, xref if embedded, source URL and hashes; vector crops have white margins and cut no native glyph. Original PDFs remain retained. The separate contest packets are not claimed equivalent: their text matches but the existing strict full-page image comparison fails."
+}

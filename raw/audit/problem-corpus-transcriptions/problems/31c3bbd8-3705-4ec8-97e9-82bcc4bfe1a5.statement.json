@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "31c3bbd8-3705-4ec8-97e9-82bcc4bfe1a5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16941&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d9a71ecd-bc9a-476c-b096-e67b625a83f5",
+        "source_sha256": "6a0e900bae2df64ed278cb0b82ac93be6fb775660d7d9739bf7eb26e6e02f093",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "668aa3e2-5396-507f-9bc2-9a0bec3c29f2",
+        "locator": null
+    },
+    "pdf_sha256": "6a0e900bae2df64ed278cb0b82ac93be6fb775660d7d9739bf7eb26e6e02f093",
+    "markdown_sha256": "a76bd9721ba3e0d418a6e189c6bf5685c840703a87e7d2244b180b3b2ef4eac0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3ac0b5f1c2d0f011bad5f4dec394f63f3def9ae9223e5d9da7f3a9b8ccdeaa39.svg",
+            "sha256": "3ac0b5f1c2d0f011bad5f4dec394f63f3def9ae9223e5d9da7f3a9b8ccdeaa39",
+            "source_url": "https://qoj.ac/download.php?id=16941&type=statement",
+            "source_sha256": "6a0e900bae2df64ed278cb0b82ac93be6fb775660d7d9739bf7eb26e6e02f093",
+            "locator": {
+                "page": 1,
+                "box": [
+                    455,
+                    35,
+                    503,
+                    95
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original BOI 2008 Gdynia event logo, with its native gray color profile.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. Both source pages and both current tiles actually compared: entire drawer/pair/minimization narrative, allthreeTaskbullets, n20/counts10power8/subtask40percentn4/count10 constraints, separate outputcounts/minimalsum/nonuniqueness, exactsample4/0 7 1 6/1 5 0 6 ->2/8; statement32MB/4s kept independent from editorial64MB/10power9. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

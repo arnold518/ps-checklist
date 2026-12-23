@@ -1,0 +1,87 @@
+{
+    "schema_version": 1,
+    "problem_id": "e786cd67-7849-470a-820f-a50d2a301465",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15586&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "02c9fa28-6441-4ddb-a69d-e7922b7b93d8",
+        "source_sha256": "08dab17a8f42797bc2aaf82bd395ca2cd108a325c1bb09ff47612d0b911d02ea",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a4a97f73-33f5-5032-989e-dc19f2098e08",
+        "locator": null
+    },
+    "pdf_sha256": "08dab17a8f42797bc2aaf82bd395ca2cd108a325c1bb09ff47612d0b911d02ea",
+    "markdown_sha256": "4fedd869d19b6ef4ec076fb6186d03c525c6e76dc51a752ba77a94dfcf63e4a0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0bb21ec5c4bedd3755fd91342751dd6bb17adc32f07a03b4994c3f830a5eb105.png",
+            "sha256": "0bb21ec5c4bedd3755fd91342751dd6bb17adc32f07a03b4994c3f830a5eb105",
+            "source_url": "https://qoj.ac/download.php?id=15586&type=statement",
+            "source_sha256": "08dab17a8f42797bc2aaf82bd395ca2cd108a325c1bb09ff47612d0b911d02ea",
+            "locator": {
+                "page": 1,
+                "box": [
+                    80,
+                    416,
+                    362,
+                    546
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The current string and the results of x, h and fi, retaining the original boxed cursor positions and explanatory text."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1.png",
+            "sha256": "097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1",
+            "source_url": "https://qoj.ac/download.php?id=15586&type=statement",
+            "source_sha256": "08dab17a8f42797bc2aaf82bd395ca2cd108a325c1bb09ff47612d0b911d02ea",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1.png",
+            "sha256": "097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1",
+            "source_url": "https://qoj.ac/download.php?id=15586&type=statement",
+            "source_sha256": "08dab17a8f42797bc2aaf82bd395ca2cd108a325c1bb09ff47612d0b911d02ea",
+            "locator": {
+                "page": 2,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed all eleven original BOI 2013 statement pages. Preserved all source prose, operation rules, guarantees, mathematical bounds, score values, sample-cell pairings, publication headers and limits. Native CMSY glyphs are decoded by their visible appearance, including ≤ and the two ∞ glyphs in Brunhilda; the literal output token oo remains two lowercase letters. Each header cell matches its original PDF column. Every sample character, space and row is checked on the original monospaced glyph grid. All formulas type-set as MathML without errors. Original bitmap diagrams retain their native pixels; vector artwork and the complete Vim cursor panel retain their exact page regions and boxed positions. The complete native cursor example panel retains all five frame outlines, all four strings, the empty-frame key and command-result labels. Preserved the first/last-letter input guarantee, the prohibition on deleting the last character or using fe, all subtask limits, the exact optimal command string and the printed May date."
+}

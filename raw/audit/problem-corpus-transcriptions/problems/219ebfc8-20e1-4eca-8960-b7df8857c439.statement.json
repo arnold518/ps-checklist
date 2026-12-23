@@ -1,0 +1,68 @@
+{
+    "schema_version": 1,
+    "problem_id": "219ebfc8-20e1-4eca-8960-b7df8857c439",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5392&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f65b49ff-b0c6-4105-afca-9b8bb50ce941",
+        "source_sha256": "90bd9e5d231a89d926b2dc0f3a156af7cf83ba71f286d665f19a85cfbadc94da",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": null
+    },
+    "pdf_sha256": "90bd9e5d231a89d926b2dc0f3a156af7cf83ba71f286d665f19a85cfbadc94da",
+    "markdown_sha256": "4a90aebffc593015d0492f8f3837d77dd961275e517f3268ef77beb99f97de0d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4413b2ff0f1d4cf85ffed30bab603cef529b3d65312f89590d80cc7c3bc6eaf1.png",
+            "sha256": "4413b2ff0f1d4cf85ffed30bab603cef529b3d65312f89590d80cc7c3bc6eaf1",
+            "source_url": "https://qoj.ac/download.php?id=5392&type=statement",
+            "source_sha256": "90bd9e5d231a89d926b2dc0f3a156af7cf83ba71f286d665f19a85cfbadc94da",
+            "locator": {
+                "page": 1,
+                "box": [
+                    309.6629943847656,
+                    360.6889953613281,
+                    488.91302490234375,
+                    431.9389953613281
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original first graph with all four labels and edges"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4fb478281f69356481758a8d77aa3968c5e93d7c7ead6c31d8f4c0e4e721d14d.png",
+            "sha256": "4fb478281f69356481758a8d77aa3968c5e93d7c7ead6c31d8f4c0e4e721d14d",
+            "source_url": "https://qoj.ac/download.php?id=5392&type=statement",
+            "source_sha256": "90bd9e5d231a89d926b2dc0f3a156af7cf83ba71f286d665f19a85cfbadc94da",
+            "locator": {
+                "page": 1,
+                "box": [
+                    276.3970031738281,
+                    453.8809814453125,
+                    523.14697265625,
+                    525.1309814453125
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original second graph with all seven labels and ten edges"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native pages and rendered pages reviewed. Preserve every source word, punctuation, original heading, publication/date/folio, time limit, italic/monospace styling, variable/index scope, formulas, sample columns and literal spaces, figures and notes. Original PDFs remain unchanged. Source font and position data preserve editable math, nested scripts and composed not-equal relations. Complete vector regions preserve original pixels, labels and stroke extents. Cactus Search retains the complete interactive protocol, query limit, all n rounds, flush instruction and aligned example with presentation-only empty lines. Fractions retains all three system rows, fraction orientation and summation limits. JS Minification retains lexical/longest-token and renaming rules and exact source code spacing. Minegraphed retains all movement rules, reachability requirement, layer order and blank lines. Harder Satisfiability retains all seven printed overbars, the printed s_i existential-quantifier wording, XOR expression and the inconsistent choices/explanations in its notes, without correcting source mistakes."
+}

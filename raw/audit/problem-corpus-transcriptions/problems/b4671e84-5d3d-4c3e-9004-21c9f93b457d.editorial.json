@@ -1,0 +1,140 @@
+{
+    "schema_version": 1,
+    "problem_id": "b4671e84-5d3d-4c3e-9004-21c9f93b457d",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "pdf_sha256": "40ae110065ebd67b4fc340c6a22a7e820c337aa2f91dfd3fb35ae367d8474964",
+    "source": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/data.cms.ioi-jp.org/open-2024/library3/2024-open-library3-sol-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "960e30ef-583a-42c9-9eb0-ff03db974422",
+        "source_sha256": "40ae110065ebd67b4fc340c6a22a7e820c337aa2f91dfd3fb35ae367d8474964",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "157d052f-e233-5ac9-ad75-c78cbff6b392",
+        "locator": null
+    },
+    "markdown_sha256": "402e2e89927e11b199f92e732b58019f4ebf9b7f61ceb9a5e173ee1a46048a65",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7377280e39bfe4ca8358e9b42697e0b30d34c6252ad6336b244686b1844f5eed.png",
+            "sha256": "7377280e39bfe4ca8358e9b42697e0b30d34c6252ad6336b244686b1844f5eed",
+            "source_url": "https://s3-ap-northeast-1.amazonaws.com/data.cms.ioi-jp.org/open-2024/library3/2024-open-library3-sol-en.pdf",
+            "source_sha256": "40ae110065ebd67b4fc340c6a22a7e820c337aa2f91dfd3fb35ae367d8474964",
+            "locator": {
+                "page": 1,
+                "box": [
+                    62,
+                    46,
+                    146,
+                    129
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original multicolored JOI publication logo with its nested letter squares, preserving the native clipping"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7377280e39bfe4ca8358e9b42697e0b30d34c6252ad6336b244686b1844f5eed.png",
+            "sha256": "7377280e39bfe4ca8358e9b42697e0b30d34c6252ad6336b244686b1844f5eed",
+            "source_url": "https://s3-ap-northeast-1.amazonaws.com/data.cms.ioi-jp.org/open-2024/library3/2024-open-library3-sol-en.pdf",
+            "source_sha256": "40ae110065ebd67b4fc340c6a22a7e820c337aa2f91dfd3fb35ae367d8474964",
+            "locator": {
+                "page": 2,
+                "box": [
+                    62,
+                    46,
+                    146,
+                    129
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original multicolored JOI publication logo with its nested letter squares, preserving the native clipping"
+        }
+    ],
+    "embedded_fonts": [
+        {
+            "source_font_xref": 13,
+            "native_font_name": "NimbusRomNo9L-Medi",
+            "source_font_program_sha256": "7aeb0ef9894acaf3f9975a36a7e090911750017a09507cd2d658ccf19d4ee9f2",
+            "embedded_browser_font_sha256": "1ee35cb710e0a247d3b8fb77c0477c0928fc1756d3875959774e0b0ad821e745",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 14,
+            "native_font_name": "rtxb",
+            "source_font_program_sha256": "f573399e1cf540d76f678cc2eee11471c69b8d345fe1df8bb6ceef5ac6b44943",
+            "embedded_browser_font_sha256": "de394c251079321821e48120788c0d471f686bb0cf34db224eb02643e4ed3656",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 15,
+            "native_font_name": "txbtt",
+            "source_font_program_sha256": "09ee7eef72b00ceaebc0a90ec6338d2717da7a4b25fc8aa5ef475601f7d82554",
+            "embedded_browser_font_sha256": "5b0370219467aab85e9be1fc933dc2ed579e0612448f391dcd8d9716cd04b671",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 16,
+            "native_font_name": "NimbusRomNo9L-Regu",
+            "source_font_program_sha256": "aa1efe9caa6f2a08e49449dcebd653f6d8aa4c4b9b6ef325bd18d6928b9a6b30",
+            "embedded_browser_font_sha256": "cc2735fbd5ab202b3b0cf0814988b408ab608d5e5ada5f95a818900a7152b6d6",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 17,
+            "native_font_name": "NimbusSanL-Regu",
+            "source_font_program_sha256": "dd93613c769b89887b7d65a3f96d4b3219501c2d2216c26d862c0c822e4aee6b",
+            "embedded_browser_font_sha256": "cfc41c73d8228ba37ab53d0836f1f978f1a0bf64a591e4c88bb5472933d9249e",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 18,
+            "native_font_name": "NimbusRomNo9L-ReguItal",
+            "source_font_program_sha256": "8854a22df3ade37a22f517d8d817ce3e627ecc6ab81d8fe504fad5d9215a45e6",
+            "embedded_browser_font_sha256": "46d5e4ed55e3a325589c7d5a950fd97692fd48fe30b503b71e67f3ac4ee656e0",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 19,
+            "native_font_name": "rtxmi",
+            "source_font_program_sha256": "3b0edf1d4a35d9d849ed89724b5189d6e2c2389371b697edf6db07e9b1cffa1b",
+            "embedded_browser_font_sha256": "09ed1a47cec7c4e0770a208c8bad422de9f0a7fd0eaa03cb260e1f3211ac84a4",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 20,
+            "native_font_name": "txsy",
+            "source_font_program_sha256": "bf2dcf3f3754818b1cdaeed4b2fc8f0660eeeaef2c201a39253ebee42d0aab84",
+            "embedded_browser_font_sha256": "0a14bf042e9c1b6a383a34d85d3c2959fc640cd12e6b6a7eb1603e288172f0bf",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 21,
+            "native_font_name": "rtxr",
+            "source_font_program_sha256": "070350c6f4bf4e827984d6f119c0179504ae30c8233396ab0448df42b284f0a0",
+            "embedded_browser_font_sha256": "f663a04950cad5fd6177c67216d95030bef1481536d6c751bdadc83255311c6a",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 26,
+            "native_font_name": "IPAexMincho",
+            "source_font_program_sha256": "3b44d07f6cd6f2f0159edcb5dba419cb2fb705cc1a7cd3b2a85b16f38b66edfa",
+            "embedded_browser_font_sha256": "1ed10afa598d0b8b463dbe41ad0aea545c134ba999b774d29ccdcb641f1011db",
+            "native_glyph_outlines_independently_checked": true
+        }
+    ],
+    "issues": [],
+    "review_notes": "All original PDF and current browser pages visually compared. All original wording, paragraph order, headings, complete algorithm descriptions, proof arguments, complexity formulas, mathematical indices, nested scripts, notation, emphasis, monospaced tokens, source-language punctuation, publication headers and footers are retained. Across the four-editorial batch, all 17021 native nonspace glyphs remain editable. Every source span, literal space and native character origin is independently checked. Thirty-nine original native font programs are retained; self-contained browser wrappers preserve independently checked source glyph outlines and Unicode-to-glyph bindings. All 201 small mathematical glyphs, two original negation overlays and two large parentheses with broken PDF Unicode mappings retain their native shapes and positions. Explicit combining-mark entities prevent Markdown from joining a negation slash to an HTML tag boundary. All seven original rules and 108 vector-logo drawing objects are accounted. Five native raster publication-header placements preserve exact encoded file bytes and compressed streams. Two whole vector-logo crops match fresh original renders, retaining clipping; 32 original clipped registration marks remain retained in original PDFs and content streams. All catalog UUIDs, contest/index bindings, judge IDs, titles, source versions and original PDF bytes are unchanged. The complete published English solution retains Sora Todaka’s author credit, all three query-bound subtasks, permutation-cycle definition, split/merge argument, all five lines of the swap sequence and the final binary-search argument. Nested subscripts and original fullwidth comma glyphs are retained. Published grammar and the typo cylces are copied exactly."
+}

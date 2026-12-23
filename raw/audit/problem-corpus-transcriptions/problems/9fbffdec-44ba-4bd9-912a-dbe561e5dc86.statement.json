@@ -1,0 +1,37 @@
+{
+    "schema_version": 1,
+    "problem_id": "9fbffdec-44ba-4bd9-912a-dbe561e5dc86",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12548&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "991d66f3-3b85-4b7f-83c1-9f9b21b85765",
+        "source_sha256": "30444960da5a6baa003ffd1e9ef00f728e8d777bb930cc414d66860cb4b4aa1f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "30444960da5a6baa003ffd1e9ef00f728e8d777bb930cc414d66860cb4b4aa1f",
+    "markdown_sha256": "42d913d11990de40777041d2f58ac1b02ebfc9a96ada54de80642454028b4b74",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Original base-ten subscript in the printed 42 example retained. All thirteen editable table rows, fourteen horizontal rules and emphasized binary suffixes checked against the selected PDF. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "5ba892a8f93074069010adcf1fc0300603fd81a206e52f0905da8415e28240aa"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

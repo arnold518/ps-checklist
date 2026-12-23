@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "reconciliations": [
+        {
+            "binding_format": "repository-published-editorial-versions-v1",
+            "problem_id": "f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0",
+            "catalog_title": "Efficient Express",
+            "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+            "role": "editorial",
+            "primary": {
+                "url": "https://sua.ac/wiki/2025-icpc-ecfinal/tutorial-sketch-zh.pdf",
+                "source_sha256": "966650ecee50386e82f33eaefe45e5e3e3caec9067505d4e797a3216031edc5c",
+                "pdf_sha256": "459a705bae46940cdcda66f1d1bb1d759e9d21aa67d51452b29bed52866a6184",
+                "markdown_sha256": "4cc5da0a3db72d12b61b3910e142d8028db0251484d4f5210c765cc9d32f20cb",
+                "transcription_review_sha256": "bce1ade6b130b63c7969f86f2e0912662387946a0ac13f58f73a6f7d85949f55"
+            },
+            "retained": {
+                "url": "https://qoj.ac/problem/16332/discussion/2656",
+                "source_sha256": "88118d5b74fb77f578587508a2c5ab00564e84f25d9b6411fdf8995a70f3a216",
+                "pdf_sha256": "df4c7632e9cf085450c18ec2ca4f3e10577880283093c669f9ba3aac3290d7bd",
+                "section": {
+                    "path": "inputs/editorial-versions/f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0/88118d5b74fb77f578587508a2c5ab00564e84f25d9b6411fdf8995a70f3a216/section.json",
+                    "sha256": "9c1c61684c9912f6bb390224280e27dda9a9fac3407fd0e9efea266decf7fee1"
+                },
+                "markdown": {
+                    "path": "inputs/editorial-versions/f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0/88118d5b74fb77f578587508a2c5ab00564e84f25d9b6411fdf8995a70f3a216/body.md",
+                    "sha256": "1521be2efe7a319aefd55a819555d57774fcdd8b0b4cf2470d5c4b2f336ac588"
+                }
+            },
+            "review_notes": "Select the complete current official Chinese SUA exposition as the primary editorial. Retain QOJ discussion 2656 as an independently validated version with its entire native body, implementation, byline/time/title, PDF, unknown kind and original E_c/L_1/r_i/Q truncation finding unchanged. The official alternative does not repair that article or establish independent algorithm correctness. Preserve the selected archived statement edition and all other editorial sources."
+        }
+    ]
+}

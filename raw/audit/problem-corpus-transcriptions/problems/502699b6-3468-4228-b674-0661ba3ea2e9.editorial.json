@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "502699b6-3468-4228-b674-0661ba3ea2e9",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2003/gems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "50c98093e1bdefb180d063df253e93bf3ff01dbde4b98ef74708fee82be45016",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "634f336c-935d-59f2-a7a1-ab3e346a6c97",
+        "locator": {
+            "pages": [
+                1,
+                1
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2003/gems.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/502699b6-3468-4228-b674-0661ba3ea2e9/editorial.json",
+            "sha256": "39d2e2e20791be17293b09023061467d9a7908a2a6625719932a0f5b9a759e68"
+        },
+        "publication_context": {
+            "kind": "proposal-analysis",
+            "differences": [
+                "The proposal uses standard input/output, while the published statement names GEMS.IN and GEMS.OUT.",
+                "The final task requires different gems on every adjacent pair. The proposal appends an optional harder exception allowing one equal adjacent pair; that extension is not a rule of the final task."
+            ],
+            "statement_url": "https://qoj.ac/download.php?id=18054&type=statement",
+            "statement_sha256": "623af4edb972e4dc4d680a953267e99e23b456b1f63bd3df9644bae656f5b865"
+        }
+    },
+    "pdf_sha256": "50c98093e1bdefb180d063df253e93bf3ff01dbde4b98ef74708fee82be45016",
+    "markdown_sha256": "bbf0d7ef6ba3fccaadbc331813f83a50b5763962a0b94e1010c471a3d1bb227d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ef14c50ec1f7ab2145542b2676be79004b1433b22bba627ed1ed434bb8363b61.png",
+            "sha256": "ef14c50ec1f7ab2145542b2676be79004b1433b22bba627ed1ed434bb8363b61",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2003/gems.pdf",
+            "source_sha256": "50c98093e1bdefb180d063df253e93bf3ff01dbde4b98ef74708fee82be45016",
+            "locator": {
+                "page": 1,
+                "box": [
+                    340,
+                    447,
+                    520,
+                    573
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The source eight-vertex tree: two adjacent degree-four vertices, each joined to three leaves."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "The complete native Gems proposal and final rendered page were visually compared. Every one of 1591 native Type3 bitmap-font glyphs is decoded using a saved font/glyph-ID ledger and matches all Markdown letters, mathematical variables/operators, digits and punctuation, including ff/fi/ffi ligatures and the overlaid not-equals glyph. All five bold headings, fifteen editable formulas, both exact sample cells, two list bullets, the original others vertices wording, all eight diagram vertices and seven edges, and the 1 folio are retained. The source diagram is independently reproduced from the native page with white crop edges and no clipped source drawing. Source language is English; publication authority remains unknown. The proposal IO convention and optional harder same-gem-adjacency exception are retained as printed and recorded as version differences; neither changes the final statement. The base tree-coloring objective and two-best-subtree DP match the archived final statement. All current statement text, original PDFs and prior review files remain unchanged."
+}

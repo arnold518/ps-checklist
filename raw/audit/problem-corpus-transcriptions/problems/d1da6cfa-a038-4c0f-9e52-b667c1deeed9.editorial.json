@@ -1,0 +1,77 @@
+{
+    "schema_version": 1,
+    "problem_id": "d1da6cfa-a038-4c0f-9e52-b667c1deeed9",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec19d474-b106-4b2c-8472-cd127b793833",
+        "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "aa763e22-6312-5e80-824c-745848259c98",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        562.81
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0.0,
+                        75.33,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        212.33
+                    ]
+                }
+            ],
+            "heading": "Problem D: Gem Island"
+        }
+    },
+    "pdf_sha256": "ac2fe659b40149537f51150e111c8eaf25594f402f7be1d6edd6bf556b0054c6",
+    "markdown_sha256": "2a9aa8fe750c070ad12d9d2125a567f20c9daea7593814c1992d2d133a9a0bfa",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All 13 native source pages were actually read, with four magnified detail crops. All 18 current rendered Markdown tiles were actually read and compared, covering 377 math expressions and all five native asset placements. Original dense math pages 3, 4, 5, 6 and 10 were also reopened during the final comparison. Eleven existing PDF excerpts independently match 32 native regions in glyph/text identity and RGB at three scales, with geometry within 0.001 point; their bytes were not regenerated. Both original bitmap components preserve decoded RGB/alpha and encoded streams, and SVG placements preserve their native rotation. Every task retains the entire shared native title, explicit unofficial disclaimer, authors/contact, summary, statistics and solution-size caveat. Community classification follows the printed disclaimer. The uniform-distribution induction, zero-gem caveat, all binomial factors, S recursion/base and complexity, and Petr Mitrichev V/W inclusion-exclusion approach were compared, including the explicit proofs-left-as-exercise ending. Native PDF pagination remains in the PDFs. Markdown typography is not PDF pixel identity. Source fidelity does not certify algorithm correctness. Existing statements, PDF payloads and root task-mode metadata stay unchanged.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            5,
+            6
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 55,
+        "native_image_placements": 0,
+        "native_inline_glyphs": 0,
+        "source_wording_math_credits_and_inconsistencies_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

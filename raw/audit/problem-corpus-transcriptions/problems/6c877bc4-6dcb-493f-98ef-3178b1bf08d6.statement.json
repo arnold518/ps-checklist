@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "problem_id": "6c877bc4-6dcb-493f-98ef-3178b1bf08d6",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12539&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b2e39c09-88c7-4f24-aafb-3d339be5d11e",
+        "source_sha256": "1a4a018012420098adeef205c61a8af7dd9e1a71c22f18822eecfd3fa9f019c9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "1a4a018012420098adeef205c61a8af7dd9e1a71c22f18822eecfd3fa9f019c9",
+    "markdown_sha256": "feb3f81810b063e2395faaeccb690a0e8cb76e991b159282b7e515e0f54f7e8f",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Reviewed the complete selected native PDF page and every page of the six-page combined preview. Compared all 99 editable math expressions in this five-statement batch, literal filenames, typography, source wording and all seven sample cases, including the full freckle grids and prefix-code leading zeroes. Preserved source grammar and Foreign Postcards bold whole-stack condition. The source prints input/output filenames, so the unprinted TeX time-limit argument is not added to the body. These exact source members were captured by version-checked HTTP ranges and ZIP CRC validation; the whole archive SHA is unknown. No source-edition or editorial replacement is implied. Conversion/rendering use no model calls; interactive AI development and visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_downloaded": false,
+        "complete_archive_sha256": null,
+        "capture_receipt_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/foreign/statement/foreign.tex",
+        "member_sha256": "81205d84b1d1b1dde77158260c468a00038f7c50f274a0d1832a4e815ea42ee8",
+        "converter_sha256": "299cb2c45a8fa403e3d2ddb89ba824745fb329bbae0c75ebf2c9c07b66e0bf78"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "3c22113a-2aaa-4a10-b84d-52f75c5d750f",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15112&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4085f2ba-9acc-4dbc-9dcc-7d824a0131c6",
+        "source_sha256": "a2fe1ccbb6901d69de58ab8a88e617a543f3e2069f3603b1ae38fe9a1b995ab5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "a2fe1ccbb6901d69de58ab8a88e617a543f3e2069f3603b1ae38fe9a1b995ab5",
+    "markdown_sha256": "fab75b028461e3253fed9f6909c6c1b2a951617b224d1d3a61cdf9b19ba4c8f6",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Editable sum limits i=1..m, independent-uniform guarantees, twenty-test bound, exact large sample numbers, and complete dot-product example reviewed.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    },
+    "source_render_review": {
+        "native_pages": [
+            "0e4389600bc0df2c6668cb2be6d652dab1c9223916feb9922267e3a323b72066"
+        ],
+        "render_report_sha256": "d047966fb16bcd60e4462d26945b36db49588a6919db48ac1d5a84bcbabf389a",
+        "combined_preview_sha256": "fcccd9d16771a8b995591144ad1b80e85394c9868a3b7f851bf607ed44d1960e",
+        "prose_and_sample_comparison_sha256": "7e13c5b0ae5904026a201c030d6dbe881799cf58763a9a52621736007502ff98",
+        "all_combined_preview_pages_actually_viewed": 16,
+        "interactive_AI_authorship_and_visual_review_are_separate_costs": true
+    }
+}

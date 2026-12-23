@@ -1,0 +1,68 @@
+{
+    "schema_version": 1,
+    "problem_id": "27448a90-df23-49e7-ab48-40537b6fa70e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5390&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d0aa402e-32b9-4720-9224-ef558dfb5d7f",
+        "source_sha256": "31a8c12f774aca8ccf7ef641c38deaef5588cf009ae4827dc3eb9a8a30f8a75c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": null
+    },
+    "pdf_sha256": "31a8c12f774aca8ccf7ef641c38deaef5588cf009ae4827dc3eb9a8a30f8a75c",
+    "markdown_sha256": "e90e57799d0e0d7d6abc41c2e4834a46f67e4d6e77547e8f233bdb288a18d40f",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e79ab98bf55b2c2a5ba41cb9be675fccb3c50a313e54f55056400389b49741c.png",
+            "sha256": "4e79ab98bf55b2c2a5ba41cb9be675fccb3c50a313e54f55056400389b49741c",
+            "source_url": "https://qoj.ac/download.php?id=5390&type=statement",
+            "source_sha256": "31a8c12f774aca8ccf7ef641c38deaef5588cf009ae4827dc3eb9a8a30f8a75c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    375.7829895019531,
+                    529.7589111328125,
+                    471.9410705566406,
+                    648.776611328125
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both original lady-cavalier-lady diagrams for the first sample, including every label and selected bold edge"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7483fbc126e8dde6322f99794dc74090cf93c7456bc86545800e9f903e0f9101.png",
+            "sha256": "7483fbc126e8dde6322f99794dc74090cf93c7456bc86545800e9f903e0f9101",
+            "source_url": "https://qoj.ac/download.php?id=5390&type=statement",
+            "source_sha256": "31a8c12f774aca8ccf7ef641c38deaef5588cf009ae4827dc3eb9a8a30f8a75c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    354.7829895019531,
+                    657.7809448242188,
+                    493.4610595703125,
+                    718.8015747070312
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete second-sample bimatching diagram, including all six ladies, three cavaliers, labels and selected bold edges"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native pages and rendered pages reviewed. Preserve every source word, punctuation, original heading, publication/date/folio, time limit, italic/monospace styling, variable/index scope, formulas, sample columns and literal spaces, figures and notes. Original PDFs remain unchanged. Source font and position data preserve editable math, nested scripts and composed not-equal relations. Complete vector regions preserve original pixels, labels and stroke extents. Cactus Search retains the complete interactive protocol, query limit, all n rounds, flush instruction and aligned example with presentation-only empty lines. Fractions retains all three system rows, fraction orientation and summation limits. JS Minification retains lexical/longest-token and renaming rules and exact source code spacing. Minegraphed retains all movement rules, reachability requirement, layer order and blank lines. Harder Satisfiability retains all seven printed overbars, the printed s_i existential-quantifier wording, XOR expression and the inconsistent choices/explanations in its notes, without correcting source mistakes."
+}

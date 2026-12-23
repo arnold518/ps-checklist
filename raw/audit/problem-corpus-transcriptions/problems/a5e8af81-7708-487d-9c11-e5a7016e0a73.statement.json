@@ -1,0 +1,92 @@
+{
+    "schema_version": 1,
+    "problem_id": "a5e8af81-7708-487d-9c11-e5a7016e0a73",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16329&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b30e153e-b3c8-4504-a35b-e3c0f79f2516",
+        "source_sha256": "da4f40e2cb55e6210db15bd5f82585e05c2c0a0d5a871d01be01cd1945b01b00",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "locator": null
+    },
+    "pdf_sha256": "da4f40e2cb55e6210db15bd5f82585e05c2c0a0d5a871d01be01cd1945b01b00",
+    "markdown_sha256": "5cbc16c6ab0c59d3e256935143d8f3be88dc98b95177415618b02fc7e2728832",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/60f068af7e22f20070e9e2dd20de53fb7f0258ae1242c745861f196b0d0aa1e2.svg",
+            "sha256": "60f068af7e22f20070e9e2dd20de53fb7f0258ae1242c745861f196b0d0aa1e2",
+            "source_url": "https://qoj.ac/download.php?id=16329&type=statement",
+            "source_sha256": "da4f40e2cb55e6210db15bd5f82585e05c2c0a0d5a871d01be01cd1945b01b00",
+            "locator": {
+                "page": 1,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/69cecb11bb5e4e8fadf49f6894e9bdd876912140d2a1515d94386a2a8f5736b6.jpeg",
+            "sha256": "69cecb11bb5e4e8fadf49f6894e9bdd876912140d2a1515d94386a2a8f5736b6",
+            "source_url": "https://qoj.ac/download.php?id=16329&type=statement",
+            "source_sha256": "da4f40e2cb55e6210db15bd5f82585e05c2c0a0d5a871d01be01cd1945b01b00",
+            "locator": {
+                "page": 1,
+                "box": [
+                    181.60800170898438,
+                    204.66400146484375,
+                    408.38079833984375,
+                    378.10400390625
+                ],
+                "archive_member": null,
+                "xref": 12
+            },
+            "alt": "The native photograph of the complete five-color UCup badge set in its frame.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f18db8d504a043064cc17e89b2e6e056f251351a02289e906ed4727b5ca7aa0f.svg",
+            "sha256": "f18db8d504a043064cc17e89b2e6e056f251351a02289e906ed4727b5ca7aa0f",
+            "source_url": "https://qoj.ac/download.php?id=16329&type=statement",
+            "source_sha256": "da4f40e2cb55e6210db15bd5f82585e05c2c0a0d5a871d01be01cd1945b01b00",
+            "locator": {
+                "page": 2,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "resources": [],
+    "issues": [],
+    "review_notes": "Every complete selected archived source page and every corresponding current rendered Markdown screenshot were actually visually read and compared, including short words, punctuation, scripts/operators, native figures and protocols. The ordered automated prose projection checks words with at least three letters and excludes math-font spans, sample cells and copied vector regions; it does not certify short words, punctuation or math, which were checked visually. All math rendered without MathJax errors. Exact original monospaced rows/spaces match the editable samples; read/write exchange cell order and pass labels are preserved. Native sample cell border validation accounts for the half-stroke difference between horizontal and vertical endpoints; paired sample columns use actual text origins because L right-aligns its output heading. Native header SVGs retain the printed event title/edition/dates, ICPC Foundation and both host logos. Publication footers, native page numbers, captions and illustration credits are retained. Original bitmaps use native source image xrefs/resolution and soft masks; native vectors retain source paths/styles and font outlines. The full original PDFs and frozen encoded/mask/page-stream and decoder component evidence remain retained. Image display size, prose line reflow, headings/bullets and sample table layout are representation changes; no source/browser pixel or page-layout identity is claimed. The source edition remains the exact selected individual PDF, distinct from newer native booklets and archived UCup packets. Keep the exact original five-badge photograph even though the text restricts the problem to three colors. Retain its two-line caption, literal u/c/p/ucup strings and all valid/invalid subsequences, disjointness/complete-coverage rule, 4n, n<=50, modulus and all six full sample pairs. No independent solution correctness or acceptance certification. Ready here means a source-faithful staged PDF transcription; no global import or full native download-package completeness is claimed."
+}

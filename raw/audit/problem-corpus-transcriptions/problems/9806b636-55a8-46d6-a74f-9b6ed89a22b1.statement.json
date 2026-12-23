@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "9806b636-55a8-46d6-a74f-9b6ed89a22b1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16336&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c6890b2e-8e54-4a3a-a87e-a3509887740f",
+        "source_sha256": "99b1a77a382a18f6e0fc258eb664550fb376b8a2c636370c5a603ab26f180a63",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "locator": null
+    },
+    "pdf_sha256": "99b1a77a382a18f6e0fc258eb664550fb376b8a2c636370c5a603ab26f180a63",
+    "markdown_sha256": "4fbeb51b6ddc47d9c955c7d86dea2de9e8a41a06b86749be7dea44d37637ba4a",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/405f74aa063a7534398f6b9a573f10e3134a82cf88133ec5faf2ab6083687dee.svg",
+            "sha256": "405f74aa063a7534398f6b9a573f10e3134a82cf88133ec5faf2ab6083687dee",
+            "source_url": "https://qoj.ac/download.php?id=16336&type=statement",
+            "source_sha256": "99b1a77a382a18f6e0fc258eb664550fb376b8a2c636370c5a603ab26f180a63",
+            "locator": {
+                "page": 1,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "resources": [],
+    "issues": [],
+    "review_notes": "The complete selected individual archived statement page and current rendered Markdown screenshot were actually visually read and compared, including short words, punctuation, math scripts/operators and every sample. Use this exact selected source edition; native booklets and the UCup mirror remain separately retained and are not asserted byte-identical. Full ordered long-word prose projection and original same-line monospaced sample rows/spaces match. The automated prose projection covers words with at least three letters; short words, punctuation and mathematical marks were visually checked rather than certified by that projection. All formulas render without MathJax errors; code blocks preserve the original rows/spaces and have no horizontal overflow. The native publication header is retained as a source-bound SVG crop, including ICPC Foundation and both university logos, native title/year/dates and original vector/font outlines. Original PDFs and the prior frozen image inventory retain exact encoded XObject/mask/page streams and decoder component files. SVG raster/color rounding and renderer antialiasing may differ; cross-renderer pixel identity is not claimed. The original printed footer text and page number are retained; a draft-only added separator was removed and the changed drafts rerendered/reviewed. Ordinary prose line reflow, heading/bullet styling and sequential input/output sample placement are representation changes. Retain the exact echo definition, distinct starting positions, full example intervals, zero-gap and allowed-symbol conventions, maximum-length objective, both input bounds/sum bound, matching all nonzero source entries, arbitrary-optimum clause and every row of all four sample cases. No independent algorithm correctness or acceptance certification. This review approves a staged transcription, not a completed global import. Remaining statements/editorials/PDF gaps and source resources remain in the full active goal."
+}

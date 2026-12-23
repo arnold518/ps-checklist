@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "30d54d0c-b7f5-4680-85a0-0f0f49ae9e69",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12543&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "fe728aa3-0e55-43f7-ba3d-83b15dfa7a13",
+        "source_sha256": "93dc8ea0d07ae1bf3497e2ef1879a7f43bafd7fdbc87c81131cb8e133dffbbf4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "93dc8ea0d07ae1bf3497e2ef1879a7f43bafd7fdbc87c81131cb8e133dffbbf4",
+    "markdown_sha256": "2e9a90e1821fdde08ef7b66f56fefaa65e66dd31dc89489a8b4892a89c61faf7",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/df1f4635190b748cfe9a4ec7272aedd04bc7aba07d0a426764b42c5ae8f7a03b.svg",
+            "sha256": "df1f4635190b748cfe9a4ec7272aedd04bc7aba07d0a426764b42c5ae8f7a03b",
+            "source_url": "https://qoj.ac/download.php?id=12543&type=statement",
+            "source_sha256": "93dc8ea0d07ae1bf3497e2ef1879a7f43bafd7fdbc87c81131cb8e133dffbbf4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    87,
+                    178,
+                    255,
+                    289
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The numbered initial Jenga tower",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5bfbef0f29042de84c834c1a93c4d900bed50c3b43746a0e3afe7df5ce08fdc2.svg",
+            "sha256": "5bfbef0f29042de84c834c1a93c4d900bed50c3b43746a0e3afe7df5ce08fdc2",
+            "source_url": "https://qoj.ac/download.php?id=12543&type=statement",
+            "source_sha256": "93dc8ea0d07ae1bf3497e2ef1879a7f43bafd7fdbc87c81131cb8e133dffbbf4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    335,
+                    178,
+                    506,
+                    289
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The numbered Jenga tower before collapse",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Compared complete selected native source pages and the nineteen-page combined preview. This thirteen-statement batch retains 252 editable math expressions, 24 sample cases, 11 guarded native SVGs and three explicit erratum footnotes. Reviewed all cactus construction stages and gray vertices, directed arcs, cave and tower labels, mole arrows and caption order. Preserved Abbreviation repeated spaces and source quotation marks, Hard Refactoring code and escaped ampersands, List of Primes single leading blank, and Indiana Jones corrected values, margin Err labels, small-cap notes and original wording. The A prose diagnostic is an explicitly reviewed native line-break hyphenation cor-/responding. No printed time-limit fields were invented. Five previously checked bodies reproduce byte for byte and reuse their approvals. All fifteen source pages are covered by current review or unchanged prior review. Conversion/rendering use no model calls; interactive AI implementation and source/visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_sha256": null,
+        "complete_archive_downloaded": false,
+        "source_member_capture_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/jenga/statement/jenga.tex",
+        "member_sha256": "27761e26db7bd0f4fbd3fab47000f9030397d32a233257650db8fb19916a1842",
+        "converter_sha256": "7acc33dfd17b21330264791844b4553e65add94e687e9133542861c0aabe63ac",
+        "profile_sha256": "1e3b0ce417f417e1b623835f63489c3a8e7453fa0da57a4dc6a06b396b8018f1",
+        "printed_errata": [],
+        "prior_approved_body_reproduced": false
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "schema_version": 1,
+    "problem_id": "d2bf7294-514e-4595-a0e1-30306ec58b4c",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2019-ICPC-World-Finals/finals2019solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "1f5719a8-90a8-45c9-bf3d-f188ae36d508",
+        "source_sha256": "d53ea40e8a6a9a7d4dba8977ae507e0c446ac76603190bffe14ead0cbb568f10",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "7c202282-a25d-59d5-91f5-d21b3cb7b22f",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        215.35
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        347.19,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        467.98
+                    ]
+                }
+            ],
+            "heading": "Problem F: Directing Rainfall"
+        }
+    },
+    "pdf_sha256": "ba7a6230674fc917b44ba41c759bf257e39a06826e0d54c9de6ef6cbff7e8b5e",
+    "markdown_sha256": "c481baba4d61dc97cf60f029b087541418e779d4e8cce2f264b84f49c2a32f7f",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4bee506b2aedcab9015fddfab053b0533a0a4267bdde831c88e6553d72e1121d.svg",
+            "sha256": "4bee506b2aedcab9015fddfab053b0533a0a4267bdde831c88e6553d72e1121d",
+            "source_url": "https://icpc.global/worldfinals/problems/2019-ICPC-World-Finals/finals2019solutions.pdf",
+            "source_sha256": "d53ea40e8a6a9a7d4dba8977ae507e0c446ac76603190bffe14ead0cbb568f10",
+            "locator": {
+                "page": 1,
+                "box": [
+                    71.5,
+                    560,
+                    524,
+                    710
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both original submission statistics charts, per problem A–K and per programming language cpp/other, retaining every stacked bar, signed count scale, axis label, gridline and AC/WA/TLE/RTE legend.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/df14d157c8c6c443ce88d3b3335577f4a8330782fc60ec60a3669e27117db9eb.svg",
+            "sha256": "df14d157c8c6c443ce88d3b3335577f4a8330782fc60ec60a3669e27117db9eb",
+            "source_url": "https://icpc.global/worldfinals/problems/2019-ICPC-World-Finals/finals2019solutions.pdf",
+            "source_sha256": "d53ea40e8a6a9a7d4dba8977ae507e0c446ac76603190bffe14ead0cbb568f10",
+            "locator": {
+                "page": 4,
+                "box": [
+                    313,
+                    347.19,
+                    519,
+                    441.19
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original team activity chart for problem F: Directing Rainfall, retaining the 0–300 minute time axis, every stacked bar, all signed count labels, gridlines and the AC/WA/TLE/RTE legend.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All eight original native source pages and all 22 current rendered Markdown tiles were actually read and compared, covering 252 rendered math expressions, two literal commands and 22 image placements. Twelve SVG assets preserve thirteen native charts, including the two shared statistics plots and eleven activity plots, with all bars, signed labels, legends, colors, gridlines, clipping frames and native minus outlines. Every source/browser asset comparison was actually viewed. Eleven existing editorial PDFs independently match 36 native source regions in text/glyph identity and RGB at three scales, with geometry within 0.001 point; no PDF was regenerated. Each task preserves the full shared explicit unofficial disclaimer, all three authors/contact, contest narrative, congratulations, statistics charts, language percentage, size caveat and activity-graph explanation. Community classification follows the printed disclaimer. Full geometric/topological sweep with earth/sky and already-finished tarp lists retained. Both V-prime directed-interval minima, initial field values, invariant, final query, all three integer/piecewise-constant/bitonic bullets and implementation caveat match. Existing statements, source selections, PDFs and root metadata remain unchanged. Original pagination stays in the PDFs. Markdown typography and cross-renderer SVG antialiasing are not PDF pixel identity. Source fidelity does not certify algorithm correctness.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            2,
+            4,
+            5
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 48,
+        "literal_commands": [],
+        "native_image_placements": 2,
+        "source_wording_math_credits_statistics_and_apparent_errors_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

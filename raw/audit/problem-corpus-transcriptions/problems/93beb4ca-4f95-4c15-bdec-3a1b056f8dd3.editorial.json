@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "problem_id": "93beb4ca-4f95-4c15-bdec-3a1b056f8dd3",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://ioinformatics.org/files/ioi2012solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "f9abd371-7397-48cf-8e61-1b5b86134a3e",
+        "source_sha256": "12d79ab762b72e44aaea76f560ca365469ad4fdd113f69c244468cdb29d26b77",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "c6d89f4c-316b-5651-a026-6dfbacde72a7",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        612.0,
+                        95.11
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        95.11,
+                        612.0,
+                        223.8
+                    ]
+                }
+            ],
+            "heading": "Parachute rings"
+        }
+    },
+    "pdf_sha256": "bb0fc4a5d6f27553bd60bd91d44359968c6109474c06cf18a6d814bc950a7f23",
+    "markdown_sha256": "3564d71fcf43a8f22b0646fdd26eb296d1310af8d89ac2a518dc0ac1fbafbf44",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed the complete selected source pages, native headings, publication context, subtask labels and all prose and formulas. Normalized prose/math identifiers and numbers match the original PDF glyphs after font-encoding and reading-order projection; operator counts also match. Joined line/page-wrap prose and preserved apparent source errors without correction. The source contains no diagrams/images in these task regions. Preserved literal source notation, including printed caret exponents. The odometer listing retains all 48 original Python 2 rows, blank rows, indentation, and trailing spaces; no syntax modernization. Day-specific headings are retained; the source ordering differs from catalog order on day one."
+}

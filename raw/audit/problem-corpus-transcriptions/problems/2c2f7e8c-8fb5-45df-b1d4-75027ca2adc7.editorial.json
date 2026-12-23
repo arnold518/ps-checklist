@@ -1,0 +1,73 @@
+{
+    "schema_version": 1,
+    "problem_id": "2c2f7e8c-8fb5-45df-b1d4-75027ca2adc7",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=276&r=2&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "8b6a1631-86f3-4adb-9e26-8d4930208c72",
+        "source_sha256": "2521612253d567d94d1e7c6dac2bb89e0da52a2a1f31f0c52c63d3efd1225cde",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        137.79
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        649.33,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        233.76
+                    ]
+                }
+            ],
+            "heading": "Problem F: Machine Works"
+        }
+    },
+    "pdf_sha256": "e51c6a05ea6cddcfa7f88e7ebc6512ef951e82a61f230840c0dfb6994eb6e408",
+    "markdown_sha256": "582496d64d1e628f5bc149ff4734f92f36bed6fbc68f72f5c3924f231091482c",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed all fifteen original booklet pages at page resolution, including every task boundary, formula, publication disclaimer, credit, summary, statistics table and the 2011 footnote. Preserved native wording, author attribution and apparent source errors, including the h_m and summed-index inconsistencies in 2011 A, the 2012 B printed integral, and original spelling errors. Restored indexed variables, powers, binomial coefficients, sums and integral limits from the visible source. Joined typeset line/page wraps, kept source paragraph/list structure, transcribed both statistics tables as HTML with checked cells and retained printed page numerals at the end. No task diagrams or embedded raster images occur in these fifteen pages. Normalized source/Markdown prose, numeric data and mathematical identifiers match after font/read-order projection; operator counts match, and formulas are independently typeset as MathML. The explicit unofficial disclaimer establishes community classification. Original PDFs remain unchanged."
+}

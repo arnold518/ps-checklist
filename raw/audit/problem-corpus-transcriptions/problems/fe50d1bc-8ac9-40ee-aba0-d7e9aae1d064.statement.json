@@ -1,0 +1,99 @@
+{
+    "schema_version": 1,
+    "problem_id": "fe50d1bc-8ac9-40ee-aba0-d7e9aae1d064",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17150&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3c4b5e1b-2f59-4311-b438-58a2271cbfec",
+        "source_sha256": "5123bd26bff651d90d7748575d68e160bea8390ead30922250c70fa02c26a4f1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "87fbe19e-4da0-5cde-b165-07f125239c9f",
+        "locator": null
+    },
+    "pdf_sha256": "5123bd26bff651d90d7748575d68e160bea8390ead30922250c70fa02c26a4f1",
+    "markdown_sha256": "87a43451d392b4fbc2ea41f3a8bdc3443e8712d9ee5fc4c7699ed2f12c459bc3",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/88f254ca67a9afebe7b0dd1434c0d08bc193e46e3993dd63c7ec7fda20d695d9.svg",
+            "sha256": "88f254ca67a9afebe7b0dd1434c0d08bc193e46e3993dd63c7ec7fda20d695d9",
+            "source_url": "https://qoj.ac/download.php?id=17150&type=statement",
+            "source_sha256": "5123bd26bff651d90d7748575d68e160bea8390ead30922250c70fa02c26a4f1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    29,
+                    565,
+                    100
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Foundation, EUC2026 Warsaw and host institution logos",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/047bc6a646cd3ac6af4557b3a0f8c0e12bf1e7d3fefc473486f1b6638c7170b2.svg",
+            "sha256": "047bc6a646cd3ac6af4557b3a0f8c0e12bf1e7d3fefc473486f1b6638c7170b2",
+            "source_url": "https://qoj.ac/download.php?id=17150&type=statement",
+            "source_sha256": "5123bd26bff651d90d7748575d68e160bea8390ead30922250c70fa02c26a4f1",
+            "locator": {
+                "page": 2,
+                "box": [
+                    235,
+                    296,
+                    377,
+                    440
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All seven numbered towers, all coordinate labels, and the three disjoint castles",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6e1fff9d60c42a576151cc49c2d12e69a2453a8eb7a1a9dd86c758cd629effac.svg",
+            "sha256": "6e1fff9d60c42a576151cc49c2d12e69a2453a8eb7a1a9dd86c758cd629effac",
+            "source_url": "https://qoj.ac/download.php?id=17150&type=statement",
+            "source_sha256": "5123bd26bff651d90d7748575d68e160bea8390ead30922250c70fa02c26a4f1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    753,
+                    565,
+                    815
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native ICPC sponsor credits and logos",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Ordered output field groups, unordered triplets, negative coordinate bounds, and all numbered towers/axes in the diagram checked. Native title Three Castles retained. All selected native pages and combined preview pages inspected. Original EUC2026 header/date, printed limits, host artwork and sponsor credits retained; repeated identical artwork appears once.",
+    "source_render_review": {
+        "render_report_sha256": "ede97f6f259406a8714e4931b657714bdf9db135f4bd30c82a8b20382757ca9c",
+        "comparison_sha256": "2fdc563ae591ff02f8b49f2c353bea3f61b59e23085d48061e9991807e1e9901",
+        "native_source_pages": [
+            "8e68c1e30feca5f268936131700cbc6ab9191aad0699da13be7f26c593766bbf",
+            "8f8282691e26e71cf7e180d68e7a2a0ddc57bebc6d395fe93cca21ec591c0caf"
+        ],
+        "source_selection_changed": false,
+        "interactive_AI_authorship_and_review_use_tokens": true
+    }
+}

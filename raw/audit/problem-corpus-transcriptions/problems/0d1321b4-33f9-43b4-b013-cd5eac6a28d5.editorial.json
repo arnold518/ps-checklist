@@ -1,0 +1,94 @@
+{
+    "schema_version": 1,
+    "problem_id": "0d1321b4-33f9-43b4-b013-cd5eac6a28d5",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2025/northern/tutorial.pdf",
+        "contest_id": "35e3607d-49fa-5979-9c03-fbbfde454a8b",
+        "source_sha256": "4cd0c751aa3bb59f039e6a3c6898ed6d343613fbe30fc5a13ec692088c3bd5a6",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 5,
+                    "box": [
+                        0.0,
+                        146.446,
+                        595.2760009765625,
+                        792.0
+                    ]
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0.0,
+                        54.0,
+                        595.2760009765625,
+                        137.143
+                    ]
+                }
+            ],
+            "heading": "Problem H. High Score"
+        }
+    },
+    "pdf_sha256": "ed3420be828799b48be4589e54e7ee0e274e37d65ccc642d99179522d68aa41a",
+    "markdown_sha256": "eb7f3d6c7e68f09fa899ab9dd9b9b900d4747bf12e0f919b01c0748214f115fa",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All eight original native Russian source pages and all twelve current Chromium Markdown screenshots have actually been visually read and compared. All 339 rendered expressions, original prose/punctuation, credits and source section continuations were reviewed. All sixteen native PDF regions passed independent source CropBox text/link and three-scale pixel comparisons; the original PDF, fonts, vectors and source package remain untouched. The selected PDF and drafts match all 15,560 Cyrillic letters in source order and all Arabic digit frequencies (excluding only nonprinting TeX row-spacing dimensions). Authored native TeX assisted transcription, while the selected PDF remained authoritative. Full publication headers/footers remain in the native full booklet; Markdown and excerpts isolate task sections. Ordinary Markdown reflow/list styling is used and no Markdown-versus-PDF page-layout or pixel identity is claimed. No translation, wording/formula repair or independent algorithm correctness certification. Native P/Q/R definitions, k+1 exception, all endpoint inequalities and MaxScore bounds retained without correction.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2025/northern/archive.7z",
+        "archive_sha256": "81b2eb8075bd42ccd3da125596c24e2f3ff2e3479c30e772ecaf538177299e1c",
+        "member": "nwrrc-2025-archive/problems/high-score/statements/english/tutorial.tex",
+        "member_sha256": "f35de9945dc5a86a6e776e2f132ec0e644f1571c23370507c3a37d5100d182fb",
+        "declared_package_language": "english",
+        "actual_body_language": "ru",
+        "native_names": {
+            "english": "High Score"
+        },
+        "conversion_cache": "conversion-evidence-v1/H/0f1d38d8634960cfa10ae67a4510519964734df5901b129eb48835994ff67306",
+        "converter": "pandoc 3.8",
+        "transformations": [],
+        "math_expression_count": 57,
+        "all_math_AST_values_preserved_in_Markdown_roundtrip": true,
+        "all_Cyrillic_letters_in_source_order_preserved": true,
+        "package_TeX_matches_selected_PDF_not_yet_proven": false,
+        "standard_corpus_math": {
+            "native_reader_AST_reused_without_reparsing_source": true,
+            "writer": "markdown+tex_math_dollars+fenced_code_blocks+backtick_code_blocks",
+            "cache": "conversion-evidence-v2/H",
+            "outer_display_environment_adaptations": [],
+            "all_inner_native_math_and_explicit_PDF_equation_numbers_preserved": true,
+            "math_expression_count": 57,
+            "literal_code_preserved_exactly": true
+        },
+        "corpus_GFM_profile": {
+            "writer_and_roundtrip_reader": "gfm-tex_math_gfm+tex_math_dollars",
+            "cache": "conversion-evidence-v3/H",
+            "native_TeX_AST_reused": true,
+            "all_native_math_and_code_preserved": true,
+            "all_visible_nonmath_characters_preserved_ignoring_whitespace": true,
+            "every_native_math_payload_present_byte_exactly_in_emitted_dollar_delimiters": true,
+            "GFM_parser_display_line_indentation_normalization_reviewed": true,
+            "native_Unicode_punctuation_literal_without_smart_reader_expansion": true
+        },
+        "selected_PDF_content_equivalence_review_complete": true
+    },
+    "all_source_PDF_body_content_and_all_rendered_math_actually_visually_compared": true,
+    "native_source_page_numbers": [
+        5,
+        6
+    ],
+    "selected_PDF_transcription_language": "ru",
+    "source_publication_index_sha256": "ed857b0f1e031ee11938b3c4cad8c9a55a9e8b297a391b1f7fb3b9105fa7248f"
+}

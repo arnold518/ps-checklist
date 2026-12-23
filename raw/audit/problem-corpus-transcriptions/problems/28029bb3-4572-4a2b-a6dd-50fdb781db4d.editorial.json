@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "problem_id": "28029bb3-4572-4a2b-a6dd-50fdb781db4d",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "d9e8fc51-a727-4eab-a0ea-f42224fcc8f6",
+        "source_sha256": "3ebbf6b6882cd85b8156fd12cec612fd3e71ee5a01552eb920bb8156c82ef345",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        50
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        181.66,
+                        595.2760009765625,
+                        232.59
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        790,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem L. Programmable Virus"
+        }
+    },
+    "pdf_sha256": "d6f14abb8745df613fc4bab47faf31d7874ebb17aed384164c3580d8c8765a7b",
+    "markdown_sha256": "3914e20b01040d271c8cf2093f15be71beefc180b3dde3052930bedca2fe5f05",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2.png",
+            "sha256": "4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=1&type=attachments",
+            "source_sha256": "3ebbf6b6882cd85b8156fd12cec612fd3e71ee5a01552eb920bb8156c82ef345",
+            "locator": {
+                "page": 4,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every source page, task boundary, formula, diagram and publication block. Preserved native headings, source wording and apparent source errors, credits, author links, references, all formulas and subtask/algorithm structure. Retained source logos as original embedded-image pixels or an exact vector-region render; retained the author table and task diagrams with pinned source bounds and hashes. Joined line/page wraps, omitted repeated running headers after retaining publication context, and retained printed footer text/numerals at the end. Normalized source and Markdown prose/math identifiers and numbers match after font-encoding/read-order projection; mathematical operator counts match. Original PDFs remain unchanged. "
+}

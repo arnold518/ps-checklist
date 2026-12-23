@@ -1,0 +1,84 @@
+{
+    "schema_version": 1,
+    "problem_id": "ab077641-7723-4f6b-ac0a-06fb5720fdc7",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2620&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e9d33d15-3613-42ac-a45d-96a40b0ae1ae",
+        "source_sha256": "8cc37473576acfa9d8839f455f2682f1aa71618adad7d706f70f67da1d44c224",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.411
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        52.411,
+                        595.2760009765625,
+                        209.118896484375
+                    ]
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        797.3,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem A. An Experiment in Optics Lab"
+        }
+    },
+    "pdf_sha256": "90b79143edebdad78cf3988551d9215e817d54c7d4f46d17197f8d6c70d6a471",
+    "markdown_sha256": "19a67f2b014ec0526b2a988734a64e7371c5a8063c1cb38de17700ef0db0477b",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Complete native source pages 1-3 and all four current combined-preview pages were actually viewed and compared. All thirteen full editorial bodies and 77 math expressions were compared, including source typography, prose, headings and the Tsinghua Bootcamp 2025 reprint header. The individual production previews use exactly the same reviewed body bytes; their successful renderer records and hashes are retained. There are no native bitmap figures, non-mathematical diagrams, links, annotations or widgets in this source. The drawn rules and fraction/root marks were inspected; editable math retains the formulas. Source oddities are preserved: the bare sin/sqrt expression, the Petya/Vasya wording and depend-on-in phrase, the period between regular expressions, the knapsack counts and 6*n*sqrt(n) bound, the unfinished favorite-number exponent sum, digtis and numbed, and the stated Roman-numeral conditions. Running publication context appears once in each Markdown; native pagination is retained in PDFs and locators. No algorithmic claim was corrected or independently certified. This approval is source-bound and staged only: no global source registry, canonical Markdown or global ready count changed.",
+    "source_capture_evidence": {
+        "path": "storage/output/problem-corpus-workflow/moscow2024-editorial-markdown-preparation/source-capture.json",
+        "sha256": "9177a3b03ae21bb36daa197c525bdaf70ddc2993c29dde9e2d3c0e80377fbc68"
+    },
+    "AI_work": {
+        "authorship": "current interactive assistant, source reading and transcription",
+        "provider_token_usage": "unavailable in this local artifact",
+        "not_a_zero_AI_work_claim": true
+    },
+    "source_render_review": {
+        "combined_preview_sha256": "18b0ed20b403b5f20a6faa981af4a94d127df954aaa5d0f7fd3179931990af8a",
+        "combined_preview_pages_viewed": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "individual_preview_sha256": "3a63736a3c58f45437ff795977245dbc58f17752dfd4d4830b4ef1ef89dc33ab",
+        "math_expressions_compared": 5,
+        "reviewed_at": "2026-12-06T05:37:50.222913+00:00"
+    }
+}

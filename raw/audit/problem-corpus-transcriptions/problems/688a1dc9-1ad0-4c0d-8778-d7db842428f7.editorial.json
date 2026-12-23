@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "problem_id": "688a1dc9-1ad0-4c0d-8778-d7db842428f7",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/sequence.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "aff7154dd203e9bc9f5063935f10410fdd2207a3b253a502491dc9f978f78712",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+        "locator": {
+            "pages": [
+                1,
+                4
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/sequence.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/688a1dc9-1ad0-4c0d-8778-d7db842428f7/editorial.json",
+            "sha256": "3c185fe469a99ebe3a9ef464c6b2ae28a6b1119ecc91bc9c2457d8d5f26bef27"
+        },
+        "publication_context": {
+            "kind": "proposal-analysis",
+            "differences": [
+                "The proposal suggests five scoring groups and different partial bounds/point weights; the final published statement has six groups. Only its applicable algorithmic analysis is used as editorial material; the canonical statement and scoring remain unchanged."
+            ],
+            "statement_url": "https://qoj.ac/download.php?id=8271&type=statement",
+            "statement_sha256": "63b86ecd7f62e33589ed04140eb70141541d93b5322436db338b9afb2577cbaf"
+        }
+    },
+    "pdf_sha256": "aff7154dd203e9bc9f5063935f10410fdd2207a3b253a502491dc9f978f78712",
+    "markdown_sha256": "56c5f8d860e4574cd482c80782ae84ef272941fb93d8f56c02df0d72d5614cb6",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and rendered content reviewed, including every slide build, repeated text, figure, formula, credit and footer. Editable narrative and mathematical identifiers/numbers plus operator counts are independently checked per native page. Native legacy font encodings are decoded using font-specific symbol mappings, and every formula typesets without MathML errors. All figures retain exact source URL/hash, physical page, full native bounds and embedded xref or region. Four slightly overflowing Astronomer images retain their complete native pixels and alpha masks at original resolution without overlaid viewer controls. The fully off-page Mineral Deposits image on page 13 remains hidden until its visible page 14 build; original PDF bytes retain that payload. Native PDF navigation, helpers and transitions remain preserved in the originals/contest packet. Source wording/grammar and apparent variable mistakes remain, including Astronomer closets/starring and Mineral Deposits c_s,d_t. Sequence retains its full proposal statement, five historical scoring groups, all complexity proofs, authors/affiliations, equations and footnotes, distinct from the six-group final statement. The native zeta footnote prints 1/x^n and is deliberately transcribed as printed, without mathematically correcting it. No official/community classification is inferred from the mirror."
+}

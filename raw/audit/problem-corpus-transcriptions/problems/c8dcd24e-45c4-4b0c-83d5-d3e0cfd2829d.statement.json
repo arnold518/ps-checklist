@@ -1,0 +1,29 @@
+{
+    "schema_version": 1,
+    "problem_id": "c8dcd24e-45c4-4b0c-83d5-d3e0cfd2829d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=14108&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7e3fe8cd-d0f4-4e5b-9152-09270a52b55b",
+        "source_sha256": "e6e56c31d2838df8a604d133a73d9242d340ac38a93a7df9767b8c3761c79107",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+        "locator": null
+    },
+    "pdf_sha256": "e6e56c31d2838df8a604d133a73d9242d340ac38a93a7df9767b8c3761c79107",
+    "markdown_sha256": "6c4133a184241817f2f98c95053e6895999d0eda819335bdb748ca09757dd88f",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All eighteen native pages and current rendered bodies reviewed. Preserve every source word/punctuation, original title and I/O/time/memory fields, italic/bold/monospace styles, all nested mathematical indices, fractions, guarantees, notes, source captions/credits, original per-problem folios and complete samples including native spaces. All fourteen tasks are standard input/output batch problems. Four native RGB images retain their separate original PNG color and alpha components in the source archive; version-two RGBA copies preserve every decoded color and alpha sample, including hidden RGB. No overlaid labels or graphics are omitted. The two printed Gökçe names compose only coincident native diaeresis/cedilla glyphs with their base letters, preserving the original font and geometry evidence. COVID keeps the source probability fractions in the printed orientation. CMSY absolute-value bars and overprinted not-equal signs retain their original mathematical meanings with scoped glyph records. Hanoi keeps relaxed rod 1, the quadratic move bound, full three-rod configurations and the continuation on page two. Knowledge Testing Problem retains its bold bandwidth guarantee and 512-MB limit; the other tasks retain their own source limits. Nusret retains the original image and eater.com credit. Preserve every apparent source error, including Birthday Cake cut though, Fortune cannot not participate and Divisible by 4 output if YES wording. No source error is silently corrected and no universal prose rewrite is introduced."
+}

@@ -1,0 +1,37 @@
+{
+    "schema_version": 1,
+    "problem_id": "5cc83b96-db5b-44d8-891a-adcb9e722ed0",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12553&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "566657fd-3bfb-4f7f-8d90-efef0cb988f1",
+        "source_sha256": "5e6084cac6e613d15a87ee70ae492cc625db5b439fd9f8bb75a2d66f4eb6f9dd",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "5e6084cac6e613d15a87ee70ae492cc625db5b439fd9f8bb75a2d66f4eb6f9dd",
+    "markdown_sha256": "948b525c63ca37c24558464464bcbf94f68903f1e91889ba4af22af7573a87d9",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "LCG recurrence, modulo condition, all superscripts/subscripts and sum limits checked. Both roman mod operators are native formula content, not omitted prose. Both samples and generated sequences checked. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "3baf080fd0b99c086a9f9e60bbac973c204317ac6752264adf84cb2a76518c1c"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

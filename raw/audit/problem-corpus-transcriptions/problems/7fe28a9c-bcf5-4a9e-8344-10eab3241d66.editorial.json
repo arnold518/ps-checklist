@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "7fe28a9c-bcf5-4a9e-8344-10eab3241d66",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4207&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9c643128-7bbd-4b63-9cdf-a8d0961cb35e",
+        "source_sha256": "cdf4fb13875a3314274219af1ddb2a31d797258403454d12a21c53f9e07e40c9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d76bd327-15e1-5789-a9bd-eae5dfcf4d99",
+        "locator": null
+    },
+    "pdf_sha256": "cdf4fb13875a3314274219af1ddb2a31d797258403454d12a21c53f9e07e40c9",
+    "markdown_sha256": "66ef9c9d84c04d3fee2474296a26206b7bcd36e62ae5486860359206b448a26c",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4207&type=solution",
+            "source_sha256": "cdf4fb13875a3314274219af1ddb2a31d797258403454d12a21c53f9e07e40c9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4207&type=solution",
+            "source_sha256": "cdf4fb13875a3314274219af1ddb2a31d797258403454d12a21c53f9e07e40c9",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57.png",
+            "sha256": "865ee47140008abd5d2f93a39ec576c5810c0b11f4634f5316f32474e2c6fd57",
+            "source_url": "https://qoj.ac/download.php?id=4207&type=solution",
+            "source_sha256": "cdf4fb13875a3314274219af1ddb2a31d797258403454d12a21c53f9e07e40c9",
+            "locator": {
+                "page": 3,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2022 Lübeck logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed every native PDF page, source wording, author credits, mathematical notation and physical reading order. Each page retains its publication header, exact source-bound BOI logo and original folio. Event Hopping keeps the native four-interval vector diagram and its mathematical endpoint labels. Mathematical identifiers/numbers and operator counts are independently compared per page; formulas typeset without MathML errors. Uplifting Excursion retains the calligraphic collections and its final time-limit note. Flight to the Ford retains the full journal citation, two-state case formula, rounding rules, lower-bound proof, grader remarks and its footnote split across two physical pages; the printed F_0=F_1=1 and missing n subscripts in parts of the state equation remain unchanged. Boarding Passes preserves the printed capital K in p(K), its stated complexities, and the footnote about two minimizing values. Apparent source mistakes are not silently corrected. Native image bounds, colors and diagram labels have full source URL/hash/page/box provenance; originals and contest packets are unchanged. The corrected Island source has proven organizer provenance; no official/community classification is inferred for the other five cached sources."
+}

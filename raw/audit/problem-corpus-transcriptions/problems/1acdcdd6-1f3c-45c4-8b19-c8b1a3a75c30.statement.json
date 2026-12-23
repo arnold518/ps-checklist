@@ -1,0 +1,72 @@
+{
+    "schema_version": 1,
+    "problem_id": "1acdcdd6-1f3c-45c4-8b19-c8b1a3a75c30",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16330&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a0a5fafd-0745-4ee7-99d4-f9f3ba29549c",
+        "source_sha256": "b1e9e918c395d73bdc8ed7b7fc59772b5d2610a456e6b00670d03c5a648c4565",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "locator": null
+    },
+    "pdf_sha256": "b1e9e918c395d73bdc8ed7b7fc59772b5d2610a456e6b00670d03c5a648c4565",
+    "markdown_sha256": "2d6e1f786a2afb9b488367a7f67df363e47cbc4e2ac9188a908a53e49ec76d64",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/747109ba2583dc30983b29c1e099a14b93f0d2d701a9d97a1353a239747d0eeb.svg",
+            "sha256": "747109ba2583dc30983b29c1e099a14b93f0d2d701a9d97a1353a239747d0eeb",
+            "source_url": "https://qoj.ac/download.php?id=16330&type=statement",
+            "source_sha256": "b1e9e918c395d73bdc8ed7b7fc59772b5d2610a456e6b00670d03c5a648c4565",
+            "locator": {
+                "page": 1,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2b4c481d9d5ac16ac251d6fbed1b5b4fc4dd000dfd19825f9b592ba804ee6659.svg",
+            "sha256": "2b4c481d9d5ac16ac251d6fbed1b5b4fc4dd000dfd19825f9b592ba804ee6659",
+            "source_url": "https://qoj.ac/download.php?id=16330&type=statement",
+            "source_sha256": "b1e9e918c395d73bdc8ed7b7fc59772b5d2610a456e6b00670d03c5a648c4565",
+            "locator": {
+                "page": 2,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "resources": [],
+    "issues": [],
+    "review_notes": "Every complete selected archived source page and every corresponding current rendered Markdown screenshot were actually visually read and compared, including short words, punctuation, scripts/operators, native figures and protocols. The ordered automated prose projection checks words with at least three letters and excludes math-font spans, sample cells and copied vector regions; it does not certify short words, punctuation or math, which were checked visually. All math rendered without MathJax errors. Exact original monospaced rows/spaces match the editable samples; read/write exchange cell order and pass labels are preserved. Native sample cell border validation accounts for the half-stroke difference between horizontal and vertical endpoints; paired sample columns use actual text origins because L right-aligns its output heading. Native header SVGs retain the printed event title/edition/dates, ICPC Foundation and both host logos. Publication footers, native page numbers, captions and illustration credits are retained. Original bitmaps use native source image xrefs/resolution and soft masks; native vectors retain source paths/styles and font outlines. The full original PDFs and frozen encoded/mask/page-stream and decoder component evidence remain retained. Image display size, prose line reflow, headings/bullets and sample table layout are representation changes; no source/browser pixel or page-layout identity is claimed. The source edition remains the exact selected individual PDF, distinct from newer native booklets and archived UCup packets. Retain original daily arrival/ID/initial skill semantics, later-and-initially-strictly-higher condition, one-member hypothetical changes, maximum happiness-minus-effort objective, all bounds and both full sample explanations including every effort/potential list and literal subtraction. No independent solution correctness or acceptance certification. Ready here means a source-faithful staged PDF transcription; no global import or full native download-package completeness is claimed."
+}

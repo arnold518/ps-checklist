@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "387ad995-abbb-40d5-98a9-9cacdc1b8308",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=18998&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "1cf27f97-77d3-404e-840a-27088b57ccab",
+        "source_sha256": "696b5764ab9e4584bf31fdb01227227ef50f585d0a111fc8d449e717ef4dc9d2",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9040594d-132c-5e26-a5e6-1b1e109e02d1",
+        "locator": null
+    },
+    "pdf_sha256": "696b5764ab9e4584bf31fdb01227227ef50f585d0a111fc8d449e717ef4dc9d2",
+    "markdown_sha256": "226b65028dfd441feb82b193fdc7bf4487a400b25c885e256aae5c381a2bd277",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2a9e3f844d905fcd494bc596e2d6f1d24b051a42b247b1a1fe659b39c9b10c69.png",
+            "sha256": "2a9e3f844d905fcd494bc596e2d6f1d24b051a42b247b1a1fe659b39c9b10c69",
+            "source_url": "https://qoj.ac/download.php?id=18998&type=statement",
+            "source_sha256": "696b5764ab9e4584bf31fdb01227227ef50f585d0a111fc8d449e717ef4dc9d2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    189.13900756835938,
+                    480.31298828125,
+                    406.1390075683594,
+                    564.31298828125
+                ],
+                "archive_member": null,
+                "xref": 186
+            },
+            "alt": "Complete original pair of connected three-vertex graphs, with every vertex label and edge",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native source and final browser renderings reviewed, including original headers/folios, printed limits, source wording and emphasis, all math scripts/accents/fractions, subtask/scoring details, code and sample whitespace, editable walkthrough tables and complete native diagrams with exact RGB/gray/alpha samples. Treasure Hunt retains its interactive library API, no-standard-I/O rule, all score formulas and original unsubscripted t in the last case, plus source trasures spelling. Birdwatchers retains all twelve hats and input obfuscation. DFS retains full pseudocode indentation and literal d/v strings. Day 2 Type3 bullet mappings are scoped to the source font, and all original bytes remain preserved. Five discretionary line-break hyphens are joined with exact glyph records. No source task is rewritten or solved."
+}

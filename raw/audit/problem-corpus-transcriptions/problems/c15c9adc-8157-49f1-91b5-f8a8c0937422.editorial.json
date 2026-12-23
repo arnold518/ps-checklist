@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "problem_id": "c15c9adc-8157-49f1-91b5-f8a8c0937422",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec19d474-b106-4b2c-8472-cd127b793833",
+        "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "aa763e22-6312-5e80-824c-745848259c98",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        562.81
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 7,
+                    "box": [
+                        0.0,
+                        645.33,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 8,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        340.33
+                    ]
+                }
+            ],
+            "heading": "Problem G: Panda Preserve"
+        }
+    },
+    "pdf_sha256": "675feae08f86f9ed62cb8cd61fce22f3884551c938a54a1c756365224e67b6b4",
+    "markdown_sha256": "cdb759f9c6ec039da1c5286942d3cf272c2615d06cf839c6b6e9e1538939076c",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/de15ccc33ff8b44d8e49db5c4cb74cb02cc5b914619509e880771a78dda7f47e.svg",
+            "sha256": "de15ccc33ff8b44d8e49db5c4cb74cb02cc5b914619509e880771a78dda7f47e",
+            "source_url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+            "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+            "locator": {
+                "page": 8,
+                "box": [
+                    70,
+                    160,
+                    528,
+                    479
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both original green polygon examples with every black vertex, the complete visible blue Voronoi edges including their extensions outside the polygons, and both red farthest-point asterisks.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All 13 native source pages were actually read, with four magnified detail crops. All 18 current rendered Markdown tiles were actually read and compared, covering 377 math expressions and all five native asset placements. Original dense math pages 3, 4, 5, 6 and 10 were also reopened during the final comparison. Eleven existing PDF excerpts independently match 32 native regions in glyph/text identity and RGB at three scales, with geometry within 0.001 point; their bytes were not regenerated. Both original bitmap components preserve decoded RGB/alpha and encoded streams, and SVG placements preserve their native rotation. Every task retains the entire shared native title, explicit unofficial disclaimer, authors/contact, summary, statistics and solution-size caveat. Community classification follows the printed disclaimer. Both Voronoi cases and their stated sample/secret order, all construction alternatives and complexity/candidate discussion, original harder proposal and final binary-search/team approaches remain. Both entire colored examples include visible rays beyond the green polygons and both red asterisks. Native PDF pagination remains in the PDFs. Markdown typography is not PDF pixel identity. Source fidelity does not certify algorithm correctness. Existing statements, PDF payloads and root task-mode metadata stay unchanged.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            7,
+            8,
+            9
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 13,
+        "native_image_placements": 1,
+        "native_inline_glyphs": 0,
+        "source_wording_math_credits_and_inconsistencies_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "schema_version": 1,
+    "problem_id": "52b001f4-2dd8-4490-af00-3f79ca966126",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=18053&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3f91f946-f09b-4984-b3c7-dac885625688",
+        "source_sha256": "cf0cdcd6bf88ed40efc4c61e24d120d00e6890c87e4e42505194478fa400745f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "634f336c-935d-59f2-a7a1-ab3e346a6c97",
+        "locator": null
+    },
+    "pdf_sha256": "cf0cdcd6bf88ed40efc4c61e24d120d00e6890c87e4e42505194478fa400745f",
+    "markdown_sha256": "bb539dbe6d1d87843a41f5fdbd65cb206596a7b2646159aa681eac0f15ecba43",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "review_notes": "Visually compared the complete published PDF page, including the BOI 2003 publication header, wording, bounds, mathematical notation, file names, and sample columns. The PDF stores its letters as tiny bitmap images and has no extractable text. Kept the barrel diagram at its source position, using a checked crop of the original vector drawing. Retained the visible 1/1 page footer.",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/95093e585a67943ea9095fc70e55c0b73f2792192babfcf14a3e4c4e92cc4dd6.png",
+            "sha256": "95093e585a67943ea9095fc70e55c0b73f2792192babfcf14a3e4c4e92cc4dd6",
+            "source_url": "https://qoj.ac/download.php?id=18053&type=statement",
+            "source_sha256": "cf0cdcd6bf88ed40efc4c61e24d120d00e6890c87e4e42505194478fa400745f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    222,
+                    198,
+                    373,
+                    308
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Diagram of a barrel, lid, water, and two cubes."
+        }
+    ],
+    "issues": []
+}

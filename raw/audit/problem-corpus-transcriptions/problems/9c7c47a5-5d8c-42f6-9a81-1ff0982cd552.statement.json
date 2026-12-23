@@ -1,0 +1,29 @@
+{
+    "schema_version": 1,
+    "problem_id": "9c7c47a5-5d8c-42f6-9a81-1ff0982cd552",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5397&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "164c41aa-c4b9-4bad-8ab5-6e4b939136fe",
+        "source_sha256": "28c217f35bee0d038db313a887bdfc1e24a5643f82a576d83ad81e7fdaf64a66",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": null
+    },
+    "pdf_sha256": "28c217f35bee0d038db313a887bdfc1e24a5643f82a576d83ad81e7fdaf64a66",
+    "markdown_sha256": "84e653c60ad778c569ce6f0111a458dfa85a3e3471f1088a2da14cdb56f0e4f8",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native pages and rendered pages reviewed. Preserve every source word, punctuation, original heading, publication/date/folio, time limit, italic/monospace styling, variable/index scope, formulas, sample columns and literal spaces, figures and notes. Original PDFs remain unchanged. Source font and position data preserve editable math, nested scripts and composed not-equal relations. Complete vector regions preserve original pixels, labels and stroke extents. Cactus Search retains the complete interactive protocol, query limit, all n rounds, flush instruction and aligned example with presentation-only empty lines. Fractions retains all three system rows, fraction orientation and summation limits. JS Minification retains lexical/longest-token and renaming rules and exact source code spacing. Minegraphed retains all movement rules, reachability requirement, layer order and blank lines. Harder Satisfiability retains all seven printed overbars, the printed s_i existential-quantifier wording, XOR expression and the inconsistent choices/explanations in its notes, without correcting source mistakes."
+}

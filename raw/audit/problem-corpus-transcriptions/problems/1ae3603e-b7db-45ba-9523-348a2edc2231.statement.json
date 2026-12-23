@@ -1,0 +1,91 @@
+{
+    "schema_version": 1,
+    "problem_id": "1ae3603e-b7db-45ba-9523-348a2edc2231",
+    "role": "statement",
+    "status": "ready",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16798&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "88cba383-58a9-40a1-a59d-d2cd2bf6dbc0",
+        "source_sha256": "61b5454da59a92559a77dd2ea0f75c25b2df55d3de748840762be544e8f5c012",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "locator": null
+    },
+    "pdf_sha256": "61b5454da59a92559a77dd2ea0f75c25b2df55d3de748840762be544e8f5c012",
+    "markdown_sha256": "540d9e5aeb85f6d1785e7b94e6914ea68a8fcc89a72d8094e1af87d56d489c0a",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/342606235af47e10fee7e713bf2b97b3927e45d5c99393cf7912d40573c6013b.svg",
+            "sha256": "342606235af47e10fee7e713bf2b97b3927e45d5c99393cf7912d40573c6013b",
+            "source_url": "https://qoj.ac/download.php?id=16798&type=statement",
+            "source_sha256": "61b5454da59a92559a77dd2ea0f75c25b2df55d3de748840762be544e8f5c012",
+            "locator": {
+                "page": 1,
+                "box": [
+                    198,
+                    199,
+                    391,
+                    336
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native directed jogging graph, retaining all five numbered circular vertices and all six directed edges.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. All five numbered graph nodes and six directed edges retained. Matrix sample rows, 0/1 rule, native path versus edge arrow distinctions and O(n^2)/O(n^3) editorial terms preserved. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/just-the-last-digit/statements/english/problem.tex",
+        "member_sha256": "eb15892c554ac77875f1b86bbe00382c4a413e5d9be6e838b7dbd2c165b5d1f2",
+        "conversion_cache": "conversion-evidence-v1/J-statement/d8ba1c236b52987d88b6dbd8ea8b6cfaa9ec9c58d1743125ff3887fea8be6042",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [
+            {
+                "kind": "native-vector-group-and-all-captions-retained-in-one-SVG-placement",
+                "group": 7,
+                "original_printing_TeX": "\\begin{center}\n\\includegraphics[bb=0 0 188 130]{graph.eps}\n\\end{center}",
+                "asset_sha256": "342606235af47e10fee7e713bf2b97b3927e45d5c99393cf7912d40573c6013b"
+            }
+        ],
+        "math_expression_count": 28,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [
+            {
+                "sample_number": 1,
+                "input": {
+                    "member": "problems/problems/just-the-last-digit/statements/english/example.01",
+                    "sha256": "abd1f9411e38c992b5fedb448bceeea218054938136382909f156c446cc44692",
+                    "native_terminal_newline": true,
+                    "visible_text": "5\n01113\n00012\n00001\n00001\n00000"
+                },
+                "output": {
+                    "member": "problems/problems/just-the-last-digit/statements/english/example.01.a",
+                    "sha256": "4c01fd6da702eaea8e6a21db21c7e7f6b63b12d98f91acd9c82a31bf18e642fb",
+                    "native_terminal_newline": true,
+                    "visible_text": "01100\n00011\n00001\n00001\n00000"
+                }
+            }
+        ],
+        "native_credits": [],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

@@ -1,0 +1,92 @@
+{
+    "schema_version": 1,
+    "problem_id": "f42cecc9-9ab6-4f42-be19-3cf5faea724a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16339&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bf97cdfe-746f-48fa-aa48-38e28be82944",
+        "source_sha256": "055cb3f32a224481b1655c27d805297fddd717a38a5ed4cdb6c26bb682a71bed",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8ce545b5-4bae-5ea1-853f-25bf3a3ab11d",
+        "locator": null
+    },
+    "pdf_sha256": "055cb3f32a224481b1655c27d805297fddd717a38a5ed4cdb6c26bb682a71bed",
+    "markdown_sha256": "384936f495f1f0a5f39ebcb40209d689528e3d862c6c0c35a23a4c1f3b8637d3",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7f914a01443d102d70603454dc2251120e0acdacd215389798a1b1ef39e20499.svg",
+            "sha256": "7f914a01443d102d70603454dc2251120e0acdacd215389798a1b1ef39e20499",
+            "source_url": "https://qoj.ac/download.php?id=16339&type=statement",
+            "source_sha256": "055cb3f32a224481b1655c27d805297fddd717a38a5ed4cdb6c26bb682a71bed",
+            "locator": {
+                "page": 1,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0f7c510a73ea67b419aef49bd0976702cd1f12560438c491297735a7be8bf2ae.svg",
+            "sha256": "0f7c510a73ea67b419aef49bd0976702cd1f12560438c491297735a7be8bf2ae",
+            "source_url": "https://qoj.ac/download.php?id=16339&type=statement",
+            "source_sha256": "055cb3f32a224481b1655c27d805297fddd717a38a5ed4cdb6c26bb682a71bed",
+            "locator": {
+                "page": 2,
+                "box": [
+                    45,
+                    14,
+                    541,
+                    74
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Native ICPC publication header: The 2025 ICPC Asia East Continent Final Hangzhou; 31 January – 2 February 2026; ICPC Foundation and host university logos.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6be825c3f7cf7479a36f2ae5fa8ae1e11171241af2864753b5cbd2444af52b10.svg",
+            "sha256": "6be825c3f7cf7479a36f2ae5fa8ae1e11171241af2864753b5cbd2444af52b10",
+            "source_url": "https://qoj.ac/download.php?id=16339&type=statement",
+            "source_sha256": "055cb3f32a224481b1655c27d805297fddd717a38a5ed4cdb6c26bb682a71bed",
+            "locator": {
+                "page": 2,
+                "box": [
+                    135,
+                    467,
+                    470,
+                    790
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The complete native bijection diagram: all six trees, colored Hub/Terminal nodes, directed edges, three double arrows, Logic A/B labels and the small Plana image.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "resources": [],
+    "issues": [],
+    "review_notes": "Every complete selected archived source page and every corresponding current rendered Markdown screenshot were actually visually read and compared, including short words, punctuation, scripts/operators, native figures and protocols. The ordered automated prose projection checks words with at least three letters and excludes math-font spans, sample cells and copied vector regions; it does not certify short words, punctuation or math, which were checked visually. All math rendered without MathJax errors. Exact original monospaced rows/spaces match the editable samples; read/write exchange cell order and pass labels are preserved. Native sample cell border validation accounts for the half-stroke difference between horizontal and vertical endpoints; paired sample columns use actual text origins because L right-aligns its output heading. Native header SVGs retain the printed event title/edition/dates, ICPC Foundation and both host logos. Publication footers, native page numbers, captions and illustration credits are retained. Original bitmaps use native source image xrefs/resolution and soft masks; native vectors retain source paths/styles and font outlines. The full original PDFs and frozen encoded/mask/page-stream and decoder component evidence remain retained. Image display size, prose line reflow, headings/bullets and sample table layout are representation changes; no source/browser pixel or page-layout identity is claimed. The source edition remains the exact selected individual PDF, distinct from newer native booklets and archived UCup packets. Retain the selected 2-second limit rather than the newer 4 seconds. Preserve both root/parent constraints, exact Terminal iff Hub condition, bijection and exact inverse recovery of possibly reordered logs, all run/test/size/squared-sum bounds, root zero convention and complete two-pass samples. Keep the complete native six-tree vector diagram with arrows, colors, Logic A/B labels and the small Plana raster. The selected PDF says multi-pass; it does not contain the separately observed primary-judge note about interactive evaluation of both runs. Keep task_mode unset and that uncaptured judge addendum/resource gap explicit rather than silently modifying the selected PDF text. The supplementary testing tool remains unrecovered and was not executed. No independent solution correctness or acceptance certification. Ready here means a source-faithful staged PDF transcription; no global import or full native download-package completeness is claimed."
+}

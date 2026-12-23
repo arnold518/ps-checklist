@@ -1,0 +1,90 @@
+{
+    "schema_version": 1,
+    "problem_id": "304f462a-f6e2-41ce-b873-47899dedda6e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "23276dfc1e25a46786b5db077a83bb440eb7815610e783f2a89a1a938f2fefd9",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16970&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6d3d90de-f76b-4e98-8486-00a669b37117",
+        "source_sha256": "23276dfc1e25a46786b5db077a83bb440eb7815610e783f2a89a1a938f2fefd9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": null
+    },
+    "markdown_sha256": "564e048e3d18fe20c6894c264718744c4d225387fa568db47fcc0c951d4049c0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a.jpeg",
+            "sha256": "fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a",
+            "source_url": "https://qoj.ac/download.php?id=16970&type=statement",
+            "source_sha256": "23276dfc1e25a46786b5db077a83bb440eb7815610e783f2a89a1a938f2fefd9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    35.99996566772461,
+                    523.3599853515625,
+                    60.5999755859375
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 1",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323.jpeg",
+            "sha256": "cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323",
+            "source_url": "https://qoj.ac/download.php?id=16970&type=statement",
+            "source_sha256": "23276dfc1e25a46786b5db077a83bb440eb7815610e783f2a89a1a938f2fefd9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    60.60002517700195,
+                    523.3599853515625,
+                    85.1400146484375
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 2",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d051de364d2dea3616c7c8c20ef1a9d3e299f44e24f167ccc3e5c0172ed7ade8.png",
+            "sha256": "d051de364d2dea3616c7c8c20ef1a9d3e299f44e24f167ccc3e5c0172ed7ade8",
+            "source_url": "https://qoj.ac/download.php?id=16970&type=statement",
+            "source_sha256": "23276dfc1e25a46786b5db077a83bb440eb7815610e783f2a89a1a938f2fefd9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    102.41999816894531,
+                    345.0,
+                    492.9000244140625,
+                    712.3800048828125
+                ],
+                "archive_member": null,
+                "xref": 12
+            },
+            "alt": "Original complete Deer-Proof Fence illustration, including all labels",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and browser pages reviewed. All body wording, publication header tiles, titles, input filenames, mathematical bounds/indices, explanations, native illustrations and captions, paired samples and literal whitespace retained. Every nonspace glyph is independently covered once, either in editable text or in the complete composite circuit figure. Font emphasis and all 46 native script positions are checked. Original link annotations remain recorded and back-reference the exact retained source PDF pages. All original encoded image components and compressed streams remain retained. The printed caption hyphen is represented as a visible Unicode hyphen rather than an HTML discretionary soft hyphen."
+}

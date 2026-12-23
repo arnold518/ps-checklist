@@ -1,0 +1,119 @@
+{
+    "schema_version": 1,
+    "problem_id": "f74ed29a-d4b2-4663-a6be-5283c2ef9b83",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2019-ICPC-World-Finals/finals2019solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "1f5719a8-90a8-45c9-bf3d-f188ae36d508",
+        "source_sha256": "d53ea40e8a6a9a7d4dba8977ae507e0c446ac76603190bffe14ead0cbb568f10",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "7c202282-a25d-59d5-91f5-d21b3cb7b22f",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        215.35
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        498.66,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                }
+            ],
+            "heading": "Problem D: Circular DNA"
+        }
+    },
+    "pdf_sha256": "85606231769645bb3c45e8a31e68ef62f931fb9bd9a965de9a6daec902d885c4",
+    "markdown_sha256": "9c1be8033865e6cb00f6b4b5dc1ee6475234f0deb2fc04d74f3b3b14f41bd292",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4bee506b2aedcab9015fddfab053b0533a0a4267bdde831c88e6553d72e1121d.svg",
+            "sha256": "4bee506b2aedcab9015fddfab053b0533a0a4267bdde831c88e6553d72e1121d",
+            "source_url": "https://icpc.global/worldfinals/problems/2019-ICPC-World-Finals/finals2019solutions.pdf",
+            "source_sha256": "d53ea40e8a6a9a7d4dba8977ae507e0c446ac76603190bffe14ead0cbb568f10",
+            "locator": {
+                "page": 1,
+                "box": [
+                    71.5,
+                    560,
+                    524,
+                    710
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both original submission statistics charts, per problem A–K and per programming language cpp/other, retaining every stacked bar, signed count scale, axis label, gridline and AC/WA/TLE/RTE legend.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e60ccc17590e06c6ebe6940b0ec79bf728755af0404658a079592ffac80d2397.svg",
+            "sha256": "e60ccc17590e06c6ebe6940b0ec79bf728755af0404658a079592ffac80d2397",
+            "source_url": "https://icpc.global/worldfinals/problems/2019-ICPC-World-Finals/finals2019solutions.pdf",
+            "source_sha256": "d53ea40e8a6a9a7d4dba8977ae507e0c446ac76603190bffe14ead0cbb568f10",
+            "locator": {
+                "page": 3,
+                "box": [
+                    313,
+                    498.66,
+                    519,
+                    592.6600000000001
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original team activity chart for problem D: Circular DNA, retaining the 0–300 minute time axis, every stacked bar, all signed count labels, gridlines and the AC/WA/TLE/RTE legend.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All eight original native source pages and all 22 current rendered Markdown tiles were actually read and compared, covering 252 rendered math expressions, two literal commands and 22 image placements. Twelve SVG assets preserve thirteen native charts, including the two shared statistics plots and eleven activity plots, with all bars, signed labels, legends, colors, gridlines, clipping frames and native minus outlines. Every source/browser asset comparison was actually viewed. Eleven existing editorial PDFs independently match 36 native source regions in text/glyph identity and RGB at three scales, with geometry within 0.001 point; no PDF was regenerated. Each task preserves the full shared explicit unofficial disclaimer, all three authors/contact, contest narrative, congratulations, statistics charts, language percentage, size caveat and activity-graph explanation. Community classification follows the printed disclaimer. All per-type marker balance, minimum-counter cut-point and incremental-score reasoning retained, including the printed properly a nested sequences grammar. Existing statements, source selections, PDFs and root metadata remain unchanged. Original pagination stays in the PDFs. Markdown typography and cross-renderer SVG antialiasing are not PDF pixel identity. Source fidelity does not certify algorithm correctness.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            2,
+            3
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 14,
+        "literal_commands": [],
+        "native_image_placements": 2,
+        "source_wording_math_credits_statistics_and_apparent_errors_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

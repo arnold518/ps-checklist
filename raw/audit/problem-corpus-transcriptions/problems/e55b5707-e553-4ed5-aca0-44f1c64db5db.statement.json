@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "e55b5707-e553-4ed5-aca0-44f1c64db5db",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5705&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d27ba8dc-bd54-48d8-a2ca-4675a86a450c",
+        "source_sha256": "10940e86725a32bec6d7dc0d7c67580543624dabafbf3c57bf34465e246281db",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "1c6d92fc-c954-563b-ba26-90848df485ca",
+        "locator": null
+    },
+    "pdf_sha256": "10940e86725a32bec6d7dc0d7c67580543624dabafbf3c57bf34465e246281db",
+    "markdown_sha256": "c16d14ab4ae766c923a5a4d0365f373477444ed72449f36a812e5def3735693c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cbd83a33f70ed1a5c689f0832fcf4725f9c9abf5d90ecb61ef881dca31a5648a.png",
+            "sha256": "cbd83a33f70ed1a5c689f0832fcf4725f9c9abf5d90ecb61ef881dca31a5648a",
+            "source_url": "https://qoj.ac/download.php?id=5705&type=statement",
+            "source_sha256": "10940e86725a32bec6d7dc0d7c67580543624dabafbf3c57bf34465e246281db",
+            "locator": {
+                "page": 1,
+                "box": [
+                    244,
+                    54,
+                    351,
+                    94
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2020 Latvia logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/faf22824b5c996e0dae41bd40beca58f1d7f9d7c1e2d18b385751838b620ef62.png",
+            "sha256": "faf22824b5c996e0dae41bd40beca58f1d7f9d7c1e2d18b385751838b620ef62",
+            "source_url": "https://qoj.ac/download.php?id=5705&type=statement",
+            "source_sha256": "10940e86725a32bec6d7dc0d7c67580543624dabafbf3c57bf34465e246281db",
+            "locator": {
+                "page": 2,
+                "box": [
+                    239,
+                    54,
+                    356,
+                    98
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2020 Latvia logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native and rendered physical pages are reviewed. Preserve publication headers, exact native statement versions and limits, complete task idea/solutions/tests/text credits with accents, source wording and printed mistakes, mathematical variables/indices/primes/operators, all seven sample pairs with independently verified visible monospace spacing, thirteen source-bound logo/diagram placements and their full provenance. Village retains both requested assignments and its 50-percent partial-credit/output-validity rule. Viruses retains nine underlined mutation replacements, the statement ell versus editorial l notation, all three numbered cases equations, printed zero initialization, derived G=102 discussion and Subtask 5-before-4 order. Graph retains the printed xval formula variables. Printed claculate, Lets and other source prose are not corrected. Every sample, subtask, grading rule, version, figure caption and folio is retained. Original statement PDFs and mirrored editorial PDFs remain byte-identical; repository hashes/index/task lineups and source anchors bind the analyses to the final problems. Official/community classification remains unknown because the original publisher bytes could not be fetched. Source-faithful sections are reviewed before any universal layout is applied."
+}

@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "a22ba5b5-3b1e-4d39-9bfe-fbdfb1553767",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12545&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0d9325b9-b1dc-4064-bc4e-67e7962ba6f4",
+        "source_sha256": "39335152563b2dc886001ff73bff7c7fc9f67843f1317f30008a49b5c25905dd",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "39335152563b2dc886001ff73bff7c7fc9f67843f1317f30008a49b5c25905dd",
+    "markdown_sha256": "af3a4042a419206cc778f4cc236aad9db5ddb59c166888b4f80d6a914fdd1189",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Compared complete selected native source pages and the nineteen-page combined preview. This thirteen-statement batch retains 252 editable math expressions, 24 sample cases, 11 guarded native SVGs and three explicit erratum footnotes. Reviewed all cactus construction stages and gray vertices, directed arcs, cave and tower labels, mole arrows and caption order. Preserved Abbreviation repeated spaces and source quotation marks, Hard Refactoring code and escaped ampersands, List of Primes single leading blank, and Indiana Jones corrected values, margin Err labels, small-cap notes and original wording. The A prose diagnostic is an explicitly reviewed native line-break hyphenation cor-/responding. No printed time-limit fields were invented. Five previously checked bodies reproduce byte for byte and reuse their approvals. All fifteen source pages are covered by current review or unchanged prior review. Conversion/rendering use no model calls; interactive AI implementation and source/visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_sha256": null,
+        "complete_archive_downloaded": false,
+        "source_member_capture_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/list/statement/list.tex",
+        "member_sha256": "d1277ebe17de8fa56e2d99fe86c59fb14fed7af8faf7cbc361b6bed0af4e221d",
+        "converter_sha256": "7acc33dfd17b21330264791844b4553e65add94e687e9133542861c0aabe63ac",
+        "profile_sha256": "1e3b0ce417f417e1b623835f63489c3a8e7453fa0da57a4dc6a06b396b8018f1",
+        "printed_errata": [],
+        "prior_approved_body_reproduced": false
+    }
+}

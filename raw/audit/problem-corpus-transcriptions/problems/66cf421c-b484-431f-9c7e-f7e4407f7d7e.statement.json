@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "problem_id": "66cf421c-b484-431f-9c7e-f7e4407f7d7e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16181&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "ac077694-30f8-4ea9-859c-392110893e3b",
+        "source_sha256": "f126cfa306ea4c95b0cc9ecdada7a2390e229a772a0077b81466c271bc0171e7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f3f1243c-7e7a-5578-9393-af5ebb359b21",
+        "locator": null
+    },
+    "pdf_sha256": "f126cfa306ea4c95b0cc9ecdada7a2390e229a772a0077b81466c271bc0171e7",
+    "markdown_sha256": "2ffdf409a5b1869e94207ed61ac18e719164eb4f9a1adce18f678fac4bf62a0a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3e212ab2c85562aa5ee21f9790027ecc0782f24d8e56976d3e76731c75a8f4f8.png",
+            "sha256": "3e212ab2c85562aa5ee21f9790027ecc0782f24d8e56976d3e76731c75a8f4f8",
+            "source_url": "https://qoj.ac/download.php?id=16181&type=statement",
+            "source_sha256": "f126cfa306ea4c95b0cc9ecdada7a2390e229a772a0077b81466c271bc0171e7",
+            "locator": {
+                "page": 1,
+                "box": [
+                    230.4560089111328,
+                    513.072021484375,
+                    364.81903076171875,
+                    619.9949951171875
+                ],
+                "archive_member": null,
+                "xref": 24
+            },
+            "alt": "Original WordWhiz feedback grid for blast, heart and hotel, preserving every letter, gray/yellow/green cell and X/!/asterisk feedback mark",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native statement pages reviewed against editable text, punctuation, styles, scripts, samples and figures. Retain the publication header, exact printed title, all constraints, guarantees, protocol and sample explanations. No time/memory block or footer is printed in these individual PDFs. All thirteen tasks are batch input/output tasks. Roman prose and mathematical numerals share CMR fonts; source geometry and explicit math fonts determine scripts. Preserve W-squared-M, the complete centered-limit summation, tuple/inequality notation, numeral bases, literal feedback strings and all valid/invalid Latam++ expressions. Four reviewed discretionary line-break hyphens are joined; the lexical blue-marked hyphen is retained. Three native RGB/alpha figures retain every decoded sample and all six original color/mask files. The full 30-page contest original, including its cover, general conditions and intentional blank pages, remains preserved separately. Current browser rendering and scoped/global validation are required before installation."
+}

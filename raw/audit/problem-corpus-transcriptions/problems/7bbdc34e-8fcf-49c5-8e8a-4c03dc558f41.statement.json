@@ -1,0 +1,99 @@
+{
+    "schema_version": 1,
+    "problem_id": "7bbdc34e-8fcf-49c5-8e8a-4c03dc558f41",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                21,
+                22
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem J. Traveling in Jade City"
+        }
+    },
+    "pdf_sha256": "65fc39be362503c1fc78f87f4f55a57731d4aac2290e1c0f794decedb25b6677",
+    "markdown_sha256": "a058348041402cc639d0680e83cff62f95a12d54206e5d2c28021a4639180e2a",
+    "source_links": [
+        {
+            "source_page": 21,
+            "box": [
+                215.6020050048828,
+                201.22503662109375,
+                228.44200134277344,
+                212.85198974609375
+            ],
+            "name": "figure.14",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 21,
+            "target_point": [
+                213.81199645996094,
+                391.926025390625
+            ],
+            "zoom": 0.0
+        }
+    ],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2.png",
+            "sha256": "4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 21,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e88849ebfa120dde988e1616af32268f8fa9d389cafeb43c30aa70812e483d3c.png",
+            "sha256": "e88849ebfa120dde988e1616af32268f8fa9d389cafeb43c30aa70812e483d3c",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 21,
+                "box": [
+                    185,
+                    228,
+                    412,
+                    395
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original statement illustration 1 for Problem J, including all native labels."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained."
+}

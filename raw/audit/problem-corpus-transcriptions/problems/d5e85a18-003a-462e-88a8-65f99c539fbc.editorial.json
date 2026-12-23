@@ -1,0 +1,132 @@
+{
+    "schema_version": 1,
+    "problem_id": "d5e85a18-003a-462e-88a8-65f99c539fbc",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/portal.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "148c27c458d10ea38306b0cd99bce128a9b750e9df0777b49c7add77772ae9f1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f90d7830-fd34-514d-aa66-bfbb2449d87a",
+        "locator": {
+            "pages": [
+                1,
+                3
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/portal.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/d5e85a18-003a-462e-88a8-65f99c539fbc/editorial.json",
+            "sha256": "0ab36aee6cad609f4579a82eb68ce222c082777a1c705b8efceea33c6f6ebe7f"
+        }
+    },
+    "pdf_sha256": "148c27c458d10ea38306b0cd99bce128a9b750e9df0777b49c7add77772ae9f1",
+    "markdown_sha256": "78c6bd0f2fba343c876c0e29fc8a8e82de82646acf54c8d95f45da52719fa26d",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1b2f603f5d93025049bba52395bcc29aba0b783e862b1dbcf48f422e3f40390f.png",
+            "sha256": "1b2f603f5d93025049bba52395bcc29aba0b783e862b1dbcf48f422e3f40390f",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/portal.pdf",
+            "source_sha256": "148c27c458d10ea38306b0cd99bce128a9b750e9df0777b49c7add77772ae9f1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    260,
+                    48,
+                    334,
+                    116
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI Lithuania 2024 logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/063ab125efde77577a8198a9a3d705435e18f8430768d62908a14082720fb38c.png",
+            "sha256": "063ab125efde77577a8198a9a3d705435e18f8430768d62908a14082720fb38c",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/portal.pdf",
+            "source_sha256": "148c27c458d10ea38306b0cd99bce128a9b750e9df0777b49c7add77772ae9f1",
+            "locator": {
+                "page": 2,
+                "box": [
+                    180,
+                    137,
+                    416,
+                    326
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Colored parallelogram tiling with green vector arrows"
+        }
+    ],
+    "source_links": {
+        "native_annotations": 2,
+        "internal_links": 0,
+        "native_uri_rectangles": 2,
+        "logical_external_links": 1,
+        "external_rectangle_groups": {
+            "https://en.wikipedia.org/wiki/Pick's_theorem": 2
+        },
+        "internal_anchor_counts": {},
+        "all_internal_targets_exist_once": true,
+        "wrapped_Picks_theorem_and_arxiv_URI_rectangles_collapsed_to_one_logical_link_each": true,
+        "records": [
+            {
+                "page": 1,
+                "box": [
+                    501.3890075683594,
+                    665.4450073242188,
+                    531.4719848632812,
+                    677.135009765625
+                ],
+                "source_label": " Pick’s",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[0 1 1]",
+                    "H": "/I"
+                },
+                "type": "uri",
+                "uri": "https://en.wikipedia.org/wiki/Pick's_theorem",
+                "markdown_href": "https://en.wikipedia.org/wiki/Pick's_theorem"
+            },
+            {
+                "page": 1,
+                "box": [
+                    63.803001403808594,
+                    678.9949951171875,
+                    104.61399841308594,
+                    690.6840209960938
+                ],
+                "source_label": "theorem.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[0 1 1]",
+                    "H": "/I"
+                },
+                "type": "uri",
+                "uri": "https://en.wikipedia.org/wiki/Pick's_theorem",
+                "markdown_href": "https://en.wikipedia.org/wiki/Pick's_theorem"
+            }
+        ]
+    },
+    "issues": [],
+    "review_notes": "Reviewed all three native BOI 2024 editorial pages. Source wording, apparent formula and grammar errors, credits, native title and day labels remain intact. Repeated publication headers and folios are represented once. Exact native vector-region renders preserve logos, diagrams, labels, colors and arrows with source URL, SHA-256 and physical page/box provenance. Prose, math identifiers/numbers and operator counts match an independent native glyph projection. Every formula typesets without MathML errors. Calligraphic collection I versus ordinary interval I, blackboard R, and native typewriter functions are checked separately. Jobs has an editable 22-cell table including the empty B(9) cell. Tiles has 21 editable algorithm rows with native indentation, numbered anchors and scope lines. Native footnote, algorithm, figure, line and bibliography references are checked separately. Credits with broken TeX accent mappings are decoded from the visible source glyphs. Original native PDFs and their unknown official/community classification remain unchanged."
+}

@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "0e20b42c-b57f-4c54-8666-e76045b6f72c",
+    "role": "editorial",
+    "status": "ready",
+    "language": "ja",
+    "kind": "official",
+    "task_mode": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/joi/2007/2008-ho-prob_and_sol/2008-ho-review.pdf",
+        "language": "ja",
+        "material_id": null,
+        "archive_id": "502ac699-381f-47e2-b8ce-396e102fcbc7",
+        "source_sha256": "4c356d0bf13d6b64ae354d8936bdff0393e325fabeaff24a3be0b8180de5857d",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e65c3eda-bb94-5e59-96ba-5c36455a7d97",
+        "locator": {
+            "pages": [
+                8,
+                11
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "ぴょんぴょん川渡り"
+        }
+    },
+    "pdf_sha256": "481640c5ebe61fe7bb72c28d0be7241d19b21e841da1955c6d8bf4c19050df2f",
+    "markdown_sha256": "e3c7049971183145e66a234fba6ca21620d2c3966cd6921b80e5a74c55e410a6",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Actually viewed all3current D tiles against native cover/pages8..11. All96math expressions, all Danger/memo typewriter names and2standalone code lexemes, j-prime/j-double-prime subscripts and four transition displays compared. Native base/terminal domains, recursive/memoized/iterative methods, n-C-i combination notation,20%partial score,2k×(m+1)×k×n≒2nmk^2 and O(nmk^2), every argument and final min retained. Printed n−1row initialization remains memo[n,j-prime,l-prime]=0 exactly, with k_(n−1) and l-prime≤m−1; no repair to n−1. Native 見積もられたされた and complete DP-definition/examples/advice retained. Cover/date/organizer/fullcopyright retained. All17new excerpt page contents/native resource graphs/glyphs/RGB were exact; all13native source captures reused. Complete native source and all10current Markdown tiles/290math were actually read. All7176Japanese characters preserve source order; source ASCII/math/punctuation/tables/code were also actually compared. Native source version differences and apparent mistakes remain as printed. Vector figure keeps all769native page primitives behind an exact crop;46visible glyphs and one underline, all font outlines/paint/order exact, maximum crop serialization delta0.00006000000001904482point. This review establishes source fidelity, not independent algorithm correctness; no programs executed. Existing statements, catalog titles/memberships/root modes and registered AtCoder alternate source remain. See current-render-review-index-v2.json and ready-transcription-source-review-v1.json for complete source proof bindings."
+}

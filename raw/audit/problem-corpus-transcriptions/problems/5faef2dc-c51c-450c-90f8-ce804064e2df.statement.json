@@ -1,0 +1,79 @@
+{
+    "schema_version": 1,
+    "problem_id": "5faef2dc-c51c-450c-90f8-ce804064e2df",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12542&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d68e6d81-df6e-4639-99e7-2d139f851447",
+        "source_sha256": "40b58c2f5285cec61e60a7ac5b7b3b4c673e7d5dce877a57d719bf2483337306",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "40b58c2f5285cec61e60a7ac5b7b3b4c673e7d5dce877a57d719bf2483337306",
+    "markdown_sha256": "7caa12bccb0873a0b1e34cc29071f58b2e0b28c4a8c1b1e909a22d828d9f0a08",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/202897a01ce9c666cf7ae1c3be6b4cbaae73876c57e6100b0c946c5be1379ccd.svg",
+            "sha256": "202897a01ce9c666cf7ae1c3be6b4cbaae73876c57e6100b0c946c5be1379ccd",
+            "source_url": "https://qoj.ac/download.php?id=12542&type=statement",
+            "source_sha256": "40b58c2f5285cec61e60a7ac5b7b3b4c673e7d5dce877a57d719bf2483337306",
+            "locator": {
+                "page": 1,
+                "box": [
+                    413,
+                    567,
+                    511,
+                    655
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The labelled cave passages, loop and treasure passage",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Compared complete selected native source pages and the nineteen-page combined preview. This thirteen-statement batch retains 252 editable math expressions, 24 sample cases, 11 guarded native SVGs and three explicit erratum footnotes. Reviewed all cactus construction stages and gray vertices, directed arcs, cave and tower labels, mole arrows and caption order. Preserved Abbreviation repeated spaces and source quotation marks, Hard Refactoring code and escaped ampersands, List of Primes single leading blank, and Indiana Jones corrected values, margin Err labels, small-cap notes and original wording. The A prose diagnostic is an explicitly reviewed native line-break hyphenation cor-/responding. No printed time-limit fields were invented. Five previously checked bodies reproduce byte for byte and reuse their approvals. All fifteen source pages are covered by current review or unchanged prior review. Conversion/rendering use no model calls; interactive AI implementation and source/visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_sha256": null,
+        "complete_archive_downloaded": false,
+        "source_member_capture_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/indiana/statement/indiana.tex",
+        "member_sha256": "052828c83666b0c03b20083b7cefb5215f28468762e2ec24a16f69985cb75f4d",
+        "converter_sha256": "7acc33dfd17b21330264791844b4553e65add94e687e9133542861c0aabe63ac",
+        "profile_sha256": "1e3b0ce417f417e1b623835f63489c3a8e7453fa0da57a4dc6a06b396b8018f1",
+        "printed_errata": [
+            {
+                "number": 1,
+                "description": "limits changed",
+                "old": "$10\\,000$",
+                "new": "$20\\,000$"
+            },
+            {
+                "number": 2,
+                "description": "corrected to correspond with the sample output",
+                "old": "another one",
+                "new": "it"
+            },
+            {
+                "number": 3,
+                "description": "corrected to correspond with the sample output",
+                "old": "leaves the stone in place",
+                "new": "moves the stone clockwise"
+            }
+        ],
+        "prior_approved_body_reproduced": false
+    }
+}

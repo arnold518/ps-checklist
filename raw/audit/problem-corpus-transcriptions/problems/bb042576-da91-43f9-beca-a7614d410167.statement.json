@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "bb042576-da91-43f9-beca-a7614d410167",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15106&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0e0e7f5b-9f25-4c37-bf8c-f41e56b4f1fc",
+        "source_sha256": "225bfaafdeaa4b0668e5f27c69454eaed54d7ee0ff9321cabec67cd0a6e42497",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "225bfaafdeaa4b0668e5f27c69454eaed54d7ee0ff9321cabec67cd0a6e42497",
+    "markdown_sha256": "d24e185e221839b08224468665581a2c461e6cef31ed41032c442c82621d5034",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Interactive declaration, protocol parameter order, two slow connections, query cap125, flushing/idleness instruction and literal alternating two-column transcript reviewed. Root task metadata retained by the Markdown-only scope.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    },
+    "source_render_review": {
+        "native_pages": [
+            "51b1b4971677bc04a78927afb448b2d7d1b377efef63deaace2a3db8de1c5ad7"
+        ],
+        "render_report_sha256": "d047966fb16bcd60e4462d26945b36db49588a6919db48ac1d5a84bcbabf389a",
+        "combined_preview_sha256": "fcccd9d16771a8b995591144ad1b80e85394c9868a3b7f851bf607ed44d1960e",
+        "prose_and_sample_comparison_sha256": "7e13c5b0ae5904026a201c030d6dbe881799cf58763a9a52621736007502ff98",
+        "all_combined_preview_pages_actually_viewed": 16,
+        "interactive_AI_authorship_and_visual_review_are_separate_costs": true
+    }
+}

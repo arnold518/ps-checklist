@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "problem_id": "1a368b6b-0c5c-495f-9d38-ab91f7ba8f17",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12550&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b591d8d1-0d49-4985-926b-c4b83fbca7a3",
+        "source_sha256": "a0b81e99f0a6ef785657f3808632d71cee3d12ce9b4dd289b877cd37d67f8ffe",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "a0b81e99f0a6ef785657f3808632d71cee3d12ce9b4dd289b877cd37d67f8ffe",
+    "markdown_sha256": "c8d12143ba3a099a03ed7ec3d7936398fe4b7b8ded17111c5fd58b3572e51664",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8b8753e246232878b56acd00f8bf17bf35dab3a277fadc9bb0349685073d610d.svg",
+            "sha256": "8b8753e246232878b56acd00f8bf17bf35dab3a277fadc9bb0349685073d610d",
+            "source_url": "https://qoj.ac/download.php?id=12550&type=statement",
+            "source_sha256": "a0b81e99f0a6ef785657f3808632d71cee3d12ce9b4dd289b877cd37d67f8ffe",
+            "locator": {
+                "page": 1,
+                "box": [
+                    197,
+                    594,
+                    393,
+                    768
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All six polygon vertices, sides and three diagonals",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All diagonal and query inequalities, distinct/intersection restrictions, six sample vertices and three diagonals checked. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "6c69d5a1fd3f1df52ba5ac057039cf7020ace8b5cc244b34519ac33ea1e1a100"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "26f15454-4f4f-473e-925f-0bc389f84bb4",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15110&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e8e987b0-08ef-487d-96cd-aab1c4d114fb",
+        "source_sha256": "b32c3cbffc81e20003c7f323fc16e23d38673f9be93c3984b3f31daa107c62dc",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "b32c3cbffc81e20003c7f323fc16e23d38673f9be93c3984b3f31daa107c62dc",
+    "markdown_sha256": "d41815f004920f21bfbb4dee5725cb72f046a576965a9eaff45b4c14c6d21f8e",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Permutation notation including the printed ellipsis punctuation, col_i variables, distinct favorite numbers, modulus and all three samples reviewed. Native off-even extraction join is documented, with no prose correction.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    },
+    "source_render_review": {
+        "native_pages": [
+            "278ccd95e6c908e4f7d496a2503fd6598339405822f68ffcddb662c04812a822"
+        ],
+        "render_report_sha256": "d047966fb16bcd60e4462d26945b36db49588a6919db48ac1d5a84bcbabf389a",
+        "combined_preview_sha256": "fcccd9d16771a8b995591144ad1b80e85394c9868a3b7f851bf607ed44d1960e",
+        "prose_and_sample_comparison_sha256": "7e13c5b0ae5904026a201c030d6dbe881799cf58763a9a52621736007502ff98",
+        "all_combined_preview_pages_actually_viewed": 16,
+        "interactive_AI_authorship_and_visual_review_are_separate_costs": true
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "5dc67969-40be-4645-95e0-be3996f3ce04",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://ceoi2026.acm.si/res/CEOI26-day1-solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6bbad412-9468-48fe-8a1e-37a77f5b2763",
+        "source_sha256": "649795e43d89ca8bf8c36716f88bbdc90086445c87c224146669e37ae328b7b2",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "9040594d-132c-5e26-a5e6-1b1e109e02d1",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        202.88
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        151.88,
+                        595.2760009765625,
+                        785.0
+                    ]
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        785,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Treasure Hunt"
+        }
+    },
+    "pdf_sha256": "85ab589d4ed6e4648d0f1504126ed2c29ab95f6ac410a109728fe7f9f10c826c",
+    "markdown_sha256": "f330fc0c1a590accc81465591ed55b1dc7ed143a19e42385cb265aca9a64bb58",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed the complete selected source pages, native headings, publication context, subtask labels and all prose and formulas. Normalized prose/math identifiers and numbers match the original PDF glyphs after font-encoding and reading-order projection; operator counts also match. Joined line/page-wrap prose and preserved apparent source errors without correction. The source contains no diagrams/images in these task regions. Preserved radicals, fractions, exponents, subscripts, floors and summations as rendered. Printed page-footer numerals are retained at the end. In particular, preserved the Towers recurrence f(i+1,u+1), the VIM maximization wording for the sum of squares, and source grammatical errors as printed."
+}

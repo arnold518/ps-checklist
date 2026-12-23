@@ -1,0 +1,205 @@
+{
+    "schema_version": 1,
+    "problem_id": "ba77fe30-4d47-4ab3-a6d9-2308b756b91d",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b0c7990b-d0ff-4168-ab39-37d098c27283",
+        "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.411
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        52.411,
+                        595.2760009765625,
+                        474.73731994628906
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        797.3,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 12,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.411
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 12,
+                    "box": [
+                        0,
+                        450.2543487548828,
+                        595.2760009765625,
+                        797.3
+                    ]
+                },
+                {
+                    "page": 12,
+                    "box": [
+                        0,
+                        797.3,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 13,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.411
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 13,
+                    "box": [
+                        0,
+                        52.411,
+                        595.2760009765625,
+                        434.9593048095703
+                    ]
+                },
+                {
+                    "page": 13,
+                    "box": [
+                        0,
+                        797.3,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem K. Knapsack Cryptosystem"
+        }
+    },
+    "pdf_sha256": "10742a9205ba6b55c97908236fbcc000b27d8cc007136eb6809e28da2b0b4874",
+    "markdown_sha256": "ba2be1e1eb40e28562f33f0120202fb73bfbfa531a08bbb7141dc0d968ccff64",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e72a4eca6ca73a509ff66e21edfad1c30ee37388f78b263447f7401a6876784.svg",
+            "sha256": "4e72a4eca6ca73a509ff66e21edfad1c30ee37388f78b263447f7401a6876784",
+            "source_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "locator": {
+                "page": 1,
+                "box": [
+                    80,
+                    236,
+                    515,
+                    474
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original problem summary table, with authors, developers, acceptance statistics and shaded bars.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f20dd47722da0a171f935bfba7101fc8d93ef5d41560121290d07bab642a32ff.svg",
+            "sha256": "f20dd47722da0a171f935bfba7101fc8d93ef5d41560121290d07bab642a32ff",
+            "source_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-analysis.pdf",
+            "source_sha256": "a2dfc7341d1210fb621d02d4a072f7e89aff55554ac21d4912ff55ce775e2b75",
+            "locator": {
+                "page": 12,
+                "box": [
+                    140,
+                    542,
+                    451,
+                    764
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original Knapsack Cryptosystem submission charts, language statistics and solution records.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All fourteen native source pages and all thirteen current combined-preview pages were actually viewed and compared. All twelve complete editorial bodies, 395 editable math expressions and 32 placements of 21 original native SVG assets were compared. The shared summary table and shaded bars, author/developer credits, statistics, charts, submission records, diagrams, labelled grids and their captions are retained. The dense Great Wall expansion remains a source-bound vector figure with its unlabelled final row; the enlarged native and current-preview versions were both actually viewed. Original SVG bytes remain unchanged in Markdown and assets. Preview PDFs use documented 4x PNG references at native SVG layout widths; the guard checks unchanged prose/math/code/figure-placement structure, allowing only outer display-math whitespace and image render attributes. Individual preview bodies use the same reviewed Markdown bytes; their successful renderer records and hashes are retained. Apparent source errors are preserved: pictures below despite the publication position, the reversed Great Wall segment range, mod n in Hack, Journey proof inequalities and l-k/i-x terms, Consder, Inrecemnting, inrease, legnth, less that, possilbe, and an random. No algorithmic claim or source probability bound was corrected or independently certified. Publication context appears once in each Markdown; native pagination stays in PDFs and locators. This approval is staged and source-bound; it does not install global corpus files.",
+    "source_capture_evidence": {
+        "path": "storage/output/problem-corpus-workflow/nerc2017-editorial-markdown-preparation/source-capture.json",
+        "sha256": "3b5796fb1c4fef30658593d373881e46674033cd2ed49fe1bf79aca174eb8796"
+    },
+    "native_figure_evidence": {
+        "path": "storage/output/problem-corpus-workflow/nerc2017-editorial-markdown-preparation/native-figure-assets.json",
+        "sha256": "5977f0a0a99996f74b41ec0312774f3925d5103402da6cb1481ec8418511f8f0"
+    },
+    "AI_work": {
+        "authorship": "interactive assistant source reading, transcription and visual comparison",
+        "provider_token_usage": "not exposed in local artifacts",
+        "not_a_zero_AI_work_claim": true
+    },
+    "source_render_review": {
+        "combined_preview_sha256": "be9042d3ab0ffbb41f8ddbbe9703e14357f3556da98dae997362fc486ee99454",
+        "combined_preview_pages_viewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+        ],
+        "individual_preview_sha256": "505de6e5de091dbcd7c3ee85b242915d3c564da25c30fe320c60f3218296298c",
+        "math_expressions_compared": 47,
+        "native_SVG_assets_retained": true,
+        "preview_mode": "4x PNG references only; original source SVG assets unchanged",
+        "reviewed_at": "2026-12-06T11:47:50.091628+00:00"
+    }
+}

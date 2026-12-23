@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "29d74049-be3a-41bc-8794-2dba6a0269d4",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=14111&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "cbb39cd7-1634-441a-aa15-857c2daa2aca",
+        "source_sha256": "e09443c54b4614a25591e75d91dec95d7e71e8fe2fb22298491db8ae465591eb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+        "locator": null
+    },
+    "pdf_sha256": "e09443c54b4614a25591e75d91dec95d7e71e8fe2fb22298491db8ae465591eb",
+    "markdown_sha256": "8a9e1cb0ddfdb3293b2e68feeb47230a64ca61bee11ce64d342ade77525bfee6",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c92b74c34f296fe52285b031c50eda9069e19bb9c8eee5b2ede49e95bfc90f9a.png",
+            "sha256": "c92b74c34f296fe52285b031c50eda9069e19bb9c8eee5b2ede49e95bfc90f9a",
+            "source_url": "https://qoj.ac/download.php?id=14111&type=statement",
+            "source_sha256": "e09443c54b4614a25591e75d91dec95d7e71e8fe2fb22298491db8ae465591eb",
+            "locator": {
+                "page": 1,
+                "box": [
+                    159.0919952392578,
+                    185.58798217773438,
+                    430.89202880859375,
+                    262.68798828125
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Original five colored interlocking gears and their axle positions",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All eighteen native pages and current rendered bodies reviewed. Preserve every source word/punctuation, original title and I/O/time/memory fields, italic/bold/monospace styles, all nested mathematical indices, fractions, guarantees, notes, source captions/credits, original per-problem folios and complete samples including native spaces. All fourteen tasks are standard input/output batch problems. Four native RGB images retain their separate original PNG color and alpha components in the source archive; version-two RGBA copies preserve every decoded color and alpha sample, including hidden RGB. No overlaid labels or graphics are omitted. The two printed Gökçe names compose only coincident native diaeresis/cedilla glyphs with their base letters, preserving the original font and geometry evidence. COVID keeps the source probability fractions in the printed orientation. CMSY absolute-value bars and overprinted not-equal signs retain their original mathematical meanings with scoped glyph records. Hanoi keeps relaxed rod 1, the quadratic move bound, full three-rod configurations and the continuation on page two. Knowledge Testing Problem retains its bold bandwidth guarantee and 512-MB limit; the other tasks retain their own source limits. Nusret retains the original image and eater.com credit. Preserve every apparent source error, including Birthday Cake cut though, Fortune cannot not participate and Divisible by 4 output if YES wording. No source error is silently corrected and no universal prose rewrite is introduced."
+}

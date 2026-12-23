@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "9858e9c3-6d14-43fc-b146-3497cdded30e",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12708&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "1de6df9f-ebb1-442a-a95d-c9d1f201c067",
+        "source_sha256": "ff86ec5576ec2518c365270f79ca750b54335c3cba63fa22b81224d3a6c54346",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9cef8488-0d34-52bc-92dd-3fb245d6b52f",
+        "locator": null
+    },
+    "pdf_sha256": "ff86ec5576ec2518c365270f79ca750b54335c3cba63fa22b81224d3a6c54346",
+    "markdown_sha256": "142908236445457b557a0ed59edbf04a7224779c83e5a63d12a34ec41ed307b4",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e29dc69a894e9d688110f5010c7e11078a880a556882a1aaa576f0bf361160dd.svg",
+            "sha256": "e29dc69a894e9d688110f5010c7e11078a880a556882a1aaa576f0bf361160dd",
+            "source_url": "https://qoj.ac/download.php?id=12708&type=statement",
+            "source_sha256": "ff86ec5576ec2518c365270f79ca750b54335c3cba63fa22b81224d3a6c54346",
+            "locator": {
+                "page": 1,
+                "box": [
+                    197,
+                    290,
+                    393,
+                    389
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both complete bitwise xor/and triangular tables with all binary entries, grid borders, headings and gray matching cells",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Both complete xor/and triangular grids retain all binary entries and gray matching cells. Digest definition,100000 count bound,2^31-1 value bound and sample checked. All14 selected source pages and16 final preview pages inspected. Printed2013 context, file names, wording and source errors retained; no unprinted fields added.",
+    "source_render_review": {
+        "render_report_sha256": "92ffdf5132717a26786fda14f257a02eb2d08910d76b520dded3cac369e9c78c",
+        "native_comparison_sha256": "a6f02e0ea38ab71f54fdf2513653fb181493688d0baed89774bbb8c7e78a1cb4",
+        "corrections_sha256": "6fb48979b05d9891aaa351df97c56f955dd1954d8f8579ab007c9869ba50dc34",
+        "native_sample_profile_sha256": "8d70890d7ef45dd51927fd84682215e5c0fbbe13c9dcefb745dafc63f7dad896",
+        "native_source_pages": [
+            "8222e15582e5a1ce3f1b2a6d76dca5429040796054a3c16b0998d1290171c2fc"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

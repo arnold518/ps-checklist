@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "problem_id": "fa3df160-3108-4004-80bd-7bbb6614feca",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2511&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6fb8c50c-da35-4c36-8dda-7dd0d07f1abb",
+        "source_sha256": "0fa3c667d2000a086976cc91e8a1896819dee2c41585fdc6cee24db39d7e60d4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+        "locator": {
+            "pages": [
+                5,
+                5
+            ],
+            "heading": "E. Exercise"
+        }
+    },
+    "pdf_sha256": "b27024b26adfb8c5b3db5e4f3abbcfa0c68f975a07b12571625a053728877671",
+    "markdown_sha256": "4275556ebffc868f16c8d3de2872cb6e981c117ae351f65f5a1b630f5e2336d4",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "review_notes": "Visually compared the entire original physical page 5: contest/date header, logo, task letter and title, all author and contest statistics, paragraphs, emphasis, formulas, notes, and printed page number. Published wording and apparent typos are retained. The organizer announcement https://codeforces.com/blog/entry/109947 links the official PDF; the downloaded organizer bytes match the archived source SHA-256.",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bb50e6a978153a96343074e2882849b9ea76df46e50ff3f4b3287bf409b0bb22.jpeg",
+            "sha256": "bb50e6a978153a96343074e2882849b9ea76df46e50ff3f4b3287bf409b0bb22",
+            "source_url": "https://qoj.ac/download.php?id=2511&r=1&type=attachments",
+            "source_sha256": "0fa3c667d2000a086976cc91e8a1896819dee2c41585fdc6cee24db39d7e60d4",
+            "locator": {
+                "page": 5,
+                "box": [
+                    46.96200180053711,
+                    22.370018005371094,
+                    110.802001953125,
+                    70.77001953125
+                ],
+                "archive_member": null,
+                "xref": 15
+            },
+            "alt": "ICPC regional contest logo."
+        }
+    ],
+    "issues": []
+}

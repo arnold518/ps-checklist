@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "8ed8346d-0917-4c5b-8a03-a3437709d6bf",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17439&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a2108a16-379c-45ee-829e-da62efce97a3",
+        "source_sha256": "9a89bd7fbfe7a656ac5b214cf9dc0fafe3d5b6c53209294f49f88d08d9f0c2c9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "95872bbb-c0cc-5f27-83dd-dd10c79e72d2",
+        "locator": null
+    },
+    "pdf_sha256": "9a89bd7fbfe7a656ac5b214cf9dc0fafe3d5b6c53209294f49f88d08d9f0c2c9",
+    "markdown_sha256": "c99ccefc76b1b3e31b16a67868e553e2a1f57d74f9642ce8958a9a5489171fd5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6.jpeg",
+            "sha256": "687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6",
+            "source_url": "https://qoj.ac/download.php?id=17439&type=statement",
+            "source_sha256": "9a89bd7fbfe7a656ac5b214cf9dc0fafe3d5b6c53209294f49f88d08d9f0c2c9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    273.3599853515625,
+                    40.12000274658203,
+                    340.79998779296875,
+                    92.44000244140625
+                ],
+                "archive_member": null,
+                "xref": 13
+            },
+            "alt": "BOI 2005 Pasvalys event logo",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6.jpeg",
+            "sha256": "687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6",
+            "source_url": "https://qoj.ac/download.php?id=17439&type=statement",
+            "source_sha256": "9a89bd7fbfe7a656ac5b214cf9dc0fafe3d5b6c53209294f49f88d08d9f0c2c9",
+            "locator": {
+                "page": 2,
+                "box": [
+                    273.3599853515625,
+                    40.12000274658203,
+                    340.79998779296875,
+                    92.44000244140625
+                ],
+                "archive_member": null,
+                "xref": 13
+            },
+            "alt": "BOI 2005 Pasvalys event logo",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Both complete native and rendered pages are reviewed. Preserve all source wording and printed mistakes, publication/language/version/date/folio blocks on each physical page, all native emphasis/monospace, upright versus italic variables, sub/superscript identity and scope, math bounds, exact samples and remaining PDF spaces, scoring and limits. Font-scoped Symbol pound/private-use extraction is visually checked against less/greater-or-equal glyphs. Full-size lowered Word C1/C2 indices are independently assigned to their host baseline. Ancient keeps the four distinct V/C E/C subscripts and original grammatical mistakes, missing input-filename period, 64-bit guarantee and five sample pairs. Bus Trip keeps uncertain intervals, guaranteed connections and worst-case total waiting objective, all nine Time/Action rows with five bold waiting intervals and its sum. Magic keeps N=0 and M=0 bounds, multi-line input rule, all three grammar emphasis spans, bold magic bracket, C1/C2 lower bounds, exact sample and the two underlined closing-parenthesis groups plus underlined keyword. Three Friends keeps impossibility/non-uniqueness rules, all three samples and exact subtasks. Portals keeps all wall/portal/walking rules and literal character list, free firing versus unit movement, guaranteed reachability, source trademark superscript, all partial-score bounds and the complete layered six-by-six example including vector walls/portals/arrows/cake and original embedded runner. Native images retain original bytes; vector/layered regions have exact source pixels and unclipped complete components. Original PDFs and editorial bodies are retained. No universal-body rewrite or algorithm correction is introduced."
+}

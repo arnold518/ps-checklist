@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "aad8cf51-01c9-49c6-a7a6-d40ade0a67f9",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16939&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "72761069-816e-40b3-a348-ecd11270732d",
+        "source_sha256": "29e791193e81f2b4d55475610ff761360c50a1eaba3023be3626c4a93bcb2fae",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "668aa3e2-5396-507f-9bc2-9a0bec3c29f2",
+        "locator": null
+    },
+    "pdf_sha256": "29e791193e81f2b4d55475610ff761360c50a1eaba3023be3626c4a93bcb2fae",
+    "markdown_sha256": "f22101141500a8788438e7aa2847e1adfee0fe623e0576a39a0d3d9423ee8b33",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/eb50b7bb7031358bbd16259a4f1ee7e8871f956f88665a08e7990b11383c84f5.svg",
+            "sha256": "eb50b7bb7031358bbd16259a4f1ee7e8871f956f88665a08e7990b11383c84f5",
+            "source_url": "https://qoj.ac/download.php?id=16939&type=statement",
+            "source_sha256": "29e791193e81f2b4d55475610ff761360c50a1eaba3023be3626c4a93bcb2fae",
+            "locator": {
+                "page": 1,
+                "box": [
+                    455,
+                    35,
+                    503,
+                    95
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original BOI 2008 Gdynia event logo, with its native gray color profile.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. Both source pages and current tiles actually compared: full strictmajority/nonredundancy/maximalcoalition definitions,allTask/Input/Output rules,n300/positivetotal<=100000/40percent20,anyoptimalcoalition/order alternatives, sample4/1 3 2 4->2/2 4,32MB1s/day/date/v1.0 retained. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

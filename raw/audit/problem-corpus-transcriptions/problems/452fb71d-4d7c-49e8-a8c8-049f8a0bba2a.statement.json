@@ -1,0 +1,106 @@
+{
+    "schema_version": 1,
+    "problem_id": "452fb71d-4d7c-49e8-a8c8-049f8a0bba2a",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6092&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "20294942-0b76-4042-aa47-8e909ab3c5f9",
+        "source_sha256": "dc428d6c771ccd5407b44e5a2911e90c090cd577908fbff92cdfb3e42f539e34",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": null
+    },
+    "pdf_sha256": "dc428d6c771ccd5407b44e5a2911e90c090cd577908fbff92cdfb3e42f539e34",
+    "markdown_sha256": "710fecca3dd612ff3288e382b6a355b25743dd2e96e803c610316a798eafb87a",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/944a98022e8d006f1cea3bfa8215c01a677468807230c760c5c1002a30d8095d.svg",
+            "sha256": "944a98022e8d006f1cea3bfa8215c01a677468807230c760c5c1002a30d8095d",
+            "source_url": "https://qoj.ac/download.php?id=6092&type=statement",
+            "source_sha256": "dc428d6c771ccd5407b44e5a2911e90c090cd577908fbff92cdfb3e42f539e34",
+            "locator": {
+                "page": 1,
+                "box": [
+                    227,
+                    214,
+                    367,
+                    384
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All fifteen vertices and labels of the example cactus",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a667d727da91f9979c8e3c949facdc9cafa1a9dfa6b1f92332f3c80233c4d4d0.svg",
+            "sha256": "a667d727da91f9979c8e3c949facdc9cafa1a9dfa6b1f92332f3c80233c4d4d0",
+            "source_url": "https://qoj.ac/download.php?id=6092&type=statement",
+            "source_sha256": "dc428d6c771ccd5407b44e5a2911e90c090cd577908fbff92cdfb3e42f539e34",
+            "locator": {
+                "page": 2,
+                "box": [
+                    61,
+                    575,
+                    538,
+                    777
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All fourteen construction graphs, exact SCGL expressions, and F/L endpoints in source row order",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7bfd2af2797ef75fc0e334dc95e090577a43e5111ce3e914f86b149879a95a5f.svg",
+            "sha256": "7bfd2af2797ef75fc0e334dc95e090577a43e5111ce3e914f86b149879a95a5f",
+            "source_url": "https://qoj.ac/download.php?id=6092&type=statement",
+            "source_sha256": "dc428d6c771ccd5407b44e5a2911e90c090cd577908fbff92cdfb3e42f539e34",
+            "locator": {
+                "page": 3,
+                "box": [
+                    43,
+                    74,
+                    558,
+                    207
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All five remaining construction graphs, exact SCGL expressions and F/L endpoints",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All seven BNF productions and four graph alternatives, quoted monospaced terminals, italic nonterminals, optional/repetition braces, ranges, and all23 nonterminal occurrences checked. Complete20 construction diagrams retain all SCGL captions and F/L endpoints in source row order. All rules/restrictions, character/vertex bounds and six samples including wide stacked sample checked. All15 selected source pages and18 final MathJax preview pages inspected. Printed2014 context, file names, headings, source wording and errors retained; unprinted time field omitted. PDF ff ligature extraction issues are corrected only in comparison evidence.",
+    "source_render_review": {
+        "render_report_sha256": "1c39bc279c918a05c8b6d0c9bfda11717623ad3d6205f707c3f6e781e3391ce7",
+        "native_comparison_sha256": "02e51a571e19bde22719a8c5d991c3ed02da5f010291ae5f5e8b03537c5a9be7",
+        "source_profile_sha256": "55286d93c6bb17828b45c24cc4ab2f72a8511951611960feefe72169cd60cbc8",
+        "explicit_review_renderer_sha256": "f9ae30ece562cd1c9b27136eacf032086d3040b12aa1c93e290eb265bf94b1a4",
+        "native_source_pages": [
+            "302094ff07fbf34250968897cd97a1169a5565a00ab2fa69f00d66a124a61df9",
+            "b55be7c582ab4a9c06c8aa254b5faad50a5ccc3c308cb2fda77672e99b0cd34f",
+            "e48d82d29df2b246fe25f1b099acf6878bbd58310a180f04d3386e16b83647d1"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

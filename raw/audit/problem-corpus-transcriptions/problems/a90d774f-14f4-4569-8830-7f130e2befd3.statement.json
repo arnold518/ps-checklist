@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "problem_id": "a90d774f-14f4-4569-8830-7f130e2befd3",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10886&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8b6c5bf5-321a-4a1b-91fe-57a0eec1a2aa",
+        "source_sha256": "dd79554f2e3224947731681122f29297149f1e2ec8beed863ae344058f9af5c4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f652f07b-a398-5f5e-b119-667a7c560ec4",
+        "locator": null
+    },
+    "pdf_sha256": "dd79554f2e3224947731681122f29297149f1e2ec8beed863ae344058f9af5c4",
+    "markdown_sha256": "703981dcd8a3302091258b0bb15484dc62cbdd5de83a442591fc28cd08cc1b48",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3.png",
+            "sha256": "13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3",
+            "source_url": "https://qoj.ac/download.php?id=10886&type=statement",
+            "source_sha256": "dd79554f2e3224947731681122f29297149f1e2ec8beed863ae344058f9af5c4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    450.3030090332031,
+                    5.347953796386719,
+                    542.551513671875,
+                    98.8900146484375
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "BOI Toruń 2025 organizer logo from the original publication header."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Reviewed every native BOI 2025 page. Preserved source wording, title case, author credits, publication context, apparent source errors, complete figures, sample whitespace, scoring tables and all interactive rules. Every prose/math identifier and numeric value matches an independent PDF glyph projection; operator counts match and every formula typesets as MathML without errors. All source images retain their original pixels or exact native vector-region render, original URL, SHA-256 and physical page/box locator. Sample columns and rows and the interactive sample cells are checked independently. Original PDFs remain retained. The day-two editorials print Day 1: Analysis and this source label remains unchanged. Developer uses the BOI archive statement variant with 512 MB; the QOJ 256 MB variant remains archived. No source wording is silently corrected."
+}

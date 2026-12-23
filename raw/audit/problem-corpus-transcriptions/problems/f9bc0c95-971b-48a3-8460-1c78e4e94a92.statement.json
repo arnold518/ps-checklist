@@ -1,0 +1,77 @@
+{
+    "schema_version": 1,
+    "problem_id": "f9bc0c95-971b-48a3-8460-1c78e4e94a92",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17153&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "44171618-9ede-4c99-91ff-3d1cef9c0eea",
+        "source_sha256": "9cfb569ac89b84452fc6083073144778e17a738afefbf70578172ac5867e1c68",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "87fbe19e-4da0-5cde-b165-07f125239c9f",
+        "locator": null
+    },
+    "pdf_sha256": "9cfb569ac89b84452fc6083073144778e17a738afefbf70578172ac5867e1c68",
+    "markdown_sha256": "aff5ee4ff84c92b0ae9f9232c34726d15dbed800ca1f74d4b240578333fe74a0",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/18fa55046a783aabd555f321ef5adaf54965eff3ecdab853eacf82fed00d92d0.svg",
+            "sha256": "18fa55046a783aabd555f321ef5adaf54965eff3ecdab853eacf82fed00d92d0",
+            "source_url": "https://qoj.ac/download.php?id=17153&type=statement",
+            "source_sha256": "9cfb569ac89b84452fc6083073144778e17a738afefbf70578172ac5867e1c68",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    29,
+                    565,
+                    100
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Foundation, EUC2026 Warsaw and host institution logos",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c1ec0d19f1b35cc78d8a0291a300dc9ba0ad3dab1f13b4d2c5a4542e2cd3e2f2.svg",
+            "sha256": "c1ec0d19f1b35cc78d8a0291a300dc9ba0ad3dab1f13b4d2c5a4542e2cd3e2f2",
+            "source_url": "https://qoj.ac/download.php?id=17153&type=statement",
+            "source_sha256": "9cfb569ac89b84452fc6083073144778e17a738afefbf70578172ac5867e1c68",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    753,
+                    565,
+                    815
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native ICPC sponsor credits and logos",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Permutation/phase definition, query bounds including zero phases, both sample cases and complete three-phase arrow sequence checked. All selected native pages and combined preview pages inspected. Original EUC2026 header/date, printed limits, host artwork and sponsor credits retained; repeated identical artwork appears once.",
+    "source_render_review": {
+        "render_report_sha256": "ede97f6f259406a8714e4931b657714bdf9db135f4bd30c82a8b20382757ca9c",
+        "comparison_sha256": "2fdc563ae591ff02f8b49f2c353bea3f61b59e23085d48061e9991807e1e9901",
+        "native_source_pages": [
+            "6c0f3cc6d12c2f7349ca1f5547f6a1b69be783944160598778ce909f4f309c9e"
+        ],
+        "source_selection_changed": false,
+        "interactive_AI_authorship_and_review_use_tokens": true
+    }
+}

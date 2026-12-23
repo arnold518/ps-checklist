@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "problem_id": "0ae831aa-1e2e-4efb-97e3-2d8376617b01",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6c13613f-00f2-4aec-8c95-e4c5d082c64b",
+        "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e1da33f1-a737-5a95-b907-895c3d9d3c0a",
+        "locator": {
+            "pages": [
+                6,
+                8
+            ],
+            "heading": "Problem E. Exclusive Access"
+        }
+    },
+    "pdf_sha256": "6c395a61e87c65f22a03251cb0df90621adf91b60fbbbaffafefbc6fca2993c0",
+    "markdown_sha256": "c849a364d95ed8224b75d9da81e51ec1f945b6fa373ba92d4ebca7615b395bff",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Three editable algorithms remain side by side with exact code bytes and indentation. Every visible code character independently matches the native glyph grid; source trailing invisible spaces retained. Initial state, instruction scheduling, legal histories, all three property definitions, SET/TEST arguments and six complete examples checked; explanatory prose stays between its sample tables. All selected native pages and sixteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "56b40809d542db1891606b4834d042e47765a27cd84597d9a51d60e65c48824e",
+        "native_comparison_sha256": "0b10cc4cd6e97be31a812f269fa6a762a33a4729a847cfafd4c21c9d0a95bcc9",
+        "native_math_comparison_sha256": "472ce796cc5c82959671fa9fe5b170e155675c68461c349080c5941bff7b26a6",
+        "source_profile_sha256": "76c6e63f3ecd288ab38a64b4b0b815d5669f2687c819b9e147e64b015687e393",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "058737c4d22b7f480c1a73bf959a5f7e495e731c811f4d48127b9651b8f89600",
+            "30ccb4be2485c0489d88203d32797ed7b313c616ca8562450461532da807e315",
+            "96502e8e6820eba674d2c67073a929e3389dd59fceef1d53fbffe94d237d8940"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

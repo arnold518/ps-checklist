@@ -1,0 +1,333 @@
+{
+    "schema_version": 1,
+    "problem_id": "d1f7626e-0a42-4c8d-805c-f44094ee89a0",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                7,
+                9
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem D. Tangle: A DAG for storing transactions"
+        }
+    },
+    "pdf_sha256": "1d6724c98274ead3726d7d4292ea2ad3e3090173c8393b37057e58ceb29e2a13",
+    "markdown_sha256": "cc1beec30c8fb9745a6b798dab2ff79a1e1c83a4ac82b4039377ef303081d5aa",
+    "source_links": [
+        {
+            "source_page": 7,
+            "box": [
+                280.7279968261719,
+                214.1080322265625,
+                288.1440124511719,
+                227.00701904296875
+            ],
+            "name": "figure.4",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 7,
+            "target_point": [
+                95.12200164794922,
+                607.5440063476562
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 7,
+            "box": [
+                210.91799926757812,
+                241.20599365234375,
+                218.3350067138672,
+                254.10504150390625
+            ],
+            "name": "figure.4",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 7,
+            "target_point": [
+                95.12200164794922,
+                607.5440063476562
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 7,
+            "box": [
+                80.54299926757812,
+                268.30499267578125,
+                87.95899963378906,
+                281.60198974609375
+            ],
+            "name": "figure.4",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 7,
+            "target_point": [
+                95.12200164794922,
+                607.5440063476562
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 7,
+            "box": [
+                173.0970001220703,
+                281.85400390625,
+                180.51300048828125,
+                295.1510009765625
+            ],
+            "name": "figure.4",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 7,
+            "target_point": [
+                95.12200164794922,
+                607.5440063476562
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 7,
+            "box": [
+                262.6520080566406,
+                744.56103515625,
+                270.0679931640625,
+                756.18798828125
+            ],
+            "name": "figure.4",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 7,
+            "target_point": [
+                95.12200164794922,
+                607.5440063476562
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 8,
+            "box": [
+                147.54600524902344,
+                154.62799072265625,
+                154.96200561523438,
+                166.2550048828125
+            ],
+            "name": "figure.4",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 7,
+            "target_point": [
+                95.12200164794922,
+                607.5440063476562
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 8,
+            "box": [
+                220.2790069580078,
+                208.15802001953125,
+                227.69500732421875,
+                221.45599365234375
+            ],
+            "name": "figure.5",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 8,
+            "target_point": [
+                174.8699951171875,
+                474.12701416015625
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 8,
+            "box": [
+                304.6820068359375,
+                504.40301513671875,
+                312.0979919433594,
+                517.7000122070312
+            ],
+            "name": "figure.6",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 8,
+            "target_point": [
+                174.8699951171875,
+                735.425048828125
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 8,
+            "box": [
+                467.9830017089844,
+                517.9520263671875,
+                475.39898681640625,
+                531.2490234375
+            ],
+            "name": "figure.6",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 8,
+            "target_point": [
+                174.8699951171875,
+                735.425048828125
+            ],
+            "zoom": 0.0
+        }
+    ],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2.png",
+            "sha256": "4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 7,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/14c525dec9fd9182e261757bf3e92c43bb9fc8015eb106585417d166ab13fc03.jpeg",
+            "sha256": "14c525dec9fd9182e261757bf3e92c43bb9fc8015eb106585417d166ab13fc03",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 7,
+                "box": [
+                    110.74199676513672,
+                    305.1949768066406,
+                    479.257568359375,
+                    597.5809936523438
+                ],
+                "archive_member": null,
+                "xref": 74
+            },
+            "alt": "Original statement illustration 1 for Problem D, including all native labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/140f0b901c34a155fdcd3411a274f36557ed0d6b86d840c1919fa8d2c2d83d10.jpeg",
+            "sha256": "140f0b901c34a155fdcd3411a274f36557ed0d6b86d840c1919fa8d2c2d83d10",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 8,
+                "box": [
+                    110.74199676513672,
+                    299.7607421875,
+                    479.2677917480469,
+                    464.16400146484375
+                ],
+                "archive_member": null,
+                "xref": 85
+            },
+            "alt": "Original statement illustration 2 for Problem D, including all native labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1d8c14bf43e08faeb2a4ccbe0e72c70bff74329f509fc0e8b8f814773a2be472.jpeg",
+            "sha256": "1d8c14bf43e08faeb2a4ccbe0e72c70bff74329f509fc0e8b8f814773a2be472",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 8,
+                "box": [
+                    110.74199676513672,
+                    554.7529907226562,
+                    479.25201416015625,
+                    725.4630126953125
+                ],
+                "archive_member": null,
+                "xref": 88
+            },
+            "alt": "Original statement illustration 3 for Problem D, including all native labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/49346a04e5cd2420cc4941fc02990d5fc3088d026811d30d286935542c16a6c1.jpeg",
+            "sha256": "49346a04e5cd2420cc4941fc02990d5fc3088d026811d30d286935542c16a6c1",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 9,
+                "box": [
+                    110.74199676513672,
+                    57.33293151855469,
+                    479.2677917480469,
+                    216.21002197265625
+                ],
+                "archive_member": null,
+                "xref": 89
+            },
+            "alt": "Original statement illustration 4 for Problem D, including all native labels."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained."
+}

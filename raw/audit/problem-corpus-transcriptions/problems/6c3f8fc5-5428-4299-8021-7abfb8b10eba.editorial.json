@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "6c3f8fc5-5428-4299-8021-7abfb8b10eba",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=276&r=2&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "8b6a1631-86f3-4adb-9e26-8d4930208c72",
+        "source_sha256": "2521612253d567d94d1e7c6dac2bb89e0da52a2a1f31f0c52c63d3efd1225cde",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        137.79
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        138.81,
+                        595.2760009765625,
+                        522.87
+                    ]
+                }
+            ],
+            "heading": "Problem D: Chips Challenge"
+        }
+    },
+    "pdf_sha256": "7a1f1eb61665a38102adb55738efa1ef61bd389db6c708a1bc4a07892bec5fa9",
+    "markdown_sha256": "e26cf9ef24f101c6700458848fb22c5eb4dab565d11e7414641cf098d5bffaea",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed all fifteen original booklet pages at page resolution, including every task boundary, formula, publication disclaimer, credit, summary, statistics table and the 2011 footnote. Preserved native wording, author attribution and apparent source errors, including the h_m and summed-index inconsistencies in 2011 A, the 2012 B printed integral, and original spelling errors. Restored indexed variables, powers, binomial coefficients, sums and integral limits from the visible source. Joined typeset line/page wraps, kept source paragraph/list structure, transcribed both statistics tables as HTML with checked cells and retained printed page numerals at the end. No task diagrams or embedded raster images occur in these fifteen pages. Normalized source/Markdown prose, numeric data and mathematical identifiers match after font/read-order projection; operator counts match, and formulas are independently typeset as MathML. The explicit unofficial disclaimer establishes community classification. Original PDFs remain unchanged."
+}

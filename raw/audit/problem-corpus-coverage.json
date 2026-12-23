@@ -1,0 +1,1378 @@
+{
+    "schema_version": 1,
+    "sources": [
+        {
+            "contest_id": "b9d91361-f41e-5936-bcd7-51526b5ecd21",
+            "role": "editorial",
+            "url": "https://codeforces.com/contest/730/attachments/download/35015/Solution%20for%20CF730F%20Ber%20Patio.pdf",
+            "covered_problem_ids": [
+                "78d7c760-b521-4d9a-a795-fa546c09726f"
+            ],
+            "source_sha256": "68c2113db6de7e167e48de701739abcbacfb3b9c6c4fdca7a02c97cb1e3f1d2e",
+            "finding": "This three-page community solution by liujiaxi123456 covers CF730F Ber Patio only; its opening identifies it as an unofficial tutorial."
+        },
+        {
+            "contest_id": "1a1faf36-9525-500b-85b5-de54ac0bc7ef",
+            "role": "editorial",
+            "url": "https://codeforces.com/blog/entry/105126",
+            "covered_problem_ids": [
+                "b23db56c-a849-49af-939b-cbfc2edf50d0"
+            ],
+            "source_sha256": "0a3a96246e9b54314add92f2055d49e8af894619f38332fd0de215212b53f96e",
+            "evidence_path": "inputs/cf-source-cache/e5967f4497de6a3995898bc3d967f0095912ef410188b0a611fd517dc54dc3dc.html",
+            "finding": "This community article identifies Problem M, Algoland, in its title and body and explains that task only; it is not a tutorial for the other contest tasks."
+        },
+        {
+            "contest_id": "461c6a14-d9e9-5d95-871d-f0becc48484c",
+            "role": "editorial",
+            "url": "https://ioinformatics.org/files/ioi2012solutions.pdf",
+            "source_sha256": "12d79ab762b72e44aaea76f560ca365469ad4fdd113f69c244468cdb29d26b77",
+            "covered_problem_ids": [
+                "fb5863dc-fea8-411f-8f21-919dbfa51cf7",
+                "83286027-bc95-42c7-bd64-b1d9bc1e34a3",
+                "5b095df3-7a9c-4e2e-815d-e73e6d0d0b6a"
+            ],
+            "additional_problem_ids": [
+                "72164590-852a-4b53-8c92-0b39ff06100a",
+                "93beb4ca-4f95-4c15-bdec-3a1b056f8dd3",
+                "ce79cc96-bfcd-4ff8-a348-e8fb571cb37a"
+            ],
+            "finding": "The four-page original contains both IOI 2012 competition days. Task titles were matched with each pinned original statement. Preserve the whole original and assemble each day from its three own task excerpts in catalog order."
+        },
+        {
+            "contest_id": "c6d89f4c-316b-5651-a026-6dfbacde72a7",
+            "role": "editorial",
+            "url": "https://ioinformatics.org/files/ioi2012solutions.pdf",
+            "source_sha256": "12d79ab762b72e44aaea76f560ca365469ad4fdd113f69c244468cdb29d26b77",
+            "covered_problem_ids": [
+                "72164590-852a-4b53-8c92-0b39ff06100a",
+                "93beb4ca-4f95-4c15-bdec-3a1b056f8dd3",
+                "ce79cc96-bfcd-4ff8-a348-e8fb571cb37a"
+            ],
+            "additional_problem_ids": [
+                "5b095df3-7a9c-4e2e-815d-e73e6d0d0b6a",
+                "83286027-bc95-42c7-bd64-b1d9bc1e34a3",
+                "fb5863dc-fea8-411f-8f21-919dbfa51cf7"
+            ],
+            "finding": "The four-page original contains both IOI 2012 competition days. Task titles were matched with each pinned original statement. Preserve the whole original and assemble each day from its three own task excerpts in catalog order."
+        },
+        {
+            "contest_id": "92149712-3abe-51e5-b0a3-287fdc35ccbf",
+            "role": "editorial",
+            "url": "https://qoj.ac/download.php?id=4209&type=solution",
+            "covered_problem_ids": [
+                "86267293-6d53-4886-949e-e4438386d272"
+            ],
+            "source_sha256": "4bd85cb481762d2b83a5e9ea739d8fd3dadcb7a95dd5ef0af2a731002f4277ef",
+            "finding": "The cached three-page document identifies Task: communication and Flight to the Ford (communication), by lukas michel, and explains the noisy-bit communication problem. Its bytes equal the cached QOJ 4208 Flight to the Ford editorial. It does not cover Task: island / Stranded Far From Home, a graph and population-merging problem. Exclude this source from Stranded Far From Home; preserve the cached original and the valid Flight binding. The organizer publishes a different two-page island spoiler, SHA-256 253e94aa78dd6ab0450421ab45330ee51feca01b0d89a830d7102df2fde21f66."
+        },
+        {
+            "contest_id": "94397171-9d09-5af3-8052-bee05fc7f6b0",
+            "role": "editorial",
+            "url": "https://www.boi2007.de/tasks/book.pdf",
+            "source_sha256": "9789361faecdf1dff930ed68034ef60a8a2a6a0ff535522e25644a8b0388160e",
+            "covered_problem_ids": [
+                "49a84ea7-72fb-4bee-9e47-c72a0ee0201a",
+                "cc77eb2d-7828-4c3b-bf06-09320c369cea",
+                "f23172b4-8c9f-411b-8f5d-f82ddff966ad"
+            ],
+            "additional_problem_ids": [
+                "0e3c8c00-793d-4825-98f9-1825bc852434",
+                "7c0d43db-164d-4831-9cb2-3a61f0cf2945",
+                "ebf80e0d-98f1-4240-89b3-e1628751ddd1"
+            ],
+            "finding": "This original 35-page BOI 2007 Tasks and Solutions booklet covers all six tasks from both competition days, plus cover, contents, publication note, complete author/solution/committee credits and blank leaves. The task IDs, native chapter titles, final archived statement wording, constraints, diagrams, samples and grading were compared. Preserve the entire original and build each day from its three own complete task chapters, with shared source credits on physical pages 5-6. The full two-day booklet must not occupy a single-day main packet slot."
+        },
+        {
+            "contest_id": "f29cef78-ab96-5311-9543-8ec44fc97a7a",
+            "role": "editorial",
+            "url": "https://www.boi2007.de/tasks/book.pdf",
+            "source_sha256": "9789361faecdf1dff930ed68034ef60a8a2a6a0ff535522e25644a8b0388160e",
+            "covered_problem_ids": [
+                "0e3c8c00-793d-4825-98f9-1825bc852434",
+                "7c0d43db-164d-4831-9cb2-3a61f0cf2945",
+                "ebf80e0d-98f1-4240-89b3-e1628751ddd1"
+            ],
+            "additional_problem_ids": [
+                "49a84ea7-72fb-4bee-9e47-c72a0ee0201a",
+                "cc77eb2d-7828-4c3b-bf06-09320c369cea",
+                "f23172b4-8c9f-411b-8f5d-f82ddff966ad"
+            ],
+            "finding": "This original 35-page BOI 2007 Tasks and Solutions booklet covers all six tasks from both competition days, plus cover, contents, publication note, complete author/solution/committee credits and blank leaves. The task IDs, native chapter titles, final archived statement wording, constraints, diagrams, samples and grading were compared. Preserve the entire original and build each day from its three own complete task chapters, with shared source credits on physical pages 5-6. The full two-day booklet must not occupy a single-day main packet slot."
+        },
+        {
+            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+            "role": "statement",
+            "url": "https://qoj.ac/download.php?id=2511&r=0&type=attachments",
+            "source_sha256": "b93f1f5e44c39aa9d48f142dab75053366a28540d455fa7b1a3a7b9dcc963a48",
+            "covered_problem_ids": [
+                "0a34a4d9-deb9-437f-b929-11d370026075",
+                "ebeea6e0-7ec8-4223-b6cc-6c7b1e56e24f",
+                "bb1143f6-386d-45ef-b470-8df4ba24e60e",
+                "c8dcd24e-45c4-4b0c-83d5-d3e0cfd2829d",
+                "fa3df160-3108-4004-80bd-7bbb6614feca",
+                "77ee4948-4b63-4c27-892c-dba5479e64c1",
+                "29d74049-be3a-41bc-8794-2dba6a0269d4",
+                "ca91352b-34ac-485e-9d62-2e08c8ccbea7",
+                "592f71b3-7208-49a0-8c3b-2e0ae37605c3",
+                "90de5271-4947-465d-8b52-8b9395e75b03",
+                "66ac8d54-aec9-4809-bf78-6da841881c3f",
+                "1c6decda-a677-413c-9753-4370986ed09c",
+                "50aef468-053e-43f1-9824-1d1692378066",
+                "00175e71-d4a2-49ee-a0ec-974556e68420"
+            ],
+            "finding": "The archived 17-page SEERC 2022 statement booklet contains all fourteen tasks A through N. Every problem body was compared with its source-bound, reviewed standalone statement: 24,505 native glyphs including spaces match in order, font and size; 20,047 are nonspace glyphs. Horizontal origins and script offsets, forty exact sample cells, all 170 body drawing objects and four complete RGB/alpha figures match, including hidden RGB and 43,739 partial-alpha pixels. All seventeen native booklet pages were visually reviewed. Event/date headers, the preserved ICPC logo, task-letter prefixes and global folios belong to the booklet; standalone PDFs additionally print standard input/output file fields and local folios/footer rules. Paragraph/list spacing and page breaks differ: Hanoi occupies one booklet page and two standalone pages. This establishes complete problem coverage and does not claim whole-page equivalence or change the existing locator-based order policy. Reproducible native evidence: storage/output/problem-corpus/inputs/seerc-2022-booklet-coverage/native-content-audit.json (SHA-256 f2ae0c13b0de341f8aece14bae20d4a801ea6fc9b4e2752fd4d742b61db9e7ee); visual review SHA-256 a42e858aee1f4dbdae1aef52a13fa82f84e334f12a681fe71f7cf3c683d7dc85.",
+            "order_review": {
+                "method": "native-heading-anchors-v1",
+                "packet_pages": 17,
+                "members": [
+                    {
+                        "problem_id": "0a34a4d9-deb9-437f-b929-11d370026075",
+                        "pdf_sha256": "51fcc1919df479a9aa86f8e0dea19940636a3b383512e0ddbf3916ae7d66db15",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14105&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "4018d758-8216-4f88-9cbf-6c9ffcbcc1b3",
+                            "source_sha256": "51fcc1919df479a9aa86f8e0dea19940636a3b383512e0ddbf3916ae7d66db15",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            1,
+                            1
+                        ],
+                        "heading": {
+                            "page": 1,
+                            "box": [
+                                189.50701293945312,
+                                73.44085083007812,
+                                407.13410034179685,
+                                90.95625152587891
+                            ],
+                            "text": "A. AppendAppendAppend\n"
+                        }
+                    },
+                    {
+                        "problem_id": "ebeea6e0-7ec8-4223-b6cc-6c7b1e56e24f",
+                        "pdf_sha256": "3a8b7a0ce8935b691ea847a588b7b78ffb258c976d3bbe184cef9b63e64b2535",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14106&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "bca62357-6d09-41f1-84dd-8fad318aa921",
+                            "source_sha256": "3a8b7a0ce8935b691ea847a588b7b78ffb258c976d3bbe184cef9b63e64b2535",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            2,
+                            3
+                        ],
+                        "heading": {
+                            "page": 2,
+                            "box": [
+                                226.485009765625,
+                                73.44085083007812,
+                                370.12042846679685,
+                                90.95625152587891
+                            ],
+                            "text": "B. Birthday Cake\n"
+                        }
+                    },
+                    {
+                        "problem_id": "bb1143f6-386d-45ef-b470-8df4ba24e60e",
+                        "pdf_sha256": "8ac707fd511067690b03f613f6ea5ed741fb92f9ee8ba57baed5aff43f9d6034",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14107&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "b42577b8-f236-4df6-a6de-9c092221561d",
+                            "source_sha256": "8ac707fd511067690b03f613f6ea5ed741fb92f9ee8ba57baed5aff43f9d6034",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            4,
+                            4
+                        ],
+                        "heading": {
+                            "page": 4,
+                            "box": [
+                                255.65300903320312,
+                                72.88781127929687,
+                                340.9626525878906,
+                                90.40321197509766
+                            ],
+                            "text": "C. COVID\n"
+                        }
+                    },
+                    {
+                        "problem_id": "c8dcd24e-45c4-4b0c-83d5-d3e0cfd2829d",
+                        "pdf_sha256": "e6e56c31d2838df8a604d133a73d9242d340ac38a93a7df9767b8c3761c79107",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14108&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "7e3fe8cd-d0f4-4e5b-9152-09270a52b55b",
+                            "source_sha256": "e6e56c31d2838df8a604d133a73d9242d340ac38a93a7df9767b8c3761c79107",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            5,
+                            5
+                        ],
+                        "heading": {
+                            "page": 5,
+                            "box": [
+                                165.81000671386718,
+                                73.44085083007812,
+                                430.83115234375,
+                                90.95625152587891
+                            ],
+                            "text": "D. Divisible by 4 Spanning Tree\n"
+                        }
+                    },
+                    {
+                        "problem_id": "fa3df160-3108-4004-80bd-7bbb6614feca",
+                        "pdf_sha256": "426c61e16f1bb5e0fbde216ad340e308397c49e572ef60bac9e510db3b369aea",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14109&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "8604cec1-7dd0-4335-8dd2-220d943fcc4c",
+                            "source_sha256": "426c61e16f1bb5e0fbde216ad340e308397c49e572ef60bac9e510db3b369aea",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            6,
+                            6
+                        ],
+                        "heading": {
+                            "page": 6,
+                            "box": [
+                                252.52601013183593,
+                                73.16381225585937,
+                                344.1020874023437,
+                                90.67921295166016
+                            ],
+                            "text": "E. Exercise\n"
+                        }
+                    },
+                    {
+                        "problem_id": "77ee4948-4b63-4c27-892c-dba5479e64c1",
+                        "pdf_sha256": "251e58d1f86e407d1ca0ece09f365bc7fe3a7784fbad892db66aa9316d81b429",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14110&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "2dbbfe8a-b2f9-451e-89b3-ba7628571648",
+                            "source_sha256": "251e58d1f86e407d1ca0ece09f365bc7fe3a7784fbad892db66aa9316d81b429",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            7,
+                            7
+                        ],
+                        "heading": {
+                            "page": 7,
+                            "box": [
+                                169.55199584960937,
+                                73.44085083007812,
+                                427.1189331054687,
+                                90.95625152587891
+                            ],
+                            "text": "F. Fortune over Sportsmanship\n"
+                        }
+                    },
+                    {
+                        "problem_id": "29d74049-be3a-41bc-8794-2dba6a0269d4",
+                        "pdf_sha256": "e09443c54b4614a25591e75d91dec95d7e71e8fe2fb22298491db8ae465591eb",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14111&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "cbb39cd7-1634-441a-aa15-857c2daa2aca",
+                            "source_sha256": "e09443c54b4614a25591e75d91dec95d7e71e8fe2fb22298491db8ae465591eb",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            8,
+                            8
+                        ],
+                        "heading": {
+                            "page": 8,
+                            "box": [
+                                262.589990234375,
+                                72.88781127929687,
+                                334.0240234375,
+                                90.40321197509766
+                            ],
+                            "text": "G. Gears\n"
+                        }
+                    },
+                    {
+                        "problem_id": "ca91352b-34ac-485e-9d62-2e08c8ccbea7",
+                        "pdf_sha256": "4c70f849ac69816e01b19b41f7ddefa031449c5eb236ecb6bf272340a88ba196",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14112&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "fb8e135f-e752-4bdc-b310-55d9f1b6c3b2",
+                            "source_sha256": "4c70f849ac69816e01b19b41f7ddefa031449c5eb236ecb6bf272340a88ba196",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            9,
+                            9
+                        ],
+                        "heading": {
+                            "page": 9,
+                            "box": [
+                                260.75701293945315,
+                                73.16381225585937,
+                                335.8751586914062,
+                                90.67921295166016
+                            ],
+                            "text": "H. Hanoi\n"
+                        }
+                    },
+                    {
+                        "problem_id": "592f71b3-7208-49a0-8c3b-2e0ae37605c3",
+                        "pdf_sha256": "0637821b42c4721ab2d86ff87cbcfb178ba249649a389893a12d307ab9396886",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14113&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "11c1e022-f7ed-4238-b40b-75cb6c46d207",
+                            "source_sha256": "0637821b42c4721ab2d86ff87cbcfb178ba249649a389893a12d307ab9396886",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            10,
+                            10
+                        ],
+                        "heading": {
+                            "page": 10,
+                            "box": [
+                                198.95600280761718,
+                                73.44085083007812,
+                                397.6807006835937,
+                                90.95625152587891
+                            ],
+                            "text": "I. Inadequate Operation\n"
+                        }
+                    },
+                    {
+                        "problem_id": "90de5271-4947-465d-8b52-8b9395e75b03",
+                        "pdf_sha256": "15084455672fde8977be53aa3257a4ab79bec118149e814f48f003829ac4a7eb",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14114&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "0a1a509e-be59-40a9-a4e8-d05285d75eae",
+                            "source_sha256": "15084455672fde8977be53aa3257a4ab79bec118149e814f48f003829ac4a7eb",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            11,
+                            11
+                        ],
+                        "heading": {
+                            "page": 11,
+                            "box": [
+                                234.28701171875,
+                                73.44085083007812,
+                                362.34247436523435,
+                                90.95625152587891
+                            ],
+                            "text": "J. Joyful Death\n"
+                        }
+                    },
+                    {
+                        "problem_id": "66ac8d54-aec9-4809-bf78-6da841881c3f",
+                        "pdf_sha256": "1a1f43e525907240d61a9c15717dd9a33c9cb84e5f2c295c1e2351a52a9e4593",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14115&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "5789e985-a0f7-496e-97b3-0df599c8e589",
+                            "source_sha256": "1a1f43e525907240d61a9c15717dd9a33c9cb84e5f2c295c1e2351a52a9e4593",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            12,
+                            12
+                        ],
+                        "heading": {
+                            "page": 12,
+                            "box": [
+                                168.44600830078124,
+                                73.44085083007812,
+                                428.19928588867185,
+                                90.95625152587891
+                            ],
+                            "text": "K. Knowledge Testing Problem\n"
+                        }
+                    },
+                    {
+                        "problem_id": "1c6decda-a677-413c-9753-4370986ed09c",
+                        "pdf_sha256": "08e611530522a512e65cd596759c7063226b3f3df113a900b075b74bc29fe4fd",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14116&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "5758ec2e-95b3-4fa8-abdf-dfb8be7b29af",
+                            "source_sha256": "08e611530522a512e65cd596759c7063226b3f3df113a900b075b74bc29fe4fd",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            13,
+                            14
+                        ],
+                        "heading": {
+                            "page": 13,
+                            "box": [
+                                249.98800048828124,
+                                73.44085083007812,
+                                346.6425842285156,
+                                90.95625152587891
+                            ],
+                            "text": "L. Level Up\n"
+                        }
+                    },
+                    {
+                        "problem_id": "50aef468-053e-43f1-9824-1d1692378066",
+                        "pdf_sha256": "2efa58906202a3c086c587a87dac060e989155f4de3dbea2eb71bbb610f8c8fc",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14117&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "cf2b3fe6-a80d-45b0-9152-6c73581f607d",
+                            "source_sha256": "2efa58906202a3c086c587a87dac060e989155f4de3dbea2eb71bbb610f8c8fc",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            15,
+                            15
+                        ],
+                        "heading": {
+                            "page": 15,
+                            "box": [
+                                239.37799987792968,
+                                72.88781127929687,
+                                357.2591918945312,
+                                90.40321197509766
+                            ],
+                            "text": "M. Mousetrap\n"
+                        }
+                    },
+                    {
+                        "problem_id": "00175e71-d4a2-49ee-a0ec-974556e68420",
+                        "pdf_sha256": "f0c203ba87f49d95e53915b61d64336c71ab8308338d33e47d4ec1ff893a9ea8",
+                        "source": {
+                            "url": "https://qoj.ac/download.php?id=14118&type=statement",
+                            "language": null,
+                            "material_id": null,
+                            "archive_id": "9e40466d-f812-46e9-82d4-df0b6d38050f",
+                            "source_sha256": "f0c203ba87f49d95e53915b61d64336c71ab8308338d33e47d4ec1ff893a9ea8",
+                            "method": null,
+                            "scope": "problem",
+                            "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+                            "locator": null
+                        },
+                        "pages": [
+                            16,
+                            17
+                        ],
+                        "heading": {
+                            "page": 16,
+                            "box": [
+                                228.89901123046874,
+                                73.44085083007812,
+                                367.7313293457031,
+                                90.95625152587891
+                            ],
+                            "text": "N. Nusret G¨ok¸ce\n"
+                        }
+                    }
+                ],
+                "review_notes": "All seventeen native booklet pages and all fourteen task identities were reviewed. The complete independently reviewed coverage proof is pinned by the existing finding. Every native heading is anchored tightly around its complete glyphs, including the coincident Nusret Gökçe diacritics. These page ranges partition the original in printed A through N order. Standalone PDF hashes and full source bindings match the coverage comparison; the differing eighteen-page standalone pagination is preserved. No whole-page equivalence is claimed."
+            }
+        },
+        {
+            "contest_id": "9973e33b-6242-5ff5-afd8-4cc8e1e36117",
+            "role": "editorial",
+            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day1_editorial.pdf",
+            "source_sha256": "33db938217505ad8544fe542d7e992a34a53a8fa597a2038ba278c134169e0cd",
+            "covered_problem_ids": [
+                "3ba4d78a-5c0b-47fc-a34e-9408f50e0659",
+                "be52446a-efb4-42f4-9cbc-632f4b68a9db",
+                "091277b1-787f-4af4-8571-cb07a7664d3d"
+            ],
+            "finding": "All native pages were visually inspected. This CEOI 2022 day booklet contains exactly the three catalog task editorials in their printed A/B/C order. Each exact task heading, event/day, standalone statement title and current problem UUID binding was checked. Complete algorithm discussions, pseudocode, mathematical formulas, original diagrams, per-task author credits and shared contributor/implementation-example introduction remain retained. Task PDF selections preserve all whole body pages as native PDF forms and prepend the exact shared introduction region for later tasks. Named footer links reference their exact original booklet destination; citation URIs remain unchanged. No Markdown readiness or whole-page member equivalence is inferred.",
+            "order_review": {
+                "method": "native-heading-anchors-v1",
+                "packet_pages": 7,
+                "members": [
+                    {
+                        "problem_id": "3ba4d78a-5c0b-47fc-a34e-9408f50e0659",
+                        "pdf_sha256": "59813eb06681928532d016499ec43e3e1fd4562d92e811034c442bda02b3268d",
+                        "source": {
+                            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day1_editorial.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "02c6b16f-702b-4f6e-ba03-f0a9df54c5d0",
+                            "source_sha256": "33db938217505ad8544fe542d7e992a34a53a8fa597a2038ba278c134169e0cd",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "9973e33b-6242-5ff5-afd8-4cc8e1e36117",
+                            "locator": {
+                                "regions": [
+                                    {
+                                        "page": 1,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    },
+                                    {
+                                        "page": 2,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    },
+                                    {
+                                        "page": 3,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    }
+                                ],
+                                "heading": "Task Abracadabra"
+                            }
+                        },
+                        "pages": [
+                            1,
+                            3
+                        ],
+                        "heading": {
+                            "page": 1,
+                            "box": [
+                                70.71599731445312,
+                                157.67341003417968,
+                                178.38562622070313,
+                                169.9286102294922
+                            ],
+                            "text": "Task Abracadabra\n"
+                        }
+                    },
+                    {
+                        "problem_id": "be52446a-efb4-42f4-9cbc-632f4b68a9db",
+                        "pdf_sha256": "ac2bfe795111f336ee3573ad155b0c62e09156910cfb9a5da119839aafcd0ff1",
+                        "source": {
+                            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day1_editorial.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "02c6b16f-702b-4f6e-ba03-f0a9df54c5d0",
+                            "source_sha256": "33db938217505ad8544fe542d7e992a34a53a8fa597a2038ba278c134169e0cd",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "9973e33b-6242-5ff5-afd8-4cc8e1e36117",
+                            "locator": {
+                                "regions": [
+                                    {
+                                        "page": 1,
+                                        "box": [
+                                            0,
+                                            0,
+                                            595.2760009765625,
+                                            150
+                                        ],
+                                        "context": true
+                                    },
+                                    {
+                                        "page": 4,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    }
+                                ],
+                                "heading": "Task Homework"
+                            }
+                        },
+                        "pages": [
+                            4,
+                            4
+                        ],
+                        "heading": {
+                            "page": 4,
+                            "box": [
+                                70.71599731445312,
+                                91.3994155883789,
+                                165.95224609375,
+                                103.65461578369141
+                            ],
+                            "text": "Task Homework\n"
+                        }
+                    },
+                    {
+                        "problem_id": "091277b1-787f-4af4-8571-cb07a7664d3d",
+                        "pdf_sha256": "36e56dd78bf09706f127c9b985f768987f26cfba6783e4fbd0a1af3143508e94",
+                        "source": {
+                            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day1_editorial.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "02c6b16f-702b-4f6e-ba03-f0a9df54c5d0",
+                            "source_sha256": "33db938217505ad8544fe542d7e992a34a53a8fa597a2038ba278c134169e0cd",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "9973e33b-6242-5ff5-afd8-4cc8e1e36117",
+                            "locator": {
+                                "regions": [
+                                    {
+                                        "page": 1,
+                                        "box": [
+                                            0,
+                                            0,
+                                            595.2760009765625,
+                                            150
+                                        ],
+                                        "context": true
+                                    },
+                                    {
+                                        "page": 5,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    },
+                                    {
+                                        "page": 6,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    },
+                                    {
+                                        "page": 7,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    }
+                                ],
+                                "heading": "Task Prize"
+                            }
+                        },
+                        "pages": [
+                            5,
+                            7
+                        ],
+                        "heading": {
+                            "page": 5,
+                            "box": [
+                                70.71599731445312,
+                                92.43773040771484,
+                                145.65927734375,
+                                107.08392944335938
+                            ],
+                            "text": "Task Prize\n"
+                        }
+                    }
+                ],
+                "review_notes": "The six exact complete native task headings, statements and all twelve booklet pages were inspected. Each day is partitioned exactly once by physical body-page ranges. Shared introductory context is separately identified and does not change task body order. New member PDF hashes and full source bindings pin the region selections. Original contest PDFs stay byte-identical and contain the full introduction once. No original-packet/member whole-page equivalence is claimed."
+            }
+        },
+        {
+            "contest_id": "8a3d1fc7-afc6-5b46-b81e-a1fe8582e2cc",
+            "role": "editorial",
+            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day2_editorial.pdf",
+            "source_sha256": "9078c1dddfd7d9d75feaa4201da0ee08a204dc81f6de261cc04a8034b7d5c4b0",
+            "covered_problem_ids": [
+                "f2ddab21-e037-4b78-977d-37d9317b128f",
+                "996d0a99-5b19-4368-84bf-85dd505138b1",
+                "31005c20-2ffb-425e-abc8-5d900e31adea"
+            ],
+            "finding": "All native pages were visually inspected. This CEOI 2022 day booklet contains exactly the three catalog task editorials in their printed A/B/C order. Each exact task heading, event/day, standalone statement title and current problem UUID binding was checked. Complete algorithm discussions, pseudocode, mathematical formulas, original diagrams, per-task author credits and shared contributor/implementation-example introduction remain retained. Task PDF selections preserve all whole body pages as native PDF forms and prepend the exact shared introduction region for later tasks. Named footer links reference their exact original booklet destination; citation URIs remain unchanged. No Markdown readiness or whole-page member equivalence is inferred.",
+            "order_review": {
+                "method": "native-heading-anchors-v1",
+                "packet_pages": 5,
+                "members": [
+                    {
+                        "problem_id": "f2ddab21-e037-4b78-977d-37d9317b128f",
+                        "pdf_sha256": "92c6569b3c83cc7a57c49bddc746558429d7423323529722fd676be1fa1d3208",
+                        "source": {
+                            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day2_editorial.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "ff23ec19-1aea-4da4-97c6-07c7180e40a4",
+                            "source_sha256": "9078c1dddfd7d9d75feaa4201da0ee08a204dc81f6de261cc04a8034b7d5c4b0",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "8a3d1fc7-afc6-5b46-b81e-a1fe8582e2cc",
+                            "locator": {
+                                "regions": [
+                                    {
+                                        "page": 1,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    },
+                                    {
+                                        "page": 2,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    }
+                                ],
+                                "heading": "Task Drawing"
+                            }
+                        },
+                        "pages": [
+                            1,
+                            2
+                        ],
+                        "heading": {
+                            "page": 1,
+                            "box": [
+                                70.71599731445312,
+                                157.67341003417968,
+                                152.31134643554688,
+                                169.9286102294922
+                            ],
+                            "text": "Task Drawing\n"
+                        }
+                    },
+                    {
+                        "problem_id": "996d0a99-5b19-4368-84bf-85dd505138b1",
+                        "pdf_sha256": "1d71cbe236b3f067f3445887223cae0aba998c09e65a17b00a6a1826916e0406",
+                        "source": {
+                            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day2_editorial.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "ff23ec19-1aea-4da4-97c6-07c7180e40a4",
+                            "source_sha256": "9078c1dddfd7d9d75feaa4201da0ee08a204dc81f6de261cc04a8034b7d5c4b0",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "8a3d1fc7-afc6-5b46-b81e-a1fe8582e2cc",
+                            "locator": {
+                                "regions": [
+                                    {
+                                        "page": 1,
+                                        "box": [
+                                            0,
+                                            0,
+                                            595.2760009765625,
+                                            150
+                                        ],
+                                        "context": true
+                                    },
+                                    {
+                                        "page": 3,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    }
+                                ],
+                                "heading": "Task Measures"
+                            }
+                        },
+                        "pages": [
+                            3,
+                            3
+                        ],
+                        "heading": {
+                            "page": 3,
+                            "box": [
+                                70.71599731445312,
+                                91.3994155883789,
+                                157.82269897460938,
+                                103.65461578369141
+                            ],
+                            "text": "Task Measures\n"
+                        }
+                    },
+                    {
+                        "problem_id": "31005c20-2ffb-425e-abc8-5d900e31adea",
+                        "pdf_sha256": "209b7103bc75db144a41f753d096861c010ce2c3cb4f10e68797a83a97d3c77d",
+                        "source": {
+                            "url": "https://hsin.hr/ceoi/competition/ceoi2022_day2_editorial.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "ff23ec19-1aea-4da4-97c6-07c7180e40a4",
+                            "source_sha256": "9078c1dddfd7d9d75feaa4201da0ee08a204dc81f6de261cc04a8034b7d5c4b0",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "8a3d1fc7-afc6-5b46-b81e-a1fe8582e2cc",
+                            "locator": {
+                                "regions": [
+                                    {
+                                        "page": 1,
+                                        "box": [
+                                            0,
+                                            0,
+                                            595.2760009765625,
+                                            150
+                                        ],
+                                        "context": true
+                                    },
+                                    {
+                                        "page": 4,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    },
+                                    {
+                                        "page": 5,
+                                        "box": [
+                                            0.0,
+                                            0.0,
+                                            595.2760009765625,
+                                            841.8900146484375
+                                        ]
+                                    }
+                                ],
+                                "heading": "Task Parking"
+                            }
+                        },
+                        "pages": [
+                            4,
+                            5
+                        ],
+                        "heading": {
+                            "page": 4,
+                            "box": [
+                                70.71599731445312,
+                                91.3994155883789,
+                                148.58133544921876,
+                                103.65461578369141
+                            ],
+                            "text": "Task Parking\n"
+                        }
+                    }
+                ],
+                "review_notes": "The six exact complete native task headings, statements and all twelve booklet pages were inspected. Each day is partitioned exactly once by physical body-page ranges. Shared introductory context is separately identified and does not change task body order. New member PDF hashes and full source bindings pin the region selections. Original contest PDFs stay byte-identical and contain the full introduction once. No original-packet/member whole-page equivalence is claimed."
+            }
+        },
+        {
+            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+            "role": "statement",
+            "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+            "covered_problem_ids": [
+                "a8588f73-6cf3-4e4c-8b84-931a40aed725",
+                "4681d7b3-7ade-4ced-a1a0-0bdcabd85a57",
+                "0d7dd29c-0fab-49af-a6ca-6b87957dce35",
+                "4fbc567d-628e-4d77-8cc5-90f2c4b51d22",
+                "8c73c19f-00ba-4ea1-9b68-db99dccf207b",
+                "71043492-8201-40cc-8a16-2f82d4e91c47",
+                "a4fded34-facc-4757-807d-3a742a3498a0",
+                "4f3a382a-bf93-4c2c-9003-d4d9b0f53b2c",
+                "22b471cf-9e0f-47bf-b941-63bedd365f32",
+                "c0191ba0-bbed-4f7f-a306-59da85fc4896",
+                "c2fb3aec-bd18-42bd-9824-b9e3757feaae"
+            ],
+            "finding": "Complete native 2010 contest lineup and all thirteen pages reviewed; recover missing/clipped C/D/J/K illustrations. Seven intact original task PDFs stay selected. Both editions have identical prose/sample tokens outside reviewed figure regions; the mirror has the missing native graphics. Exact previous official booklet and four task versions remain in the replacement vault.",
+            "order_review": {
+                "method": "native-heading-anchors-v1",
+                "packet_pages": 13,
+                "members": [
+                    {
+                        "problem_id": "a8588f73-6cf3-4e4c-8b84-931a40aed725",
+                        "pdf_sha256": "1772630347b97453277d2011eb082ef8168ede010d1538c0c3dd732332526cfb",
+                        "source": {
+                            "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+                            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    1,
+                                    1
+                                ],
+                                "heading": "Problem A. Alignment of Code"
+                            }
+                        },
+                        "pages": [
+                            1,
+                            1
+                        ],
+                        "heading": {
+                            "page": 1,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                292.69755859375,
+                                80.34093017578125
+                            ],
+                            "text": "Problem A. Alignment of Code\n"
+                        }
+                    },
+                    {
+                        "problem_id": "4681d7b3-7ade-4ced-a1a0-0bdcabd85a57",
+                        "pdf_sha256": "7ae21d60c119a8ae1eba75c5874d5cb4fbee4acb0c10a076da36c2d5bfd9b16b",
+                        "source": {
+                            "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+                            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    2,
+                                    2
+                                ],
+                                "heading": "Problem B. Binary Operation"
+                            }
+                        },
+                        "pages": [
+                            2,
+                            2
+                        ],
+                        "heading": {
+                            "page": 2,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                278.4951965332031,
+                                80.34093017578125
+                            ],
+                            "text": "Problem B. Binary Operation\n"
+                        }
+                    },
+                    {
+                        "problem_id": "0d7dd29c-0fab-49af-a6ca-6b87957dce35",
+                        "pdf_sha256": "23974a2b0f417e72881d75f9567696036f0d3515c55f70047211db2f9fef1a47",
+                        "source": {
+                            "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+                            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    3,
+                                    4
+                                ],
+                                "heading": "Problem C. Cactus Revolution"
+                            }
+                        },
+                        "pages": [
+                            3,
+                            4
+                        ],
+                        "heading": {
+                            "page": 3,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                286.1558410644531,
+                                80.34093017578125
+                            ],
+                            "text": "Problem C. Cactus Revolution\n"
+                        }
+                    },
+                    {
+                        "problem_id": "4fbc567d-628e-4d77-8cc5-90f2c4b51d22",
+                        "pdf_sha256": "c2892dc6ea075fa39767598d65f53e139398b91c111c406ec4033ea4f8537ced",
+                        "source": {
+                            "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+                            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    5,
+                                    5
+                                ],
+                                "heading": "Problem D. Dome of Circus"
+                            }
+                        },
+                        "pages": [
+                            5,
+                            5
+                        ],
+                        "heading": {
+                            "page": 5,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                267.4259521484375,
+                                80.34093017578125
+                            ],
+                            "text": "Problem D. Dome of Circus\n"
+                        }
+                    },
+                    {
+                        "problem_id": "8c73c19f-00ba-4ea1-9b68-db99dccf207b",
+                        "pdf_sha256": "94e54d18ddaa08f0796e2575352286af0e47c1a2ccecc9d5ff2df243cc44e208",
+                        "source": {
+                            "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+                            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    6,
+                                    6
+                                ],
+                                "heading": "Problem E. Evacuation Plan"
+                            }
+                        },
+                        "pages": [
+                            6,
+                            6
+                        ],
+                        "heading": {
+                            "page": 6,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                269.6466857910156,
+                                80.34093017578125
+                            ],
+                            "text": "Problem E. Evacuation Plan\n"
+                        }
+                    },
+                    {
+                        "problem_id": "71043492-8201-40cc-8a16-2f82d4e91c47",
+                        "pdf_sha256": "d7bed6527fd0a7a2b8c3b070b0adfcd195883eaa28f94103f961a3dbe6c177be",
+                        "source": {
+                            "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+                            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    7,
+                                    7
+                                ],
+                                "heading": "Problem F. Factorial Simpliﬁcation"
+                            }
+                        },
+                        "pages": [
+                            7,
+                            7
+                        ],
+                        "heading": {
+                            "page": 7,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                321.58436889648436,
+                                80.34093017578125
+                            ],
+                            "text": "Problem F. Factorial Simpliﬁcation\n"
+                        }
+                    },
+                    {
+                        "problem_id": "a4fded34-facc-4757-807d-3a742a3498a0",
+                        "pdf_sha256": "f9279dfd1dd60422b533a71b014ef0e70cdbfec0f44771096838e9916339f53d",
+                        "source": {
+                            "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+                            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    8,
+                                    8
+                                ],
+                                "heading": "Problem G. Game of 10"
+                            }
+                        },
+                        "pages": [
+                            8,
+                            8
+                        ],
+                        "heading": {
+                            "page": 8,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                235.578173828125,
+                                80.34093017578125
+                            ],
+                            "text": "Problem G. Game of 10\n"
+                        }
+                    },
+                    {
+                        "problem_id": "4f3a382a-bf93-4c2c-9003-d4d9b0f53b2c",
+                        "pdf_sha256": "92bb2b8f4aa17e251120a03a1a9d9eeeab004ee7c468f7fed5405b033bc8e590",
+                        "source": {
+                            "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+                            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    9,
+                                    10
+                                ],
+                                "heading": "Problem H. Hands of Poker"
+                            }
+                        },
+                        "pages": [
+                            9,
+                            10
+                        ],
+                        "heading": {
+                            "page": 9,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                266.47911376953124,
+                                80.34093017578125
+                            ],
+                            "text": "Problem H. Hands of Poker\n"
+                        }
+                    },
+                    {
+                        "problem_id": "22b471cf-9e0f-47bf-b941-63bedd365f32",
+                        "pdf_sha256": "9b2705c81b22638d6736366f55ff349cea31b832b7c403b0e942dd1ec5b9c90a",
+                        "source": {
+                            "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "056e75d1-e0d3-4e75-ba5f-0214b8d7a84b",
+                            "source_sha256": "d5986ab42f8ec1476aa73ed55af7dd0f8fc87449ce7ab37c6ac4ce36cf211167",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    11,
+                                    11
+                                ],
+                                "heading": "Problem I. Ideal Path"
+                            }
+                        },
+                        "pages": [
+                            11,
+                            11
+                        ],
+                        "heading": {
+                            "page": 11,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                217.62294311523436,
+                                80.34093017578125
+                            ],
+                            "text": "Problem I. Ideal Path\n"
+                        }
+                    },
+                    {
+                        "problem_id": "c0191ba0-bbed-4f7f-a306-59da85fc4896",
+                        "pdf_sha256": "ef819c53445b9dc59341569025271e2295a0b275ab1efdfd0a916da2ecc7cf4a",
+                        "source": {
+                            "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+                            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    12,
+                                    12
+                                ],
+                                "heading": "Problem J. Jungle Outpost"
+                            }
+                        },
+                        "pages": [
+                            12,
+                            12
+                        ],
+                        "heading": {
+                            "page": 12,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                261.09083862304686,
+                                80.34093017578125
+                            ],
+                            "text": "Problem J. Jungle Outpost\n"
+                        }
+                    },
+                    {
+                        "problem_id": "c2fb3aec-bd18-42bd-9824-b9e3757feaae",
+                        "pdf_sha256": "3108675ac35e542d63bce41f90747f6d55e74608d80fc2625bf688d70092b72c",
+                        "source": {
+                            "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+                            "language": "en",
+                            "material_id": null,
+                            "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+                            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+                            "method": null,
+                            "scope": "contest",
+                            "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+                            "locator": {
+                                "pages": [
+                                    13,
+                                    13
+                                ],
+                                "heading": "Problem K. K-Graph Oddity"
+                            }
+                        },
+                        "pages": [
+                            13,
+                            13
+                        ],
+                        "heading": {
+                            "page": 13,
+                            "box": [
+                                46.75999908447265,
+                                62.72593002319336,
+                                269.5262023925781,
+                                80.34093017578125
+                            ],
+                            "text": "Problem K. K-Graph Oddity\n"
+                        }
+                    }
+                ],
+                "review_notes": "Physical native heading anchors partition the complete mirror booklet in A–K order. Every member is pinned to its actual selected PDF/source: original edition for A/B/E/F/G/H/I, complete mirror for C/D/J/K. This establishes task order and coverage, independently of PDF edition identity."
+            }
+        },
+        {
+            "contest_id": "29e26184-bbc2-5e02-ab0a-ffa8d9ceea21",
+            "role": "editorial",
+            "url": "https://nerc.itmo.ru/archive/2012/neerc-2012-review.pdf",
+            "source_sha256": "75117f08ba6a48a238ed6b74f590deb28e91e8c81b36b1da1e872f106095485e",
+            "covered_problem_ids": [
+                "7db59e0f-d9bd-42e1-951d-9eba04448f43",
+                "d989d0b2-d61c-412b-980b-5bf683839061",
+                "1073084d-1711-4f4c-886b-8f45f668fbc1",
+                "517f408f-a782-49a2-974f-5492a843ac6b",
+                "84d50a60-47b7-43a7-af43-81e3d4cac3e6",
+                "8adeeb95-3818-45fa-b91e-44f520342005",
+                "085b3704-dbfe-4467-b783-7cf76c1fefcc",
+                "c6a35c60-833f-4580-8a4e-1eb7580b6bb4",
+                "84e4e586-07c0-4663-919e-2d78c213e44c",
+                "bc9a7a1b-2069-4de7-8844-dffccfd57c4a",
+                "82b8252d-8517-4393-ae35-db5d3ca0677e",
+                "e1db4152-89bf-4fa0-a01b-65e6b80517ae"
+            ],
+            "finding": "Complete13page official2012ProblemReview by Roman Elizarov: shared credit cover and12own task slides. All13sourcepages inspected. RasterWordArt task headings individually bound to original statement headings and exact native image streams. Every own slide and credit cover retained in its excerpt; no source task or graphic omitted."
+        },
+        {
+            "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+            "role": "editorial",
+            "url": "https://nerc.itmo.ru/archive/2011/neerc-2011-analysis.pdf",
+            "source_sha256": "dc704de417871c58376d348fdc60589870250e706b445553d6dc454af2856c2b",
+            "covered_problem_ids": [
+                "d8035376-2b80-40a4-8f9f-5a356ee0afcd",
+                "68976418-40df-4f52-a98a-1cac6b47f3ed",
+                "0dabad7a-b88c-4233-a6fc-88080b9a91b3",
+                "17c914e2-a8b1-4943-ae6c-bce0572d8bd2",
+                "53d33577-f28a-4704-aefd-f5f908f1168f",
+                "91f15754-d669-4fc3-b45f-7f00c0eccef0",
+                "8e797bad-463b-4e1f-8ea7-018bc17520f4",
+                "cac7f215-3928-48d3-ba86-fa176103bd92",
+                "d6749dd1-e1ce-4bfe-abd6-7211012cdd7f",
+                "b783afc6-460f-4831-8593-70764be1cc1b",
+                "af60a247-6055-45c0-9e49-61076a9c7b3b",
+                "c83ee60b-7200-490d-a47a-ca388287e059"
+            ],
+            "finding": "Complete13page official2011ProblemReview by Roman Elizarov: shared credit cover and12own task slides. All13sourcepages inspected. RasterWordArt task headings individually bound to original statement headings and exact native image streams. Every own slide and credit cover retained in its excerpt; no source task or graphic omitted."
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "96744ca2-6a9b-44ea-9cce-99ba36e9906d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16914&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "072026be-4ade-4057-9c07-0277f9987c54",
+        "source_sha256": "96dd318ef6960322db1968930a51415bbc238e62058e176f3f9415c5186e2f7a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0a5f8587-5345-5ff1-b5ba-65516ec6ec74",
+        "locator": null
+    },
+    "pdf_sha256": "96dd318ef6960322db1968930a51415bbc238e62058e176f3f9415c5186e2f7a",
+    "markdown_sha256": "3f1a0b08ddc64d2d4ad531e5f442d490cfec3f1ce9f10b0d58740b512d3051e5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e09b9a75019cbfc54357b805cbb4cf90dc406c4e74a08204789bce8011f8667f.png",
+            "sha256": "e09b9a75019cbfc54357b805cbb4cf90dc406c4e74a08204789bce8011f8667f",
+            "source_url": "https://qoj.ac/download.php?id=16914&type=statement",
+            "source_sha256": "96dd318ef6960322db1968930a51415bbc238e62058e176f3f9415c5186e2f7a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    195.781005859375,
+                    382.8287353515625,
+                    394.300537109375,
+                    580.8160400390625
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Complete original black-and-white grid with every red star marking a separating cell",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All nineteen source pages and current browser renderings reviewed. Preserve the selected individual QOJ PDF version, every original title, I/O/time/memory field, per-problem folio, word, punctuation, math script and operator, emphasis and underline, diagram, image credit, sample, constraint and guarantee. All nine tasks use standard input/output batch mode. F preserves both half fractions, ell symbols, underlined definitions and prime-definition footnote. G keeps the complete red-star grid and split constraints. H preserves musical-equivalence conditions and the verbatim image credit. I keeps all operations, three numbered lists, tie breaks, ASCII constraints and exact underscore counts in samples. J keeps distinct bottle heights, the cap rule, fixed back row and all five examples. K retains its 128-MB limit, both bold trophic definitions, underlines, full nested species examination, the non-input k guarantee and source identidiers typo. L retains both marked footnotes, all six stacked fractions, degree circle, coordinate prime, precise error bound, continued non-collinearity guarantee and source make her it wording. M retains the full twelve-line C++ listing, native keyword emphasis, indentation levels, logical code tokens and scoped pointer star, separately reviewed because its native fonts are proportional; original PDFs retain all letter spacing. N keeps the entire weighted/prison diagram and caption, split input definition and no-feasible-plan fallback. Six masked native figures preserve exact native PDF color/alpha samples; all nine color components and six masks remain preserved. Three unmasked images retain their original extracted encoded PNG/JPEG bytes and palettes. No image is regenerated. The separate contest booklet and its differing time limits remain preserved without a new coverage/order or equivalence claim."
+}

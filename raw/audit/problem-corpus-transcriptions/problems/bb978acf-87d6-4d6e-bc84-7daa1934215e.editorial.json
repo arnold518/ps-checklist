@@ -1,0 +1,243 @@
+{
+    "schema_version": 1,
+    "problem_id": "bb978acf-87d6-4d6e-bc84-7daa1934215e",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "official",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "adf5c0ca-d8de-40f4-b5d7-fce73c96b12c",
+        "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6b9220ac-ea7e-51b6-8292-b20715b9413d",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": false
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": false
+                },
+                {
+                    "page": 11,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": false
+                },
+                {
+                    "page": 12,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": false
+                },
+                {
+                    "page": 34,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                }
+            ]
+        }
+    },
+    "pdf_sha256": "ac89fd3d24b1cc7bbae624ae9888eeb84f236c6adcd97eb65ead810f99afe145",
+    "markdown_sha256": "297df713e34b888f66ab58f6e37bf06a7f465352f25fa4bebeb413f296f903ee",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/10b7eb0b0edba723bc4ffcf0ccde862465cf8ea2b07f6b43c9b329ccc4047ebd.svg",
+            "sha256": "10b7eb0b0edba723bc4ffcf0ccde862465cf8ea2b07f6b43c9b329ccc4047ebd",
+            "source_url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "locator": {
+                "page": 9,
+                "box": [
+                    190,
+                    0,
+                    425,
+                    35
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original per-problem colored submission chart from the slide header; all source bars and colors retained.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/70ae4bd1dd76f92dc8f908182f178081bdbd7f50d7704c9829cb6f0ce54b3c98.svg",
+            "sha256": "70ae4bd1dd76f92dc8f908182f178081bdbd7f50d7704c9829cb6f0ce54b3c98",
+            "source_url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "locator": {
+                "page": 9,
+                "box": [
+                    104,
+                    90,
+                    351,
+                    151
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original five colored canvases with all existing and shared-corner pegs.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0bb5b60e53c8adb2e5acecbb0cd6b0844a660a67d990449d9803b7b56b406c76.svg",
+            "sha256": "0bb5b60e53c8adb2e5acecbb0cd6b0844a660a67d990449d9803b7b56b406c76",
+            "source_url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "locator": {
+                "page": 10,
+                "box": [
+                    64,
+                    94,
+                    389,
+                    235
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original failed left-to-right peg placement with the large X mark.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9dfbeece188889d8e5af9f8c3e3187c37b05dfb8bc5b6bf280cf316006f67529.svg",
+            "sha256": "9dfbeece188889d8e5af9f8c3e3187c37b05dfb8bc5b6bf280cf316006f67529",
+            "source_url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "locator": {
+                "page": 11,
+                "box": [
+                    64,
+                    94,
+                    389,
+                    235
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original corrected shared-corner peg placement with the check mark.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d7cede75d442af7a61a41abf6b134849dc37783c3cd02c9ef7cb0adff4da5a4a.svg",
+            "sha256": "d7cede75d442af7a61a41abf6b134849dc37783c3cd02c9ef7cb0adff4da5a4a",
+            "source_url": "https://qoj.ac/download.php?id=521&r=1&type=attachments",
+            "source_sha256": "c21052be943691759e37c196a94a0307398683078037ab50bfb35231b7bf3390",
+            "locator": {
+                "page": 34,
+                "box": [
+                    28,
+                    50,
+                    427,
+                    205
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native language-statistics vector chart: six languages, 0 through 700 axis, and Accepted/Wrong Answer/Time Limit/Runtime Error legend.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "Every selected native task slide and shared title, jury, test-solver and final language-statistics page was compared with the full rendered Markdown. All 34 original pages and all 27 current rendered review tiles were actually read, covering 171 math expressions, 10 inline literal examples and 40 image placements. All 30 current figures were separately source/browser-compared; three original crops were expanded after a boundary audit, retaining the whole flag and rightmost strokes. Both original bitmap RGB components and both alpha masks were checked. The 11 native excerpts independently match 74 copied pages at three scales; derived PDFs were not separately visually viewed. All source credits, accents, wording, formula indices, claims, statistics and apparent inconsistencies remain. Each identical repeated per-problem header chart is retained once in its Markdown and at every source position in the native PDFs. The H sheared-profile figure includes its original overlapping first three bullets, also transcribed as Markdown text for accessibility. Native SVG drawings and font outlines are retained; XML-forbidden references in nonvisual glyph metadata are quoted without changing drawing paths. Markdown typography is not PDF pixel identity. Source fidelity is not independent algorithm correctness certification.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            2,
+            3,
+            9,
+            10,
+            11,
+            12,
+            34
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "every_selected_task_slide_and_common_context_transcribed_in_order": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 0,
+        "literal_inline_examples": [],
+        "native_image_placements": 5,
+        "original_wording_math_statistics_credits_and_inconsistencies_preserved": true,
+        "native_ligatures_and_accented_names_resolved_from_actual_glyphs": true,
+        "native_header_chart_retained_once_per_problem": true,
+        "H_original_overlapping_bullets_preserved_in_figure_and_accessible_Markdown": false,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

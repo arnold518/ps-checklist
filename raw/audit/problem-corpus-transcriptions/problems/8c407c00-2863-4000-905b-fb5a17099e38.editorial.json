@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "problem_id": "8c407c00-2863-4000-905b-fb5a17099e38",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://hsin.hr/ceoi2006/tasks/solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "07749be3-dc3e-5d57-8ca0-dd37183d99a7",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        304.589111328125
+                    ],
+                    "context": true,
+                    "column": 0
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0,
+                        371.0421142578125,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 11,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                }
+            ]
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+        "publication_original": {
+            "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+            "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+        },
+        "publication_context": {
+            "kind": "organizer-solution-notes",
+            "differences": [
+                "Algorithm11 uses repeat/until without an explicit initial N=4 guard; retain the published pseudocode."
+            ],
+            "statement_url": "https://qoj.ac/download.php?id=17239&type=statement",
+            "statement_sha256": "ce0c59b121b59ffc27cde73692a5883bc263fd5e6a0e8852f938dc292f7f4a4f"
+        },
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/8c407c00-2863-4000-905b-fb5a17099e38/editorial.json",
+            "sha256": "8e4ac6c935ccf8f96df7f21fbfed405e17eeb6766085d3a6fc42e8f5b9c12124"
+        }
+    },
+    "pdf_sha256": "19158ab528be53f4eb8ea0e2c09b5a822583af331f53fbfa8cc174539a0ebb1f",
+    "markdown_sha256": "beab290356fa30d6b3c4bcf87bfea051fb8046508c59446b94c8eeb6ad849ff7",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "resources": [
+        {
+            "kind": "native_attachment",
+            "role": "solution-code",
+            "required": false,
+            "sha256": "40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac",
+            "path": "../attachments/40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac.zip",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/solutions.zip",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/solutions.zip",
+                "sha256": "40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/solutions.zip.json",
+                "sha256": "d359ce4486fc2245e61af74a79b84a7008caefc14b6cd0f042912c31a39e3c96"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/solutions.zip",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            },
+            "selected_members": [
+                "meandian.cpp"
+            ]
+        }
+    ],
+    "issues": [],
+    "review_notes": "Official CEOI2006 Scientific committee solution, retaining original title/byline/abstract and target section only. Native text/punctuation match in order under NFKC and layout whitespace normalization; only physical page-number footers omitted. All original variables, mathematical operators, sub/superscripts, pseudocode line numbering and control structure retained. Original attachments appendix is separate archive navigation. Full source PDF and original six-C++ source ZIP retained; selected member identifies this task. This is source fidelity review, not independent acceptance or algorithm correctness certification. Preserve original repeat/until without adding an N=4 entry guard; this source observation is recorded in the publication differences review. Both final actual Chromium screenshots and the full native source pages were visually reviewed. Original formulas, all sub/superscripts, every numbered pseudocode line/control block, all explanatory paragraphs, scientific committee credits and native source archive link are complete. Geometry segment overline restored where present. Staged source-complete Markdown has not yet been integrated globally."
+}

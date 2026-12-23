@@ -1,0 +1,97 @@
+{
+    "schema_version": 1,
+    "problem_id": "ca9b6bd7-5c89-47c6-ba72-f502a5a24c32",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "461449eb-e869-4778-92d8-f309148ba5fb",
+        "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "66095f4e-8e04-535c-bc4d-f0d1970fa3fa",
+        "locator": {
+            "archive_member": "gates-sol-en.pdf"
+        }
+    },
+    "pdf_sha256": "88290b5b17a67c5c857244f36dfd518a8480ae2e7df8bbbbbc471f5cdb0d28f3",
+    "markdown_sha256": "c7998fdbe8ec271886f31af56a2163a1de6b61457044a9ffe3b986f6c9670c7a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3ab8ed677c16cdadb588fa2eaabb04cef8fe8b2bca7ae8665f111c770e3ff594.svg",
+            "sha256": "3ab8ed677c16cdadb588fa2eaabb04cef8fe8b2bca7ae8665f111c770e3ff594",
+            "source_url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+            "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+            "locator": {
+                "page": 2,
+                "box": [
+                    227,
+                    190,
+                    348,
+                    286
+                ],
+                "archive_member": "gates-sol-en.pdf",
+                "xref": null
+            },
+            "alt": "Original undirected clause graph G, retaining all four literal labels, circles and edges.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/753121b120d37ad5777349185ebfae354951284a29342f64557fd61289320fbc.svg",
+            "sha256": "753121b120d37ad5777349185ebfae354951284a29342f64557fd61289320fbc",
+            "source_url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+            "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+            "locator": {
+                "page": 2,
+                "box": [
+                    227,
+                    461,
+                    348,
+                    558
+                ],
+                "archive_member": "gates-sol-en.pdf",
+                "xref": null
+            },
+            "alt": "Original directed inference graph, retaining every arrow, curve, circle and literal label.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/20ba76f74e0c84975039ec447c9d6f06b8878a5cc56223f45200f7dcb7b57522.svg",
+            "sha256": "20ba76f74e0c84975039ec447c9d6f06b8878a5cc56223f45200f7dcb7b57522",
+            "source_url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+            "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+            "locator": {
+                "page": 3,
+                "box": [
+                    227,
+                    262,
+                    348,
+                    359
+                ],
+                "archive_member": "gates-sol-en.pdf",
+                "xref": null
+            },
+            "alt": "Original conflict graph, retaining all literal labels, circles and edges.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. All5rendered tiles/113math compared. All logical formulas/negation/superscripts/subscripts, induction/conflict/graph definitions,3native graphs and labels/arrows, naive/polynomial/model solution and proofs, both numbered algorithms,25test entries/4signature explanations/full limits retained. Empty HISTORY, con junctive and printed inference-graph G2 remain. Single literal input example independently character/space exact. No correction needed. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

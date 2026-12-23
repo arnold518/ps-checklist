@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "0d1d31d2-8b4b-42e3-a2d1-5fdea033aa47",
+    "role": "editorial",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2013/neerc-2013-review.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f4b75056-1699-48c0-b8f9-aefd2d967537",
+        "source_sha256": "2adb3ce692090eb04f77404ecdb547beb4f4b25257e0462db61c1cc8c01e2d55",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "9cef8488-0d34-52bc-92dd-3fb245d6b52f",
+        "locator": {
+            "pages": [
+                11,
+                11
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "Problem I. Interactive Interception",
+            "navigation": "retained-source-named-beamer-v1",
+            "navigation_original_sha256": "2adb3ce692090eb04f77404ecdb547beb4f4b25257e0462db61c1cc8c01e2d55"
+        }
+    },
+    "pdf_sha256": "ab95af18a999bbdc47505d489046a1eb23feadcbbd7576064ec526b748cb3006",
+    "markdown_sha256": "b4cf9b683d3cfb07291d36ea246a4caa0f4e6bb50986fe242e409a03721a1e58",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "assets": [],
+    "review_notes": "Native source pages and every final combined-preview page inspected. Exact title, author credit, date, source prose and printed errors retained. Nested bullets, editable mathematics, original native vector figures, labels, captions and all figure placement checked. B: exact ticket/card meanings, inclusive bounds, full recurrence and denominator. C: both graph figures, all numbered/white vertices, two-page symmetry/root/KMP discussion. D: all prefix labels, zero/one edges, example caption and directed MST algorithm. E: complete generalized-square formula and both nested maxima; printed convex claims retained. G: full shaded tower/shadow/coordinate/alpha figure. H: circled-times xor, half-open ranges and printed inclusive endpoint, b_i,j and a_i wording, 32 bound and both searches. I: 10^5 bound and check 0 R query. A/F/J/K: every native bullet and child bullet retained, including source grammar.",
+    "source_render_review": {
+        "source_scope_reconciliation": {
+            "all_problem_source_records_identical": true,
+            "all_complete_contest_records_identical": true,
+            "problems": 11,
+            "contests": 1,
+            "new_source_or_render_approvals_granted": 0
+        },
+        "source_scope_manifest_sha256": "ca5d2812f8c3b5a93aa5a2a4887cfd98ac8cbaf5f7a07a9a3a73344c7ad6ed77",
+        "native_conversion_sha256": "2e4b28cd227618b8d40ad9e2d62ca4a6572aca4cfe9b892770393aff3ad992b5",
+        "native_content_comparison_sha256": "538ca6306f3624887fc2c90b191902ed119818c3941d38360811bad0290264fc",
+        "native_source_review_sha256": "ff3bb3c8eeffb0062fc614eee2aa395a794c9ae955761dd5d29c958704775823",
+        "native_source_PDF_sha256": "2adb3ce692090eb04f77404ecdb547beb4f4b25257e0462db61c1cc8c01e2d55",
+        "render_report_sha256": "f6868a896b8598c9db3b92cf461bbc8c4d64588635346705c6ff694f7c66cee2",
+        "viewed_preview_sha256": "a7ea90b727d931c033b14f014ab8b6500232e60c95ff6d81f92e159b58b238c1",
+        "source_profile_sha256": "d328c3f97feb3099ef442fd5b2270866bb6de28dca2e01d6378cf08c2745fb8a",
+        "renderer_sha256": "13056ebfb620bc5136ce164d06939ba5b111ecedc20827d939dd4e2801663955",
+        "source_and_render_review_uses_interactive_AI_tokens": true,
+        "converter_API_calls": 0
+    }
+}

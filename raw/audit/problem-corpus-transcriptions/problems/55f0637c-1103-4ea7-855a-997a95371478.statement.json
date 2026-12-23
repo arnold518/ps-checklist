@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "55f0637c-1103-4ea7-855a-997a95371478",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8266&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8ba8d778-c98e-47b9-9c0d-8ccbdaaa524d",
+        "source_sha256": "793afab99fd22f87631ab0ebf33b2bd3b498272c42a31ebb0cb7b637779f5673",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f9e048d5-da39-554c-92bc-f31e0f0f68d0",
+        "locator": null
+    },
+    "pdf_sha256": "793afab99fd22f87631ab0ebf33b2bd3b498272c42a31ebb0cb7b637779f5673",
+    "markdown_sha256": "e26ebb2ecdf75ad3d36e0b29cf13c4310c6c3574883835da71c9162958d8ecc9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ef5a2c047aa2036e46aaf65cf88051b8c123a39d0398d0abff3019a5ce9b0bae.jpeg",
+            "sha256": "ef5a2c047aa2036e46aaf65cf88051b8c123a39d0398d0abff3019a5ce9b0bae",
+            "source_url": "https://qoj.ac/download.php?id=8266&type=statement",
+            "source_sha256": "793afab99fd22f87631ab0ebf33b2bd3b498272c42a31ebb0cb7b637779f5673",
+            "locator": {
+                "page": 1,
+                "box": [
+                    399.5989990234375,
+                    120.74761962890625,
+                    539.9989013671875,
+                    328.5069885253906
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Native portrait of Tycho Brahe"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/41320dd9b588b87b4cc9d399e0e5fb21f380e828f9546b74d44e71987e7dc83d.png",
+            "sha256": "41320dd9b588b87b4cc9d399e0e5fb21f380e828f9546b74d44e71987e7dc83d",
+            "source_url": "https://qoj.ac/download.php?id=8266&type=statement",
+            "source_sha256": "793afab99fd22f87631ab0ebf33b2bd3b498272c42a31ebb0cb7b637779f5673",
+            "locator": {
+                "page": 1,
+                "box": [
+                    70,
+                    324,
+                    215,
+                    447
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Euclidean axes, three stars and four optimal telescope circles, with the shaded radius-one solution"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed all native BOI 2023 statement pages and the rendered Markdown. Preserved source wording and spelling, title/problem ID, all editable mathematics, variable indices and nested scripts, scoring/version rules, exact sample grids, chronological read/write interaction transcripts, emphasis, photograph credits and every diagram. Narrative prose/math, all scoring cells, the athlete example table, 14 sample input/output pairs and both interactive transcripts are independently compared against geometric native glyphs and physical source cells. Native line-end hyphenation is joined without changing source words. Sample grids retain their visible monospace columns, source spacing and the additional leading indentation in the Mineral deposits interaction. Every formula typesets without MathML errors. Embedded photographs retain their original bytes and resolution; vector regions retain complete axes, labels, colors, arrows, pulse markers and all panels. Figure metadata binds original URL/hash, page, bounds and embedded xref where present. Every vector crop has a white margin and cuts no native glyph. Both statements with interaction retain the final published rules, including Staring Contest scoring and the batched Mineral deposits protocol. Sequence keeps its six published scoring groups. Source typos minumum, ingenuinity and Switching off a machines remain. Original PDFs and existing editorial records remain unchanged."
+}

@@ -1,0 +1,74 @@
+{
+    "schema_version": 1,
+    "problem_id": "6198f786-25bf-46a9-87c3-eb190ae2980b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2025_day2.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ef75a7e0-64d1-4e16-aa37-c030e0dbe703",
+        "source_sha256": "7db07d735f7daaa6e68f12a8a529e3d2e33c87f468ec66ce6a5003d3caa7f938",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "f652f07b-a398-5f5e-b119-667a7c560ec4",
+        "locator": {
+            "pages": [
+                1,
+                2
+            ],
+            "heading": "Task: DEV. Developer"
+        }
+    },
+    "pdf_sha256": "827d670b73fafa33ffa8b623b76346adadea1280569dc569e46c1fecdb34aab8",
+    "markdown_sha256": "cd6660b722d24eff3750f0a00703f66d37eba5a0c8726c387b01579b6a3669af",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3.png",
+            "sha256": "13d6609f83d3083758d5e3c3905141dcf0bc07023ff965d7cf24dec287d27ae3",
+            "source_url": "https://boi.cses.fi/files/boi2025_day2.pdf",
+            "source_sha256": "7db07d735f7daaa6e68f12a8a529e3d2e33c87f468ec66ce6a5003d3caa7f938",
+            "locator": {
+                "page": 1,
+                "box": [
+                    450.3030090332031,
+                    5.347953796386719,
+                    542.551513671875,
+                    98.8900146484375
+                ],
+                "archive_member": null,
+                "xref": 72
+            },
+            "alt": "BOI Toruń 2025 organizer logo from the original publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6d11d94069fc8b4376166dd808df6bf6a0fd2acbd8f8c8a66cda86a9530723b5.png",
+            "sha256": "6d11d94069fc8b4376166dd808df6bf6a0fd2acbd8f8c8a66cda86a9530723b5",
+            "source_url": "https://boi.cses.fi/files/boi2025_day2.pdf",
+            "source_sha256": "7db07d735f7daaa6e68f12a8a529e3d2e33c87f468ec66ce6a5003d3caa7f938",
+            "locator": {
+                "page": 1,
+                "box": [
+                    62,
+                    547,
+                    567,
+                    735
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The original and changed property elevations in the sample, with the complete axes, numbered properties, heights and dashed profile."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Reviewed every native BOI 2025 page. Preserved source wording, title case, author credits, publication context, apparent source errors, complete figures, sample whitespace, scoring tables and all interactive rules. Every prose/math identifier and numeric value matches an independent PDF glyph projection; operator counts match and every formula typesets as MathML without errors. All source images retain their original pixels or exact native vector-region render, original URL, SHA-256 and physical page/box locator. Sample columns and rows and the interactive sample cells are checked independently. Original PDFs remain retained. The day-two editorials print Day 1: Analysis and this source label remains unchanged. Developer uses the BOI archive statement variant with 512 MB; the QOJ 256 MB variant remains archived. No source wording is silently corrected."
+}

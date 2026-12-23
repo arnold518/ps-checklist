@@ -1,0 +1,68 @@
+{
+    "schema_version": 1,
+    "problem_id": "938c6959-271e-424c-8032-8c972b3a2c67",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/103185/problem/H",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "b534e085-30de-4d06-ad22-c83086860a6c",
+        "source_sha256": "6e96a31d5c47ff7ff64cbc70ec6e254e26b9f76a48f535deb8de58ddbdec33d1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "22cdb27a-cde8-5517-b67c-263172db20c2",
+        "locator": null
+    },
+    "pdf_sha256": "6e96a31d5c47ff7ff64cbc70ec6e254e26b9f76a48f535deb8de58ddbdec33d1",
+    "markdown_sha256": "f7ac61bc0bf35142a3a6864babd7606ee04e676e18ec7125b3f1fa97714412ed",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "review_notes": "Visually reviewed every physical source page, all wording, limits, formulas, input/output filenames, example cell boundaries and whitespace, and printed pagination. Preserved source wording rather than repairing it. Both boxed program-state illustrations retain their original vector content and instruction markers through pinned region renders. ",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dd2c97a326ecb15fab66b2a59e7eb240cf895950b0791a5c09cd5e04e593e673.png",
+            "sha256": "dd2c97a326ecb15fab66b2a59e7eb240cf895950b0791a5c09cd5e04e593e673",
+            "source_url": "https://codeforces.com/gym/103185/problem/H",
+            "source_sha256": "6e96a31d5c47ff7ff64cbc70ec6e254e26b9f76a48f535deb8de58ddbdec33d1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    127,
+                    480,
+                    463,
+                    556
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Program states (a), (b), and (c), including current-instruction triangles and consumed-value marks."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7134932c6672943a0b341dce523307aa52f89ab6010bba9207cbbed429e8cf7c.png",
+            "sha256": "7134932c6672943a0b341dce523307aa52f89ab6010bba9207cbbed429e8cf7c",
+            "source_url": "https://codeforces.com/gym/103185/problem/H",
+            "source_sha256": "6e96a31d5c47ff7ff64cbc70ec6e254e26b9f76a48f535deb8de58ddbdec33d1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    623,
+                    332,
+                    687
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The four-instruction program that may run forever although instruction 1 can execute at most twice."
+        }
+    ],
+    "issues": []
+}

@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "dc517f35-9646-4e30-b14b-42dcf54d9579",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6093&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2095dba6-c194-4e5b-9f37-d125b80cd9a8",
+        "source_sha256": "8c1c3800bb4669c3727d71252d201938edfc1a0ffe128787b4366da68c98d71c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": null
+    },
+    "pdf_sha256": "8c1c3800bb4669c3727d71252d201938edfc1a0ffe128787b4366da68c98d71c",
+    "markdown_sha256": "5c5d140ee2216dfc5521da0523c4271c799da2df2865afca1ac852678809559d",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/895532f907b5628e2291ce8e7b1e74ca722439d3b7b9b22797d6af43c0d24ccd.svg",
+            "sha256": "895532f907b5628e2291ce8e7b1e74ca722439d3b7b9b22797d6af43c0d24ccd",
+            "source_url": "https://qoj.ac/download.php?id=6093&type=statement",
+            "source_sha256": "8c1c3800bb4669c3727d71252d201938edfc1a0ffe128787b4366da68c98d71c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    46,
+                    278,
+                    555,
+                    485
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both complete tank diagrams, all dimension arrows and labels, gray gasoline level and both captions",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Both tank diagrams and captions retain gray gasoline fill, all dimensions/arrows, tilt and height. Geometric inequality, millimeter/liter units and powers, absolute 0.1-liter error, and both samples checked. All15 selected source pages and18 final MathJax preview pages inspected. Printed2014 context, file names, headings, source wording and errors retained; unprinted time field omitted. PDF ff ligature extraction issues are corrected only in comparison evidence.",
+    "source_render_review": {
+        "render_report_sha256": "1c39bc279c918a05c8b6d0c9bfda11717623ad3d6205f707c3f6e781e3391ce7",
+        "native_comparison_sha256": "02e51a571e19bde22719a8c5d991c3ed02da5f010291ae5f5e8b03537c5a9be7",
+        "source_profile_sha256": "55286d93c6bb17828b45c24cc4ab2f72a8511951611960feefe72169cd60cbc8",
+        "explicit_review_renderer_sha256": "f9ae30ece562cd1c9b27136eacf032086d3040b12aa1c93e290eb265bf94b1a4",
+        "native_source_pages": [
+            "c9cd657b5592dfa6a620940f76c9b76bd674d602fdbb5dbf0725e430c1ea1e73"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

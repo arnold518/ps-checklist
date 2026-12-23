@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "problem_id": "d0478fcf-d562-43af-b3aa-9ca01f939f7a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15582&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3e218041-07b0-42b2-9a67-310c66ceaca2",
+        "source_sha256": "a32b141ac9f3d4722745a1994cb83c406d951d0d8f8a3b066abee8ac15b84fba",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "84017be0-d323-59f6-b713-f14f38f88035",
+        "locator": null
+    },
+    "pdf_sha256": "a32b141ac9f3d4722745a1994cb83c406d951d0d8f8a3b066abee8ac15b84fba",
+    "markdown_sha256": "3fa5e833c4235f02a6da953df2eafe0f17a189ff227849ad57af609e1b4c7b4e",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1.png",
+            "sha256": "097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1",
+            "source_url": "https://qoj.ac/download.php?id=15582&type=statement",
+            "source_sha256": "a32b141ac9f3d4722745a1994cb83c406d951d0d8f8a3b066abee8ac15b84fba",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed all eleven original BOI 2013 statement pages. Preserved all source prose, operation rules, guarantees, mathematical bounds, score values, sample-cell pairings, publication headers and limits. Native CMSY glyphs are decoded by their visible appearance, including ≤ and the two ∞ glyphs in Brunhilda; the literal output token oo remains two lowercase letters. Each header cell matches its original PDF column. Every sample character, space and row is checked on the original monospaced glyph grid. All formulas type-set as MathML without errors. Original bitmap diagrams retain their native pixels; vector artwork and the complete Vim cursor panel retain their exact page regions and boxed positions. Preserved the printed April 8 – May 12, 2013 header, all 10^18 and subtask bounds and both paired examples."
+}

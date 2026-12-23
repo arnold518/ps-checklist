@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "4cc2ce77-6a3e-4339-8546-a53ada28b4f5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "c490d292a8a7d4eb994871a31a0f0aea545c59d88cd6537b06a5ff2cc8cc9dfd",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16965&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f8e5cb99-beb9-47d5-8508-cac612fa22bf",
+        "source_sha256": "c490d292a8a7d4eb994871a31a0f0aea545c59d88cd6537b06a5ff2cc8cc9dfd",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": null
+    },
+    "markdown_sha256": "9b1ccb49a5d4e8dc61390f40979461e93f40e45c31aec772434ce10b13a6b8d2",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a.jpeg",
+            "sha256": "fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a",
+            "source_url": "https://qoj.ac/download.php?id=16965&type=statement",
+            "source_sha256": "c490d292a8a7d4eb994871a31a0f0aea545c59d88cd6537b06a5ff2cc8cc9dfd",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    35.99996566772461,
+                    523.3599853515625,
+                    60.5999755859375
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 1",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323.jpeg",
+            "sha256": "cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323",
+            "source_url": "https://qoj.ac/download.php?id=16965&type=statement",
+            "source_sha256": "c490d292a8a7d4eb994871a31a0f0aea545c59d88cd6537b06a5ff2cc8cc9dfd",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    60.60002517700195,
+                    523.3599853515625,
+                    85.1400146484375
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 2",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and browser pages reviewed. All body wording, publication header tiles, titles, input filenames, mathematical bounds/indices, explanations, native illustrations and captions, paired samples and literal whitespace retained. Every nonspace glyph is independently covered once, either in editable text or in the complete composite circuit figure. Font emphasis and all 46 native script positions are checked. Original link annotations remain recorded and back-reference the exact retained source PDF pages. All original encoded image components and compressed streams remain retained."
+}

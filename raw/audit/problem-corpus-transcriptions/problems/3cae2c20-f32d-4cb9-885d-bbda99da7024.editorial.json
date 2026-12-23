@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "3cae2c20-f32d-4cb9-885d-bbda99da7024",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2005/camp.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "21732834bbb5a61a02ddd1c6a540c3d8d3fbca0a31e447426b6f66f1036bac54",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "95872bbb-c0cc-5f27-83dd-dd10c79e72d2",
+        "locator": {
+            "pages": [
+                1,
+                1
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2005/camp.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/3cae2c20-f32d-4cb9-885d-bbda99da7024/editorial.json",
+            "sha256": "65b412ae6a501431878074a06ca3b94c279de152e35c8f098a602ff3f82dba7e"
+        },
+        "publication_context": {
+            "kind": "solution-notes",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=17438&type=statement",
+            "statement_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5"
+        }
+    },
+    "pdf_sha256": "21732834bbb5a61a02ddd1c6a540c3d8d3fbca0a31e447426b6f66f1036bac54",
+    "markdown_sha256": "48969920dcf0edd6d4acc8b5187aa809ba2d0eb95a084b6e349718be329b026b",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/93514ea7579910c79cd1f04380fcaacd40f001a929d55428d3b7d20d51c934a8.png",
+            "sha256": "93514ea7579910c79cd1f04380fcaacd40f001a929d55428d3b7d20d51c934a8",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2005/camp.pdf",
+            "source_sha256": "21732834bbb5a61a02ddd1c6a540c3d8d3fbca0a31e447426b6f66f1036bac54",
+            "locator": {
+                "page": 1,
+                "box": [
+                    206.39999389648438,
+                    253.00001525878906,
+                    390.239990234375,
+                    432.760009765625
+                ],
+                "archive_member": null,
+                "xref": 7
+            },
+            "alt": "Complete six-rectangle prefix-sum diagram with gray, dark-green, bright-green and black regions and red identifiers 0 through 5",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "The entire single native page and its rendered Markdown were visually reviewed. Complete source prose, all punctuation, the bold-italic heading, the exact six-rectangle colored diagram and red numeric labels, both prefix-sum expansions and the final pruning paragraph are preserved. All native page text matches under NFKC and whitespace-only normalization. Formula-like arithmetic was unmarked upright source text and remains literal text. Original diagram bytes and every decoded RGB sample are exact. Both final statement pages were compared for objective, equal adjacent rectangles, allowed locations, limits and output. Publisher authority remains unknown; the source is not silently corrected or rewritten."
+}

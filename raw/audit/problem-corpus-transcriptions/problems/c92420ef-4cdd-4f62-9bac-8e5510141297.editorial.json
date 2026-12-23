@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "c92420ef-4cdd-4f62-9bac-8e5510141297",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=277&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "c843bbf5-d260-487c-9ca5-e9690b13f74e",
+        "source_sha256": "80a90a10a9e94475b7146c91bb0fe8469d7ac512e5ff861581fa3c37c24e82bb",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "f8fb9e77-bfca-515e-af76-35142b5acb61",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        612.0,
+                        579.73
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0.0,
+                        226.97,
+                        612.0,
+                        343.08
+                    ]
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        763.1485595703125,
+                        612.0,
+                        792.0
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem B: Curvy Little Bottles"
+        }
+    },
+    "pdf_sha256": "3c52e25ed7f9380c828632226d2c2600526db4303eeac16bb823cf21132e5aed",
+    "markdown_sha256": "90d570f8b7879cbc6690f9ac28b9dcdc47c5fee64ba6afd100fc87d32995cdf1",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed all fifteen original booklet pages at page resolution, including every task boundary, formula, publication disclaimer, credit, summary, statistics table and the 2011 footnote. Preserved native wording, author attribution and apparent source errors, including the h_m and summed-index inconsistencies in 2011 A, the 2012 B printed integral, and original spelling errors. Restored indexed variables, powers, binomial coefficients, sums and integral limits from the visible source. Joined typeset line/page wraps, kept source paragraph/list structure, transcribed both statistics tables as HTML with checked cells and retained printed page numerals at the end. No task diagrams or embedded raster images occur in these fifteen pages. Normalized source/Markdown prose, numeric data and mathematical identifiers match after font/read-order projection; operator counts match, and formulas are independently typeset as MathML. The explicit unofficial disclaimer establishes community classification. Original PDFs remain unchanged."
+}

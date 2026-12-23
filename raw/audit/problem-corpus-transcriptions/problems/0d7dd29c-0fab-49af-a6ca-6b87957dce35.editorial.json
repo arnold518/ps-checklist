@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "0d7dd29c-0fab-49af-a6ca-6b87957dce35",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2010/neerc-2010-review.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f560c22a-7e10-45e5-95d3-c11b6be62fe1",
+        "source_sha256": "411d828d0d7d05ad8af2b54812fc239086b046f43fcc358c337272e148177515",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                5,
+                6
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "Cactus Revolution"
+        }
+    },
+    "pdf_sha256": "6ef280885707e376492127bddeda40bd8eb851c99866eeaf129b6e43ec968fc4",
+    "markdown_sha256": "be56592ddec0cb2c21ce6a71391f3598a77d01e31f10c6915b8e803f07b718f6",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All fifteen native source slides and all four current combined-preview pages were actually viewed and compared. Every bullet and continuation heading, the Roman Elizarov cover credit, formulas and literal digit patterns are retained. Binary Operation retains the two ASCII grouping markers, subscript zero, prime marks, wrap-to-zero wording and four digit patterns. The repeated slide border decoration is preserved in the native PDFs; there are no bitmap figures or substantive diagrams to extract. The italic strictly less emphasis in K-Graph Oddity is retained. Apparent source errors remain, including and it child nodes, sum module t, zero reminders, nearest multiply, On each steps, in the answer, Were the headquarters and If an on an odd. No algorithmic claim was corrected or independently certified. Individual previews contain exactly the reviewed body bytes; their renderer records and hashes are retained. This approval is source-bound and staged; it does not install global files.",
+    "source_capture_evidence": {
+        "path": "storage/output/problem-corpus-workflow/neerc2010-editorial-markdown-preparation/source-capture.json",
+        "sha256": "5c2e39d4239ed04ecc1a7fba30fac35e8291a8d905fa5d6ff64fcb02f8673159"
+    },
+    "AI_work": {
+        "authorship": "interactive assistant source reading, transcription and visual comparison",
+        "provider_token_usage": "not exposed in local artifact",
+        "not_a_zero_AI_work_claim": true
+    },
+    "source_render_review": {
+        "combined_preview_sha256": "2398b40e8b305f88ef6bb032ed08849e9742fbd15ca79992ff2364091b840f6c",
+        "combined_preview_pages_viewed": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "individual_preview_sha256": "f640c3078abe42ce950e351d22ab54241eae429914570e87101ec5ac93166a87",
+        "math_expressions_compared": 9,
+        "reviewed_at": "2026-12-06T07:13:29.783136+00:00"
+    }
+}

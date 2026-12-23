@@ -1,0 +1,140 @@
+{
+    "schema_version": 1,
+    "problem_id": "8c407c00-2863-4000-905b-fb5a17099e38",
+    "role": "statement",
+    "status": "ready",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17239&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "33c2fa92-21b9-4a39-b8b5-bbc2dfed889c",
+        "source_sha256": "ce0c59b121b59ffc27cde73692a5883bc263fd5e6a0e8852f938dc292f7f4a4f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "07749be3-dc3e-5d57-8ca0-dd37183d99a7",
+        "locator": null
+    },
+    "pdf_sha256": "ce0c59b121b59ffc27cde73692a5883bc263fd5e6a0e8852f938dc292f7f4a4f",
+    "markdown_sha256": "50139861ddbe37aecb6b5d3e98afe3fdb2a3d9938d2fd078fb442c9296fdffac",
+    "language": "en",
+    "task_mode": "communication",
+    "kind": null,
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0a5405f34c29ff7eee7d8c5d274362e17043b35ad7d78f9c70528d0b9e8e282d.png",
+            "sha256": "0a5405f34c29ff7eee7d8c5d274362e17043b35ad7d78f9c70528d0b9e8e282d",
+            "source_url": "https://qoj.ac/download.php?id=17239&type=statement",
+            "source_sha256": "ce0c59b121b59ffc27cde73692a5883bc263fd5e6a0e8852f938dc292f7f4a4f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    57.05999755859375,
+                    42.53965759277344,
+                    199.13999938964844,
+                    87.899658203125
+                ],
+                "archive_member": null,
+                "xref": 35
+            },
+            "alt": "CEOI logo"
+        }
+    ],
+    "resources": [
+        {
+            "kind": "native_attachment",
+            "role": "test-data",
+            "required": false,
+            "sha256": "53f49e6576511e7a10de9628ca26b4c9760680b6932a329d7311d759cac3f1cb",
+            "path": "../attachments/53f49e6576511e7a10de9628ca26b4c9760680b6932a329d7311d759cac3f1cb.zip",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/day2/meandian_test.zip",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/meandian_test.zip",
+                "sha256": "53f49e6576511e7a10de9628ca26b4c9760680b6932a329d7311d759cac3f1cb"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/meandian_test.zip.json",
+                "sha256": "63699f2cc9b5c8f109132335e429fad70ec04a38db3bacf8d02105705f512e7c"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/day2/meandian_test.zip",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            },
+            "selected_members": [
+                "meandian.in.1",
+                "meandian.in.10",
+                "meandian.in.2",
+                "meandian.in.3",
+                "meandian.in.4",
+                "meandian.in.5",
+                "meandian.in.6",
+                "meandian.in.7",
+                "meandian.in.8",
+                "meandian.in.9"
+            ]
+        },
+        {
+            "kind": "native_attachment",
+            "role": "contest-overview",
+            "required": false,
+            "sha256": "1efa903893a7d9b2d8109c677a46c1fc827ef7765c2b3d0d271aa89ca29c1710",
+            "path": "../attachments/1efa903893a7d9b2d8109c677a46c1fc827ef7765c2b3d0d271aa89ca29c1710.pdf",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/day2/overview.pdf",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/overview.pdf",
+                "sha256": "1efa903893a7d9b2d8109c677a46c1fc827ef7765c2b3d0d271aa89ca29c1710"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/overview.pdf.json",
+                "sha256": "0c571a476c443aac8724e57625184d79ecceefb29ed623c6b03aa874456d6721"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/day2/overview.pdf",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            }
+        },
+        {
+            "kind": "native_attachment",
+            "role": "required-library",
+            "required": true,
+            "sha256": "4eec3ca7c1b02cf70fee66b8b5b6ca399c6828eca7049d1e15732fc4b4701b6a",
+            "path": "../attachments/4eec3ca7c1b02cf70fee66b8b5b6ca399c6828eca7049d1e15732fc4b4701b6a.zip",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/day2/meandian_library.zip",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/day2/meandian_library.zip",
+                "sha256": "4eec3ca7c1b02cf70fee66b8b5b6ca399c6828eca7049d1e15732fc4b4701b6a"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/day2/meandian_library.zip.json",
+                "sha256": "51c85b2bd4ed8d6db780e67fe27ec28a856c4756c24e14a36804d267663ba2f3"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/day2/meandian_library.zip",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            },
+            "selected_members": [
+                "c_cpp/libmean.c",
+                "c_cpp/libmean.h",
+                "pas/libmean.pas"
+            ]
+        }
+    ],
+    "issues": [],
+    "review_notes": "Original official statement byte-identical to the existing archived QOJ PDF. Preserve native English, original limits/scoring/protocols, examples and source code. Physical repeated headers and table padding are layout; all code/sample interior spaces and blank rows are retained. Superscripts/subscripts explicitly represented. Original attachments appendix is separately identified archive navigation with exact native index labels. Full original PDFs and original attachment bytes retained. All actual Chromium Markdown screenshots were visually inspected in full: header/story, limits, output rules, complete grading/protocols, all examples and original image placements, code samples, and linked native attachments. Native source words and punctuation match in order after NFKC/layout whitespace/repeated header/native bullet normalization. All code/sample interior lines, indentation and blank rows are retained; display conversion omits only the terminal LF. This source-complete statement is staged and is not yet globally integrated. Communication task: at most1000queries, distinct four employees, Init exactly once, 0-indexed result array, undeducible values -1, native Pascal/C prototypes, both linker commands and both full example programs retained. Required original library retains all3regular members; the supplied C header Init() differs from the PDF Init(void), and both original versions are preserved."
+}

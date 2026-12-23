@@ -1,0 +1,119 @@
+{
+    "schema_version": 1,
+    "problem_id": "7c38187c-5a20-47ac-8f5e-a4a3751d290c",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://hsin.hr/ceoi2006/tasks/solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ba58e5a0-bb9a-59fb-93d0-52644f5a7694",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        304.589111328125
+                    ],
+                    "context": true,
+                    "column": 0
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        378.9981689453125,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        501.20416259765625
+                    ]
+                }
+            ]
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+        "publication_original": {
+            "path": "inputs/ceoi2006-official-source-recovery/native-originals/solutions.pdf",
+            "sha256": "01d00ac0279899775bcdb3dd487771352b291fe28185fc9a7426de6bf6f1e46a"
+        },
+        "publication_context": {
+            "kind": "organizer-solution-notes",
+            "differences": [
+                "The original analysis uses y0/y1 in its prose and y1/y2 in Algorithm5; preserve both as published."
+            ],
+            "statement_url": "https://qoj.ac/download.php?id=17236&type=statement",
+            "statement_sha256": "27b4567f320a8dd97d3ad069a7d3647b7bc20c904fc04455bc504229af4e50ce"
+        },
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/7c38187c-5a20-47ac-8f5e-a4a3751d290c/editorial.json",
+            "sha256": "92a2ca3ea61186341dfa49b412bae0f51c2432f49813d545555deeae2f14ca1b"
+        }
+    },
+    "pdf_sha256": "0b5a17e0c15423221b1171ff36cbade2f47c1380cae853a117a4d579bc278686",
+    "markdown_sha256": "0f5b0bc150e56f09e42fd64d7a9a6f7764c77b4ec1cfadf6af288cfcca25e68e",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "resources": [
+        {
+            "kind": "native_attachment",
+            "role": "solution-code",
+            "required": false,
+            "sha256": "40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac",
+            "path": "../attachments/40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac.zip",
+            "source_url": "https://hsin.hr/ceoi2006/tasks/solutions.zip",
+            "original": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-downloads/tasks/solutions.zip",
+                "sha256": "40c16d2ea4edbe0b57f8d6651f756764260607b16b12d4ba0b1bc330f34ac3ac"
+            },
+            "capture": {
+                "path": "inputs/ceoi2006-official-source-recovery/native-responses/tasks/solutions.zip.json",
+                "sha256": "d359ce4486fc2245e61af74a79b84a7008caefc14b6cd0f042912c31a39e3c96"
+            },
+            "publication_index": {
+                "url": "https://hsin.hr/ceoi2006/index.php?page=tasks",
+                "href": "tasks/solutions.zip",
+                "snapshot": {
+                    "path": "inputs/ceoi2006-official-source-recovery/official-index-v1/index.html",
+                    "sha256": "48a7aa43a4c4fdb6e7ac8ee7b6ef405e14de096c027f4f710d2e82162daee9dd"
+                }
+            },
+            "selected_members": [
+                "walk.cpp"
+            ]
+        }
+    ],
+    "issues": [],
+    "review_notes": "Official CEOI2006 Scientific committee solution. Preserve original title/byline/abstract, target explanation, all math symbols and original pseudocode/control structure/line numbering. Omit physical page footers and normalize only PDF layout/discretionary word-wrap hyphens. Original vector figures retained with readable display scaling and original aspect ratios. Native figure captions checked separately; Connect floating Figure1 follows its first reference so its page-break-interrupted sentence reads continuously. Original source ZIP and selected C++ member retained; attachment appendix is separate archive navigation. Source mistakes are retained and recorded in publication review. No independent AC or algorithm correctness certification. All final actual Chromium screenshots and the full native source pages were visually reviewed. Native explanations, all formulas and mathematical marks, every pseudocode line/nesting, original diagrams with all labels/colors/dashes/shading, captions and source archive links are complete. Figure captions were independently matched; physical float repositioning changes layout only. Source role is complete and ready in isolated staging; no global integration has occurred. Preserve original y0/y1 definitions alongside later y1/y2 uses; all T_U/T_D and primed/path subscripts and epsilon symbols checked."
+}

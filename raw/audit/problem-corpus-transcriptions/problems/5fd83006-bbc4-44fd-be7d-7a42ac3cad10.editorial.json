@@ -1,0 +1,64 @@
+{
+    "schema_version": 1,
+    "problem_id": "5fd83006-bbc4-44fd-be7d-7a42ac3cad10",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://codeforces.com/gym/103430/attachments/download/34711/2021-2022-ICPC-Northern-Eurasia-Southern-Editorial.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "87ef9d83-4f8e-4455-950d-b6797007d915",
+        "source_sha256": "8cce89dfb182b94f9653661f757f140f4ec004f0e89ec4567a05254fbbf23c1c",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "18a8ac6e-b9fd-521f-bd92-5672b036e0c1",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52.08
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        544.75,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        160.56
+                    ]
+                }
+            ],
+            "heading": "Problem F. X-Magic Pair",
+            "source_index": "F",
+            "judge_url": "https://codeforces.com/gym/103430/problem/F"
+        }
+    },
+    "pdf_sha256": "740480a7e802526b349044b5af710478d7afd97fa96e343f5a9a918c9d8978e2",
+    "markdown_sha256": "ffed0eabd864103bd3b9fc0be40fc43b330dedbcebd37d9681f9218113fb603d",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All7original source pages were actually visually read. Existing14editorial PDFs/34regions have identical source text/glyphs/fonts/colors and geometry within0.001point. Every embedded full native page content stream and every normalized resource graph, including native font programs/encodings/metrics/CMaps, is preserved: native content stream bytes match exactly and normalized resource graphs match with decoded stream hashes; all source Forms keep identity matrices and clip wrappers unit scale. All source glyph/path boundaries passed.101of102RGB comparisons at0.8/1/2 are byteexact. ChatBan derivedpage2 at2x differs in one line; actual source/derived pair was viewed with no missing or materially altered content observed. Its raw differences and exact native content/resource evidence are retained; exact rasterizer cause is not proved and no RGB tolerance or all-pixels-exact claim is made. No PDF was changed or regenerated. There are no native artwork figures or bitmap placements; all33drawn strokes are14decorative header/footer rules and19math fraction/root bars. All16monospace literal lexemes were checked against native font spans. The full contest/date prefix and each problem heading/author/preparation credits are retained. Repeated running page headers/footers are represented by original PDFs and source-page locators rather than repeated in the flowing Markdown body. All source prose, mathematical claims, alternatives and apparent errors remain. B keeps second-position wording; F keeps printed max despite minimum prose and exact floor denominators; I keeps the surplus closing bracket. E keeps2^33, ordinary unsigned int and native code names, N keeps literal y/Y and tolower; D complete proof/algebra/factorials/algorithm and both Jsolutions remain. Source fidelity is not independent algorithm correctness certification. Existing14ready statements, PDFs, rootmetadata/taskmodes, source selectors and contest materials remain unchanged. All14current rendered roles have now been actually source-compared:358math expressions and16native inline code lexemes. Three UTF8-preview-only fixes reuse the same source bodies and ASTs; all current prose Unicode codepoints exactly match the pinned AST after whitespace normalization. All native credits, alternative methods, source errors and source code fonts were compared. This role is approved ready; the global import/check is separate."
+}

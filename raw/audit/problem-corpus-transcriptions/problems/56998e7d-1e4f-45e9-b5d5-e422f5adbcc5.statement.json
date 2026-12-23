@@ -1,0 +1,76 @@
+{
+    "schema_version": 1,
+    "problem_id": "56998e7d-1e4f-45e9-b5d5-e422f5adbcc5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                5,
+                6
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem C. Distance Calculator"
+        }
+    },
+    "pdf_sha256": "9ff14c191746528c9271121511bbca43da47cba7bf8b9e656d72b12c17cbc22d",
+    "markdown_sha256": "83746b15560d561a943118cd7106f34c2ac92c6b04c5a1405a883eca6661b1c3",
+    "source_links": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1.png",
+            "sha256": "09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 5,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0b1ea07375ddb4d6d39b32bd641194fc41f3bd03e13c773d7d1f26f463258584.png",
+            "sha256": "0b1ea07375ddb4d6d39b32bd641194fc41f3bd03e13c773d7d1f26f463258584",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 5,
+                "box": [
+                    150.9340057373047,
+                    333.7120361328125,
+                    439.05401611328125,
+                    538.9520263671875
+                ],
+                "archive_member": null,
+                "xref": 57
+            },
+            "alt": "Original statement illustration 1 for Problem C, including all native labels."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained."
+}

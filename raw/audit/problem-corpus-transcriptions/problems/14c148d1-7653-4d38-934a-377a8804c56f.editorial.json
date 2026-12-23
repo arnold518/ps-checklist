@@ -1,0 +1,97 @@
+{
+    "schema_version": 1,
+    "problem_id": "14c148d1-7653-4d38-934a-377a8804c56f",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": "official",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2426&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "485b088d-68fd-4eb8-802c-419a0ca43bab",
+        "source_sha256": "284a8c4358b5f71f7810ed64c4f0d8a0ef9b03d5c942f8dd6c05bee6f6ed0591",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "106e7433-19e9-58b2-86d6-bf17c8889321",
+        "locator": null
+    },
+    "pdf_sha256": "284a8c4358b5f71f7810ed64c4f0d8a0ef9b03d5c942f8dd6c05bee6f6ed0591",
+    "markdown_sha256": "d61e780080fd21a6982fe3103320bd5d75f6f1dd0c15a990f3be7e3e3bc55f22",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2426&type=solution",
+            "source_sha256": "284a8c4358b5f71f7810ed64c4f0d8a0ef9b03d5c942f8dd6c05bee6f6ed0591",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2426&type=solution",
+            "source_sha256": "284a8c4358b5f71f7810ed64c4f0d8a0ef9b03d5c942f8dd6c05bee6f6ed0591",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2426&type=solution",
+            "source_sha256": "284a8c4358b5f71f7810ed64c4f0d8a0ef9b03d5c942f8dd6c05bee6f6ed0591",
+            "locator": {
+                "page": 3,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "organizer_publication": {
+        "tasks_page": "https://www.boi2021.de/index.php/tasks/",
+        "tasks_page_sha256": "c1e3095d9a3334833a1a002cea446bca585001a4ed9c57d8a660bc30f579d484",
+        "official_url": "https://www.boi2021.de/wp-content/uploads/2021/04/xanadu-spoiler.pdf",
+        "sha256": "284a8c4358b5f71f7810ed64c4f0d8a0ef9b03d5c942f8dd6c05bee6f6ed0591",
+        "bytes": 59710,
+        "matches_cached_pdf_exactly": true
+    },
+    "review_notes": "Reviewed every native and rendered editorial page, source wording, author credits, formulas, physical reading order and folios. All six cached task PDFs match the organizer publication bytes exactly. Every page retains its source-bound logo; Watchmen retains the seven-corner diagram with directional footprints and all three proof-end squares across Watchmen and Prison are preserved. Mathematical identifiers, numbers and operator counts are compared independently per page. Typewriter words, bold operation initials, function-name italics, overbars and DP indices remain source-faithful. Watchmen retains its six-page derivation and footnote; Swaps retains five footnotes, six logical external links and three source folio links. The wrapped Batcher hyperlink is represented by one logical anchor. Printed source mistakes are preserved, including Books K<2i, the Watchmen lemma N bound, Prison repeated left-of-n wording and X/bar-X usage, and Xanadu tmp indices and final lookup order. No algorithmic corrections or universal body restructuring is introduced. Statements, native PDFs and published-order contest packets remain unchanged."
+}

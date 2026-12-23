@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "a26f24b0-8156-43ac-83c1-7ee8c32ccf83",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=276&r=2&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "8b6a1631-86f3-4adb-9e26-8d4930208c72",
+        "source_sha256": "2521612253d567d94d1e7c6dac2bb89e0da52a2a1f31f0c52c63d3efd1225cde",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        137.79
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0.0,
+                        151.34,
+                        595.2760009765625,
+                        316.41
+                    ]
+                }
+            ],
+            "heading": "Problem J: Pyramids"
+        }
+    },
+    "pdf_sha256": "e13d88979378a6f1970b762497d4e983cb04deaab36ffe358b5b99145ee0e8ab",
+    "markdown_sha256": "c3dd85c5688b430f461f1e5e63f21b8dcc789c566ab3927ae4305cac9356a83a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed all fifteen original booklet pages at page resolution, including every task boundary, formula, publication disclaimer, credit, summary, statistics table and the 2011 footnote. Preserved native wording, author attribution and apparent source errors, including the h_m and summed-index inconsistencies in 2011 A, the 2012 B printed integral, and original spelling errors. Restored indexed variables, powers, binomial coefficients, sums and integral limits from the visible source. Joined typeset line/page wraps, kept source paragraph/list structure, transcribed both statistics tables as HTML with checked cells and retained printed page numerals at the end. No task diagrams or embedded raster images occur in these fifteen pages. Normalized source/Markdown prose, numeric data and mathematical identifiers match after font/read-order projection; operator counts match, and formulas are independently typeset as MathML. The explicit unofficial disclaimer establishes community classification. Original PDFs remain unchanged."
+}

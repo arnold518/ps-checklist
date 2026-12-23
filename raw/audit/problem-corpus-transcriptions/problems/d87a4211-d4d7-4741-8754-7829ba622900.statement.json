@@ -1,0 +1,112 @@
+{
+    "schema_version": 1,
+    "problem_id": "d87a4211-d4d7-4741-8754-7829ba622900",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "9df84df41cc47d909902409e6d4ef470d04a6037ac506f9d8ac387f5a9d74d64",
+    "source": {
+        "url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/hexagon/en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6b30ecb1-f4fa-4b2c-9817-9f85c14447f1",
+        "source_sha256": "9df84df41cc47d909902409e6d4ef470d04a6037ac506f9d8ac387f5a9d74d64",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "73b8c25f-63ac-5d0d-b825-e4bf300fe060",
+        "locator": null
+    },
+    "markdown_sha256": "0ff1115bb27f53fa515877eb458e7bdaafe54880a099492a2e21ac47bbd259fd",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ba54907e2f6723115933b99410ac0abeef6f237f5372f8f106461f8c0b9409cd.png",
+            "sha256": "ba54907e2f6723115933b99410ac0abeef6f237f5372f8f106461f8c0b9409cd",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/hexagon/en.pdf",
+            "source_sha256": "9df84df41cc47d909902409e6d4ef470d04a6037ac506f9d8ac387f5a9d74d64",
+            "locator": {
+                "page": 1,
+                "box": [
+                    53,
+                    43,
+                    151,
+                    89
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original blue APIO 2021 publication logo with its native vector gradients and clipped letter and year shapes"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0043a49281a877b40787dd55a5c61f42ecb289d962ecb7743f8619823daba9f9.png",
+            "sha256": "0043a49281a877b40787dd55a5c61f42ecb289d962ecb7743f8619823daba9f9",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/hexagon/en.pdf",
+            "source_sha256": "9df84df41cc47d909902409e6d4ef470d04a6037ac506f9d8ac387f5a9d74d64",
+            "locator": {
+                "page": 1,
+                "box": [
+                    222.576904296875,
+                    239.54920959472656,
+                    372.42303466796875,
+                    399.88458251953125
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Original complete Hexagonal Territory diagram with every original colored cell, node, number, edge and label",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/45f82210f6d68ed4f18840f7eaa7b3b211a821a17a1e12c22e5b4b60ae0865ce.png",
+            "sha256": "45f82210f6d68ed4f18840f7eaa7b3b211a821a17a1e12c22e5b4b60ae0865ce",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/hexagon/en.pdf",
+            "source_sha256": "9df84df41cc47d909902409e6d4ef470d04a6037ac506f9d8ac387f5a9d74d64",
+            "locator": {
+                "page": 2,
+                "box": [
+                    128.92306518554688,
+                    44.0,
+                    466.0768737792969,
+                    393.1415100097656
+                ],
+                "archive_member": null,
+                "xref": 38
+            },
+            "alt": "Original complete Hexagonal Territory diagram with every original colored cell, node, number, edge and label",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/332849d093f516da327e49f00f26a16b8978e6f6bc7cd776f95cab9c8a58974f.png",
+            "sha256": "332849d093f516da327e49f00f26a16b8978e6f6bc7cd776f95cab9c8a58974f",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/hexagon/en.pdf",
+            "source_sha256": "9df84df41cc47d909902409e6d4ef470d04a6037ac506f9d8ac387f5a9d74d64",
+            "locator": {
+                "page": 3,
+                "box": [
+                    128.92306518554688,
+                    44.000030517578125,
+                    466.0768737792969,
+                    393.14154052734375
+                ],
+                "archive_member": null,
+                "xref": 47
+            },
+            "alt": "Original complete Hexagonal Territory diagram with every original colored cell, node, number, edge and label",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "All original PDF pages and current browser pages visually compared. Original publication header, English (ISC) language variant, date, source code, English title, every page footer, full wording, mathematical conditions, library procedure contracts, examples, constraints, subtask points and sample-grader formats are retained. Across the three-task batch, all 9679 native nonspace glyphs remain editable and are independently accounted once; all eleven code blocks and thirteen literal rows retain original leading, internal and trailing spaces. All four procedure signatures, seven example calls, 22 subtask allocations and three grader formats were checked. All five exponent offsets and 240 native vector paths, fill/stroke properties and stacking order are checked through Markdown conversion and browser rendering. All five actual raster diagrams preserve exact original native file bytes and compressed streams, with no separate alpha masks. Three complete original publication-logo crops match fresh source renders; all 33 original vector gradient pattern definitions and original content/clipping streams remain retained. The 36 image-like logo records exposed by the PDF renderer are gradient-paint reference rasters, not original inline bitmap images. Catalog Korean titles, problem UUIDs, contest membership, source version and original PDFs remain unchanged. The six-direction path definition and all three hexagonal diagrams are complete. The 56-cell, 14-row distance/number/score/total table is editable, fits its original rules and retains every value and total 1003. The three-line draw_territory example keeps its fifteen-space continuation indentation and original arrays."
+}

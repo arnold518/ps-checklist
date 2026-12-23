@@ -1,0 +1,92 @@
+{
+    "schema_version": 1,
+    "problem_id": "f286b2b2-ed86-4185-bb6b-c4abe34bed62",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2009/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "82938d56-3a3c-43a9-ba69-9f5cd67cc29c",
+        "source_sha256": "aa34ab5ac00c3fb79e207f6393a9b5d525fbb19db690189d182a82364ce39ada",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a176db81-6b98-577e-9cde-fcfe926326e9",
+        "locator": {
+            "pages": [
+                8,
+                9
+            ],
+            "heading": "Problem G. Garbling Game"
+        }
+    },
+    "pdf_sha256": "d7a78509eff1d0b272e0df9ec17002c1386a76df68cc3e4b11b5f60e69176ed2",
+    "markdown_sha256": "843ffa56f4f521da06653ba87817b13ccdeff5f1c681829d402912f3d026495d",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/92fcf4227470d9e7d05c48be43578e0c2090c3b416dffbd02275447987c83fa8.svg",
+            "sha256": "92fcf4227470d9e7d05c48be43578e0c2090c3b416dffbd02275447987c83fa8",
+            "source_url": "https://nerc.itmo.ru/archive/2009/problems.pdf",
+            "source_sha256": "aa34ab5ac00c3fb79e207f6393a9b5d525fbb19db690189d182a82364ce39ada",
+            "locator": {
+                "page": 8,
+                "box": [
+                    146,
+                    238,
+                    383,
+                    298
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete initial numbered matrix and garbling map, with shaded cells and parenthesized first element",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2650559605180716a976b2900328482cd5cccfba97a77e80f5f9af359a375c9b.svg",
+            "sha256": "2650559605180716a976b2900328482cd5cccfba97a77e80f5f9af359a375c9b",
+            "source_url": "https://nerc.itmo.ru/archive/2009/problems.pdf",
+            "source_sha256": "aa34ab5ac00c3fb79e207f6393a9b5d525fbb19db690189d182a82364ce39ada",
+            "locator": {
+                "page": 8,
+                "box": [
+                    46,
+                    591,
+                    549,
+                    649
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete four matrices after the first four turns, retaining all shaded blocks, parentheses and numbers",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Both complete native SVG grid groups retain all cell numbers, parentheses, gray highlights and map letters. Turn traversal, wraparound, clockwise/counterclockwise rules, n below 10^100, zero turns, dimensions and modulo checked. Both complete samples and original is/one wording retained. All selected native pages and fourteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f9bf10f0b603d099d4190739fc605e01659a38869a161bb5d78d2aeecffbc008",
+        "native_comparison_sha256": "d7cc05e06a0b9606732e7758be821b12c59cc9a130b5db1599b95e69cb7eb415",
+        "native_math_comparison_sha256": "3bf5a3d7270fbd69489c161a23b86cdd9fe8d7c97a6d80c6737b22ebe6c1355b",
+        "source_profile_sha256": "a4432184aa19934776a6445c90c421181c09b49c567dbe8bc187ae5fee4dde73",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "8ad2b37bddbae86b6ec171ba4b8ba01972ab87c285a5a250aaef82bc0bfc29f2",
+            "81b28e7266b911df4d0045c4a54406c2cd94d5686b30f8e7b8eb4c130918f896"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

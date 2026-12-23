@@ -1,0 +1,90 @@
+{
+    "schema_version": 1,
+    "problem_id": "4b72245a-c5e8-4fe7-9788-6e64b28cd83d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "72b351fb891178353935ce0f8f533f8d6e2fb499b123b25da1dcb385b80f7e6e",
+    "source": {
+        "url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/roads/en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e24af09e-1286-4c48-9850-7161f25dca33",
+        "source_sha256": "72b351fb891178353935ce0f8f533f8d6e2fb499b123b25da1dcb385b80f7e6e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "73b8c25f-63ac-5d0d-b825-e4bf300fe060",
+        "locator": null
+    },
+    "markdown_sha256": "33d6fba5317c145071c3ca95e26b6e08f467cf552ba4dd779a1f1794d1c91eb4",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ba54907e2f6723115933b99410ac0abeef6f237f5372f8f106461f8c0b9409cd.png",
+            "sha256": "ba54907e2f6723115933b99410ac0abeef6f237f5372f8f106461f8c0b9409cd",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/roads/en.pdf",
+            "source_sha256": "72b351fb891178353935ce0f8f533f8d6e2fb499b123b25da1dcb385b80f7e6e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    53,
+                    43,
+                    151,
+                    89
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original blue APIO 2021 publication logo with its native vector gradients and clipped letter and year shapes"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f00aefdcb1d217b7b68e9f1d825bd09c1bccb0500cccd63fcb7f2c6b37fac7a8.png",
+            "sha256": "f00aefdcb1d217b7b68e9f1d825bd09c1bccb0500cccd63fcb7f2c6b37fac7a8",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/roads/en.pdf",
+            "source_sha256": "72b351fb891178353935ce0f8f533f8d6e2fb499b123b25da1dcb385b80f7e6e",
+            "locator": {
+                "page": 2,
+                "box": [
+                    222.576904296875,
+                    90.4522705078125,
+                    372.42303466796875,
+                    284.5030212402344
+                ],
+                "archive_member": null,
+                "xref": 63
+            },
+            "alt": "Original complete Road Closures diagram with every original colored cell, node, number, edge and label",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/725f5415c92a8d6a992dd7b0ed746161a81de02e8eeacc6b4019aa864e2b5e12.png",
+            "sha256": "725f5415c92a8d6a992dd7b0ed746161a81de02e8eeacc6b4019aa864e2b5e12",
+            "source_url": "https://raw.githubusercontent.com/ia-toki/apio-2021-statements/master/roads/en.pdf",
+            "source_sha256": "72b351fb891178353935ce0f8f533f8d6e2fb499b123b25da1dcb385b80f7e6e",
+            "locator": {
+                "page": 2,
+                "box": [
+                    222.576904296875,
+                    610.41845703125,
+                    372.42303466796875,
+                    752.0230712890625
+                ],
+                "archive_member": null,
+                "xref": 33
+            },
+            "alt": "Original complete Road Closures diagram with every original colored cell, node, number, edge and label",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "All original PDF pages and current browser pages visually compared. Original publication header, English (ISC) language variant, date, source code, English title, every page footer, full wording, mathematical conditions, library procedure contracts, examples, constraints, subtask points and sample-grader formats are retained. Across the three-task batch, all 9679 native nonspace glyphs remain editable and are independently accounted once; all eleven code blocks and thirteen literal rows retain original leading, internal and trailing spaces. All four procedure signatures, seven example calls, 22 subtask allocations and three grader formats were checked. All five exponent offsets and 240 native vector paths, fill/stroke properties and stacking order are checked through Markdown conversion and browser rendering. All five actual raster diagrams preserve exact original native file bytes and compressed streams, with no separate alpha masks. Three complete original publication-logo crops match fresh source renders; all 33 original vector gradient pattern definitions and original content/clipping streams remain retained. The 36 image-like logo records exposed by the PDF renderer are gradient-paint reference rasters, not original inline bitmap images. Catalog Korean titles, problem UUIDs, contest membership, source version and original PDFs remain unchanged. The zero-based tree/road indexing, 64-bit return-array declaration, exactly-once call, both original tree diagrams and complete example return arrays and cost explanations are retained."
+}

@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "d0478fcf-d562-43af-b3aa-9ca01f939f7a",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "69e65968-953e-43e3-8e04-7e749229f19c",
+        "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "84017be0-d323-59f6-b713-f14f38f88035",
+        "locator": {
+            "archive_member": "numbers-sol.pdf"
+        }
+    },
+    "pdf_sha256": "3223f75ca65e331de41cc61f2e9dd1598de1ba025df919a59be5441577e51b03",
+    "markdown_sha256": "daf3e2ee0226d2f71d43eb7d9d0d6bea5874a1e13553dabf3fa0feb1f5256c61",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "source_code": [
+        {
+            "archive_member": "numbers-sol.cpp",
+            "sha256": "c879089af0e6d2c6326dfb55d431f0cd4d09928b1c937a2877616de0719083ac",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip"
+        }
+    ],
+    "review_notes": "Visually reviewed every original page from the BOI 2013 organizer solution ZIP. Checked all source prose, identifiers, values, equations, list/section structure, source headers and printed page numerals. The Markdown has matching independently projected PDF text and operator counts; every formula typesets as MathML without an error, every figure reproduces its pinned source region, and native source-code members are checked against the visible listings. Joined typeset line wraps and code-page continuations. Preserved palindrom, of of, the printed k¿=3 notation and O(18^2*(a-b)) without repairing the publication. The original native C++ member preserves tabs, blank lines, token spelling and punctuation; the PDF listing matches after typesetting whitespace and quote/minus font projection."
+}

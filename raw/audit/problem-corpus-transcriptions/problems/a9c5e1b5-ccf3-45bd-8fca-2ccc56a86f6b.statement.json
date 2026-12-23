@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "problem_id": "a9c5e1b5-ccf3-45bd-8fca-2ccc56a86f6b",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12557&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "48aa43d1-5ce6-463c-9251-059ab043e61e",
+        "source_sha256": "37498b2518cadc419d077b06615292e042861f5023c5b82f84995b58020b3856",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "37498b2518cadc419d077b06615292e042861f5023c5b82f84995b58020b3856",
+    "markdown_sha256": "a76600afc8c690771a8461b6825db51adcbd5c3460918dbc1f5681c98d5e28e6",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e3329b5326facc0f0b6b5eeb429363e57eb6bf494c9821b63f3b3a9352fab920.svg",
+            "sha256": "e3329b5326facc0f0b6b5eeb429363e57eb6bf494c9821b63f3b3a9352fab920",
+            "source_url": "https://qoj.ac/download.php?id=12557&type=statement",
+            "source_sha256": "37498b2518cadc419d077b06615292e042861f5023c5b82f84995b58020b3856",
+            "locator": {
+                "page": 1,
+                "box": [
+                    246,
+                    192,
+                    343,
+                    274
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All four city numbers and all six directed curved or straight roads",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All six directed roads and four labels retained. Capital/start/end condition, n+20 bound and literal There is no route, Karl! output checked. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "a8b504d9606a734a51ea0bf85d548be7f276a7a1754b3bbd4efe59adff91f55d"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

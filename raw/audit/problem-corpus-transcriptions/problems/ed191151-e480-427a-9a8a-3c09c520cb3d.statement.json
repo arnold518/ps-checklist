@@ -1,0 +1,141 @@
+{
+    "schema_version": 1,
+    "problem_id": "ed191151-e480-427a-9a8a-3c09c520cb3d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                18,
+                20
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem I. Cell Nuclei Detection"
+        }
+    },
+    "pdf_sha256": "c96e3f587ab0d61422509907702e8aa387cc5bd777541c262669e92e1c298cd9",
+    "markdown_sha256": "8cae0bcbd08e77a1e7d4ed5bf9dca655d99f29f2d8e3244956ee9e08240ac48b",
+    "source_links": [
+        {
+            "source_page": 18,
+            "box": [
+                276.58599853515625,
+                185.02301025390625,
+                289.4259948730469,
+                196.64898681640625
+            ],
+            "name": "figure.12",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 18,
+            "target_point": [
+                199.71600341796875,
+                445.0250244140625
+            ],
+            "zoom": 0.0
+        },
+        {
+            "source_page": 18,
+            "box": [
+                80.8280029296875,
+                583.5159912109375,
+                93.66799926757812,
+                595.1430053710938
+            ],
+            "name": "figure.13",
+            "uri": null,
+            "appearance": {
+                "Border": "[0 0 1]",
+                "C": "[1 0 0]",
+                "H": "/I"
+            },
+            "target_source_page": 19,
+            "target_point": [
+                102.3239974975586,
+                312.69903564453125
+            ],
+            "zoom": 0.0
+        }
+    ],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2.png",
+            "sha256": "4695810727dacca5582dd84942c300c600c61731b715e0e8180e6d1cc25031e2",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 18,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e894556965b501e6f29859d20b84a9e4a6981c0643d3a55ac9d36ed497d2b1d9.png",
+            "sha256": "e894556965b501e6f29859d20b84a9e4a6981c0643d3a55ac9d36ed497d2b1d9",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 18,
+                "box": [
+                    151.49099731445312,
+                    247.81201171875,
+                    438.4909973144531,
+                    435.06201171875
+                ],
+                "archive_member": null,
+                "xref": 157
+            },
+            "alt": "Original statement illustration 1 for Problem I, including all native labels."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c5c92fb10a2fa1a8032320ded646059e6a4a1b7f7b29a04fd313f6bca1990d14.jpeg",
+            "sha256": "c5c92fb10a2fa1a8032320ded646059e6a4a1b7f7b29a04fd313f6bca1990d14",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 19,
+                "box": [
+                    172.4429931640625,
+                    57.33601379394531,
+                    417.5429992675781,
+                    302.73602294921875
+                ],
+                "archive_member": null,
+                "xref": 159
+            },
+            "alt": "Original statement illustration 2 for Problem I, including all native labels."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained."
+}

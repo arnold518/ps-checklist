@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "1df93207-c5fc-4250-b2fd-d293b0206c1e",
+    "role": "statement",
+    "status": "ready",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16793&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f224b78b-33d5-4fde-824d-71f7e0c247e5",
+        "source_sha256": "b7129170de6b03809fe5a29a1931a83abceb945b29b6afec36ba1050d71b6992",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "locator": null
+    },
+    "pdf_sha256": "b7129170de6b03809fe5a29a1931a83abceb945b29b6afec36ba1050d71b6992",
+    "markdown_sha256": "0b7b3a483a444714d242eff5bd61507eec6a273aaae89bc4f43a8b65b9178e4f",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. Native city/team bounds, distinct cities, YES/NO output and both sample pairs retained; editorial depth d wording and c1/cf/Tv subscripts preserved without algorithmic repair. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/equidistant/statements/english/problem.tex",
+        "member_sha256": "24512d1991dca4a165ea859ad31cbc99409d4d86b970c6dd91c2df5802ec6c2e",
+        "conversion_cache": "conversion-evidence-v1/E-statement/bc0001af5215d4406bb7217b76edb4b4e26d15ca0c6e3b485d4598e837f7f43e",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [],
+        "math_expression_count": 11,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [
+            {
+                "sample_number": 1,
+                "input": {
+                    "member": "problems/problems/equidistant/statements/english/example.01",
+                    "sha256": "6d5bc26b6a783384a42f441a52420c56169547e5b9d0a7b4d9bba7a6e05f6ca4",
+                    "native_terminal_newline": true,
+                    "visible_text": "6 3\n1 2\n2 3\n3 4\n4 5\n4 6\n1 5 6"
+                },
+                "output": {
+                    "member": "problems/problems/equidistant/statements/english/example.01.a",
+                    "sha256": "5cd40aac24708a787624134c32e7f219cb7068959dd751442d7096680f2d396d",
+                    "native_terminal_newline": true,
+                    "visible_text": "YES\n3"
+                }
+            },
+            {
+                "sample_number": 2,
+                "input": {
+                    "member": "problems/problems/equidistant/statements/english/example.02",
+                    "sha256": "847c0d07f3d0be5be5fcdd7149b4d8d332553307761a1f11851db9b59a8ce609",
+                    "native_terminal_newline": true,
+                    "visible_text": "2 2\n1 2\n1 2"
+                },
+                "output": {
+                    "member": "problems/problems/equidistant/statements/english/example.02.a",
+                    "sha256": "4f1e37b4ecc384b4939c4a21fcf06548708ebd635a8494ab181b18625332a6e5",
+                    "native_terminal_newline": true,
+                    "visible_text": "NO"
+                }
+            }
+        ],
+        "native_credits": [],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

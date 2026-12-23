@@ -1,0 +1,160 @@
+{
+    "schema_version": 1,
+    "problem_id": "f1b809c2-9a44-47b5-80a2-86a3a97b0593",
+    "role": "editorial",
+    "status": "ready",
+    "language": "ja",
+    "task_mode": null,
+    "kind": "official",
+    "pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+    "source": {
+        "url": "https://www2.ioi-jp.org/joi/2008/2009-ho-prob_and_sol/2009-ho-review.pdf",
+        "language": "ja",
+        "material_id": null,
+        "archive_id": "e346e413-6c10-40f0-ba5e-d062b211b80a",
+        "source_sha256": "db7996cbbcd2b3acf2104d25af36f4e84e875471657542122d8f302a8a1e8a5c",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "b37bc622-1690-5a71-8ff5-e1ec896cfed9",
+        "locator": {
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "pages": [
+                4,
+                4
+            ],
+            "heading": "ピザ"
+        }
+    },
+    "markdown_sha256": "cc25da6763a83b0993b14473922b9f9709de35d51ac8a206b981264f0f0fabfd",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "embedded_fonts": [
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 5,
+            "native_font_name": "Ryumin-Light",
+            "program_origin": "reference-viewer-fallback",
+            "program_sha256": "ee38813ea00c3e32add4268fff7fff9e39417b4913cb13be2415164a47807cc2",
+            "embedded_browser_font_sha256": "74d2c5592493a27132ca09330af90f4b2f313a5edf492042f1f0cf19abd70941",
+            "original_pdf_font_not_embedded": true
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 8,
+            "native_font_name": "CMR17",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "66d2a5adc1c10879b29ff9580b72300db6b3f2db12859b492d9173ba069f8b83",
+            "embedded_browser_font_sha256": "25f0178a447708af6ba66c7c4a11fbb0bc7edee588e03eabd3887fe8dab7871c",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 12,
+            "native_font_name": "CMR17",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "898448725bf57a700fc408ca2a46ec2d3537d3b45706a9f76381cc4a5a3b8fca",
+            "embedded_browser_font_sha256": "ab3ecd978f2ccf6ccaf42f6df97fbb37adb2d333da0cfcf54cd14138a5bd2b30",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 15,
+            "native_font_name": "CMR17",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "59f58aaf2344e0174cae582956365a9ccf38f48a3f257d8bbcd8e5f3cf8171db",
+            "embedded_browser_font_sha256": "737225f31dd4b86a5a38664c4e22164093cd06e4f9865cc5418a1e4a0a57a455",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 19,
+            "native_font_name": "CMR7",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "66947a698a08ec5eba2147deaf90ba086e65b8f2b8ffbdace8d1c97f12c54779",
+            "embedded_browser_font_sha256": "cd23d5aaa0bafad30cc9a70c8272dffe0bc099b9ae28890dd924c72c7cbe94a0",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 23,
+            "native_font_name": "CMR10",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "87fe7d65872137f34fadea8d2aae1985fbe409976866c1a3eb201191d567226a",
+            "embedded_browser_font_sha256": "7dc3d3a2ae1e50d8ba3f5df4229cb58f0453c129fbc7cab3f180585ce7405394",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 27,
+            "native_font_name": "CMSY10",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "b467b72cecfdf50b11f4436ebd32727831e5432f7d39abb898ff3620aa4b13dc",
+            "embedded_browser_font_sha256": "c3d668d72e1086373d23f1a0bdbf4a28d628ff4e06e1a66222d21d87564154eb",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 35,
+            "native_font_name": "CMBX12",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "18a2ab15fa7f7edf6466ed58e4ed355eb3607750967d0be6eddd3a8d7d56f161",
+            "embedded_browser_font_sha256": "82822656d2991782485501eb9482db72d473d870066e2323999ecd25dc0e02ac",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 39,
+            "native_font_name": "GothicBBB-Medium",
+            "program_origin": "reference-viewer-fallback",
+            "program_sha256": "ee38813ea00c3e32add4268fff7fff9e39417b4913cb13be2415164a47807cc2",
+            "embedded_browser_font_sha256": "c046056564503d477376b5fc44054d57e6cc912ec46b828c8f4cf60a251a5bb2",
+            "original_pdf_font_not_embedded": true
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 42,
+            "native_font_name": "CMR12",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "1599c1ef09a4c7941a7d8cdff7fb9b88760cba75fca177a9788e9ce800aaa796",
+            "embedded_browser_font_sha256": "463059fbc941e09a469ba0a69a8ec1682182c9417e3bc242b0684d7e11a7e0f8",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 46,
+            "native_font_name": "CMMI12",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "84545bd84a17c170cf6d0321b8a79ff422ebe03d44f6bb693a791187d4823086",
+            "embedded_browser_font_sha256": "79d0b0729340ff5b4ef83a01b729b06f9082fa3998d2caa5ab500fbf0b093f23",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 50,
+            "native_font_name": "CMR8",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "e87388f7071cda73ca8b329823cfba6d0923d3e9e419c57beb01af5fc97844a3",
+            "embedded_browser_font_sha256": "8b5bfce003fe64942bbfb65b9af83e8c5599b155b7dd79c7c113c07d15e34170",
+            "original_pdf_font_not_embedded": false
+        },
+        {
+            "font_pdf_sha256": "d5054a0ccba0d0d4ed1953774d7d1c90b861f7b6378c2ba38e961fa2076ab452",
+            "font_xref_in_selected_pdf": 54,
+            "native_font_name": "CMSY10",
+            "program_origin": "original-embedded-CFF",
+            "program_sha256": "75b82e7e772b13e1e5e5c102891310fd30c33188f5a461bea953986b89ea9963",
+            "embedded_browser_font_sha256": "01e53f039bf98b020971d0309e26a983a28c5f1208fb15b5a004960b5e0d92ae",
+            "original_pdf_font_not_embedded": false
+        }
+    ],
+    "issues": [],
+    "review_notes": "The two selected native pages (cover and physical page 4) are pixel-equivalent to the pinned original and were visually compared with both current browser pages. All 1033 nonspace semantic characters remain editable, including Japanese prose, all three solution methods, 40-point naive O(nm) scoring note, O((n+m) log n) binary-search approach, O(n log n+m log m) sorted-query alternative, O(n+m) distance-check count, circular endpoints 0 and d, t1/t2 subscripts, original ellipsis, copyright enclosing circle, cover, printed source date and physical footer 解説2-1. All thirteen font resources are independently bound: eleven original embedded CFF subsets retain exact source outline geometry, rendering hint values and native charstring programs. Three distinct CMR17 subsets sharing one base name remain separate. CFF default-width real serialization differs by less than 0.0000051 font units; all original source bytes are retained. Two Japanese Type0 fonts are not embedded in the PDF. Their dictionaries remain archived and they are explicitly represented by the pinned MuPDF Droid Sans Fallback reference-viewer font, without claiming it was embedded by the publisher. All used fallback glyph IDs, metrics and outlines are checked, including 157 independent native reference-SVG glyph-shape bindings normalized only for cyclic contour starts; all 267 relevant program outlines are checked. Required upstream notices and the subset modification notice are embedded in browser-font metadata. Every editable character retains its original x/y/size/color and literal whitespace through Pandoc and Chromium, within 0.002 pt origin error. Five original rules/border segments remain editable; no new image is used. The official statement cover identifies the eighth final round dated 2009, and its problem 2 Pizza matches the AtCoder joi2009ho_b binding and editorial content. The editorial cover prints January 30, 2010 and copyright 2010; these are preserved without changing the catalog identity. Japanese committee authorship/copyright and official publication source establish official editorial classification. All source PDF objects/streams and original font programs remain retained. The existing statement, its diagram image, canonical UUID and B contest membership remain unchanged."
+}

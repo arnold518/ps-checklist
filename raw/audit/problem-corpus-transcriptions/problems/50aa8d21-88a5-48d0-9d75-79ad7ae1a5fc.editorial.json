@@ -1,0 +1,145 @@
+{
+    "schema_version": 1,
+    "problem_id": "50aa8d21-88a5-48d0-9d75-79ad7ae1a5fc",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3297&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e04eb690-5435-461a-ae9d-33aabd867fc8",
+        "source_sha256": "e5a0921817da5a569e1ca88effce281fdd5fbd1bfcd2b2245bbaf77c97ac404d",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0a5f8587-5345-5ff1-b5ba-65516ec6ec74",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        89.5
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0.0,
+                        370.97,
+                        595.2760009765625,
+                        785.0
+                    ]
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0,
+                        785,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        89.5
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0.0,
+                        89.5,
+                        595.2760009765625,
+                        785.0
+                    ]
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0,
+                        785,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem N: Railway Construction"
+        }
+    },
+    "pdf_sha256": "2d45863fe95750cbc62cea3ade7e388b226f1b9fca733742215c0645be76da4a",
+    "markdown_sha256": "ca4756379addb46c19a6fc1234883947869e183fc79fcff465d207408d642e09",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/16bed75447742a03264b65e8ce8b5f7ffaa2ff4f6b5aca0e22f4b6af2eb295c2.png",
+            "sha256": "16bed75447742a03264b65e8ce8b5f7ffaa2ff4f6b5aca0e22f4b6af2eb295c2",
+            "source_url": "https://qoj.ac/download.php?id=3297&r=1&type=attachments",
+            "source_sha256": "e5a0921817da5a569e1ca88effce281fdd5fbd1bfcd2b2245bbaf77c97ac404d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    56.69300079345703,
+                    19.83074951171875,
+                    538.5760498046875,
+                    87.0369873046875
+                ],
+                "archive_member": null,
+                "xref": 11
+            },
+            "alt": "Original ICPC Asia Taichung 2024 publication banner."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/74f839fb1dd24720f07663d4241df528723bd5090924dbb1443543c4336d8ea2.png",
+            "sha256": "74f839fb1dd24720f07663d4241df528723bd5090924dbb1443543c4336d8ea2",
+            "source_url": "https://qoj.ac/download.php?id=3297&r=1&type=attachments",
+            "source_sha256": "e5a0921817da5a569e1ca88effce281fdd5fbd1bfcd2b2245bbaf77c97ac404d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    55,
+                    259,
+                    540,
+                    608
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published problem title and task-author table, including its credit marker."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every source page, task boundary, formula, diagram and publication block. Preserved native headings, source wording and apparent source errors, credits, author links, references, all formulas and subtask/algorithm structure. Retained source logos as original embedded-image pixels or an exact vector-region render; retained the author table and task diagrams with pinned source bounds and hashes. Joined line/page wraps, omitted repeated running headers after retaining publication context, and retained printed footer text/numerals at the end. Normalized source and Markdown prose/math identifiers and numbers match after font-encoding/read-order projection; mathematical operator counts match. Original PDFs remain unchanged. "
+}

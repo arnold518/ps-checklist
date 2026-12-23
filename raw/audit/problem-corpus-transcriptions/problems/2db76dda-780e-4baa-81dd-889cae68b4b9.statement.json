@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "2db76dda-780e-4baa-81dd-889cae68b4b9",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "1aa4616e1a827e629d035c44bd2eed067e2ac9f58d83d911123e6396cb18ab8a",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16968&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3d5368b8-8bbf-4fe8-94e0-36a9a88765bb",
+        "source_sha256": "1aa4616e1a827e629d035c44bd2eed067e2ac9f58d83d911123e6396cb18ab8a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": null
+    },
+    "markdown_sha256": "f43db83f6725d5b3fa25baae7fb7cb9e89a7b4c7452fde0b3a9a49f848f87781",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a.jpeg",
+            "sha256": "fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a",
+            "source_url": "https://qoj.ac/download.php?id=16968&type=statement",
+            "source_sha256": "1aa4616e1a827e629d035c44bd2eed067e2ac9f58d83d911123e6396cb18ab8a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    35.99996566772461,
+                    523.3599853515625,
+                    60.5999755859375
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 1",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323.jpeg",
+            "sha256": "cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323",
+            "source_url": "https://qoj.ac/download.php?id=16968&type=statement",
+            "source_sha256": "1aa4616e1a827e629d035c44bd2eed067e2ac9f58d83d911123e6396cb18ab8a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    60.60002517700195,
+                    523.3599853515625,
+                    85.1400146484375
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 2",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/63567840429294b960dbe9f9eef6f9d2a3bebe90a4442076aaa74bf1d8553f3f.png",
+            "sha256": "63567840429294b960dbe9f9eef6f9d2a3bebe90a4442076aaa74bf1d8553f3f",
+            "source_url": "https://qoj.ac/download.php?id=16968&type=statement",
+            "source_sha256": "1aa4616e1a827e629d035c44bd2eed067e2ac9f58d83d911123e6396cb18ab8a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.30000305175781,
+                    241.50001525878906,
+                    523.02001953125,
+                    386.70001220703125
+                ],
+                "archive_member": null,
+                "xref": 11
+            },
+            "alt": "Original complete Conduit Packing illustration, including all labels",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and browser pages reviewed. All body wording, publication header tiles, titles, input filenames, mathematical bounds/indices, explanations, native illustrations and captions, paired samples and literal whitespace retained. Every nonspace glyph is independently covered once, either in editable text or in the complete composite circuit figure. Font emphasis and all 46 native script positions are checked. Original link annotations remain recorded and back-reference the exact retained source PDF pages. All original encoded image components and compressed streams remain retained. The original bilevel PNG is a native opacity stencil: unchanged mask bytes display with CSS inversion for the source black paint on its white backdrop; every original-resolution pixel is independently checked in the browser."
+}

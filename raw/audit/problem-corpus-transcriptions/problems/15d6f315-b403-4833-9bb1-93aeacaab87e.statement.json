@@ -1,0 +1,102 @@
+{
+    "schema_version": 1,
+    "problem_id": "15d6f315-b403-4833-9bb1-93aeacaab87e",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12536&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d920bd70-3afa-4e47-b77a-e112976e0ca3",
+        "source_sha256": "f5735976ef091930c93d9084d2d05b30cdead978e4b0c9134cfc7d95f9e641a9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "f5735976ef091930c93d9084d2d05b30cdead978e4b0c9134cfc7d95f9e641a9",
+    "markdown_sha256": "553c19af9c50f7a54d69a02c01defb60a827ae9060948d934c337929a001a06e",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/245f99bcf3ee279a49d095b0f218e084607f2272a2d7b9dd735bbc9aeb9eacd6.svg",
+            "sha256": "245f99bcf3ee279a49d095b0f218e084607f2272a2d7b9dd735bbc9aeb9eacd6",
+            "source_url": "https://qoj.ac/download.php?id=12536&type=statement",
+            "source_sha256": "f5735976ef091930c93d9084d2d05b30cdead978e4b0c9134cfc7d95f9e641a9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    108,
+                    482,
+                    236,
+                    588
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The first labelled cactus",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/42a203f2f28b7e3a9a8af533927295671b19d7bfa994048012a59fbd880ca157.svg",
+            "sha256": "42a203f2f28b7e3a9a8af533927295671b19d7bfa994048012a59fbd880ca157",
+            "source_url": "https://qoj.ac/download.php?id=12536&type=statement",
+            "source_sha256": "f5735976ef091930c93d9084d2d05b30cdead978e4b0c9134cfc7d95f9e641a9",
+            "locator": {
+                "page": 1,
+                "box": [
+                    357,
+                    482,
+                    478,
+                    623
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The second labelled cactus",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/85fea5e2db15df9c0ea2d16252fd5f0d7c4e5ebaa86494f3a4c1546179b9551a.svg",
+            "sha256": "85fea5e2db15df9c0ea2d16252fd5f0d7c4e5ebaa86494f3a4c1546179b9551a",
+            "source_url": "https://qoj.ac/download.php?id=12536&type=statement",
+            "source_sha256": "f5735976ef091930c93d9084d2d05b30cdead978e4b0c9134cfc7d95f9e641a9",
+            "locator": {
+                "page": 2,
+                "box": [
+                    76,
+                    508,
+                    518,
+                    740
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All seventeen construction stages, with black, gray and white vertices and dashed edges",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Compared complete selected native source pages and the nineteen-page combined preview. This thirteen-statement batch retains 252 editable math expressions, 24 sample cases, 11 guarded native SVGs and three explicit erratum footnotes. Reviewed all cactus construction stages and gray vertices, directed arcs, cave and tower labels, mole arrows and caption order. Preserved Abbreviation repeated spaces and source quotation marks, Hard Refactoring code and escaped ampersands, List of Primes single leading blank, and Indiana Jones corrected values, margin Err labels, small-cap notes and original wording. The A prose diagnostic is an explicitly reviewed native line-break hyphenation cor-/responding. No printed time-limit fields were invented. Five previously checked bodies reproduce byte for byte and reuse their approvals. All fifteen source pages are covered by current review or unchanged prior review. Conversion/rendering use no model calls; interactive AI implementation and source/visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_sha256": null,
+        "complete_archive_downloaded": false,
+        "source_member_capture_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/cactus/statement/cactus.tex",
+        "member_sha256": "d288ab81fd821c861e4e376fda1902a362465c8130f17ea05067372721b0ab09",
+        "converter_sha256": "7acc33dfd17b21330264791844b4553e65add94e687e9133542861c0aabe63ac",
+        "profile_sha256": "1e3b0ce417f417e1b623835f63489c3a8e7453fa0da57a4dc6a06b396b8018f1",
+        "printed_errata": [],
+        "prior_approved_body_reproduced": false
+    }
+}

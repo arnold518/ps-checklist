@@ -1,0 +1,576 @@
+{
+    "schema_version": 1,
+    "problem_id": "e19b9f42-4a73-4db9-bff4-b041ba4152ce",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/tiles.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "d50e63d0ac9f516fafb2d5f5767e973071e05d6cf4f702af31cf92f4704c50eb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5e9247eb-c8a8-5b64-8b0a-b8e03afb832d",
+        "locator": {
+            "pages": [
+                1,
+                3
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/tiles.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/e19b9f42-4a73-4db9-bff4-b041ba4152ce/editorial.json",
+            "sha256": "5cd5f9ff1d5e32c25efdf33878e7d0173246f20257a7b808d8d8bdc3c8e4b7ba"
+        }
+    },
+    "pdf_sha256": "d50e63d0ac9f516fafb2d5f5767e973071e05d6cf4f702af31cf92f4704c50eb",
+    "markdown_sha256": "d805976b912f47bfc50407fa271fbdca7cf0e43cd936e9b0c47fa6df092ec490",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1b2f603f5d93025049bba52395bcc29aba0b783e862b1dbcf48f422e3f40390f.png",
+            "sha256": "1b2f603f5d93025049bba52395bcc29aba0b783e862b1dbcf48f422e3f40390f",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/tiles.pdf",
+            "source_sha256": "d50e63d0ac9f516fafb2d5f5767e973071e05d6cf4f702af31cf92f4704c50eb",
+            "locator": {
+                "page": 1,
+                "box": [
+                    260,
+                    48,
+                    334,
+                    116
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI Lithuania 2024 logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dcad354f05fef8b9b792f0de2afd3c197071197caa988a4e72ad2c0563a9ce3d.png",
+            "sha256": "dcad354f05fef8b9b792f0de2afd3c197071197caa988a4e72ad2c0563a9ce3d",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2024/tiles.pdf",
+            "source_sha256": "d50e63d0ac9f516fafb2d5f5767e973071e05d6cf4f702af31cf92f4704c50eb",
+            "locator": {
+                "page": 1,
+                "box": [
+                    85,
+                    400,
+                    513,
+                    615
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two polygons with gray domino tiles, boundary outlines, and dotted sweep lines"
+        }
+    ],
+    "source_links": {
+        "native_annotations": 20,
+        "internal_links": 18,
+        "native_uri_rectangles": 2,
+        "logical_external_links": 1,
+        "external_rectangle_groups": {
+            "https://arxiv.org/abs/2011.10983": 2
+        },
+        "internal_anchor_counts": {
+            "#tiles-ref-1": 2,
+            "#tiles-line-13": 4,
+            "#tiles-line-20": 3,
+            "#tiles-algorithm-1": 1,
+            "#tiles-figure-1": 1,
+            "#tiles-line-11": 1,
+            "#tiles-line-15": 1,
+            "#tiles-line-19": 2,
+            "#tiles-line-21": 1,
+            "#tiles-line-5": 1,
+            "#tiles-line-7": 1
+        },
+        "all_internal_targets_exist_once": true,
+        "wrapped_Picks_theorem_and_arxiv_URI_rectangles_collapsed_to_one_logical_link_each": true,
+        "records": [
+            {
+                "page": 1,
+                "box": [
+                    372.97100830078125,
+                    164.34503173828125,
+                    380.4179992675781,
+                    177.24700927734375
+                ],
+                "source_label": "[1]",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[0 1 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "cite.0@aamand2021tiling",
+                "target_page": 3,
+                "target_point": [
+                    64.80000305175781,
+                    651.1309814453125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-ref-1"
+            },
+            {
+                "page": 1,
+                "box": [
+                    240.31100463867188,
+                    637.2100219726562,
+                    253.21299743652344,
+                    648.9000244140625
+                ],
+                "source_label": " 13,",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.13",
+                "target_page": 3,
+                "target_point": [
+                    148.78500366210938,
+                    326.30303955078125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-13"
+            },
+            {
+                "page": 1,
+                "box": [
+                    235.47000122070312,
+                    664.3090209960938,
+                    248.3719940185547,
+                    677.9420166015625
+                ],
+                "source_label": " 20,",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.20",
+                "target_page": 3,
+                "target_point": [
+                    115.26000213623047,
+                    475.35101318359375
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-20"
+            },
+            {
+                "page": 2,
+                "box": [
+                    353.55499267578125,
+                    160.92303466796875,
+                    361.00299072265625,
+                    172.61199951171875
+                ],
+                "source_label": " 1.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "algocf.1",
+                "target_page": 3,
+                "target_point": [
+                    81.73600006103516,
+                    514.8260498046875
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-algorithm-1"
+            },
+            {
+                "page": 2,
+                "box": [
+                    98.22799682617188,
+                    201.57000732421875,
+                    105.67500305175781,
+                    213.260009765625
+                ],
+                "source_label": " 1 ",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "figure.caption.2",
+                "target_page": 1,
+                "target_point": [
+                    64.80000305175781,
+                    397.61199951171875
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-figure-1"
+            },
+            {
+                "page": 2,
+                "box": [
+                    361.6820068359375,
+                    201.57000732421875,
+                    374.5840148925781,
+                    213.260009765625
+                ],
+                "source_label": " 13 ",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.13",
+                "target_page": 3,
+                "target_point": [
+                    148.78500366210938,
+                    326.30303955078125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-13"
+            },
+            {
+                "page": 2,
+                "box": [
+                    397.44000244140625,
+                    201.57000732421875,
+                    410.3420104980469,
+                    213.260009765625
+                ],
+                "source_label": " 20,",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.20",
+                "target_page": 3,
+                "target_point": [
+                    115.26000213623047,
+                    475.35101318359375
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-20"
+            },
+            {
+                "page": 2,
+                "box": [
+                    515.5399780273438,
+                    248.9930419921875,
+                    528.4420166015625,
+                    260.6820068359375
+                ],
+                "source_label": " 11.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.11",
+                "target_page": 3,
+                "target_point": [
+                    115.26000213623047,
+                    299.20501708984375
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-11"
+            },
+            {
+                "page": 2,
+                "box": [
+                    342.10198974609375,
+                    276.09100341796875,
+                    355.0039978027344,
+                    287.780029296875
+                ],
+                "source_label": " 13,",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.13",
+                "target_page": 3,
+                "target_point": [
+                    148.78500366210938,
+                    326.30303955078125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-13"
+            },
+            {
+                "page": 2,
+                "box": [
+                    369.43701171875,
+                    323.51300048828125,
+                    382.3389892578125,
+                    335.2030029296875
+                ],
+                "source_label": " 15.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.15",
+                "target_page": 3,
+                "target_point": [
+                    98.49800109863281,
+                    372.1940002441406
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-15"
+            },
+            {
+                "page": 2,
+                "box": [
+                    116.677001953125,
+                    370.9350280761719,
+                    129.57899475097656,
+                    382.625
+                ],
+                "source_label": " 19,",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.19",
+                "target_page": 3,
+                "target_point": [
+                    98.49800109863281,
+                    461.802001953125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-19"
+            },
+            {
+                "page": 2,
+                "box": [
+                    224.5240020751953,
+                    411.5830078125,
+                    237.42599487304688,
+                    423.2720031738281
+                ],
+                "source_label": " 20.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.20",
+                "target_page": 3,
+                "target_point": [
+                    115.26000213623047,
+                    475.35101318359375
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-20"
+            },
+            {
+                "page": 2,
+                "box": [
+                    84.40899658203125,
+                    425.13201904296875,
+                    97.31099700927734,
+                    434.70001220703125
+                ],
+                "source_label": " 21.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.21",
+                "target_page": 3,
+                "target_point": [
+                    81.73600006103516,
+                    497.2120056152344
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-21"
+            },
+            {
+                "page": 2,
+                "box": [
+                    137.59100341796875,
+                    458.3990173339844,
+                    145.03799438476562,
+                    471.301025390625
+                ],
+                "source_label": "[1]",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[0 1 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "cite.0@aamand2021tiling",
+                "target_page": 3,
+                "target_point": [
+                    64.80000305175781,
+                    651.1309814453125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-ref-1"
+            },
+            {
+                "page": 2,
+                "box": [
+                    173.01600646972656,
+                    548.791015625,
+                    180.46299743652344,
+                    558.3590087890625
+                ],
+                "source_label": " 5 ",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.5",
+                "target_page": 3,
+                "target_point": [
+                    115.26000213623047,
+                    208.60101318359375
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-5"
+            },
+            {
+                "page": 2,
+                "box": [
+                    203.31900024414062,
+                    548.791015625,
+                    210.76600646972656,
+                    558.3590087890625
+                ],
+                "source_label": " 7 ",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.7",
+                "target_page": 3,
+                "target_point": [
+                    115.26000213623047,
+                    236.696044921875
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-7"
+            },
+            {
+                "page": 2,
+                "box": [
+                    200.35400390625,
+                    609.7620239257812,
+                    213.25599670410156,
+                    621.4520263671875
+                ],
+                "source_label": " 13 ",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.13",
+                "target_page": 3,
+                "target_point": [
+                    148.78500366210938,
+                    326.30303955078125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-13"
+            },
+            {
+                "page": 2,
+                "box": [
+                    116.60900115966797,
+                    690.4510498046875,
+                    129.50999450683594,
+                    703.81201171875
+                ],
+                "source_label": " 19,",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[1 0 0]",
+                    "H": "/I"
+                },
+                "type": "internal",
+                "name": "AlgoLine.1.19",
+                "target_page": 3,
+                "target_point": [
+                    98.49800109863281,
+                    461.802001953125
+                ],
+                "target_zoom": 0.0,
+                "markdown_href": "#tiles-line-19"
+            },
+            {
+                "page": 3,
+                "box": [
+                    444.7619934082031,
+                    669.6580200195312,
+                    531.4719848632812,
+                    681.6500244140625
+                ],
+                "source_label": " https://arxiv.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[0 1 1]",
+                    "H": "/I"
+                },
+                "type": "uri",
+                "uri": "https://arxiv.org/abs/2011.10983",
+                "markdown_href": "https://arxiv.org/abs/2011.10983"
+            },
+            {
+                "page": 3,
+                "box": [
+                    86.22799682617188,
+                    683.20703125,
+                    191.30999755859375,
+                    695.2000122070312
+                ],
+                "source_label": "org/abs/2011.10983.",
+                "appearance": {
+                    "Border": "[0 0 0]",
+                    "C": "[0 1 1]",
+                    "H": "/I"
+                },
+                "type": "uri",
+                "uri": "https://arxiv.org/abs/2011.10983",
+                "markdown_href": "https://arxiv.org/abs/2011.10983"
+            }
+        ]
+    },
+    "issues": [],
+    "review_notes": "Reviewed all three native BOI 2024 editorial pages. Source wording, apparent formula and grammar errors, credits, native title and day labels remain intact. Repeated publication headers and folios are represented once. Exact native vector-region renders preserve logos, diagrams, labels, colors and arrows with source URL, SHA-256 and physical page/box provenance. Prose, math identifiers/numbers and operator counts match an independent native glyph projection. Every formula typesets without MathML errors. Calligraphic collection I versus ordinary interval I, blackboard R, and native typewriter functions are checked separately. Jobs has an editable 22-cell table including the empty B(9) cell. Tiles has 21 editable algorithm rows with native indentation, numbered anchors and scope lines. Native footnote, algorithm, figure, line and bibliography references are checked separately. Credits with broken TeX accent mappings are decoded from the visible source glyphs. Original native PDFs and their unknown official/community classification remain unchanged."
+}

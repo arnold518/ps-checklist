@@ -1,0 +1,128 @@
+{
+    "schema_version": 1,
+    "problem_id": "1e37cf15-7bfe-4f0d-9799-e1803474f95b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "7ff5079203aed9237289d35341b1334af69b54de6aa600b49d155cc627f15f89",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=14607&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "42eebda9-c103-4232-8bb5-0a1b1ab9ebdd",
+        "source_sha256": "7ff5079203aed9237289d35341b1334af69b54de6aa600b49d155cc627f15f89",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "60f6388a-665f-5ec2-b2e1-b4418ee93057",
+        "locator": null
+    },
+    "markdown_sha256": "3a32373e2bbcac063471526f921675aa3125e4458504ff50d4fddd49ab30a813",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01.png",
+            "sha256": "6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01",
+            "source_url": "https://qoj.ac/download.php?id=14607&type=statement",
+            "source_sha256": "7ff5079203aed9237289d35341b1334af69b54de6aa600b49d155cc627f15f89",
+            "locator": {
+                "page": 1,
+                "box": [
+                    87.84986877441406,
+                    25.189804077148438,
+                    508.11419677734375,
+                    73.71440887451172
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2025 ICPC World Finals Baku publication header, foundation logo, event dates and ADA University host credit"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/00075686a049f635420eed89538371e46c7b5cc494190b96aaf62475fdccb2d0.png",
+            "sha256": "00075686a049f635420eed89538371e46c7b5cc494190b96aaf62475fdccb2d0",
+            "source_url": "https://qoj.ac/download.php?id=14607&type=statement",
+            "source_sha256": "7ff5079203aed9237289d35341b1334af69b54de6aa600b49d155cc627f15f89",
+            "locator": {
+                "page": 1,
+                "box": [
+                    80.80899810791016,
+                    490.41229248046875,
+                    203.20468139648438,
+                    612.8079833984375
+                ],
+                "archive_member": null,
+                "xref": 50
+            },
+            "alt": "Original complete Lava Moat image, retaining all original pixels, labels and transparency",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f17ad00704756daf3139b0d33804664db1598da2d5fee342dbed13516b93ee63.png",
+            "sha256": "f17ad00704756daf3139b0d33804664db1598da2d5fee342dbed13516b93ee63",
+            "source_url": "https://qoj.ac/download.php?id=14607&type=statement",
+            "source_sha256": "7ff5079203aed9237289d35341b1334af69b54de6aa600b49d155cc627f15f89",
+            "locator": {
+                "page": 1,
+                "box": [
+                    205.93299865722656,
+                    490.41229248046875,
+                    328.32867431640625,
+                    612.8079833984375
+                ],
+                "archive_member": null,
+                "xref": 52
+            },
+            "alt": "Original complete Lava Moat image, retaining all original pixels, labels and transparency",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ba78966e61ed88567fc22a121bd058abc2e83ff7a461fe57833facd42c2881bb.png",
+            "sha256": "ba78966e61ed88567fc22a121bd058abc2e83ff7a461fe57833facd42c2881bb",
+            "source_url": "https://qoj.ac/download.php?id=14607&type=statement",
+            "source_sha256": "7ff5079203aed9237289d35341b1334af69b54de6aa600b49d155cc627f15f89",
+            "locator": {
+                "page": 1,
+                "box": [
+                    331.0559997558594,
+                    490.410400390625,
+                    511.7381591796875,
+                    612.8079833984375
+                ],
+                "archive_member": null,
+                "xref": 48
+            },
+            "alt": "Original complete Lava Moat image, retaining all original pixels, labels and transparency",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01.png",
+            "sha256": "6f1d2b292a73579f90c48e790f705146731b6b02b7aad7ab52d301908db34a01",
+            "source_url": "https://qoj.ac/download.php?id=14607&type=statement",
+            "source_sha256": "7ff5079203aed9237289d35341b1334af69b54de6aa600b49d155cc627f15f89",
+            "locator": {
+                "page": 2,
+                "box": [
+                    87.84986877441406,
+                    25.189804077148438,
+                    508.11419677734375,
+                    73.71440887451172
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2025 ICPC World Finals Baku publication header, foundation logo, event dates and ADA University host credit"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete original source and browser pages visually compared. Original publication headers, English title, problem letter, time limit, complete body wording, mathematical bounds and indices, input/output or interaction requirements, full literal samples, explanations, captions and copyright footers are retained. All 28,064 printed source glyph records and seven extracted nonpainting semantic replacements are independently accounted across the batch. Prose, math scripts, captions and samples remain editable; 138 original diagram glyphs remain inside complete source-region figures. All 92 editable scripts retain checked offsets. Every one of 4,037 native drawings is represented, including 400 editable border/fill objects for sample tables and dialogue boxes. All 38 original image placements have preserved native components: 17 inline images, 21 xref placements and 19 separate alpha masks. The six directly copied image placements preserve exact original files or native unassociated color and alpha samples. Six complete illustrations and 23 headers are checked against fresh original source-region renders; original vector PDFs and compressed component/content streams remain archived. Catalog identities, judge/download IDs, original wording, emphasis, colors, language and source version are preserved."
+}

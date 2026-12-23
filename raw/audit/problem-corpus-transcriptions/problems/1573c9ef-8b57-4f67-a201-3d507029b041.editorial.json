@@ -1,0 +1,65 @@
+{
+    "schema_version": 1,
+    "problem_id": "1573c9ef-8b57-4f67-a201-3d507029b041",
+    "role": "editorial",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2014/neerc-2014-review.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "497a401a-1995-43c6-b61f-a91b6930e402",
+        "source_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": {
+            "pages": [
+                16,
+                18
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "Problem H. Hidden Maze",
+            "navigation": "retained-source-named-beamer-v1",
+            "navigation_original_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44"
+        }
+    },
+    "pdf_sha256": "1ee9b34faf9874beb0a57c5932f253fc3a016000eb92a3790e110287e8684a1a",
+    "markdown_sha256": "b1d70a31577f6e4bdc1a89096c505934606dfe3dd8b683008c9ce17d2512684a",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "assets": [],
+    "review_notes": "Native source pages and every final combined-preview page inspected. Exact title, author credit, date, source prose and printed errors retained. Nested bullets, editable mathematics, original native vector figures, labels, captions and all figure placement checked. A: floor/ceiling expressions and n-1 pair argument. B/D/I: complete vector, section and five-ship native figures with all labels. C: graph/range classes and source first-and-the-vertices wording. E: n^2/n FSM claims, all simulation/loop cases and printed FMS/stats in it first state. G: all eight native board states, coordinates and numbered stones; all continuations and final win heading. H: three full slides; printed d_i depth bound, arrow wording, positive delta in second summand, both Gamma recurrences and complexity claims. F/J/K: every native bullet and search/implementation instruction retained.",
+    "source_render_review": {
+        "source_scope_reconciliation": {
+            "all_problem_source_records_identical": true,
+            "all_complete_contest_records_identical": true,
+            "problems": 11,
+            "contests": 1,
+            "new_source_or_render_approvals_granted": 0
+        },
+        "source_scope_manifest_sha256": "ed5be8577ce9999ef7bb4c0fd1d8d66acc5bdf9f5449163f354372ed010de64d",
+        "native_conversion_sha256": "7ee9622e80fc2946f0d361981b4f8b48a7133161e65955f52bb2395e0ceacf66",
+        "native_content_comparison_sha256": "e0ea170c7b9764d7b75185d4311d84e8ae31f703fde6c639fd2785cabb109da8",
+        "native_source_review_sha256": "b525ea02677d9b835b2e5444b0ebdf30328f2c7563343c6d50705fa2cefa8a8b",
+        "native_source_PDF_sha256": "6969c4e6a1e7f01cabe71c0adbbd771b792ed15e40c2abf7e5375b2f6489bb44",
+        "render_report_sha256": "4e6988bfb0e638cfd846d04e45347082dcd043dc1907385f75f0180aad844fdf",
+        "viewed_preview_sha256": "f9a44aeebd4d94145de400c33a7db27618f42be19218c3ac123187b90f2d1651",
+        "source_profile_sha256": "f02ce15ed227130005c1846475474b0cb2c3f02626f5e097fa2044b9f43424d5",
+        "renderer_sha256": "d0d2083cd64dab799bbefbd7e7a23c147af41b2fa3975fd95488ba6aa6820a9f",
+        "source_and_render_review_uses_interactive_AI_tokens": true,
+        "converter_API_calls": 0
+    }
+}

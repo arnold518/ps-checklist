@@ -1,0 +1,47 @@
+{
+    "schema_version": 1,
+    "problem_id": "085b3704-dbfe-4467-b783-7cf76c1fefcc",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d3cfa67c-5e8e-4a29-a1b8-5275b7ccd7eb",
+        "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "29e26184-bbc2-5e02-ab0a-ffa8d9ceea21",
+        "locator": {
+            "pages": [
+                8,
+                8
+            ],
+            "heading": "Great Deceiver"
+        }
+    },
+    "pdf_sha256": "df05485f23acca2317456f26a29ce9f779b69efedbf7238964908e5c72eb8198",
+    "markdown_sha256": "4bd2400bf24477b134d8c16e3b89972b6ddd7d0b0ff79ef6a6ca5cf6ea448968",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Both signed-radix definitions, complete indexed sum, bounds, two samples and all negative-base numeral subscripts checked. All14nativePDFpages and17finalMathJaxpreviewpages inspected. Printed2012context, filenames, wording and source errors retained.",
+    "source_render_review": {
+        "render_report_sha256": "67b01389cecdebb9ab16af0c70abaec9d4bf1dab1c63c6d82839c6950e5e1aa0",
+        "native_comparison_sha256": "29e076b165bf928f5f493f0922a4d90d0fbcc7544aefb84a1ffb6a2b56076ccc",
+        "corrections_sha256": "f0a21e3da9f1cfaa6248ace9cb8395ffa8386a197f83cb43119886527cfa242d",
+        "native_sample_source_sha256": "d4354cd820d6e0b9e3a238a2c9715771d2bf26d3e4e95a24f7ab219f1e0c711f",
+        "native_source_pages": [
+            "f3c7b7b5da3881190ba278d0be08912cacaecfafb42732bc2510d29a772f4539"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

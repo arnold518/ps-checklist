@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "problem_id": "aad8cf51-01c9-49c6-a7a6-d40ade0a67f9",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "af8d0a72-dc0f-4258-959e-7f0484f12242",
+        "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "668aa3e2-5396-507f-9bc2-9a0bec3c29f2",
+        "locator": {
+            "archive_member": "elections-sol-en.pdf"
+        }
+    },
+    "pdf_sha256": "290e3c51ff1aeb7c723657774cc4fcb33ee2ad885771ce014278c2941be29020",
+    "markdown_sha256": "4d2fd70dea112ad321171631fb54c4e9239fefc4f950648fa95151aeba87c2df",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. All4rendered tiles/61math compared with cached6page source. Both history entries, full jury proof/array initialization/majority restriction/reconstruction/complexity, all8score-labelled algorithms, constraints,25tests/full scoring, statement changes/remarks/work list retained. Literal partySkipto adjacency, discreet backpack, not without and solutoin are native. No correction needed. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

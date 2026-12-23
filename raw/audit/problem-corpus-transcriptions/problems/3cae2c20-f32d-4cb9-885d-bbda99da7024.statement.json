@@ -1,0 +1,128 @@
+{
+    "schema_version": 1,
+    "problem_id": "3cae2c20-f32d-4cb9-885d-bbda99da7024",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17438&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f21190aa-a493-4ff7-82a9-8c4e6bb69ddd",
+        "source_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "95872bbb-c0cc-5f27-83dd-dd10c79e72d2",
+        "locator": null
+    },
+    "pdf_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+    "markdown_sha256": "c2ae5283be33e1758dd8de4b2763353266511b47cfca4dd182d6edd04712db6c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6.jpeg",
+            "sha256": "687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6",
+            "source_url": "https://qoj.ac/download.php?id=17438&type=statement",
+            "source_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+            "locator": {
+                "page": 1,
+                "box": [
+                    273.3599853515625,
+                    38.91999053955078,
+                    340.79998779296875,
+                    91.239990234375
+                ],
+                "archive_member": null,
+                "xref": 9
+            },
+            "alt": "BOI 2005 Pasvalys event logo",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6.jpeg",
+            "sha256": "687e7cc10b85a526fc523a164a90c6b32f27ab0071134c4222d5c461aaec51b6",
+            "source_url": "https://qoj.ac/download.php?id=17438&type=statement",
+            "source_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+            "locator": {
+                "page": 2,
+                "box": [
+                    273.3599853515625,
+                    38.91999053955078,
+                    340.79998779296875,
+                    91.239990234375
+                ],
+                "archive_member": null,
+                "xref": 9
+            },
+            "alt": "BOI 2005 Pasvalys event logo",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/40e3aa099356a432688c53e92773916a7e5dc29559882ccfa3a7abfc8dfd0c8d.png",
+            "sha256": "40e3aa099356a432688c53e92773916a7e5dc29559882ccfa3a7abfc8dfd0c8d",
+            "source_url": "https://qoj.ac/download.php?id=17438&type=statement",
+            "source_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+            "locator": {
+                "page": 1,
+                "box": [
+                    372,
+                    204,
+                    512,
+                    310
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete 5-by-6 altitude map with the selected 3-by-5 camp rectangle and all thirty original numeric labels"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/95c2267cb578d0f94f6d2d4f2e6bea8266bfdbe2f9374ecc7784db6dcebc440d.png",
+            "sha256": "95c2267cb578d0f94f6d2d4f2e6bea8266bfdbe2f9374ecc7784db6dcebc440d",
+            "source_url": "https://qoj.ac/download.php?id=17438&type=statement",
+            "source_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+            "locator": {
+                "page": 1,
+                "box": [
+                    110,
+                    549,
+                    250,
+                    655
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete altitude map for characteristic A, with both shaded rectangles, selected-camp outline and original bold numeric labels"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/56cf9842ae269b28a648dc30842420351f6cc21cac2cbc69e627a48e8b4b0a3c.png",
+            "sha256": "56cf9842ae269b28a648dc30842420351f6cc21cac2cbc69e627a48e8b4b0a3c",
+            "source_url": "https://qoj.ac/download.php?id=17438&type=statement",
+            "source_sha256": "34811fb692c49cdd2cc57ebfd549a68e7aaaa0afad8ca5c70e1de245538fcff5",
+            "locator": {
+                "page": 1,
+                "box": [
+                    348,
+                    549,
+                    488,
+                    655
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete altitude map for characteristic B, with both shaded rectangles, selected-camp outline and original bold numeric labels"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and current rendered bodies were reviewed. Preserve every source word/punctuation, original case, publication/date/language/version/folio blocks, bold/italic/monospace styles, variable/index scope, ordinal superscripts, sample columns and remaining PDF spaces, full comments/routes, figures, scoring and constraints. Original PDF bytes remain unchanged. Source-specific Symbol and Wingdings glyphs and the overprinted not-equal relation are visually checked and mapped only with their original fonts/geometry. Camp keeps all three altitude-map panels, original shading/bold numbers and captions, location (3,2) in the illustration versus (3,1) in the sample, and all characteristic flags. Maze keeps alternate-circle/first-move rules, coordinate indices and bounds, exact n/w/b notation, both full route sequences and their original example illustrations. Senior Postmen keeps every graph rule, guarantee, arbitrary valid solution, starting junction printed once, all three graph panels, 38/17/45 subtask weights, 0.5-second and 256-MB limits. Native image bytes and color/alpha samples are exact; complete vector regions retain original pixels, labels and stroke extents. No source error is silently corrected and no universal-body rewrite is introduced."
+}

@@ -1,0 +1,75 @@
+{
+    "schema_version": 1,
+    "problem_id": "8c77d9ce-442a-45c3-9c40-39cea9d7a783",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "59957c4e7a0f5052e207b42c84bbbfd8b00b94929ad15da04f3d3bc03e78bde6",
+    "source": {
+        "url": "https://icpc.global/community/history-icpc-2009/2009WorldFinalProblemSet.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "cc11ac90-97f0-4a8c-9253-7cce19290295",
+        "source_sha256": "fc3c8f4ecb427bfc303b73118fe354256599dfb9978bc4e3743b84e87c860898",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": {
+            "pages": [
+                21,
+                21
+            ],
+            "heading": "Problem K — Suffix-Replacement Grammars"
+        }
+    },
+    "markdown_sha256": "fc7153c5e9024611cef8921dbd73054a4000284b377360fe9cea9ce38470b56b",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a.jpeg",
+            "sha256": "fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a",
+            "source_url": "https://icpc.global/community/history-icpc-2009/2009WorldFinalProblemSet.pdf",
+            "source_sha256": "fc3c8f4ecb427bfc303b73118fe354256599dfb9978bc4e3743b84e87c860898",
+            "locator": {
+                "page": 21,
+                "box": [
+                    72.0,
+                    36.000030517578125,
+                    523.3599853515625,
+                    60.60003662109375
+                ],
+                "archive_member": null,
+                "xref": 967
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 1",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323.jpeg",
+            "sha256": "cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323",
+            "source_url": "https://icpc.global/community/history-icpc-2009/2009WorldFinalProblemSet.pdf",
+            "source_sha256": "fc3c8f4ecb427bfc303b73118fe354256599dfb9978bc4e3743b84e87c860898",
+            "locator": {
+                "page": 21,
+                "box": [
+                    72.0,
+                    60.60002136230469,
+                    523.3599853515625,
+                    85.1400146484375
+                ],
+                "archive_member": null,
+                "xref": 968
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 2",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and browser pages reviewed. All body wording, publication header tiles, titles, input filenames, mathematical bounds/indices, explanations, native illustrations and captions, paired samples and literal whitespace retained. Every nonspace glyph is independently covered once, either in editable text or in the complete composite circuit figure. Font emphasis and all 46 native script positions are checked. Original link annotations remain recorded and back-reference the exact retained source PDF pages. All original encoded image components and compressed streams remain retained. The old judge PDF contains only samples and limits. This review instead uses the complete official booklet page 21, including the input terminator period and suffix.in. Fourteen Wingdings glyphs incorrectly exposed as AE ligatures in the text layer are transcribed as the printed right arrows. Page 22 is intentionally blank and is outside this task excerpt. Judge-shell time/memory limits are not added to the official wording."
+}

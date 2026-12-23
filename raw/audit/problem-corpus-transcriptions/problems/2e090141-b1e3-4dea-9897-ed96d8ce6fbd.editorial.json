@@ -1,0 +1,110 @@
+{
+    "schema_version": 1,
+    "problem_id": "2e090141-b1e3-4dea-9897-ed96d8ce6fbd",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "93da535a-dc2b-4f51-957a-d92e0d6f7bd4",
+        "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a4a97f73-33f5-5032-989e-dc19f2098e08",
+        "locator": {
+            "archive_member": "brunhilda-sol.pdf"
+        }
+    },
+    "pdf_sha256": "55a5f7af149f0810974412aaaec48234b365fb053d76902ccf4485e99f172d4a",
+    "markdown_sha256": "29ef4334b93c0fd88d14efbeab10cc73e4ffe850a5d055b734933d880b148979",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6e0e8dba18de10e9c17dadfcdeefc819c6b6172687e98a3b158a8bce478daa6f.png",
+            "sha256": "6e0e8dba18de10e9c17dadfcdeefc819c6b6172687e98a3b158a8bce478daa6f",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 3,
+                "box": [
+                    145,
+                    208,
+                    460,
+                    279
+                ],
+                "archive_member": "brunhilda-sol.pdf",
+                "xref": null
+            },
+            "alt": "The sawtooth functions and their upper envelope from displayed figure (4)."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e.png",
+            "sha256": "4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": "brunhilda-sol.pdf",
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e.png",
+            "sha256": "4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 2,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": "brunhilda-sol.pdf",
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e.png",
+            "sha256": "4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 3,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": "brunhilda-sol.pdf",
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        }
+    ],
+    "issues": [],
+    "source_code": [],
+    "review_notes": "Visually reviewed every original page from the BOI 2013 organizer solution ZIP. Checked all source prose, identifiers, values, equations, list/section structure, source headers and printed page numerals. The Markdown has matching independently projected PDF text and operator counts; every formula typesets as MathML without an error, every figure reproduces its pinned source region, and native source-code members are checked against the visible listings. Joined typeset line wraps and code-page continuations. Preserved all numbered sections, lemmas, corollary, equation labels, proof squares, ceiling bound, the i-index/k-denominator mismatch in the harmonic sum and published monoticity/monotocity/increasings spellings. All three publication headers and their original vector logo are retained."
+}

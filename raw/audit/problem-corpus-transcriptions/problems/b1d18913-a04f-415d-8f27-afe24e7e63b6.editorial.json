@@ -1,0 +1,160 @@
+{
+    "schema_version": 1,
+    "problem_id": "b1d18913-a04f-415d-8f27-afe24e7e63b6",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "80cd7a51-ae24-411d-824a-d66dc9839b83",
+        "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e74ce028-76d9-5101-b1c9-3ae59bf7b909",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 15,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ]
+                },
+                {
+                    "page": 16,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ]
+                },
+                {
+                    "page": 17,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ]
+                },
+                {
+                    "page": 19,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "H: Fair Problemset"
+        }
+    },
+    "pdf_sha256": "22bd486acb65b4c85f26dcc0ebee217917a2dfe922a241b942a4edcd72101366",
+    "markdown_sha256": "9307f056ed4965a00043a1f708ca94ec9b3cb3bf7eddafd27b09c3bbe1b2366d",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "review_notes": "Visually compared the common cover (physical page 1), all task frames [15, 16, 17], and all closing credits (physical page 19). Preserved repeated slide headings, proposer and setter names, header graphics, wording, emphasis, constraints, formulas, tips, diagrams, and printed pagination. All excerpt regions retain source order, and the shared first and last pages are explicitly context. The official organizer page https://icpckorea.org/archives/3431/ links https://static.icpckorea.net/2025/regional/writeups.pdf; its bytes match the archived source SHA-256. Preserved the repeated (3 1 2) permutation in two published cases and the exact displayed multinomial coefficient. The header bar plots are retained without assigning them an interpretation not supplied on the slide.",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3197692f759ec502d13ed0cfc38f12de6412d9bf8e744c99816b62ee14ef882c.png",
+            "sha256": "3197692f759ec502d13ed0cfc38f12de6412d9bf8e744c99816b62ee14ef882c",
+            "source_url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+            "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    340,
+                    174,
+                    440,
+                    246
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Asia Seoul logo and icpc.foundation label."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5cfd389d47f0e159ac8f5443951220db85de8777c0351501c48ad1c292805248.png",
+            "sha256": "5cfd389d47f0e159ac8f5443951220db85de8777c0351501c48ad1c292805248",
+            "source_url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+            "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+            "locator": {
+                "page": 15,
+                "box": [
+                    171.33261108398438,
+                    12.615581512451172,
+                    427.3485412597656,
+                    56.90262222290039
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Colored bars and baseline in the source slide header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5cfd389d47f0e159ac8f5443951220db85de8777c0351501c48ad1c292805248.png",
+            "sha256": "5cfd389d47f0e159ac8f5443951220db85de8777c0351501c48ad1c292805248",
+            "source_url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+            "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+            "locator": {
+                "page": 16,
+                "box": [
+                    171.33261108398438,
+                    12.615581512451172,
+                    427.3485412597656,
+                    56.90262222290039
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Colored bars and baseline in the source slide header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5cfd389d47f0e159ac8f5443951220db85de8777c0351501c48ad1c292805248.png",
+            "sha256": "5cfd389d47f0e159ac8f5443951220db85de8777c0351501c48ad1c292805248",
+            "source_url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+            "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+            "locator": {
+                "page": 17,
+                "box": [
+                    171.33261108398438,
+                    12.615581512451172,
+                    427.3485412597656,
+                    56.90262222290039
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Colored bars and baseline in the source slide header."
+        }
+    ],
+    "issues": []
+}

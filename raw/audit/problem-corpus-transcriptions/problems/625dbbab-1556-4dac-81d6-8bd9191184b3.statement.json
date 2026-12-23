@@ -1,0 +1,120 @@
+{
+    "schema_version": 1,
+    "problem_id": "625dbbab-1556-4dac-81d6-8bd9191184b3",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12546&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0afe17da-cb01-485c-8f24-9a238b2aaf96",
+        "source_sha256": "5ec1e4071c45d9e3e84af03ffab8ea25f581e15a9adf3977be5f527eb905d220",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e3f46f5d-3b46-57ca-b6c5-2e17b34ca013",
+        "locator": null
+    },
+    "pdf_sha256": "5ec1e4071c45d9e3e84af03ffab8ea25f581e15a9adf3977be5f527eb905d220",
+    "markdown_sha256": "0c0e4a059b20d0495a026168f6941867279fc1aae93c6022a7446f12ac3f23fb",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2bbcf04107a2032f907f72427023c02ec65a1cf0021428aa635cd98f76369c05.svg",
+            "sha256": "2bbcf04107a2032f907f72427023c02ec65a1cf0021428aa635cd98f76369c05",
+            "source_url": "https://qoj.ac/download.php?id=12546&type=statement",
+            "source_sha256": "5ec1e4071c45d9e3e84af03ffab8ea25f581e15a9adf3977be5f527eb905d220",
+            "locator": {
+                "page": 1,
+                "box": [
+                    61,
+                    564,
+                    157,
+                    687
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Mole movements for k equal to one",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d77eafe6b7247a3f3c77abf52044531b1ef93e52acfc5722c0f40e15d41964cd.svg",
+            "sha256": "d77eafe6b7247a3f3c77abf52044531b1ef93e52acfc5722c0f40e15d41964cd",
+            "source_url": "https://qoj.ac/download.php?id=12546&type=statement",
+            "source_sha256": "5ec1e4071c45d9e3e84af03ffab8ea25f581e15a9adf3977be5f527eb905d220",
+            "locator": {
+                "page": 1,
+                "box": [
+                    184,
+                    558,
+                    280,
+                    690
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Mole movements for k equal to two",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2cc8b5b2240504df821adb67b9e1eb02c97d0af29f191649dd1c197bf65a4f72.svg",
+            "sha256": "2cc8b5b2240504df821adb67b9e1eb02c97d0af29f191649dd1c197bf65a4f72",
+            "source_url": "https://qoj.ac/download.php?id=12546&type=statement",
+            "source_sha256": "5ec1e4071c45d9e3e84af03ffab8ea25f581e15a9adf3977be5f527eb905d220",
+            "locator": {
+                "page": 1,
+                "box": [
+                    308,
+                    558,
+                    404,
+                    690
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Mole movements for k equal to three",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9d00121b92204f94272416f31fa61a14ff658a3e3201416f265cba142d9f6119.svg",
+            "sha256": "9d00121b92204f94272416f31fa61a14ff658a3e3201416f265cba142d9f6119",
+            "source_url": "https://qoj.ac/download.php?id=12546&type=statement",
+            "source_sha256": "5ec1e4071c45d9e3e84af03ffab8ea25f581e15a9adf3977be5f527eb905d220",
+            "locator": {
+                "page": 1,
+                "box": [
+                    432,
+                    558,
+                    528,
+                    690
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Mole movements for k equal to four",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Compared complete selected native source pages and the nineteen-page combined preview. This thirteen-statement batch retains 252 editable math expressions, 24 sample cases, 11 guarded native SVGs and three explicit erratum footnotes. Reviewed all cactus construction stages and gray vertices, directed arcs, cave and tower labels, mole arrows and caption order. Preserved Abbreviation repeated spaces and source quotation marks, Hard Refactoring code and escaped ampersands, List of Primes single leading blank, and Indiana Jones corrected values, margin Err labels, small-cap notes and original wording. The A prose diagnostic is an explicitly reviewed native line-break hyphenation cor-/responding. No printed time-limit fields were invented. Five previously checked bodies reproduce byte for byte and reuse their approvals. All fifteen source pages are covered by current review or unchanged prior review. Conversion/rendering use no model calls; interactive AI implementation and source/visual review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2016/neerc-2016-archive.zip",
+        "complete_archive_sha256": null,
+        "complete_archive_downloaded": false,
+        "source_member_capture_sha256": "b296e90e2f1b2800d1461408512e09aa132ab9e5fd829cbbc440c3b318150152",
+        "member": "neerc2016/main/problems/mole/statement/mole.tex",
+        "member_sha256": "d2ccc3193c60b32bfa15e2ad50f95913eb9ffa7565481a4ea98965cfa2077f3e",
+        "converter_sha256": "7acc33dfd17b21330264791844b4553e65add94e687e9133542861c0aabe63ac",
+        "profile_sha256": "1e3b0ce417f417e1b623835f63489c3a8e7453fa0da57a4dc6a06b396b8018f1",
+        "printed_errata": [],
+        "prior_approved_body_reproduced": false
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "schema_version": 1,
+    "problem_id": "c6dcb511-b89c-4a70-8c9f-af90a5e1e9e1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15581&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "cf4a3d0f-a947-4250-be5e-e8edfe3b3f35",
+        "source_sha256": "20dbc2c36707f2c89bed575e9e4a0bd8a296203e57e86ce23264f48753f6d716",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "84017be0-d323-59f6-b713-f14f38f88035",
+        "locator": null
+    },
+    "pdf_sha256": "20dbc2c36707f2c89bed575e9e4a0bd8a296203e57e86ce23264f48753f6d716",
+    "markdown_sha256": "c122cddcd4b838cd10017ad870d44f5164e5e526a0d0e1a16bc658ad54289be9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/60aba19be85e892c6b8e9f0fc0efb778ef5fa9e53819e33f29d91d611c0e1d68.png",
+            "sha256": "60aba19be85e892c6b8e9f0fc0efb778ef5fa9e53819e33f29d91d611c0e1d68",
+            "source_url": "https://qoj.ac/download.php?id=15581&type=statement",
+            "source_sha256": "20dbc2c36707f2c89bed575e9e4a0bd8a296203e57e86ce23264f48753f6d716",
+            "locator": {
+                "page": 1,
+                "box": [
+                    231.5,
+                    331.04473876953125,
+                    371.5,
+                    398.3780517578125
+                ],
+                "archive_member": null,
+                "xref": 11
+            },
+            "alt": "The original before-and-after trees showing two ball insertions, with every node number and arrow.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/925b5065d56461904d1bf990a23f271fa203063af0770411bfef0c0605a2a453.png",
+            "sha256": "925b5065d56461904d1bf990a23f271fa203063af0770411bfef0c0605a2a453",
+            "source_url": "https://qoj.ac/download.php?id=15581&type=statement",
+            "source_sha256": "20dbc2c36707f2c89bed575e9e4a0bd8a296203e57e86ce23264f48753f6d716",
+            "locator": {
+                "page": 1,
+                "box": [
+                    221.83399963378906,
+                    483.813720703125,
+                    381.16729736328125,
+                    601.1470336914062
+                ],
+                "archive_member": null,
+                "xref": 12
+            },
+            "alt": "The original before-and-after trees for removals from nodes 5, 7 and 8, including all filled and empty nodes.",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9267a8e811356ad6455e3b66d662c031fd5c5e58111738b534cf480320230ed5.png",
+            "sha256": "9267a8e811356ad6455e3b66d662c031fd5c5e58111738b534cf480320230ed5",
+            "source_url": "https://qoj.ac/download.php?id=15581&type=statement",
+            "source_sha256": "20dbc2c36707f2c89bed575e9e4a0bd8a296203e57e86ce23264f48753f6d716",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1.png",
+            "sha256": "097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1",
+            "source_url": "https://qoj.ac/download.php?id=15581&type=statement",
+            "source_sha256": "20dbc2c36707f2c89bed575e9e4a0bd8a296203e57e86ce23264f48753f6d716",
+            "locator": {
+                "page": 2,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed all eleven original BOI 2013 statement pages. Preserved all source prose, operation rules, guarantees, mathematical bounds, score values, sample-cell pairings, publication headers and limits. Native CMSY glyphs are decoded by their visible appearance, including ≤ and the two ∞ glyphs in Brunhilda; the literal output token oo remains two lowercase letters. Each header cell matches its original PDF column. Every sample character, space and row is checked on the original monospaced glyph grid. All formulas type-set as MathML without errors. Original bitmap diagrams retain their native pixels; vector artwork and the complete Vim cursor panel retain their exact page regions and boxed positions. All add/remove tree diagrams, parent numbers, arrows, and filled/empty nodes are retained. Preserved the disjoint 25/30/40 point subsets and the one-second/128-MB limits. Image-only migration to copy version 2 preserves native RGB/gray and soft alpha exactly. Only image paths, image provenance and review hashes change; all source wording, mathematics, samples, layout attributes, bounds, alt text and original PDFs remain unchanged."
+}

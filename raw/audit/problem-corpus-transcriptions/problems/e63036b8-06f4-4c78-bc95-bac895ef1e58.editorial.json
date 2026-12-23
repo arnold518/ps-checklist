@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "e63036b8-06f4-4c78-bc95-bac895ef1e58",
+    "role": "editorial",
+    "status": "ready",
+    "language": "ja",
+    "kind": "official",
+    "task_mode": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/joi/2007/2008-ho-prob_and_sol/2008-ho-review.pdf",
+        "language": "ja",
+        "material_id": null,
+        "archive_id": "502ac699-381f-47e2-b8ce-396e102fcbc7",
+        "source_sha256": "4c356d0bf13d6b64ae354d8936bdff0393e325fabeaff24a3be0b8180de5857d",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e65c3eda-bb94-5e59-96ba-5c36455a7d97",
+        "locator": {
+            "pages": [
+                4,
+                5
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "共通部分文字列"
+        }
+    },
+    "pdf_sha256": "883eb01a6cf023017cecb1cba0ba887a665b902de878bb22f62ad83cb4d80b45",
+    "markdown_sha256": "e699efbe1cad27708b48f7702969206008ceda820c240802976209aeaba05d35",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3aee7bbc0b1b4739ee640f3f7d63b5db37f7161f0989d878c589b539bd9b3fcb.svg",
+            "sha256": "3aee7bbc0b1b4739ee640f3f7d63b5db37f7161f0989d878c589b539bd9b3fcb",
+            "source_url": "https://www2.ioi-jp.org/joi/2007/2008-ho-prob_and_sol/2008-ho-review.pdf",
+            "source_sha256": "4c356d0bf13d6b64ae354d8936bdff0393e325fabeaff24a3be0b8180de5857d",
+            "locator": {
+                "page": 5,
+                "box": [
+                    80,
+                    126,
+                    216,
+                    179
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "文字列 s′, t と数列 a を上下にそろえ，一致する 11111 の区間を下線で示す原図",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "Actually viewed both current B tiles against native cover/pages4/5. All82math expressions including all substring/search bounds, O(n^4)/O(n^3)/O(n^2), |s||t| powers/min/max, s-prime/a_j definitions and source y typo retained. The native marked alignment artwork was actually viewed in the browser and compared with sourcepage5: BRACADABRA/KCADADABRBCRDARA/0010111110000000, row alignment and original11111underline exact, source K not repaired to statement E. All5columns/10rows/40numeric data cells, header andcaption, all20monospace table lexemes and remark punctuation source compared; original PDF retains its exact table ruling/layout, Markdown retains rows andcolumns. Complete scoring discussion, Boyer-Moore claim and missing文字 source wording retained. Cover/date/author/fullcopyright retained. All17new excerpt page contents/native resource graphs/glyphs/RGB were exact; all13native source captures reused. Complete native source and all10current Markdown tiles/290math were actually read. All7176Japanese characters preserve source order; source ASCII/math/punctuation/tables/code were also actually compared. Native source version differences and apparent mistakes remain as printed. Vector figure keeps all769native page primitives behind an exact crop;46visible glyphs and one underline, all font outlines/paint/order exact, maximum crop serialization delta0.00006000000001904482point. This review establishes source fidelity, not independent algorithm correctness; no programs executed. Existing statements, catalog titles/memberships/root modes and registered AtCoder alternate source remain. See current-render-review-index-v2.json and ready-transcription-source-review-v1.json for complete source proof bindings."
+}

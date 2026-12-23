@@ -1,0 +1,206 @@
+{
+    "schema_version": 1,
+    "problem_id": "b01827f2-bb75-4be1-92f0-c87698cf6ab7",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ecfadfa0-9a00-502d-85de-bc119fdbd622",
+        "locator": {
+            "pages": [
+                1,
+                6
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/b01827f2-bb75-4be1-92f0-c87698cf6ab7/editorial.json",
+            "sha256": "9a29d8ffc13b11ced8e8dbf249d2846e5ae0e2fcd90356860ec2daa1392c3cb5"
+        },
+        "publication_context": {
+            "kind": "solution-slides",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=8269&type=statement",
+            "statement_sha256": "095c35f78cd072fd984e58b054f866dbb13cff37315916731904d2a665c6a7b0"
+        }
+    },
+    "pdf_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+    "markdown_sha256": "836455cb07a425b59bef2afa931b33a1af25e86df7ad12dc686bf84acba54a8d",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f0623d5a4c1b570b76a86fb6f1b1b68c24638e56463c9a7f3966ca5c682c4f4b.jpeg",
+            "sha256": "f0623d5a4c1b570b76a86fb6f1b1b68c24638e56463c9a7f3966ca5c682c4f4b",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    125.85900115966797,
+                    7.4326324462890625,
+                    361.6983642578125,
+                    163.97100830078125
+                ],
+                "archive_member": null,
+                "xref": 15
+            },
+            "alt": "Native mine photograph"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3c5a8f5bf1a4cc8037ad295b01ba0c95b0c2d6be41a5a224b55a05f3ffa5d486.png",
+            "sha256": "3c5a8f5bf1a4cc8037ad295b01ba0c95b0c2d6be41a5a224b55a05f3ffa5d486",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    6,
+                    7,
+                    28,
+                    39
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "DTU mark as printed on the native slide"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19.png",
+            "sha256": "79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    6,
+                    7,
+                    28,
+                    39
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "DTU mark as printed on the native slide"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19.png",
+            "sha256": "79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 3,
+                "box": [
+                    6,
+                    7,
+                    28,
+                    39
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "DTU mark as printed on the native slide"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19.png",
+            "sha256": "79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 4,
+                "box": [
+                    6,
+                    7,
+                    28,
+                    39
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "DTU mark as printed on the native slide"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19.png",
+            "sha256": "79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 5,
+                "box": [
+                    6,
+                    7,
+                    28,
+                    39
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "DTU mark as printed on the native slide"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e160bbbcf43bd397fae970b5029a48a1ad1ed778c7aa99a7038df6b9e4bc913d.png",
+            "sha256": "e160bbbcf43bd397fae970b5029a48a1ad1ed778c7aa99a7038df6b9e4bc913d",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 5,
+                "box": [
+                    229,
+                    129,
+                    441,
+                    243
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two rooted-tree spill cases with p, u, v, edge traversals, red/blue contributions and totals 1+0 and 1+1"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19.png",
+            "sha256": "79477a78005479184c1b478f6b0e522c061d23ecec5523974b217dc86858cd19",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/minequake.pdf",
+            "source_sha256": "c0acb5d14e2d9debd1db269e4074ba6dfc341a28c4e4ed90335a4e347120ab1a",
+            "locator": {
+                "page": 6,
+                "box": [
+                    6,
+                    7,
+                    28,
+                    39
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "DTU mark as printed on the native slide"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and rendered content reviewed, including every slide build, repeated text, figure, formula, credit and footer. Editable narrative and mathematical identifiers/numbers plus operator counts are independently checked per native page. Native legacy font encodings are decoded using font-specific symbol mappings, and every formula typesets without MathML errors. All figures retain exact source URL/hash, physical page, full native bounds and embedded xref or region. Four slightly overflowing Astronomer images retain their complete native pixels and alpha masks at original resolution without overlaid viewer controls. The fully off-page Mineral Deposits image on page 13 remains hidden until its visible page 14 build; original PDF bytes retain that payload. Native PDF navigation, helpers and transitions remain preserved in the originals/contest packet. Source wording/grammar and apparent variable mistakes remain, including Astronomer closets/starring and Mineral Deposits c_s,d_t. Sequence retains its full proposal statement, five historical scoring groups, all complexity proofs, authors/affiliations, equations and footnotes, distinct from the six-group final statement. The native zeta footnote prints 1/x^n and is deliberately transcribed as printed, without mathematically correcting it. No official/community classification is inferred from the mirror."
+}

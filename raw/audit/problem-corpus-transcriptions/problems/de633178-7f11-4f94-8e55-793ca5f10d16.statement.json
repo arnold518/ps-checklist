@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "de633178-7f11-4f94-8e55-793ca5f10d16",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5401&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2cb45e77-37d2-4f12-a2b3-d6d1f39391eb",
+        "source_sha256": "2678a1a3fa3bd4816dbbb5c94ff521e2b8fec521de3d11a075c6a2ef03e5c18a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": null
+    },
+    "pdf_sha256": "2678a1a3fa3bd4816dbbb5c94ff521e2b8fec521de3d11a075c6a2ef03e5c18a",
+    "markdown_sha256": "307517d0f07a325cca947aa32821c527e5ba21b14d2a25ff53795f94cfc13155",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cc0d121f51d38ff8ebcb67c129944b86174f8b9579c6d5fb45c84c39383a6f6a.png",
+            "sha256": "cc0d121f51d38ff8ebcb67c129944b86174f8b9579c6d5fb45c84c39383a6f6a",
+            "source_url": "https://qoj.ac/download.php?id=5401&type=statement",
+            "source_sha256": "2678a1a3fa3bd4816dbbb5c94ff521e2b8fec521de3d11a075c6a2ef03e5c18a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    287.3835144042969,
+                    601.9784545898438,
+                    512.3695068359375,
+                    710.3744506835938
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete paired three-dimensional obstacle-world and directed reachability graph, with all original labels, ceilings, obstacles and arrows"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native pages and rendered pages reviewed. Preserve every source word, punctuation, original heading, publication/date/folio, time limit, italic/monospace styling, variable/index scope, formulas, sample columns and literal spaces, figures and notes. Original PDFs remain unchanged. Source font and position data preserve editable math, nested scripts and composed not-equal relations. Complete vector regions preserve original pixels, labels and stroke extents. Cactus Search retains the complete interactive protocol, query limit, all n rounds, flush instruction and aligned example with presentation-only empty lines. Fractions retains all three system rows, fraction orientation and summation limits. JS Minification retains lexical/longest-token and renaming rules and exact source code spacing. Minegraphed retains all movement rules, reachability requirement, layer order and blank lines. Harder Satisfiability retains all seven printed overbars, the printed s_i existential-quantifier wording, XOR expression and the inconsistent choices/explanations in its notes, without correcting source mistakes."
+}

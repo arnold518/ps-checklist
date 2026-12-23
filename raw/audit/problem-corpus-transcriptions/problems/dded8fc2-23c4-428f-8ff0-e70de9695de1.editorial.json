@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "dded8fc2-23c4-428f-8ff0-e70de9695de1",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2025/northern/tutorial.pdf",
+        "contest_id": "35e3607d-49fa-5979-9c03-fbbfde454a8b",
+        "source_sha256": "4cd0c751aa3bb59f039e6a3c6898ed6d343613fbe30fc5a13ec692088c3bd5a6",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        54.0,
+                        595.2760009765625,
+                        440.593
+                    ]
+                }
+            ],
+            "heading": "Problem F. Faulty Fraction"
+        }
+    },
+    "pdf_sha256": "10472c6e3571c3062cc1285e40b3e6fb08475f9262c2b26e0db0a80b0312737e",
+    "markdown_sha256": "25390b0f982c383e5e5e44cba0681f6eb7de274312abcb90021e4debe9a0b888",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All eight original native Russian source pages and all twelve current Chromium Markdown screenshots have actually been visually read and compared. All 339 rendered expressions, original prose/punctuation, credits and source section continuations were reviewed. All sixteen native PDF regions passed independent source CropBox text/link and three-scale pixel comparisons; the original PDF, fonts, vectors and source package remain untouched. The selected PDF and drafts match all 15,560 Cyrillic letters in source order and all Arabic digit frequencies (excluding only nonprinting TeX row-spacing dimensions). Authored native TeX assisted transcription, while the selected PDF remained authoritative. Full publication headers/footers remain in the native full booklet; Markdown and excerpts isolate task sections. Ordinary Markdown reflow/list styling is used and no Markdown-versus-PDF page-layout or pixel identity is claimed. No translation, wording/formula repair or independent algorithm correctness certification. Native l(x), division signs, every repeated implication, exponent bound and floor length formula retained.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2025/northern/archive.7z",
+        "archive_sha256": "81b2eb8075bd42ccd3da125596c24e2f3ff2e3479c30e772ecaf538177299e1c",
+        "member": "nwrrc-2025-archive/problems/fraction/statements/english/tutorial.tex",
+        "member_sha256": "e478e1c73e813815589eebb25639035b18c2009ac18a6be8fd4311d48660300a",
+        "declared_package_language": "english",
+        "actual_body_language": "ru",
+        "native_names": {
+            "english": "Faulty Fraction"
+        },
+        "conversion_cache": "conversion-evidence-v1/F/2579930e3afbf33c6c38e60c40ea70cfdfe4c2681c8f914cbb8a559311825b16",
+        "converter": "pandoc 3.8",
+        "transformations": [],
+        "math_expression_count": 18,
+        "all_math_AST_values_preserved_in_Markdown_roundtrip": true,
+        "all_Cyrillic_letters_in_source_order_preserved": true,
+        "package_TeX_matches_selected_PDF_not_yet_proven": false,
+        "standard_corpus_math": {
+            "native_reader_AST_reused_without_reparsing_source": true,
+            "writer": "markdown+tex_math_dollars+fenced_code_blocks+backtick_code_blocks",
+            "cache": "conversion-evidence-v2/F",
+            "outer_display_environment_adaptations": [
+                {
+                    "native_display_TeX": "\\begin{align*}\n& \\begin{cases}\n10^{l(b) - 1} \\le b < 10^{l(b)}\\\\\n10^{l(c) - 1} \\le c < 10^{l(c)}\\\\\n\\end{cases}\n\\implies \\\\[1em]\n\\implies & 10^{l(b) + l(c) - 2} \\le b \\cdot c < 10^{l(b) + l(c)} \\implies \\\\[1em]\n\\implies & l(b) + l(c) - 1 \\le l(b \\cdot c) \\le l(b) + l(c);\\\\[1.5em]\n& a \\div b = c \\implies a = b \\cdot c \\implies l(a) = l(b \\cdot c) \\implies\\\\[1em]\n\\implies & l(b) + l(c) - 1 \\le l(a) \\le l(b) + l(c) \\implies \\\\[1em]\n\\implies & (l(s) - l(a)) + l(c) - 1 \\le l(a) \\le (l(s) - l(a)) + l(c) \\implies \\\\[1em]\n\\implies & l(s) + l(c) - 1 \\le 2 \\cdot l(a) \\le l(s) + l(c)\n\\end{align*}",
+                    "corpus_display_TeX": "\\begin{aligned}\n& \\begin{cases}\n10^{l(b) - 1} \\le b < 10^{l(b)}\\\\\n10^{l(c) - 1} \\le c < 10^{l(c)}\\\\\n\\end{cases}\n\\implies \\\\[1em]\n\\implies & 10^{l(b) + l(c) - 2} \\le b \\cdot c < 10^{l(b) + l(c)} \\implies \\\\[1em]\n\\implies & l(b) + l(c) - 1 \\le l(b \\cdot c) \\le l(b) + l(c);\\\\[1.5em]\n& a \\div b = c \\implies a = b \\cdot c \\implies l(a) = l(b \\cdot c) \\implies\\\\[1em]\n\\implies & l(b) + l(c) - 1 \\le l(a) \\le l(b) + l(c) \\implies \\\\[1em]\n\\implies & (l(s) - l(a)) + l(c) - 1 \\le l(a) \\le (l(s) - l(a)) + l(c) \\implies \\\\[1em]\n\\implies & l(s) + l(c) - 1 \\le 2 \\cdot l(a) \\le l(s) + l(c)\n\\end{aligned}",
+                    "only_outer_display_environment_adapted": true
+                }
+            ],
+            "all_inner_native_math_and_explicit_PDF_equation_numbers_preserved": true,
+            "math_expression_count": 18,
+            "literal_code_preserved_exactly": true
+        },
+        "corpus_GFM_profile": {
+            "writer_and_roundtrip_reader": "gfm-tex_math_gfm+tex_math_dollars",
+            "cache": "conversion-evidence-v3/F",
+            "native_TeX_AST_reused": true,
+            "all_native_math_and_code_preserved": true,
+            "all_visible_nonmath_characters_preserved_ignoring_whitespace": true,
+            "every_native_math_payload_present_byte_exactly_in_emitted_dollar_delimiters": true,
+            "GFM_parser_display_line_indentation_normalization_reviewed": true,
+            "native_Unicode_punctuation_literal_without_smart_reader_expansion": true
+        },
+        "selected_PDF_content_equivalence_review_complete": true
+    },
+    "all_source_PDF_body_content_and_all_rendered_math_actually_visually_compared": true,
+    "native_source_page_numbers": [
+        4
+    ],
+    "selected_PDF_transcription_language": "ru",
+    "source_publication_index_sha256": "ed857b0f1e031ee11938b3c4cad8c9a55a9e8b297a391b1f7fb3b9105fa7248f"
+}

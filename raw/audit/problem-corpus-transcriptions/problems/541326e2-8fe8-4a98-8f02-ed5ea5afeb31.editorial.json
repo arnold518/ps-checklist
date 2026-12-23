@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "problem_id": "541326e2-8fe8-4a98-8f02-ed5ea5afeb31",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3261&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "bb380cbe-85cd-4675-a777-32ba0f69bc1d",
+        "source_sha256": "ae791a8b30ebdaa482072211158e96a3d978f97df29754c39a6eb07a7a313370",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2755737304688,
+                        369.29
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        372.03,
+                        595.2755737304688,
+                        470.21
+                    ]
+                }
+            ],
+            "heading": "Problem G: House of Cards"
+        }
+    },
+    "pdf_sha256": "90e479e252c500f57555393788d2a09d8a350c80e925cbb832e6d3a8e8bcf6e9",
+    "markdown_sha256": "2a0f8b65a6eacd5e97643942cfeead9e93b3ec2b2dd188fe4b7a7f3443ace59e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed all fifteen original booklet pages at page resolution, including every task boundary, formula, publication disclaimer, credit, summary, statistics table and the 2011 footnote. Preserved native wording, author attribution and apparent source errors, including the h_m and summed-index inconsistencies in 2011 A, the 2012 B printed integral, and original spelling errors. Restored indexed variables, powers, binomial coefficients, sums and integral limits from the visible source. Joined typeset line/page wraps, kept source paragraph/list structure, transcribed both statistics tables as HTML with checked cells and retained printed page numerals at the end. No task diagrams or embedded raster images occur in these fifteen pages. Normalized source/Markdown prose, numeric data and mathematical identifiers match after font/read-order projection; operator counts match, and formulas are independently typeset as MathML. The explicit unofficial disclaimer establishes community classification. Original PDFs remain unchanged."
+}

@@ -1,0 +1,108 @@
+{
+    "schema_version": 1,
+    "problem_id": "331424a1-2509-4391-aa35-ebdd77100366",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15281&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "624c4235-ed3b-43f5-8874-fb71b4ca38dd",
+        "source_sha256": "d47e221f2d1c06101ae2fb03c6d6771b78de848a006a650a9c4ed5301436f2b2",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8a95af65-931d-504a-b04f-5e0dba1cf104",
+        "locator": null
+    },
+    "pdf_sha256": "d47e221f2d1c06101ae2fb03c6d6771b78de848a006a650a9c4ed5301436f2b2",
+    "markdown_sha256": "6c5cfd7c09f60e9df19c1053aafd4fa0802fa4d59d3847d3fdfc23a1e28de88e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bac8ee23c96945a5becda09d63173ed30d1a56dddb4ac320210e4bd1e7783a7a.png",
+            "sha256": "bac8ee23c96945a5becda09d63173ed30d1a56dddb4ac320210e4bd1e7783a7a",
+            "source_url": "https://qoj.ac/download.php?id=15281&type=statement",
+            "source_sha256": "d47e221f2d1c06101ae2fb03c6d6771b78de848a006a650a9c4ed5301436f2b2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    79,
+                    143,
+                    122
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2014 Palanga event logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f8fbe1e2174cf724ae073d1b5f8be62497ee5859ae87985f0e406e38379e6a1f.jpeg",
+            "sha256": "f8fbe1e2174cf724ae073d1b5f8be62497ee5859ae87985f0e406e38379e6a1f",
+            "source_url": "https://qoj.ac/download.php?id=15281&type=statement",
+            "source_sha256": "d47e221f2d1c06101ae2fb03c6d6771b78de848a006a650a9c4ed5301436f2b2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    408.614013671875,
+                    148.871337890625,
+                    522.0064697265625,
+                    243.9320068359375
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Robot illustration accompanying Portals",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72.png",
+            "sha256": "9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72",
+            "source_url": "https://qoj.ac/download.php?id=15281&type=statement",
+            "source_sha256": "d47e221f2d1c06101ae2fb03c6d6771b78de848a006a650a9c4ed5301436f2b2",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    77,
+                    143,
+                    120
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2014 Palanga event logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/317c35ddb1dd927d0e2660fbacf318c3b6aa260fa9f929e312b80ebe6b09f277.png",
+            "sha256": "317c35ddb1dd927d0e2660fbacf318c3b6aa260fa9f929e312b80ebe6b09f277",
+            "source_url": "https://qoj.ac/download.php?id=15281&type=statement",
+            "source_sha256": "d47e221f2d1c06101ae2fb03c6d6771b78de848a006a650a9c4ed5301436f2b2",
+            "locator": {
+                "page": 2,
+                "box": [
+                    352,
+                    358,
+                    471,
+                    477
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete example labyrinth including boundary walls, open cells, both portals, runner, arrows and cake"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Both complete native and rendered pages are reviewed. Preserve all source wording and printed mistakes, publication/language/version/date/folio blocks on each physical page, all native emphasis/monospace, upright versus italic variables, sub/superscript identity and scope, math bounds, exact samples and remaining PDF spaces, scoring and limits. Font-scoped Symbol pound/private-use extraction is visually checked against less/greater-or-equal glyphs. Full-size lowered Word C1/C2 indices are independently assigned to their host baseline. Ancient keeps the four distinct V/C E/C subscripts and original grammatical mistakes, missing input-filename period, 64-bit guarantee and five sample pairs. Bus Trip keeps uncertain intervals, guaranteed connections and worst-case total waiting objective, all nine Time/Action rows with five bold waiting intervals and its sum. Magic keeps N=0 and M=0 bounds, multi-line input rule, all three grammar emphasis spans, bold magic bracket, C1/C2 lower bounds, exact sample and the two underlined closing-parenthesis groups plus underlined keyword. Three Friends keeps impossibility/non-uniqueness rules, all three samples and exact subtasks. Portals keeps all wall/portal/walking rules and literal character list, free firing versus unit movement, guaranteed reachability, source trademark superscript, all partial-score bounds and the complete layered six-by-six example including vector walls/portals/arrows/cake and original embedded runner. Native images retain original bytes; vector/layered regions have exact source pixels and unclipped complete components. Original PDFs and editorial bodies are retained. No universal-body rewrite or algorithm correction is introduced."
+}

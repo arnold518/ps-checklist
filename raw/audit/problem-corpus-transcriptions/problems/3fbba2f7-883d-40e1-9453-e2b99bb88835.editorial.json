@@ -1,0 +1,118 @@
+{
+    "schema_version": 1,
+    "problem_id": "3fbba2f7-883d-40e1-9453-e2b99bb88835",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec19d474-b106-4b2c-8472-cd127b793833",
+        "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "aa763e22-6312-5e80-824c-745848259c98",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        562.81
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 10,
+                    "box": [
+                        0.0,
+                        67.92,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 11,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        288.21
+                    ]
+                }
+            ],
+            "heading": "Problem I: Triangles"
+        }
+    },
+    "pdf_sha256": "17359a23ad41e983e29ccf19d6fedd594831652f6f2412f54fa7227e1b140fa2",
+    "markdown_sha256": "0fdfc77097bf130b6dc9d6681cfb2efe94e0bf0ab1e199fe362ec0758064bd2b",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/89e881ad363b2d86a8e728a0dd9f35cd7b31a7e7d08f09694240c815508134c9.svg",
+            "sha256": "89e881ad363b2d86a8e728a0dd9f35cd7b31a7e7d08f09694240c815508134c9",
+            "source_url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+            "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+            "locator": {
+                "page": 10,
+                "box": [
+                    208.9,
+                    205.8,
+                    219.8,
+                    216.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original native right-triangle symbol with a vertical right edge and horizontal bottom edge; its LINE10 font glyph has no usable extracted Unicode mapping.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/eb7ff29dd839cf8376e142ed343e3c69a5770edf424907560676a7fa4680bf76.svg",
+            "sha256": "eb7ff29dd839cf8376e142ed343e3c69a5770edf424907560676a7fa4680bf76",
+            "source_url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+            "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+            "locator": {
+                "page": 10,
+                "box": [
+                    95,
+                    228,
+                    504,
+                    338
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original triangular grid and its sheared coordinate grid, including every coordinate label, black point, blue segment and the central transformation arrow.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All 13 native source pages were actually read, with four magnified detail crops. All 18 current rendered Markdown tiles were actually read and compared, covering 377 math expressions and all five native asset placements. Original dense math pages 3, 4, 5, 6 and 10 were also reopened during the final comparison. Eleven existing PDF excerpts independently match 32 native regions in glyph/text identity and RGB at three scales, with geometry within 0.001 point; their bytes were not regenerated. Both original bitmap components preserve decoded RGB/alpha and encoded streams, and SVG placements preserve their native rotation. Every task retains the entire shared native title, explicit unofficial disclaimer, authors/contact, summary, statistics and solution-size caveat. Community classification follows the printed disclaimer. The original right-triangle outline is inline and its two native sides have the correct orientation. All paired coordinate labels, L/U/D examples and unclosed prose parentheses, recurrences, query ranges, original y+i coordinate, printed D(x-prime,y)>=x condition, later expiry, Fenwick bounds and complete tight-time-limit explanation remain. Native PDF pagination remains in the PDFs. Markdown typography is not PDF pixel identity. Source fidelity does not certify algorithm correctness. Existing statements, PDF payloads and root task-mode metadata stay unchanged.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            10,
+            11
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 74,
+        "native_image_placements": 2,
+        "native_inline_glyphs": 1,
+        "source_wording_math_credits_and_inconsistencies_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

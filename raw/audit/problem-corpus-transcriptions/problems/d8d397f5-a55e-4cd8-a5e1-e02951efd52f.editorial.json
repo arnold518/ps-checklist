@@ -1,0 +1,117 @@
+{
+    "schema_version": 1,
+    "problem_id": "d8d397f5-a55e-4cd8-a5e1-e02951efd52f",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": "official",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2424&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f331710d-16c2-40ad-af7e-3bfe5b55796f",
+        "source_sha256": "3bbc2cf8cc2c24bfb7b0d3934fbc589f6f14582aa46773bf398a4a8ee8c7fe54",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "106e7433-19e9-58b2-86d6-bf17c8889321",
+        "locator": null
+    },
+    "pdf_sha256": "3bbc2cf8cc2c24bfb7b0d3934fbc589f6f14582aa46773bf398a4a8ee8c7fe54",
+    "markdown_sha256": "2880ef68e752cfa3c9996572072c93e389b159fa89018c5e604755ad3bc66ce7",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2424&type=solution",
+            "source_sha256": "3bbc2cf8cc2c24bfb7b0d3934fbc589f6f14582aa46773bf398a4a8ee8c7fe54",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2424&type=solution",
+            "source_sha256": "3bbc2cf8cc2c24bfb7b0d3934fbc589f6f14582aa46773bf398a4a8ee8c7fe54",
+            "locator": {
+                "page": 2,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2424&type=solution",
+            "source_sha256": "3bbc2cf8cc2c24bfb7b0d3934fbc589f6f14582aa46773bf398a4a8ee8c7fe54",
+            "locator": {
+                "page": 3,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3.png",
+            "sha256": "5aef23f00593b652e56c1723a603f24e7f814dbb65c330e7d1d147dbd51049e3",
+            "source_url": "https://qoj.ac/download.php?id=2424&type=solution",
+            "source_sha256": "3bbc2cf8cc2c24bfb7b0d3934fbc589f6f14582aa46773bf398a4a8ee8c7fe54",
+            "locator": {
+                "page": 4,
+                "box": [
+                    79,
+                    42,
+                    173,
+                    107
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2021 Lübeck logo"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "organizer_publication": {
+        "tasks_page": "https://www.boi2021.de/index.php/tasks/",
+        "tasks_page_sha256": "c1e3095d9a3334833a1a002cea446bca585001a4ed9c57d8a660bc30f579d484",
+        "official_url": "https://www.boi2021.de/wp-content/uploads/2021/04/prison-spoiler.pdf",
+        "sha256": "3bbc2cf8cc2c24bfb7b0d3934fbc589f6f14582aa46773bf398a4a8ee8c7fe54",
+        "bytes": 74125,
+        "matches_cached_pdf_exactly": true
+    },
+    "review_notes": "Reviewed every native and rendered editorial page, source wording, author credits, formulas, physical reading order and folios. All six cached task PDFs match the organizer publication bytes exactly. Every page retains its source-bound logo; Watchmen retains the seven-corner diagram with directional footprints and all three proof-end squares across Watchmen and Prison are preserved. Mathematical identifiers, numbers and operator counts are compared independently per page. Typewriter words, bold operation initials, function-name italics, overbars and DP indices remain source-faithful. Watchmen retains its six-page derivation and footnote; Swaps retains five footnotes, six logical external links and three source folio links. The wrapped Batcher hyperlink is represented by one logical anchor. Printed source mistakes are preserved, including Books K<2i, the Watchmen lemma N bound, Prison repeated left-of-n wording and X/bar-X usage, and Xanadu tmp indices and final lookup order. No algorithmic corrections or universal body restructuring is introduced. Statements, native PDFs and published-order contest packets remain unchanged."
+}

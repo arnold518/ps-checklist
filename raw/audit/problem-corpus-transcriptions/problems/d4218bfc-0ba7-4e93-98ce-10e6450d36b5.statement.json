@@ -1,0 +1,27 @@
+{
+    "schema_version": 1,
+    "problem_id": "d4218bfc-0ba7-4e93-98ce-10e6450d36b5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=18057&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0def3b9d-21e7-45af-8995-fe6f86892fa6",
+        "source_sha256": "4737cfd159ea87f5edafa6e3717eb5b260e73ce5de6c84ef6c865a4bb26a40ec",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "8d03e891-f722-57a6-b943-184a0f639da4",
+        "locator": null
+    },
+    "pdf_sha256": "4737cfd159ea87f5edafa6e3717eb5b260e73ce5de6c84ef6c865a4bb26a40ec",
+    "markdown_sha256": "f900e4cec97e511c735daf448e16e4dc81599b437e1200c2deea15d11ca50eb7",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "review_notes": "Visually compared the complete published PDF page, including the BOI 2003 publication header, wording, bounds, mathematical notation, file names, and sample columns. The PDF stores its letters as tiny bitmap images and has no extractable text. Retained the printed 1/1 page footer.",
+    "assets": [],
+    "issues": []
+}

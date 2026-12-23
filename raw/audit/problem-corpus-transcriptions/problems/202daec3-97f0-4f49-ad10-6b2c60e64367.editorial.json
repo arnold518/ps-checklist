@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "202daec3-97f0-4f49-ad10-6b2c60e64367",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/tycho.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "2e81f2e2d98b894d86c30ad392f203ffc17c39518b82d7727c93d9020d1aef6e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f9e048d5-da39-554c-92bc-f31e0f0f68d0",
+        "locator": {
+            "pages": [
+                1,
+                2
+            ],
+            "navigation": "resolved-within-selection-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/tycho.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/202daec3-97f0-4f49-ad10-6b2c60e64367/editorial.json",
+            "sha256": "d6b677cb1ca3ed0d90017fdd8ca7bb5f3334e811f94d95c39f403360b6af8abc"
+        },
+        "publication_context": {
+            "kind": "solution-notes",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=8268&type=statement",
+            "statement_sha256": "b5f9f8deebe55725ef7b798e58f2ba3eb5fad86a1baff33478d29c27f9d22e5b"
+        }
+    },
+    "pdf_sha256": "2e81f2e2d98b894d86c30ad392f203ffc17c39518b82d7727c93d9020d1aef6e",
+    "markdown_sha256": "7c65a59bab1e57ec7c7d6f46ff2ceb607f9302e1d513fc1af1a0e17f488f220c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and rendered content reviewed, including every slide build, repeated text, figure, formula, credit and footer. Editable narrative and mathematical identifiers/numbers plus operator counts are independently checked per native page. Native legacy font encodings are decoded using font-specific symbol mappings, and every formula typesets without MathML errors. All figures retain exact source URL/hash, physical page, full native bounds and embedded xref or region. Four slightly overflowing Astronomer images retain their complete native pixels and alpha masks at original resolution without overlaid viewer controls. The fully off-page Mineral Deposits image on page 13 remains hidden until its visible page 14 build; original PDF bytes retain that payload. Native PDF navigation, helpers and transitions remain preserved in the originals/contest packet. Source wording/grammar and apparent variable mistakes remain, including Astronomer closets/starring and Mineral Deposits c_s,d_t. Sequence retains its full proposal statement, five historical scoring groups, all complexity proofs, authors/affiliations, equations and footnotes, distinct from the six-group final statement. The native zeta footnote prints 1/x^n and is deliberately transcribed as printed, without mathematically correcting it. No official/community classification is inferred from the mirror."
+}

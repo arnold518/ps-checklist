@@ -1,0 +1,67 @@
+{
+    "schema_version": 1,
+    "problem_id": "87ead8e5-bb2f-4104-83d2-3ea6837104d5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "793b0f386b6ea34494c072b1cd95e8513e600c42fb35c5bc6fcca70d94a4484e",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10469&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "aa6691b9-1d2a-48da-abdd-68437be0ef75",
+        "source_sha256": "793b0f386b6ea34494c072b1cd95e8513e600c42fb35c5bc6fcca70d94a4484e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": null
+    },
+    "markdown_sha256": "48443b8114426d338368b024671cd33ac858e7c67d693f7ed43044dc0700584b",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff.png",
+            "sha256": "7221ec823ef3479107d1221787e34c45bf48b81d9c2e8d909555d072d7c6f8ff",
+            "source_url": "https://qoj.ac/download.php?id=10469&type=statement",
+            "source_sha256": "793b0f386b6ea34494c072b1cd95e8513e600c42fb35c5bc6fcca70d94a4484e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    82,
+                    18,
+                    530,
+                    73
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2011 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Orlando ICPC 2011 logos"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cfc209e27a1384ed992f983c718733d1075a046ed2fde34dcd3d332bd8a29704.png",
+            "sha256": "cfc209e27a1384ed992f983c718733d1075a046ed2fde34dcd3d332bd8a29704",
+            "source_url": "https://qoj.ac/download.php?id=10469&type=statement",
+            "source_sha256": "793b0f386b6ea34494c072b1cd95e8513e600c42fb35c5bc6fcca70d94a4484e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    107.0,
+                    303.0950012207031,
+                    505.0,
+                    341.0950012207031
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original straight five-segment magic stick and its folded closed polygon, including every joint and segment"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and current browser pages compared. The original 2011 World Finals publication header, problem letter, published English title and code, full body wording, mathematical bounds/indices, input/output rules, sample whitespace, figures and publication footers remain retained. All native nonspace glyphs are independently accounted once in editable text; source emphasis, mathematical italics and script offsets are checked. Computer Modern PDF text-layer errors are explicitly corrected to the printed symbols (56 less-or-equal signs, 9 multiplication signs and 8 right arrows across this batch), with glyph traces proving no mathematical symbols are lost as whitespace. All native image color/gray and separate alpha samples, compressed streams and source bounds remain retained; source vector graphics are checked separately. Catalog titles, including Korean and typographic-ligature variants, are preserved; the original English publication is identified by its problem letter/code/footer and exact catalog judge/download ID bindings. The complete original straight stick and folded polygon preserve all twenty-one native diagram path objects in a source-region figure; the original vector PDF remains retained."
+}

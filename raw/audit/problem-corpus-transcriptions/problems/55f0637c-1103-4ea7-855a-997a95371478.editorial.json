@@ -1,0 +1,216 @@
+{
+    "schema_version": 1,
+    "problem_id": "55f0637c-1103-4ea7-855a-997a95371478",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f9e048d5-da39-554c-92bc-f31e0f0f68d0",
+        "locator": {
+            "pages": [
+                1,
+                16
+            ],
+            "navigation": "beamer-presentation-v1"
+        },
+        "source_family": "published-pdf",
+        "publication_url": "https://github.com/Matistjati/BOI-editorials/blob/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+        "repository_revision": "fed317a84a70b75368d96ee6928cac700d14edf7",
+        "published_pdf_review": {
+            "path": "inputs/published-pdfs/55f0637c-1103-4ea7-855a-997a95371478/editorial.json",
+            "sha256": "326c621d6339afbb42a77344371a3011196fb35305bd245a019350167d40bf4c"
+        },
+        "publication_context": {
+            "kind": "solution-slides",
+            "differences": [],
+            "statement_url": "https://qoj.ac/download.php?id=8266&type=statement",
+            "statement_sha256": "793afab99fd22f87631ab0ebf33b2bd3b498272c42a31ebb0cb7b637779f5673"
+        }
+    },
+    "pdf_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+    "markdown_sha256": "374bacbcc4fb2f96af17adf72fb6174aa313fd79e128d2f20f1c90f3ad53fbb2",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9fb26ce0a7d704150bfb135a718c0611a9089d17034ac50142d849c66f50df49.png",
+            "sha256": "9fb26ce0a7d704150bfb135a718c0611a9089d17034ac50142d849c66f50df49",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 3,
+                "box": [
+                    28.345947265625,
+                    70.00596618652344,
+                    334.4967346191406,
+                    275.02496337890625
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Native circle diagram build, Astronomer source page 3"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7a71fbb896b63ade109a002786eb680789278da2c67793734be5fab68fd5c268.png",
+            "sha256": "7a71fbb896b63ade109a002786eb680789278da2c67793734be5fab68fd5c268",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 4,
+                "box": [
+                    28.345947265625,
+                    70.00596618652344,
+                    334.4967346191406,
+                    275.02496337890625
+                ],
+                "archive_member": null,
+                "xref": 10
+            },
+            "alt": "Native circle diagram build, Astronomer source page 4"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7cf060e354810fce07a21d977a99d769b62d688d0b906b66dd289c80a33242fe.png",
+            "sha256": "7cf060e354810fce07a21d977a99d769b62d688d0b906b66dd289c80a33242fe",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 6,
+                "box": [
+                    28.345947265625,
+                    70.00596618652344,
+                    334.4967346191406,
+                    275.02496337890625
+                ],
+                "archive_member": null,
+                "xref": 16
+            },
+            "alt": "Native circle diagram build, Astronomer source page 6"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f3f0e3d98d321ca56f8f5e95c1d9f1da089e1835fefdeaa48f2e5f97740ad506.png",
+            "sha256": "f3f0e3d98d321ca56f8f5e95c1d9f1da089e1835fefdeaa48f2e5f97740ad506",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 7,
+                "box": [
+                    28.345947265625,
+                    70.00596618652344,
+                    334.4967346191406,
+                    275.02496337890625
+                ],
+                "archive_member": null,
+                "xref": 20
+            },
+            "alt": "Native circle diagram build, Astronomer source page 7"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6e307041e82aa99d9e7f1e92f9ae9a3c2efc83c1ad1de52b3a136e4b208591a8.png",
+            "sha256": "6e307041e82aa99d9e7f1e92f9ae9a3c2efc83c1ad1de52b3a136e4b208591a8",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 8,
+                "box": [
+                    74.2679443359375,
+                    118.62455749511719,
+                    288.5676574707031,
+                    262.1339416503906
+                ],
+                "archive_member": null,
+                "xref": 24
+            },
+            "alt": "Native astronomer diagram, source page 8"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e2286f6e8161913918d969778d8a878477d97be51a7e93d710774e200b1cea44.png",
+            "sha256": "e2286f6e8161913918d969778d8a878477d97be51a7e93d710774e200b1cea44",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 9,
+                "box": [
+                    74.2679443359375,
+                    118.62455749511719,
+                    288.5676574707031,
+                    262.1339416503906
+                ],
+                "archive_member": null,
+                "xref": 49
+            },
+            "alt": "Native astronomer diagram, source page 9"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e2286f6e8161913918d969778d8a878477d97be51a7e93d710774e200b1cea44.png",
+            "sha256": "e2286f6e8161913918d969778d8a878477d97be51a7e93d710774e200b1cea44",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 11,
+                "box": [
+                    81.9219970703125,
+                    35.27702331542969,
+                    280.9119873046875,
+                    168.53399658203125
+                ],
+                "archive_member": null,
+                "xref": 49
+            },
+            "alt": "Native astronomer diagram, source page 11"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ef5a2c047aa2036e46aaf65cf88051b8c123a39d0398d0abff3019a5ce9b0bae.jpeg",
+            "sha256": "ef5a2c047aa2036e46aaf65cf88051b8c123a39d0398d0abff3019a5ce9b0bae",
+            "source_url": "https://raw.githubusercontent.com/Matistjati/BOI-editorials/fed317a84a70b75368d96ee6928cac700d14edf7/editions/2023/astronomer.pdf",
+            "source_sha256": "f9bfcefad2426c2c07fd6e7b6207ae58598ad8cf0b6f1c2b8324bd40a1e141f6",
+            "locator": {
+                "page": 15,
+                "box": [
+                    28.345947265625,
+                    126.64476013183594,
+                    120.18819427490234,
+                    262.550048828125
+                ],
+                "archive_member": null,
+                "xref": 40
+            },
+            "alt": "Native Tycho Brahe portrait"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All native pages and rendered content reviewed, including every slide build, repeated text, figure, formula, credit and footer. Editable narrative and mathematical identifiers/numbers plus operator counts are independently checked per native page. Native legacy font encodings are decoded using font-specific symbol mappings, and every formula typesets without MathML errors. All figures retain exact source URL/hash, physical page, full native bounds and embedded xref or region. Four slightly overflowing Astronomer images retain their complete native pixels and alpha masks at original resolution without overlaid viewer controls. The fully off-page Mineral Deposits image on page 13 remains hidden until its visible page 14 build; original PDF bytes retain that payload. Native PDF navigation, helpers and transitions remain preserved in the originals/contest packet. Source wording/grammar and apparent variable mistakes remain, including Astronomer closets/starring and Mineral Deposits c_s,d_t. Sequence retains its full proposal statement, five historical scoring groups, all complexity proofs, authors/affiliations, equations and footnotes, distinct from the six-group final statement. The native zeta footnote prints 1/x^n and is deliberately transcribed as printed, without mathematically correcting it. No official/community classification is inferred from the mirror."
+}

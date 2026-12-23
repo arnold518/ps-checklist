@@ -1,0 +1,68 @@
+{
+    "schema_version": 1,
+    "problem_id": "58a2cdab-747a-4729-b134-ba00654ce561",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15583&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3f55e04d-9f61-4256-9e9b-8d091026340d",
+        "source_sha256": "e8b9380f2d20c6c4c8f034fd75ec8eb1704d09d12bbc025a335a683df5aa71be",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "84017be0-d323-59f6-b713-f14f38f88035",
+        "locator": null
+    },
+    "pdf_sha256": "e8b9380f2d20c6c4c8f034fd75ec8eb1704d09d12bbc025a335a683df5aa71be",
+    "markdown_sha256": "02863ac9179565deefec880e7787c37da8f04acf5ed8b753acd2a41ed016f88b",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1.png",
+            "sha256": "097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1",
+            "source_url": "https://qoj.ac/download.php?id=15583&type=statement",
+            "source_sha256": "e8b9380f2d20c6c4c8f034fd75ec8eb1704d09d12bbc025a335a683df5aa71be",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1.png",
+            "sha256": "097ddcd9ee99621b598608a3b38a70355769eb8fcb2048c7fdbbf54db29a32d1",
+            "source_url": "https://qoj.ac/download.php?id=15583&type=statement",
+            "source_sha256": "e8b9380f2d20c6c4c8f034fd75ec8eb1704d09d12bbc025a335a683df5aa71be",
+            "locator": {
+                "page": 2,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed all eleven original BOI 2013 statement pages. Preserved all source prose, operation rules, guarantees, mathematical bounds, score values, sample-cell pairings, publication headers and limits. Native CMSY glyphs are decoded by their visible appearance, including ≤ and the two ∞ glyphs in Brunhilda; the literal output token oo remains two lowercase letters. Each header cell matches its original PDF column. Every sample character, space and row is checked on the original monospaced glyph grid. All formulas type-set as MathML without errors. Original bitmap diagrams retain their native pixels; vector artwork and the complete Vim cursor panel retain their exact page regions and boxed positions. Preserved the published does not how and resevoirs wording, both drainage/pumping sign conventions and all constraints, guarantees and sample rows."
+}

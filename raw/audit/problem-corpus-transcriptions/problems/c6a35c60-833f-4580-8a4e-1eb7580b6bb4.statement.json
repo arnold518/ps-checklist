@@ -1,0 +1,47 @@
+{
+    "schema_version": 1,
+    "problem_id": "c6a35c60-833f-4580-8a4e-1eb7580b6bb4",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2012/problems.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d3cfa67c-5e8e-4a29-a1b8-5275b7ccd7eb",
+        "source_sha256": "03437e7592820cb31ef44e17354d38a231f2377812064b034e4532e240bc8737",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "29e26184-bbc2-5e02-ab0a-ffa8d9ceea21",
+        "locator": {
+            "pages": [
+                9,
+                9
+            ],
+            "heading": "Hyperdrome"
+        }
+    },
+    "pdf_sha256": "3e01ade423fb776d87681e4299ba01224d1c5291cc69298e8ad9f47e8b1b7e7c",
+    "markdown_sha256": "391dc2c30cc09e6283e820645c3df409582578503fa8af71d2348a168af88111",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Substring/palindrome definitions and complete mirrored subscript, case distinction,3times10^5bound, three samples and every listed substring coordinate checked. All14nativePDFpages and17finalMathJaxpreviewpages inspected. Printed2012context, filenames, wording and source errors retained.",
+    "source_render_review": {
+        "render_report_sha256": "67b01389cecdebb9ab16af0c70abaec9d4bf1dab1c63c6d82839c6950e5e1aa0",
+        "native_comparison_sha256": "29e076b165bf928f5f493f0922a4d90d0fbcc7544aefb84a1ffb6a2b56076ccc",
+        "corrections_sha256": "f0a21e3da9f1cfaa6248ace9cb8395ffa8386a197f83cb43119886527cfa242d",
+        "native_sample_source_sha256": "d4354cd820d6e0b9e3a238a2c9715771d2bf26d3e4e95a24f7ab219f1e0c711f",
+        "native_source_pages": [
+            "1937a9cabf41fb97534bea48721eb878b687c1039e22363b5aa67c9708c6d55b"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

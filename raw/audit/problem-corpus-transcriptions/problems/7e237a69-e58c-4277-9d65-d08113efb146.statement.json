@@ -1,0 +1,90 @@
+{
+    "schema_version": 1,
+    "problem_id": "7e237a69-e58c-4277-9d65-d08113efb146",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "a629935472d1485bed06f2229be1c63f73345f1d83591acf10cd2b944b83cc49",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16967&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e73aad1c-5adf-4b30-8171-53cc91227c99",
+        "source_sha256": "a629935472d1485bed06f2229be1c63f73345f1d83591acf10cd2b944b83cc49",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": null
+    },
+    "markdown_sha256": "38550a45b4fc11f2f31d6c5dabf094bf1a31e16fa07f8d3c698a2fe77d523ed4",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a.jpeg",
+            "sha256": "fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a",
+            "source_url": "https://qoj.ac/download.php?id=16967&type=statement",
+            "source_sha256": "a629935472d1485bed06f2229be1c63f73345f1d83591acf10cd2b944b83cc49",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    35.99996566772461,
+                    523.3599853515625,
+                    60.5999755859375
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 1",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323.jpeg",
+            "sha256": "cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323",
+            "source_url": "https://qoj.ac/download.php?id=16967&type=statement",
+            "source_sha256": "a629935472d1485bed06f2229be1c63f73345f1d83591acf10cd2b944b83cc49",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    60.60002517700195,
+                    523.3599853515625,
+                    85.1400146484375
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 2",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d17555feecc08a08224a29370beb525dfa4ef55a285d23d188d0de72cd3ecf95.jpeg",
+            "sha256": "d17555feecc08a08224a29370beb525dfa4ef55a285d23d188d0de72cd3ecf95",
+            "source_url": "https://qoj.ac/download.php?id=16967&type=statement",
+            "source_sha256": "a629935472d1485bed06f2229be1c63f73345f1d83591acf10cd2b944b83cc49",
+            "locator": {
+                "page": 1,
+                "box": [
+                    156.5399932861328,
+                    241.5,
+                    439.22601318359375,
+                    496.3800048828125
+                ],
+                "archive_member": null,
+                "xref": 10
+            },
+            "alt": "Original complete The Return of Carl illustration, including all labels",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and browser pages reviewed. All body wording, publication header tiles, titles, input filenames, mathematical bounds/indices, explanations, native illustrations and captions, paired samples and literal whitespace retained. Every nonspace glyph is independently covered once, either in editable text or in the complete composite circuit figure. Font emphasis and all 46 native script positions are checked. Original link annotations remain recorded and back-reference the exact retained source PDF pages. All original encoded image components and compressed streams remain retained."
+}

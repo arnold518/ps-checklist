@@ -1,0 +1,35 @@
+{
+    "schema_version": 1,
+    "problem_id": "0283c080-992f-4c70-afd5-b873060945fe",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "af8d0a72-dc0f-4258-959e-7f0484f12242",
+        "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "668aa3e2-5396-507f-9bc2-9a0bec3c29f2",
+        "locator": {
+            "archive_member": "grid-sol-en.pdf"
+        }
+    },
+    "pdf_sha256": "78d13abc616de2457a99b735a560af32922c87b79e3730db4be6a9b164fbf0b7",
+    "markdown_sha256": "b7eaf6a0b320bd3ad3912fed4239e353e955659f461e09a6382e9d183210c071",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. All4rendered tiles/42math compared; native pages3/4/5 reopened. Both model methods and all alternatives/bounds/filenames, source Opracowanie/HISTORIA/all history entries,7test types,44test-data rows/3emptycells and8score rows complete. Iteration limit remains inside last filename cell. Native cached glyphs confirm Square has three closing parentheses before squared2 plus closing interval parenthesis and exp(max has only one final parenthesis with |j-x|. All wording/source inconsistencies retained. No correction needed. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "57888d70-633f-4c6a-ae4c-4757a86e6d9a",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2020/nerc-2020-online-tutorial.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "9cb6c482-f512-43a3-b9c4-fbe8f356d06e",
+        "source_sha256": "d75c72a7f1bc94d222c91fe9effcf24b0d96f2c6ffb3e75cb5b4111ea0e45496",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "30ec0162-2183-5da2-9806-97e4245a8393",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        52
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        296.5,
+                        595.2760009765625,
+                        626.0
+                    ]
+                },
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        794,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem B. Brain-teaser"
+        }
+    },
+    "pdf_sha256": "af3a54afac935274fbecabbfd0da036ef32631eb4cc0915ed939c3504e6ea5c5",
+    "markdown_sha256": "b24463e2b1bedc8e7a8fd46504ed99a512bc5ce992bf9654ec7a962314b17960",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Complete native source and current rendered Markdown were actually compared. Complete brute-force/trie/carry/letter reuse/leading-zero argument, native form typo,10! and all12monospace lexemes including digits compared with nativepage1; full RomanElizarov credit retained. All330math expressions across16roles/19currenttiles were actually source-compared;11original source pages were actually read. All15existing editorial PDFs/60regions have exact native page Form streams/resource graphs and180/180exact RGB comparisons; fonts/encodings/metrics/CMaps/images/softmask/transparency and unit clip transforms are retained. Nstatement source PDF is byteexact. Both native source/browser asset pairs were actually viewed: Loriginal RGB/alpha samples exact; Nboth diagrams retain70native paths and outlined resources without redraw. All4Nsamplecells preserve characters/spaces/linebreaks/order. All23native editorial inline-code lexemes retained; statement sample-column headers repeat per pair in native monospace as context. All wording, source mathematical claims/algorithms/alternative methods, apparent errors, full credits, context and native source versions remain. Fkeeps q^{d_p}; Gkeeps original unparenthesized summation and boundary signs; Okeeps c_ij/dual indices/n-versus-m counts. The extra Gdraft grouping parentheses were removed after actual comparison; only Gwas rerendered,15completed previews reused, and the superseded draft/render remains. Source fidelity is not independent algorithm correctness certification. No native programs were executed. Current407test proof reused with146input hashes unchanged. All14already-ready statements, PDFs, source selectors, contest materials and root metadata/taskmodes/classifications remain unchanged. Native captures and prior successful proofs were reused; the explicitly recorded temporary-cache recovery reproduced original payload hashes without native PDF rasterization. See ready-transcription-source-review-v1.json and current-render-review-index-v2.json for complete source approval and retained evidence."
+}

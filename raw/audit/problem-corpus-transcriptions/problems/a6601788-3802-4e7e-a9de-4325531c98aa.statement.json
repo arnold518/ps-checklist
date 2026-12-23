@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "a6601788-3802-4e7e-a9de-4325531c98aa",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12705&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b949d561-750c-4180-b737-672f545b0343",
+        "source_sha256": "420bbe4cecfa1e724cdea41caac21f38aea168cb4cfcf5312f6630e8c8753d54",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9cef8488-0d34-52bc-92dd-3fb245d6b52f",
+        "locator": null
+    },
+    "pdf_sha256": "420bbe4cecfa1e724cdea41caac21f38aea168cb4cfcf5312f6630e8c8753d54",
+    "markdown_sha256": "d54cf422fb6ee7aac0322c3c48cc67aacde2a2c80e4d3407bf3af0717f223b85",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2eadccaca83377e06a0496dbc2c3d84208da66193845b8a15e983a8f3ad9484a.svg",
+            "sha256": "2eadccaca83377e06a0496dbc2c3d84208da66193845b8a15e983a8f3ad9484a",
+            "source_url": "https://qoj.ac/download.php?id=12705&type=statement",
+            "source_sha256": "420bbe4cecfa1e724cdea41caac21f38aea168cb4cfcf5312f6630e8c8753d54",
+            "locator": {
+                "page": 1,
+                "box": [
+                    133,
+                    176,
+                    460,
+                    318
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Both complete convex polygons, gray maximum rectangles, coordinate axes and numeric labels",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Both polygons and maximum rectangles with all axes/numeric labels retained. Clockwise/convex conditions, all coordinate bounds/corners,10^-5 precision and exact min absolute/relative area error using A-prime in numerator and denominator checked. All14 selected source pages and16 final preview pages inspected. Printed2013 context, file names, wording and source errors retained; no unprinted fields added.",
+    "source_render_review": {
+        "render_report_sha256": "92ffdf5132717a26786fda14f257a02eb2d08910d76b520dded3cac369e9c78c",
+        "native_comparison_sha256": "a6f02e0ea38ab71f54fdf2513653fb181493688d0baed89774bbb8c7e78a1cb4",
+        "corrections_sha256": "6fb48979b05d9891aaa351df97c56f955dd1954d8f8579ab007c9869ba50dc34",
+        "native_sample_profile_sha256": "8d70890d7ef45dd51927fd84682215e5c0fbbe13c9dcefb745dafc63f7dad896",
+        "native_source_pages": [
+            "0f1125de88e3d4155d82f3126f3d4a321e51970452a997806ec52bf6ebd79789"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "CPU_OCR_API_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

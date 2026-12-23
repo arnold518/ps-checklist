@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "7bd94b3a-e142-43d2-b540-65c6685777f0",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15279&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "41c3f8b3-2370-4de8-8e0e-1f4859c292d5",
+        "source_sha256": "ca79ade9b205977494248c622e4e8e48bbc616ff9a73acc074194a37d4810c95",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0dafc784-5c22-5676-b9e2-00a9bd1a529e",
+        "locator": null
+    },
+    "pdf_sha256": "ca79ade9b205977494248c622e4e8e48bbc616ff9a73acc074194a37d4810c95",
+    "markdown_sha256": "f9dd36849f474510cc3ded47350cb7a25c5104b8b1af6286b1c9343e1cd290c0",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72.png",
+            "sha256": "9cdfffd8f1586040df6128824b0ec7de4c3ae04e1076ad6c051416e97b7a2a72",
+            "source_url": "https://qoj.ac/download.php?id=15279&type=statement",
+            "source_sha256": "ca79ade9b205977494248c622e4e8e48bbc616ff9a73acc074194a37d4810c95",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79,
+                    77,
+                    143,
+                    120
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "BOI 2014 Palanga event logo"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/399ca6715f6d86560a44bb52ce909913400525f3fb1f4dc94f6d2dff12ce6b49.jpeg",
+            "sha256": "399ca6715f6d86560a44bb52ce909913400525f3fb1f4dc94f6d2dff12ce6b49",
+            "source_url": "https://qoj.ac/download.php?id=15279&type=statement",
+            "source_sha256": "ca79ade9b205977494248c622e4e8e48bbc616ff9a73acc074194a37d4810c95",
+            "locator": {
+                "page": 1,
+                "box": [
+                    380.26800537109375,
+                    148.3520050048828,
+                    522.0180053710938,
+                    221.11700439453125
+                ],
+                "archive_member": null,
+                "xref": 7
+            },
+            "alt": "Blackboard illustration accompanying the Sequence statement",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Reviewed the complete native page and rendered Markdown, including source headers, logos, title, dates, language/version, exact wording, sample columns and remaining PDF spaces, full figures, all math, index scope, original emphasis, scoring/constraints and folio. Symbol-font pound extraction in Polygon is the source-visible less-or-equal sign; map only that font/source glyph. Sequence removes only three specifically reviewed typographic line-break hyphens. Polygon retains the strict less-than 0.001 tolerance, both coordinate orientations, side reordering and NO SOLUTION, italic source subscript ones and the complete vector grid/polygon/axis-arrow example. Sequence retains all four subtask weights/bounds/equal-element condition, complete sample explanation, event logo, illustration, English v1.0 and one-second/256 MB limits. Native images retain their exact embedded file bytes and decoded channels; the two vector regions are independently reproduced with white margins and no cut glyph. Original PDFs and editorial bodies remain untouched. Source prose/math/punctuation, native header/footer regions, bold/italic/monospace text, every subscript and exact sample grid are independently compared."
+}

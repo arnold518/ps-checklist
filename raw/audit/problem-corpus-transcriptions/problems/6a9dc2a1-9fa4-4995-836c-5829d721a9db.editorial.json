@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "problem_id": "6a9dc2a1-9fa4-4995-836c-5829d721a9db",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "pdf_sha256": "d1b52b0b8da6ef060db81b40ff928b6b22ea3cf1c66310eba38d1cc8c6cc5524",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=942&type=solution",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3e895b44-1760-41dd-81ea-6e03661b2a36",
+        "source_sha256": "d1b52b0b8da6ef060db81b40ff928b6b22ea3cf1c66310eba38d1cc8c6cc5524",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c2f599ac-4ea9-5be3-a113-8eb9ce06ed4a",
+        "locator": null
+    },
+    "markdown_sha256": "5c8aaf8c3c91ee5777276dbe2e1886b8de04ecc8898e5e80f6ea8836e145bacb",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/106e8f86507736a53ea5a616ed1e4894e75082c3ee9bd5773af36f32a0f0fe63.png",
+            "sha256": "106e8f86507736a53ea5a616ed1e4894e75082c3ee9bd5773af36f32a0f0fe63",
+            "source_url": "https://qoj.ac/download.php?id=942&type=solution",
+            "source_sha256": "d1b52b0b8da6ef060db81b40ff928b6b22ea3cf1c66310eba38d1cc8c6cc5524",
+            "locator": {
+                "page": 1,
+                "box": [
+                    60.86399841308594,
+                    27.09319305419922,
+                    556.9263916015625,
+                    64.43597412109375
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Original CEOI publication header with its dark blue ornamental lettering and horizontal rules",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/106e8f86507736a53ea5a616ed1e4894e75082c3ee9bd5773af36f32a0f0fe63.png",
+            "sha256": "106e8f86507736a53ea5a616ed1e4894e75082c3ee9bd5773af36f32a0f0fe63",
+            "source_url": "https://qoj.ac/download.php?id=942&type=solution",
+            "source_sha256": "d1b52b0b8da6ef060db81b40ff928b6b22ea3cf1c66310eba38d1cc8c6cc5524",
+            "locator": {
+                "page": 2,
+                "box": [
+                    60.86399841308594,
+                    27.09319305419922,
+                    556.9263916015625,
+                    64.43597412109375
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Original CEOI publication header with its dark blue ornamental lettering and horizontal rules",
+            "image_copy_version": 2
+        }
+    ],
+    "embedded_fonts": [
+        {
+            "source_font_xref": 5,
+            "native_font_name": "CMBX12",
+            "source_font_program_sha256": "4b1c9d3158bf7e9b8bd18d0eff590572a7d33db5729a25bc659e4db38478f77e",
+            "embedded_browser_font_sha256": "421ceaa378591557e0eabebe3ffcb0c25c62704aacaab7197deee027bca74178",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 6,
+            "native_font_name": "CMR10",
+            "source_font_program_sha256": "e5ae9bfde2797ac71f92bc9e9f6a839deecba71a5165e4973400f16286a7f1fc",
+            "embedded_browser_font_sha256": "012786a8ed44a9bb9168f595cd45a34b73e045254cd9e5f6665b251c42d5b5ac",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 7,
+            "native_font_name": "CMSY10",
+            "source_font_program_sha256": "af82994612115b9fd15b51e860b8a0d50a885a9b064978aa70e9d2dee0a005af",
+            "embedded_browser_font_sha256": "52566caf7fca0c9f0c6d79ec1e7a7f6090c4e900b5bb015b6e2c1971b623efb8",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 8,
+            "native_font_name": "CMMI10",
+            "source_font_program_sha256": "59fa7aa1a44527ea6c95ccc29c899c6bcd8633744fad0cde42f012df72f75533",
+            "embedded_browser_font_sha256": "d395c534dd8737ceff678d6e2f911fddf52e9c20175d70525b570669ebbe3e20",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 9,
+            "native_font_name": "CMBX10",
+            "source_font_program_sha256": "521672c24e3c71284729954c5b9a5b7d0eb38fd97df4eb55edb5b2de8a0f99ef",
+            "embedded_browser_font_sha256": "2c6c81dc9b48a199ec2ded3a97d142530e1ee680eea84b4562ef3046b4e63183",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 10,
+            "native_font_name": "CMR7",
+            "source_font_program_sha256": "e0dae27dbccf3d4a9d1864a3163a571aba2938f2b403b6b80c6fff89c9f18e68",
+            "embedded_browser_font_sha256": "fa246237f1711cea13f90e7d023b8b6a1ab166e1f91b62b3326f470d75fa2e88",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 11,
+            "native_font_name": "CMMI7",
+            "source_font_program_sha256": "a35c3890a512941150c4db545aa9a848de0b07776f47649d3408c4332b67a2e9",
+            "embedded_browser_font_sha256": "ae0cdeb134761ac424373b7fb5ea526f3b15abd3da39598ba14ee0edbf7a61f5",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 12,
+            "native_font_name": "CMSS10",
+            "source_font_program_sha256": "feb83a7d52ae318974007124cf6f7a426d446934c3634ce43d4e67cb5a8a76fc",
+            "embedded_browser_font_sha256": "33daa56d9b8cd4f1009e2f9c44fb28c80a3aa2dfcb821cc6fd9b410421b98c38",
+            "native_glyph_outlines_independently_checked": true
+        },
+        {
+            "source_font_xref": 18,
+            "native_font_name": "CMTT10",
+            "source_font_program_sha256": "57fc2f4df2660a2ad0d556b8a2456ce0f6572a42b8b4f8f4916a0b98846a4931",
+            "embedded_browser_font_sha256": "fb30f8cf1fcee188340c905bad501eb8dc1d0e4f939224e70997caa0ff324b26",
+            "native_glyph_outlines_independently_checked": true
+        }
+    ],
+    "issues": [],
+    "review_notes": "All original PDF and current browser pages visually compared. All original wording, paragraph order, headings, complete algorithm descriptions, proof arguments, complexity formulas, mathematical indices, nested scripts, notation, emphasis, monospaced tokens, source-language punctuation, publication headers and footers are retained. Across the four-editorial batch, all 17021 native nonspace glyphs remain editable. Every source span, literal space and native character origin is independently checked. Thirty-nine original native font programs are retained; self-contained browser wrappers preserve independently checked source glyph outlines and Unicode-to-glyph bindings. All 201 small mathematical glyphs, two original negation overlays and two large parentheses with broken PDF Unicode mappings retain their native shapes and positions. Explicit combining-mark entities prevent Markdown from joining a negation slash to an HTML tag boundary. All seven original rules and 108 vector-logo drawing objects are accounted. Five native raster publication-header placements preserve exact encoded file bytes and compressed streams. Two whole vector-logo crops match fresh original renders, retaining clipping; 32 original clipped registration marks remain retained in original PDFs and content streams. All catalog UUIDs, contest/index bindings, judge IDs, titles, source versions and original PDF bytes are unchanged. All six terminology bullets, 4/8-connectivity and articulation arguments, component maintenance, removal strategy, tie-break order and complexity claims are preserved. The published heading order (subtasks 4/6/7, 3/5, 2, 1) is retained. The original publication explicitly says a detailed proof will be provided later; that sentence is retained exactly, without supplying an invented proof."
+}

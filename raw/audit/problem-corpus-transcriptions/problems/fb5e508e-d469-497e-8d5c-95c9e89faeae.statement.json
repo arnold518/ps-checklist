@@ -1,0 +1,27 @@
+{
+    "schema_version": 1,
+    "problem_id": "fb5e508e-d469-497e-8d5c-95c9e89faeae",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "output-only",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=18055&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bed8745b-6407-473f-9207-81b527cf2e21",
+        "source_sha256": "85559f7c19038f2bb94486654d353407f6c9f83ec96eae6310afdf5ff6d30481",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "634f336c-935d-59f2-a7a1-ab3e346a6c97",
+        "locator": null
+    },
+    "pdf_sha256": "85559f7c19038f2bb94486654d353407f6c9f83ec96eae6310afdf5ff6d30481",
+    "markdown_sha256": "fc6d47514b99b5fc6d6497afde243a395746b4e3267de6e4f13ebc7e82130b46",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "review_notes": "Visually compared the complete published PDF page, including the BOI 2003 publication header, wording, bounds, mathematical notation, file names, and sample columns. The PDF stores its letters as tiny bitmap images and has no extractable text. Checked all four example grids, the open-input output-file rules, and the score ratio and rounding rule; retained the grids as TeX arrays with their published cell rules. Retained the visible 1/1 page footer.",
+    "assets": [],
+    "issues": []
+}

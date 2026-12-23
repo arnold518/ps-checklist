@@ -1,0 +1,90 @@
+{
+    "schema_version": 1,
+    "problem_id": "b2bdb5ff-612f-440e-b716-b2c48aad394f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "4e3ef6faaa4adea0334272f1429c8c429cfcab2418e5da8c9a6086d5e28ad7e2",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10448&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "81fccf1d-9acf-46eb-b700-0ea7616fd7ff",
+        "source_sha256": "4e3ef6faaa4adea0334272f1429c8c429cfcab2418e5da8c9a6086d5e28ad7e2",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f8fb9e77-bfca-515e-af76-35142b5acb61",
+        "locator": null
+    },
+    "markdown_sha256": "128366cd75f1a5c5e2f413c6f7d8166fa472341f6be2d1a9a9d903ecdf676709",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01.png",
+            "sha256": "599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01",
+            "source_url": "https://qoj.ac/download.php?id=10448&type=statement",
+            "source_sha256": "4e3ef6faaa4adea0334272f1429c8c429cfcab2418e5da8c9a6086d5e28ad7e2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    28.0718994140625,
+                    523.2830810546875,
+                    79.7623291015625
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2012 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Warsaw ICPC 2012 logos, retaining its original pixels and separate alpha mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/145db2bf47eaf08792ed75f4681fe5bbe294f549554e2b76de646841b8ae7bba.png",
+            "sha256": "145db2bf47eaf08792ed75f4681fe5bbe294f549554e2b76de646841b8ae7bba",
+            "source_url": "https://qoj.ac/download.php?id=10448&type=statement",
+            "source_sha256": "4e3ef6faaa4adea0334272f1429c8c429cfcab2418e5da8c9a6086d5e28ad7e2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    162.25399780273438,
+                    362.3712158203125,
+                    433.0198974609375,
+                    605.8330078125
+                ],
+                "archive_member": null,
+                "xref": 8
+            },
+            "alt": "Original complete Shortest Flight Path illustration, retaining every original label and native pixel",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01.png",
+            "sha256": "599c81400c70552bef821e99b15faf79106375e82e5024a6d1253f6cbad26a01",
+            "source_url": "https://qoj.ac/download.php?id=10448&type=statement",
+            "source_sha256": "4e3ef6faaa4adea0334272f1429c8c429cfcab2418e5da8c9a6086d5e28ad7e2",
+            "locator": {
+                "page": 2,
+                "box": [
+                    72.0,
+                    28.0718994140625,
+                    523.2830810546875,
+                    79.7623291015625
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2012 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Warsaw ICPC 2012 logos, retaining its original pixels and separate alpha mask",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete original source and current browser pages compared. The publication headers, original English problem letter/title/code, all body wording, mathematical bounds and indices, input/output rules, literal paired sample whitespace and original footers are retained. Every nonspace source glyph is independently accounted once: prose, scripts, formulas and table values are editable; 107 native glyphs inside the complete original diagrams remain in source-region figures across this batch. All 85 editable subscript/superscript spans have checked native offsets. Explicit printed-symbol decoding corrects 76 less-or-equal signs, four floor delimiters, two theta symbols and four not-equal signs (each originally two overlapping glyphs); the native PDF bytes remain unchanged. The 23 embedded image placements retain original color/gray samples and 21 separate alpha masks without premultiplication, along with original compressed streams. The three complete vector-region illustrations preserve all labels and paths; the original vector PDFs remain archived. Catalog Korean titles and publication ligatures are preserved. Exact source/judge IDs, contest/problem letters and year/footer bindings are checked. The original globe image remains at native resolution, including axes, three airports and all permitted-distance circles."
+}

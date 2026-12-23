@@ -1,0 +1,120 @@
+{
+    "schema_version": 1,
+    "problem_id": "6024ade2-5398-422a-b495-f94bd4e7eda7",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12554&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "ba09488b-71bf-49c9-bcac-366f50203d15",
+        "source_sha256": "247cc6c75164f7f4226ff9c2cbbdef3a5052dc6099fecc94e0dfa4348cdd8205",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b6b717b7-8ec4-5cd6-96f6-3f7af080fce7",
+        "locator": null
+    },
+    "pdf_sha256": "247cc6c75164f7f4226ff9c2cbbdef3a5052dc6099fecc94e0dfa4348cdd8205",
+    "markdown_sha256": "f9605d4d1a80f035a07f3f6c9c76112a85d1fcea9a947aea5ae44e50e4f24b57",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ec1836fa15a614e68954db71f3e1925b0d18fa418077f800842984f07b48814b.svg",
+            "sha256": "ec1836fa15a614e68954db71f3e1925b0d18fa418077f800842984f07b48814b",
+            "source_url": "https://qoj.ac/download.php?id=12554&type=statement",
+            "source_sha256": "247cc6c75164f7f4226ff9c2cbbdef3a5052dc6099fecc94e0dfa4348cdd8205",
+            "locator": {
+                "page": 1,
+                "box": [
+                    59,
+                    519,
+                    284,
+                    777
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The complete initial octocube wire frame, vertex labels and xyz axes",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dc0222a2cb5487e47d4a9013b34cc99d0c4d3abb06a3d159ab1625f26c9a6dc8.svg",
+            "sha256": "dc0222a2cb5487e47d4a9013b34cc99d0c4d3abb06a3d159ab1625f26c9a6dc8",
+            "source_url": "https://qoj.ac/download.php?id=12554&type=statement",
+            "source_sha256": "247cc6c75164f7f4226ff9c2cbbdef3a5052dc6099fecc94e0dfa4348cdd8205",
+            "locator": {
+                "page": 1,
+                "box": [
+                    321,
+                    519,
+                    521,
+                    777
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The complete first folding stage, hollow moved vertices, labels and xyzt axes",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a01068c5a673c4d841a74cb90d838fb3a196a27178262e897e7155550ce368c4.svg",
+            "sha256": "a01068c5a673c4d841a74cb90d838fb3a196a27178262e897e7155550ce368c4",
+            "source_url": "https://qoj.ac/download.php?id=12554&type=statement",
+            "source_sha256": "247cc6c75164f7f4226ff9c2cbbdef3a5052dc6099fecc94e0dfa4348cdd8205",
+            "locator": {
+                "page": 2,
+                "box": [
+                    76,
+                    126,
+                    273,
+                    383
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The complete intermediate folding stage with labels and xyzt axes",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ca17d1a12ab361610a0bc067f1d4bfc21188e8ff489042cdcb0a80b0a3b58702.svg",
+            "sha256": "ca17d1a12ab361610a0bc067f1d4bfc21188e8ff489042cdcb0a80b0a3b58702",
+            "source_url": "https://qoj.ac/download.php?id=12554&type=statement",
+            "source_sha256": "247cc6c75164f7f4226ff9c2cbbdef3a5052dc6099fecc94e0dfa4348cdd8205",
+            "locator": {
+                "page": 2,
+                "box": [
+                    321,
+                    126,
+                    521,
+                    383
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The complete final tesseract with vertex labels and xyzt axes",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All four folding stages retain source pair order, hollow and solid dots, all axes/arrows and vertex labels. Every named face/rotation/gluing sequence, tesseract counts, coordinate tuple, octocube definition and literal dot/x sample grid checked. All selected native source pages and sixteen final combined preview pages inspected. Exact printed 2015 context, file names, headings and source errors retained; unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "f0e9b558fc4f507206b5e0651baaf06ea1b5e9474f2cac0a91b1189229da8a78",
+        "native_comparison_sha256": "9290af95c5cc42b3e8304d90c7f7a411a626427fb77c9028d71c04bd04d779f3",
+        "native_source_pages": [
+            "eb41604758c5fe2e3319ad4b586c8acac8f9f165fb6ca1ea892ffeb31747f032",
+            "a13ba4fff3ba852b765911953f1b504502331cb919a7464af991090737ac49d2"
+        ],
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true,
+        "source_selections_changed": false
+    }
+}

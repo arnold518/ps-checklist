@@ -1,0 +1,278 @@
+{
+    "schema_version": 1,
+    "problem_id": "66deee38-1eed-4202-97d6-63d279daa3b8",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/103185/problem/I",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "9eafb6d5-8133-496c-8c1a-d3865948877e",
+        "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "22cdb27a-cde8-5517-b67c-263172db20c2",
+        "locator": null
+    },
+    "pdf_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+    "markdown_sha256": "dc3ef980b279dd15d0ab25849baa2904facf1d0f09ac64d08ec1ccddc586625b",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "review_notes": "Visually reviewed every physical source page, all wording, limits, formulas, input/output filenames, example cell boundaries and whitespace, and printed pagination. Preserved source wording rather than repairing it. All thirteen original embedded wall diagrams are extracted at their native resolution and remain in printed order with both invalid rows, both valid rows, and the initial configuration. The source caption says \"configuration of object\"; retain it as printed. ",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e384e5f17cbc5910b8d051295012b23b465bedc85310e3429c09416265743d59.png",
+            "sha256": "e384e5f17cbc5910b8d051295012b23b465bedc85310e3429c09416265743d59",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 1,
+                "box": [
+                    233.64300537109375,
+                    404.3880310058594,
+                    356.343017578125,
+                    528.2880249023438
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Configuration of the house H, gate G, and observation towers for Sample input 1."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/48f4d44351f793d9b292dfeb1a4616654843d087e2f87c97f78c56f75e35fd64.png",
+            "sha256": "48f4d44351f793d9b292dfeb1a4616654843d087e2f87c97f78c56f75e35fd64",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 1,
+                "box": [
+                    76.11199951171875,
+                    575.4549560546875,
+                    198.51199340820312,
+                    697.554931640625
+                ],
+                "archive_member": null,
+                "xref": 3
+            },
+            "alt": "Wall 1 among the six invalid examples."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8a96616a6e26aca379115137e09e4d9879eb09eb427dcf28b0036a511dd5a684.png",
+            "sha256": "8a96616a6e26aca379115137e09e4d9879eb09eb427dcf28b0036a511dd5a684",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 1,
+                "box": [
+                    234.09300231933594,
+                    575.1549682617188,
+                    356.1929931640625,
+                    697.5549926757812
+                ],
+                "archive_member": null,
+                "xref": 4
+            },
+            "alt": "Wall 2 among the six invalid examples."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cc2b9a3b7896ad60e50a5e0fecb144a0d5e351928b80a81185172a7830484d95.png",
+            "sha256": "cc2b9a3b7896ad60e50a5e0fecb144a0d5e351928b80a81185172a7830484d95",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 1,
+                "box": [
+                    391.77398681640625,
+                    575.1549682617188,
+                    513.8740234375,
+                    697.5549926757812
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Wall 3 among the six invalid examples."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d8290403045ba0474e52340088bdd6d8418b0d2b29d88f29c8bd52085bb107f5.png",
+            "sha256": "d8290403045ba0474e52340088bdd6d8418b0d2b29d88f29c8bd52085bb107f5",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    75.06199645996094,
+                    58.235008239746094,
+                    197.76199340820312,
+                    180.635009765625
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Wall 4 among the six invalid examples."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/059206a24eda48cecaca8478003d524480e7e0bb3891e7dff70063b3ee5f4b37.png",
+            "sha256": "059206a24eda48cecaca8478003d524480e7e0bb3891e7dff70063b3ee5f4b37",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    233.34300231933594,
+                    58.235008239746094,
+                    355.7430114746094,
+                    180.635009765625
+                ],
+                "archive_member": null,
+                "xref": 7
+            },
+            "alt": "Wall 5 among the six invalid examples."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c5b2d67d410a5ba3f42755375722e4eeded924e723d11fa6047eb8b7facd7fdc.png",
+            "sha256": "c5b2d67d410a5ba3f42755375722e4eeded924e723d11fa6047eb8b7facd7fdc",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    391.3240051269531,
+                    57.33500671386719,
+                    514.9240112304688,
+                    180.635009765625
+                ],
+                "archive_member": null,
+                "xref": 8
+            },
+            "alt": "Wall 6 among the six invalid examples."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/919ef946708d8648489f894f39d60fa155f4601ff263c902133bb7a892ed79b5.png",
+            "sha256": "919ef946708d8648489f894f39d60fa155f4601ff263c902133bb7a892ed79b5",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    74.31199645996094,
+                    257.7030029296875,
+                    197.31201171875,
+                    381.00299072265625
+                ],
+                "archive_member": null,
+                "xref": 24
+            },
+            "alt": "Wall 1 among the six valid examples for Sample input 1."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f2c5b4e1d1ccf8515a64d20290fc2f82965a373fc2658ce0ca2b590cfae93fe4.png",
+            "sha256": "f2c5b4e1d1ccf8515a64d20290fc2f82965a373fc2658ce0ca2b590cfae93fe4",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    232.8929901123047,
+                    258.90301513671875,
+                    357.6929931640625,
+                    381.0030212402344
+                ],
+                "archive_member": null,
+                "xref": 25
+            },
+            "alt": "Wall 2 among the six valid examples for Sample input 1."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4f36a82746c587856c46195a4b47a0dc6eae7047504dbc7d9e99fb36de082d00.png",
+            "sha256": "4f36a82746c587856c46195a4b47a0dc6eae7047504dbc7d9e99fb36de082d00",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    393.27398681640625,
+                    258.3030090332031,
+                    515.6740112304688,
+                    381.0030212402344
+                ],
+                "archive_member": null,
+                "xref": 26
+            },
+            "alt": "Wall 3 among the six valid examples for Sample input 1."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c324eaec35a6893e53d98334dff463d8b91f522e2eab72a30e54a2dd3796b735.png",
+            "sha256": "c324eaec35a6893e53d98334dff463d8b91f522e2eab72a30e54a2dd3796b735",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    74.76199340820312,
+                    399.8510437011719,
+                    196.86199951171875,
+                    521.9510498046875
+                ],
+                "archive_member": null,
+                "xref": 27
+            },
+            "alt": "Wall 4 among the six valid examples for Sample input 1."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/86346aad90f29d0880fc651c9660405001d9e9b413453bbbe3e30b1a70ae09c6.png",
+            "sha256": "86346aad90f29d0880fc651c9660405001d9e9b413453bbbe3e30b1a70ae09c6",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    232.4429931640625,
+                    398.65106201171875,
+                    356.64300537109375,
+                    521.9510498046875
+                ],
+                "archive_member": null,
+                "xref": 28
+            },
+            "alt": "Wall 5 among the six valid examples for Sample input 1."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/996feb0a9b3d63b769f8e102f919a3515cdcb6477b7cffcfe789c7e5ce60bddf.png",
+            "sha256": "996feb0a9b3d63b769f8e102f919a3515cdcb6477b7cffcfe789c7e5ce60bddf",
+            "source_url": "https://codeforces.com/gym/103185/problem/I",
+            "source_sha256": "39fd27808ed97f3a7f37c0eb395eb6bd202eb493d4b09c019cdb01363fede917",
+            "locator": {
+                "page": 2,
+                "box": [
+                    392.2239990234375,
+                    398.9510498046875,
+                    515.2239990234375,
+                    521.9510498046875
+                ],
+                "archive_member": null,
+                "xref": 29
+            },
+            "alt": "Wall 6 among the six valid examples for Sample input 1."
+        }
+    ],
+    "issues": []
+}

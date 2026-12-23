@@ -1,0 +1,69 @@
+{
+    "schema_version": 1,
+    "problem_id": "65127c20-9801-4b3a-818c-1b18ef7ebaa5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5391&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8cccadb9-8ffe-4f45-946f-23d34c4a8081",
+        "source_sha256": "fe195158ef7a08d1602a007a0de56b28f0b00378b7a7b1905359659f2c008c2a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": null
+    },
+    "pdf_sha256": "fe195158ef7a08d1602a007a0de56b28f0b00378b7a7b1905359659f2c008c2a",
+    "markdown_sha256": "2d1b508f80de19a0df209ceb1fbfbebc79a4718077dd2339b29f52d92a7f6d90",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7090ee2da4914f1f9001717f31ad1e0756afc809a09acb1dca6b0b956aaa0628.png",
+            "sha256": "7090ee2da4914f1f9001717f31ad1e0756afc809a09acb1dca6b0b956aaa0628",
+            "source_url": "https://qoj.ac/download.php?id=5391&type=statement",
+            "source_sha256": "fe195158ef7a08d1602a007a0de56b28f0b00378b7a7b1905359659f2c008c2a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    238.19000244140625,
+                    276.368896484375,
+                    351.9425964355469,
+                    415.13751220703125
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original fifteen-vertex cactus, with every numbered vertex, path and cycle"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5b27b89c425bb344b3664f231f41a38327c951d4d1c48ad645d19d02a3482471.png",
+            "sha256": "5b27b89c425bb344b3664f231f41a38327c951d4d1c48ad645d19d02a3482471",
+            "source_url": "https://qoj.ac/download.php?id=5391&type=statement",
+            "source_sha256": "fe195158ef7a08d1602a007a0de56b28f0b00378b7a7b1905359659f2c008c2a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    373.927001953125,
+                    171.9599151611328,
+                    483.5982971191406,
+                    320.9855041503906
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original five-vertex cactus accompanying the complete interactive transcript"
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Complete native pages and rendered pages reviewed. Preserve every source word, punctuation, original heading, publication/date/folio, time limit, italic/monospace styling, variable/index scope, formulas, sample columns and literal spaces, figures and notes. Original PDFs remain unchanged. Source font and position data preserve editable math, nested scripts and composed not-equal relations. Complete vector regions preserve original pixels, labels and stroke extents. Cactus Search retains the complete interactive protocol, query limit, all n rounds, flush instruction and aligned example with presentation-only empty lines. Fractions retains all three system rows, fraction orientation and summation limits. JS Minification retains lexical/longest-token and renaming rules and exact source code spacing. Minegraphed retains all movement rules, reachability requirement, layer order and blank lines. Harder Satisfiability retains all seven printed overbars, the printed s_i existential-quantifier wording, XOR expression and the inconsistent choices/explanations in its notes, without correcting source mistakes."
+}

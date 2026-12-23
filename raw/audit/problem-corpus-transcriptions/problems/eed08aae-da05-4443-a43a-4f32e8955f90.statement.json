@@ -1,0 +1,91 @@
+{
+    "schema_version": 1,
+    "problem_id": "eed08aae-da05-4443-a43a-4f32e8955f90",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16936&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "cf1a45dc-2ea8-4e58-aeda-8febedb68e9b",
+        "source_sha256": "58b1dea72a91e29dfddef6aa3c35432bca5755fbc124c7632ee297bfedb42ce2",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "66095f4e-8e04-535c-bc4d-f0d1970fa3fa",
+        "locator": null
+    },
+    "pdf_sha256": "58b1dea72a91e29dfddef6aa3c35432bca5755fbc124c7632ee297bfedb42ce2",
+    "markdown_sha256": "86f2c58e245e8d5b1d04c661870d279e6641fcee27ad885396edfd44111f7d1a",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0e430f8f9088264eca3f7754ea1388d779136a088313c5dfe72e70795c031e11.svg",
+            "sha256": "0e430f8f9088264eca3f7754ea1388d779136a088313c5dfe72e70795c031e11",
+            "source_url": "https://qoj.ac/download.php?id=16936&type=statement",
+            "source_sha256": "58b1dea72a91e29dfddef6aa3c35432bca5755fbc124c7632ee297bfedb42ce2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    455,
+                    35,
+                    503,
+                    95
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original BOI 2008 Gdynia event logo, with its native gray color profile.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/912ffe8adae961fd6f176347e5145242b3188f89c7ec5a973aec7f730db5661e.svg",
+            "sha256": "912ffe8adae961fd6f176347e5145242b3188f89c7ec5a973aec7f730db5661e",
+            "source_url": "https://qoj.ac/download.php?id=16936&type=statement",
+            "source_sha256": "58b1dea72a91e29dfddef6aa3c35432bca5755fbc124c7632ee297bfedb42ce2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    121,
+                    292,
+                    225,
+                    396
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original first board, retaining every cell, blocked square and A/B label.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/64525906e7365c78c3ec42a54671edefebc100cdc10239254adcacce7f0e8ada.svg",
+            "sha256": "64525906e7365c78c3ec42a54671edefebc100cdc10239254adcacce7f0e8ada",
+            "source_url": "https://qoj.ac/download.php?id=16936&type=statement",
+            "source_sha256": "58b1dea72a91e29dfddef6aa3c35432bca5755fbc124c7632ee297bfedb42ce2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    351,
+                    292,
+                    455,
+                    396
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original second board, retaining every cell, blocked square and A/B label.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. Both native source pages and both current Markdown tiles compared: entire movement/jump/win semantics, both original4x4boards/fullcaptions, all Task/Input/Output rules,1<=t<=10/2<=n<=300/60percent150/40percent40, exact A/B/grid literals and complete sample retained;8MB/6s/date/day/version read. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

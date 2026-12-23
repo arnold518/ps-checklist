@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "0dfad541-416f-4f61-ada7-e0202ebd51a2",
+    "role": "editorial",
+    "status": "ready",
+    "language": "ja",
+    "kind": "official",
+    "task_mode": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/joi/2007/2008-ho-prob_and_sol/2008-ho-review.pdf",
+        "language": "ja",
+        "material_id": null,
+        "archive_id": "502ac699-381f-47e2-b8ce-396e102fcbc7",
+        "source_sha256": "4c356d0bf13d6b64ae354d8936bdff0393e325fabeaff24a3be0b8180de5857d",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e65c3eda-bb94-5e59-96ba-5c36455a7d97",
+        "locator": {
+            "pages": [
+                2,
+                3
+            ],
+            "context_pages": [
+                [
+                    1,
+                    1
+                ]
+            ],
+            "heading": "碁石ならべ"
+        }
+    },
+    "pdf_sha256": "cba74d833666d312d949e0086cdc2ac33b15cbeb68f688469fca3c8aa208a9ca",
+    "markdown_sha256": "825913848323d6691111779eaed6101bd1d25637b13390dbc771ab7656dba761",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Actually viewed both current A tiles against native cover and physical pages2/3. All10math expressions, floor(n/2)^2, n100000, native25憶 spelling, O(n^2)/O(1)/O(n), full2methods/scoring/100% calibration and complete cover/date/organizer/two-linecopyright retained. All26Japanese pseudocode lines, operators, native comments/typos and 0/4/8-space indentation were source compared; native Unicode spaces exact per glyph audit. All source prose and algorithm claims preserved. No algorithm repair or independent correctness certification. All17new excerpt page contents/native resource graphs/glyphs/RGB were exact; all13native source captures reused. Complete native source and all10current Markdown tiles/290math were actually read. All7176Japanese characters preserve source order; source ASCII/math/punctuation/tables/code were also actually compared. Native source version differences and apparent mistakes remain as printed. Vector figure keeps all769native page primitives behind an exact crop;46visible glyphs and one underline, all font outlines/paint/order exact, maximum crop serialization delta0.00006000000001904482point. This review establishes source fidelity, not independent algorithm correctness; no programs executed. Existing statements, catalog titles/memberships/root modes and registered AtCoder alternate source remain. See current-render-review-index-v2.json and ready-transcription-source-review-v1.json for complete source proof bindings."
+}

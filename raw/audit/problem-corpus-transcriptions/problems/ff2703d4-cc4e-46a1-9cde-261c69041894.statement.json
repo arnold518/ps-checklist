@@ -1,0 +1,76 @@
+{
+    "schema_version": 1,
+    "problem_id": "ff2703d4-cc4e-46a1-9cde-261c69041894",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "a9847aab-5194-4f2b-83e4-2590a82a2f13",
+        "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "216073e0-1fa5-561c-9587-ce65f81a164c",
+        "locator": {
+            "pages": [
+                23,
+                24
+            ],
+            "navigation": "resolved-within-selection-v1",
+            "heading": "Problem K. Group Guests"
+        }
+    },
+    "pdf_sha256": "d8dbb248e293cf52435d6c2a379fd43d94705a7d801245c5d0b7b227afa65f4c",
+    "markdown_sha256": "31f15b11038ee83544e8e3beb8021649fb8bd752a65381d48676b7f08949b2a0",
+    "source_links": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1.png",
+            "sha256": "09bd0450c001386456adf100191673f621d01977740113462c5cd4a6c7a9a2e1",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 23,
+                "box": [
+                    45,
+                    0,
+                    90,
+                    45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original vector Universal Cup logo from this task publication header."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6b42b4f991fdf227ccdea13e438145ca2fa895b05c3aea4ea5911a7dfc592cc0.png",
+            "sha256": "6b42b4f991fdf227ccdea13e438145ca2fa895b05c3aea4ea5911a7dfc592cc0",
+            "source_url": "https://qoj.ac/download.php?id=1124&r=0&type=attachments",
+            "source_sha256": "6609ba6ff000e458c509fcf6737a96b2200312a912a19207069974caa5080656",
+            "locator": {
+                "page": 23,
+                "box": [
+                    146.17300415039062,
+                    348.08551025390625,
+                    443.8158264160156,
+                    586.7000122070312
+                ],
+                "archive_member": null,
+                "xref": 200
+            },
+            "alt": "Original statement illustration 1 for Problem K, including all native labels."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed every original task page. Native wording, apparent source errors, publication context, limits, all formulas, tables, figure references and examples are retained. Prose, math identifiers and numbers pass an independent native PDF comparison; every sample glyph, space column and row matches its source cell. All formulas render as MathML without errors. Original embedded image pixels and alpha masks, vector logo bounds, source URLs, page locators and hashes are preserved. Repeated running headers are retained once as publication context; all printed page footers remain. Original archives are unchanged. The source is the 2023 Universal Cup republication of the catalogued 2022 Taoyuan contest; its printed context is retained."
+}

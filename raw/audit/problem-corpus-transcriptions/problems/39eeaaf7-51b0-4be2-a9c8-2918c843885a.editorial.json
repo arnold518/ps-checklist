@@ -1,0 +1,84 @@
+{
+    "schema_version": 1,
+    "problem_id": "39eeaaf7-51b0-4be2-a9c8-2918c843885a",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://ceoi2026.acm.si/res/CEOI26-day2-solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "0d65a648-1df1-4b6d-98e9-3d71cc0d817b",
+        "source_sha256": "53f7a114cfb0d0db6652dd7fd6e649188a81e5d4cb46b45e243911da4fcdc943",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6fce7769-ab9d-5f57-833c-8f481537dcd7",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        203.05
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0.0,
+                        123.92,
+                        595.2760009765625,
+                        785.0
+                    ]
+                },
+                {
+                    "page": 3,
+                    "box": [
+                        0,
+                        785,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        785.0
+                    ]
+                },
+                {
+                    "page": 4,
+                    "box": [
+                        0,
+                        785,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "VIM"
+        }
+    },
+    "pdf_sha256": "81af54362824dfe41f3aa5e10da2396fc3f5737bd84cca781e914804ec480944",
+    "markdown_sha256": "e9538c40f014a9024326c8af67b52e99ab72e11e378e620aef5850cff8f1f596",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed the complete selected source pages, native headings, publication context, subtask labels and all prose and formulas. Normalized prose/math identifiers and numbers match the original PDF glyphs after font-encoding and reading-order projection; operator counts also match. Joined line/page-wrap prose and preserved apparent source errors without correction. The source contains no diagrams/images in these task regions. Preserved radicals, fractions, exponents, subscripts, floors and summations as rendered. Printed page-footer numerals are retained at the end. In particular, preserved the Towers recurrence f(i+1,u+1), the VIM maximization wording for the sum of squares, and source grammatical errors as printed."
+}

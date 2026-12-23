@@ -1,0 +1,34 @@
+{
+    "schema_version": 1,
+    "problem_id": "eed08aae-da05-4443-a43a-4f32e8955f90",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "461449eb-e869-4778-92d8-f309148ba5fb",
+        "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "66095f4e-8e04-535c-bc4d-f0d1970fa3fa",
+        "locator": {
+            "archive_member": "game-sol-en.pdf"
+        }
+    },
+    "pdf_sha256": "23becaeb5239e414cd828824d2ea44f7ffe6dac78389661bb54b0eb92c015b6c",
+    "markdown_sha256": "32b6e3e1e73e14f4ef433dbcf6df127522bb67d2a41c5197cf4d7c01d76c0714",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. All3rendered tiles compared with retained native source and cached text. Complete12sections/history/SINOL,131math expressions including native nested T subscripts, LA/LB/Next arrays and complexity bounds, both incorrect methods/3heuristics, all tests/limits/change/remarks/work list retained. Printed srarting, Heuristic B, first6of9 and all timing claims retained. Native page1 reopened for nested typography; no body correction needed. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

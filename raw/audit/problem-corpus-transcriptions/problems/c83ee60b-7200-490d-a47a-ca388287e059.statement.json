@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "c83ee60b-7200-490d-a47a-ca388287e059",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "0ec264f9-10c6-4d46-82e0-64becc5afee1",
+        "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "6c056e70-ace8-5f6c-9e5e-19a57da3c3d7",
+        "locator": {
+            "pages": [
+                15,
+                16
+            ],
+            "heading": "Problem L. Lanes"
+        }
+    },
+    "pdf_sha256": "59894348b8db81d5ebc2da41a32b658e64d8a8cac569bd660372747ebf6e7259",
+    "markdown_sha256": "a094ed1d8d8b2443589851132440bd6f99fe7cbc439768a488a52be07164c854",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/688eb4b3e8c19b176c8fc8f3404a6eeac2391e51c48f06bab76f1ad9a78e2bcd.svg",
+            "sha256": "688eb4b3e8c19b176c8fc8f3404a6eeac2391e51c48f06bab76f1ad9a78e2bcd",
+            "source_url": "https://nerc.itmo.ru/archive/2011/neerc-2011.pdf",
+            "source_sha256": "3604f8da5175119efc1c8ab43716f77aaaaca46b66d7114a5f30958c1c99199e",
+            "locator": {
+                "page": 15,
+                "box": [
+                    123,
+                    275,
+                    466,
+                    395
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete bridge diagram with all lanes, boundary marks, three vehicles and directional arrows",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Complete reversible-lane diagram retains every lane, three vehicles and all arrows. All three model steps, timing before t/from t to t+r-1/from t+r, no arrivals after m, total wait objective and earliest tie-break checked. Original in not/If the are wording retained. Twelve-column editable table independently matches all 108 native cells, labels, zeros and final time 11. Bounds and complete sample checked. All sixteen selected source pages and seventeen final preview pages inspected; first ten final PNGs are byte-identical to the earlier inspected preview. Printed context, title, file names, headings, source wording and errors retained. Unprinted time field omitted.",
+    "source_render_review": {
+        "render_report_sha256": "1f436d12320cf9bb578a8826cf4c3952a18d518e572915eb088e0ef4c8d8bfaf",
+        "native_comparison_sha256": "655214b31d9c247c8545a3c6f88eb238c4c4f5a0515ea72be945742b712338c0",
+        "literal_data_comparison_sha256": "58cf43d1603ef69e09564f182d0cd2dba1af0e8e49cf4d32aa99e75b32ebc29b",
+        "source_profile_sha256": "2f1d415740fbaac4506fef14f4a1fa17f192abf2682ea73951be76390f66a99d",
+        "renderer_driver_sha256": "dbb78b51af017812c1412f78d5fced8c13c932839e1a228690773a24cc665bcd",
+        "native_source_pages": [
+            "e3d0ca6bc36425e3a36d70ef4948b0e4029116dc24d23bcbfe218633bae5628f",
+            "e395e5730dbeb0f44460bb55a0086d6ae74cf9f04076525d315cf6bc2d11a011"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

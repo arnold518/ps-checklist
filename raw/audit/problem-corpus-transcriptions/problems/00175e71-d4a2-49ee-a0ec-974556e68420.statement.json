@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "00175e71-d4a2-49ee-a0ec-974556e68420",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=14118&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9e40466d-f812-46e9-82d4-df0b6d38050f",
+        "source_sha256": "f0c203ba87f49d95e53915b61d64336c71ab8308338d33e47d4ec1ff893a9ea8",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "1854be16-0a76-5b33-938f-dc04da413f7b",
+        "locator": null
+    },
+    "pdf_sha256": "f0c203ba87f49d95e53915b61d64336c71ab8308338d33e47d4ec1ff893a9ea8",
+    "markdown_sha256": "f8fcc132361ad86519ec27ea78ca4f1aa18a31080e6bb2756563e24670e4d886",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0ff14fe1360978e21ba5e0df97093972c21fce9de1a6810cb38c71561b2f7f52.png",
+            "sha256": "0ff14fe1360978e21ba5e0df97093972c21fce9de1a6810cb38c71561b2f7f52",
+            "source_url": "https://qoj.ac/download.php?id=14118&type=statement",
+            "source_sha256": "f0c203ba87f49d95e53915b61d64336c71ab8308338d33e47d4ec1ff893a9ea8",
+            "locator": {
+                "page": 1,
+                "box": [
+                    207.49400329589844,
+                    243.30401611328125,
+                    382.4940185546875,
+                    374.55401611328125
+                ],
+                "archive_member": null,
+                "xref": 1
+            },
+            "alt": "Original photograph of Nusret sprinkling salt over his signature dish; published credit eater.com is retained in the adjacent caption",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "All eighteen native pages and current rendered bodies reviewed. Preserve every source word/punctuation, original title and I/O/time/memory fields, italic/bold/monospace styles, all nested mathematical indices, fractions, guarantees, notes, source captions/credits, original per-problem folios and complete samples including native spaces. All fourteen tasks are standard input/output batch problems. Four native RGB images retain their separate original PNG color and alpha components in the source archive; version-two RGBA copies preserve every decoded color and alpha sample, including hidden RGB. No overlaid labels or graphics are omitted. The two printed Gökçe names compose only coincident native diaeresis/cedilla glyphs with their base letters, preserving the original font and geometry evidence. COVID keeps the source probability fractions in the printed orientation. CMSY absolute-value bars and overprinted not-equal signs retain their original mathematical meanings with scoped glyph records. Hanoi keeps relaxed rod 1, the quadratic move bound, full three-rod configurations and the continuation on page two. Knowledge Testing Problem retains its bold bandwidth guarantee and 512-MB limit; the other tasks retain their own source limits. Nusret retains the original image and eater.com credit. Preserve every apparent source error, including Birthday Cake cut though, Fortune cannot not participate and Divisible by 4 output if YES wording. No source error is silently corrected and no universal prose rewrite is introduced."
+}

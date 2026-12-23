@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "problem_id": "64427b66-fc6f-4f56-9b90-c16c99e4ccf8",
+    "role": "statement",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "6c13613f-00f2-4aec-8c95-e4c5d082c64b",
+        "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e1da33f1-a737-5a95-b907-895c3d9d3c0a",
+        "locator": {
+            "pages": [
+                5,
+                5
+            ],
+            "heading": "Problem D. Drive through MegaCity"
+        }
+    },
+    "pdf_sha256": "6ec1f0a38d30919bfbfe0939ae4c47172ad10c5975f72479ce35a3e29bacc488",
+    "markdown_sha256": "4f55502dd58b2538fdce09c8b3a17735a951cc851356df5d8e21b6994a0a682d",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e38ac02c42cf399e7d30edc4344f19efaeb2fe3bb0f0224f03499ed716b51a26.svg",
+            "sha256": "e38ac02c42cf399e7d30edc4344f19efaeb2fe3bb0f0224f03499ed716b51a26",
+            "source_url": "https://nerc.itmo.ru/archive/2008/problems.pdf",
+            "source_sha256": "4de2d6825de349ec99289c10cff25ea00c361c1f0b61cdcc09503b9243a943d4",
+            "locator": {
+                "page": 5,
+                "box": [
+                    152,
+                    284,
+                    437,
+                    472
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete original drive diagram, retaining all labels, lines, arrows and shaded regions",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Whole coordinate grid, both endpoints, all four shaded rectangles, dashed borders and chosen route retained. Strict-interior traffic rule, boundary driving cost, nonintersecting/non-touching areas, coordinate/time bounds and minimal-time objective checked. All selected native pages and sixteen final preview pages inspected. Printed titles, context, filenames, section order and original errors retained. Unprinted time limit omitted.",
+    "source_render_review": {
+        "render_report_sha256": "56b40809d542db1891606b4834d042e47765a27cd84597d9a51d60e65c48824e",
+        "native_comparison_sha256": "0b10cc4cd6e97be31a812f269fa6a762a33a4729a847cfafd4c21c9d0a95bcc9",
+        "native_math_comparison_sha256": "472ce796cc5c82959671fa9fe5b170e155675c68461c349080c5941bff7b26a6",
+        "source_profile_sha256": "76c6e63f3ecd288ab38a64b4b0b815d5669f2687c819b9e147e64b015687e393",
+        "protected_converter_sha256": "d2276f94105644bcac13701d3cd0763b4bc7f621f3581fb4749daa72d07031ce",
+        "renderer_driver_sha256": "67cb0e9d84fc385da0c87d5ee7c8b78eb306108634932674028ad15771bcee4f",
+        "native_source_pages": [
+            "e58fe73f7b8696bb0813a70a400bd61c4defe025191425eed15604507121f48f"
+        ],
+        "native_task_mode": null,
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "problem_id": "19e84837-b9d0-4b67-9024-37559ff28fa8",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "93da535a-dc2b-4f51-957a-d92e0d6f7bd4",
+        "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a4a97f73-33f5-5032-989e-dc19f2098e08",
+        "locator": {
+            "archive_member": "tracks-sol.pdf"
+        }
+    },
+    "pdf_sha256": "6261c61dc5c3423e49fdb320114bc78b24c2342e395c48db50a705f987b3d702",
+    "markdown_sha256": "3215e241b30c826505e4780402d37c0645b3eec472cc78f70faf5d984db593e5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8bce25c3e2815a532f8de72e6102e45d60d039b26684d616b45dc2c679c2eaaf.png",
+            "sha256": "8bce25c3e2815a532f8de72e6102e45d60d039b26684d616b45dc2c679c2eaaf",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    449,
+                    604,
+                    519,
+                    675
+                ],
+                "archive_member": "tracks-sol.pdf",
+                "xref": null
+            },
+            "alt": "The nested alternating-track example requiring a linear number of animals."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a367ada2d5bf66210a8e008e5dd96a7831433afbc9838c82e7ec83e3ae43e4e4.png",
+            "sha256": "a367ada2d5bf66210a8e008e5dd96a7831433afbc9838c82e7ec83e3ae43e4e4",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 2,
+                "box": [
+                    168,
+                    221,
+                    432,
+                    326
+                ],
+                "archive_member": "tracks-sol.pdf",
+                "xref": null
+            },
+            "alt": "Figure 1: a track pattern, its component graph H and a breadth-first tree T_H, including every vertex number and label."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e.png",
+            "sha256": "4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": "tracks-sol.pdf",
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e.png",
+            "sha256": "4e6fbb1d84a9b47064a1b2570043de2cb297ce7bbe62921cc0153efa14dea61e",
+            "source_url": "https://boi.cses.fi/files/boi2013_solutions.zip",
+            "source_sha256": "37ecbc02f88de08efa395a223ba177be112b8bb5e2548664395f3a92a4b7195f",
+            "locator": {
+                "page": 2,
+                "box": [
+                    258,
+                    62,
+                    344,
+                    111
+                ],
+                "archive_member": "tracks-sol.pdf",
+                "xref": null
+            },
+            "alt": "BOI 2013 organizer logo."
+        }
+    ],
+    "issues": [],
+    "source_code": [],
+    "review_notes": "Visually reviewed every original page from the BOI 2013 organizer solution ZIP. Checked all source prose, identifiers, values, equations, list/section structure, source headers and printed page numerals. The Markdown has matching independently projected PDF text and operator counts; every formula typesets as MathML without an error, every figure reproduces its pinned source region, and native source-code members are checked against the visible listings. Joined typeset line wraps and code-page continuations. Preserved the lower left wording, legal sets, minium, explicitely, Dijksta, and the final printed distance-equals-a claim. Both original vector figures retain every cell, vertex number and graph label. Both publication headers and proof squares are retained."
+}

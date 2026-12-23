@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "0daf8e0e-7c57-428f-8167-b8f962c3a2ba",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15111&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "cf99f5a9-a87f-417b-9948-a931b6a72a20",
+        "source_sha256": "43a4db84e6a0f7b7d6785fd47b3052a439535fbd47f1831a5f76bd23dc31f8c0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "43a4db84e6a0f7b7d6785fd47b3052a439535fbd47f1831a5f76bd23dc31f8c0",
+    "markdown_sha256": "524c81d44b74723677b32d52cd14e2ac586c67bcba48e2e515dd54b7640eecc5",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Editable expression variables, literal monospace plus/equal signs in input syntax, apostrophe grouping positions and exact curly apostrophe glyphs in the printed sample retained.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    },
+    "source_render_review": {
+        "native_pages": [
+            "4f8bc7d8a4bb9333a9ab0456e5fff70ecc7890e77179795978e49ff691f01e13"
+        ],
+        "render_report_sha256": "d047966fb16bcd60e4462d26945b36db49588a6919db48ac1d5a84bcbabf389a",
+        "combined_preview_sha256": "fcccd9d16771a8b995591144ad1b80e85394c9868a3b7f851bf607ed44d1960e",
+        "prose_and_sample_comparison_sha256": "7e13c5b0ae5904026a201c030d6dbe881799cf58763a9a52621736007502ff98",
+        "all_combined_preview_pages_actually_viewed": 16,
+        "interactive_AI_authorship_and_visual_review_are_separate_costs": true
+    }
+}

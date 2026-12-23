@@ -1,0 +1,118 @@
+{
+    "schema_version": 1,
+    "problem_id": "84ad37c2-2f02-4b15-acbc-ad887c9dcf75",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": "community",
+    "task_mode": null,
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec19d474-b106-4b2c-8472-cd127b793833",
+        "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "aa763e22-6312-5e80-824c-745848259c98",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        562.81
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 11,
+                    "box": [
+                        0.0,
+                        288.21,
+                        595.2760009765625,
+                        841.8900146484375
+                    ]
+                },
+                {
+                    "page": 12,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        574.99
+                    ]
+                }
+            ],
+            "heading": "Problem J: Uncrossed Knight’s Tour"
+        }
+    },
+    "pdf_sha256": "780f6897bb2d86cb968720597fdf86d48e1fd370b73eddb9a8134cb0542bed54",
+    "markdown_sha256": "c0d5318398031fd6610db282e1b88c43fc274cc580ed0a92031d73ed61d12536",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d8686be51590f8ba0e89bc239014d5a4ce0644425c395a1ea0c48eb8ac86a7d2.svg",
+            "sha256": "d8686be51590f8ba0e89bc239014d5a4ce0644425c395a1ea0c48eb8ac86a7d2",
+            "source_url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+            "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+            "locator": {
+                "page": 12,
+                "box": [
+                    184.3204803466797,
+                    288.618408203125,
+                    410.955078125,
+                    368.1000061035156
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete original uncrossed knight tour bitmap with all chessboard shading, black visited-square points and connecting tour segments; native horizontal placement and rotation retained.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0de26d03f6ba65a88b29eaecaec7da86f7d5cc26af59399dc9ed8e4eb3bc00e5.svg",
+            "sha256": "0de26d03f6ba65a88b29eaecaec7da86f7d5cc26af59399dc9ed8e4eb3bc00e5",
+            "source_url": "https://icpc.global/worldfinals/problems/2018-ICPC-World-Finals/finals2018solutions.pdf",
+            "source_sha256": "56cae2bb6a6bd7e1cce3cf0c762bbdd16867226f04468273c640a254f42d5f48",
+            "locator": {
+                "page": 12,
+                "box": [
+                    71.505859375,
+                    501.20281982421875,
+                    523.765869140625,
+                    533.791015625
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete original uncrossed knight tour bitmap with all chessboard shading, black visited-square points and connecting tour segments; native horizontal placement and rotation retained.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All 13 native source pages were actually read, with four magnified detail crops. All 18 current rendered Markdown tiles were actually read and compared, covering 377 math expressions and all five native asset placements. Original dense math pages 3, 4, 5, 6 and 10 were also reopened during the final comparison. Eleven existing PDF excerpts independently match 32 native regions in glyph/text identity and RGB at three scales, with geometry within 0.001 point; their bytes were not regenerated. Both original bitmap components preserve decoded RGB/alpha and encoded streams, and SVG placements preserve their native rotation. Every task retains the entire shared native title, explicit unofficial disclaimer, authors/contact, summary, statistics and solution-size caveat. Community classification follows the printed disclaimer. The quoted judge solution size, original open-problem claim, all three DP state bullets, 13!! and state count, canonicalization, four/seven transition options, both empty states, full cycle/precomputation reasoning, and both complete original rotated tour images remain. Native PDF pagination remains in the PDFs. Markdown typography is not PDF pixel identity. Source fidelity does not certify algorithm correctness. Existing statements, PDF payloads and root task-mode metadata stay unchanged.",
+    "native_presentation_review": {
+        "original_physical_source_pages": [
+            1,
+            11,
+            12
+        ],
+        "all_original_source_pages_actually_visually_read": true,
+        "all_rendered_review_tiles_actually_visually_compared": true,
+        "reviewed_math_expressions": 23,
+        "native_image_placements": 2,
+        "native_inline_glyphs": 0,
+        "source_wording_math_credits_and_inconsistencies_preserved": true,
+        "derived_PDFs_separately_actually_visually_reviewed": false,
+        "independent_algorithm_correctness_certification": false
+    }
+}

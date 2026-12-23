@@ -1,0 +1,73 @@
+{
+    "schema_version": 1,
+    "problem_id": "2b1b89fd-ce2a-4c02-a7be-db0210a2b375",
+    "role": "editorial",
+    "status": "ready",
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-tutorials.pdf",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "source_sha256": "19dae2c8666baa2a8295fa448cb921bb52d0c6a2140ee91b2aeceabc5836289c",
+        "language": "ru",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        54.0,
+                        595.280029296875,
+                        220.623
+                    ]
+                }
+            ],
+            "heading": "Problem A. Accurate Movement"
+        }
+    },
+    "pdf_sha256": "b707e4e93ae60a97771ea49493c5e8d6c17c73a95fc3f88800c9af9c47d9ee88",
+    "markdown_sha256": "fa79dab0b19c3aa5d8d23a7e318aaff90cd01f1821aa5521fe35e0534e2e5cfe",
+    "language": "ru",
+    "task_mode": null,
+    "kind": "official",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. All three initial panels and six move panels with captions/coordinates retained; multiplication symbols, bound 10^7, both samples and the ceiling editorial formula match the selected PDFs. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/accurate-movement/statements/english/tutorial.tex",
+        "member_sha256": "60f0630b2943beb8d2aa01ed7b0100e2badee21e1756607687e9014eb9af3b62",
+        "conversion_cache": "conversion-evidence-v1/A-editorial/520187425b62284ce1aa112575d0d7d021dd653d9904973fd8143dd87a6e326a",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [],
+        "math_expression_count": 4,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [],
+        "native_credits": [
+            [
+                "Идея задачи:",
+                "Виталий Аксенов"
+            ],
+            [
+                "Условие:",
+                "Павел Кунявский, Георгий Корнеев"
+            ],
+            [
+                "Проверяющая программа:",
+                "Павел Кунявский"
+            ],
+            [
+                "Тесты:",
+                "Павел Кунявский"
+            ]
+        ],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

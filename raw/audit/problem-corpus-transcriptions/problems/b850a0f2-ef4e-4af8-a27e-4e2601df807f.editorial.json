@@ -1,0 +1,145 @@
+{
+    "schema_version": 1,
+    "problem_id": "b850a0f2-ef4e-4af8-a27e-4e2601df807f",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "8310e10d-19e8-4d4d-85b8-ae92271a0650",
+        "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "d4bd0297-2a90-57be-ab0a-5d3ab332a3d2",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        482.65
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 8,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        50
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 8,
+                    "box": [
+                        0.0,
+                        475.93,
+                        595.0,
+                        800.0
+                    ]
+                },
+                {
+                    "page": 8,
+                    "box": [
+                        0,
+                        800,
+                        595.0,
+                        842.0
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        50
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0.0,
+                        50.0,
+                        595.0,
+                        651.85
+                    ]
+                },
+                {
+                    "page": 9,
+                    "box": [
+                        0,
+                        800,
+                        595.0,
+                        842.0
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem J. JS Miniﬁcation"
+        }
+    },
+    "pdf_sha256": "8f18a2f498175f69f1d9cb3ff5509da48562faa8773fca657aec5382a25b310a",
+    "markdown_sha256": "b53ff49f62a6bc4fc26546f5b0a7b4a470f0bb4abf2e341f300d3450425b5f62",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5db6cdc02c88f83530c7116586a03bd3d4116bed9cf6e7e93e26a8d2c5b104ab.png",
+            "sha256": "5db6cdc02c88f83530c7116586a03bd3d4116bed9cf6e7e93e26a8d2c5b104ab",
+            "source_url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+            "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+            "locator": {
+                "page": 1,
+                "box": [
+                    46,
+                    236,
+                    549,
+                    480
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published NEERC 2018 problems summary table, including authors, developers and contest statistics."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dff9ae234f0a031d0a60d597a785d7561d52c89a57c49143d035cf972ef04774.png",
+            "sha256": "dff9ae234f0a031d0a60d597a785d7561d52c89a57c49143d035cf972ef04774",
+            "source_url": "https://nerc.itmo.ru/archive/2018/neerc-2018-analysis.pdf",
+            "source_sha256": "a28a99f02a475798746786744c6fee3397c093213991c0002cc07d61957de472",
+            "locator": {
+                "page": 8,
+                "box": [
+                    45,
+                    536.77,
+                    550,
+                    800
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Published contest charts and statistics for JS Minification, part 1 of 1."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Visually reviewed the complete source booklet and the full selected task content. Preserved publication/summary context, authors and test developers, task heading, statistics and charts, all algorithm prose, mathematical formulas, lists, and source page numbers. Charts and the shared summary table are exact source-region PNG renders with pinned physical page/bounds and hashes. Checked summation limits, fractions, exponents, subscripts, primes, logical quantifiers and negation bars against the rendered pages. Retained apparent source errors and inconsistencies as printed. Joined line/page-wrap hyphenation and listed printed page footers at the end. Normalized prose/math identifiers and numbers match the PDF text after font-encoding/read-order projection; operator counts also match."
+}

@@ -1,0 +1,209 @@
+{
+    "schema_version": 1,
+    "problem_id": "f04d3ca6-94d4-4485-8916-55c742ff3f79",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10465&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "88eaee24-01f5-46a3-9814-b4db3dd7c185",
+        "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e60a05c4-6eb7-536d-a06f-c33c08751579",
+        "locator": null
+    },
+    "markdown_sha256": "ccce24ca983f917d3a633ecb8c7b1310e02ad00448f2d9938891a8f47e50c007",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f4186103bbbcdfdff1dfc2ebf2a5000886d9f7544cdbcf920ed344d2a7062558.png",
+            "sha256": "f4186103bbbcdfdff1dfc2ebf2a5000886d9f7544cdbcf920ed344d2a7062558",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    82,
+                    18,
+                    530,
+                    73
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original 2011 World Finals ACM International Collegiate Programming Contest header, IBM event sponsor and Orlando ICPC 2011 logos"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/594957e218fca19ff3f6201490e594e67b2a0fbdcd6f9a2b88c3587ade7b7305.png",
+            "sha256": "594957e218fca19ff3f6201490e594e67b2a0fbdcd6f9a2b88c3587ade7b7305",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    110.11199951171875,
+                    233.11599731445312,
+                    154.11199951171875,
+                    313.1159973144531
+                ],
+                "archive_member": null,
+                "xref": 11
+            },
+            "alt": "Original hieroglyph in the six-symbol lookup figure, retaining its native pixels and separate transparency mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fdf85d88b958cd1810054b939d085082621e2cce0b630b3f7efa16165eed7a71.png",
+            "sha256": "fdf85d88b958cd1810054b939d085082621e2cce0b630b3f7efa16165eed7a71",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    166.06700134277344,
+                    255.5159912109375,
+                    239.08108520507812,
+                    313.1159973144531
+                ],
+                "archive_member": null,
+                "xref": 12
+            },
+            "alt": "Original hieroglyph in the six-symbol lookup figure, retaining its native pixels and separate transparency mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fbae113a89d8cbf7f0bf4917cfd145dda3998bddf926f49e22444f282a42c5ed.png",
+            "sha256": "fbae113a89d8cbf7f0bf4917cfd145dda3998bddf926f49e22444f282a42c5ed",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    251.03599548339844,
+                    215.763916015625,
+                    303.7684020996094,
+                    313.1159973144531
+                ],
+                "archive_member": null,
+                "xref": 13
+            },
+            "alt": "Original hieroglyph in the six-symbol lookup figure, retaining its native pixels and separate transparency mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1e5d1a1a14b50c0642be884e7813ebd53a7566436a9c528f78d2bff056446f61.png",
+            "sha256": "1e5d1a1a14b50c0642be884e7813ebd53a7566436a9c528f78d2bff056446f61",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    315.7239990234375,
+                    228.74415588378906,
+                    380.62542724609375,
+                    313.1159973144531
+                ],
+                "archive_member": null,
+                "xref": 14
+            },
+            "alt": "Original hieroglyph in the six-symbol lookup figure, retaining its native pixels and separate transparency mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/091a9e63ccadf0e8f39e010680131e200240d8ade424287d166a9d3c610744e1.png",
+            "sha256": "091a9e63ccadf0e8f39e010680131e200240d8ade424287d166a9d3c610744e1",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    392.58099365234375,
+                    218.1976776123047,
+                    433.14434814453125,
+                    313.1159973144531
+                ],
+                "archive_member": null,
+                "xref": 15
+            },
+            "alt": "Original hieroglyph in the six-symbol lookup figure, retaining its native pixels and separate transparency mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/81447414d7915cb0f4ca44597dc2be844fb7aa3ccd733a9f50af2583eae0cff9.png",
+            "sha256": "81447414d7915cb0f4ca44597dc2be844fb7aa3ccd733a9f50af2583eae0cff9",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    445.0989990234375,
+                    256.3272705078125,
+                    501.8877258300781,
+                    313.1159973144531
+                ],
+                "archive_member": null,
+                "xref": 16
+            },
+            "alt": "Original hieroglyph in the six-symbol lookup figure, retaining its native pixels and separate transparency mask",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2c8e2054f326dabfeee42975d4bf3bdd5853c6aba2871206b61008551a4dbb6c.png",
+            "sha256": "2c8e2054f326dabfeee42975d4bf3bdd5853c6aba2871206b61008551a4dbb6c",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 2,
+                "box": [
+                    151.5,
+                    298.4639892578125,
+                    226.5,
+                    373.4639892578125
+                ],
+                "archive_member": null,
+                "xref": 40
+            },
+            "alt": "Original complete Ancient Messages illustration, including all labels",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2148cec3901af3bb96614a682a2e8225b52f9bbcf154b90894b212067a25fc7e.png",
+            "sha256": "2148cec3901af3bb96614a682a2e8225b52f9bbcf154b90894b212067a25fc7e",
+            "source_url": "https://qoj.ac/download.php?id=10465&type=statement",
+            "source_sha256": "2b3e8b39fd6f4be2302158ea6c1c675e1cab1fdc81ac2424c9df5fbb5ba24ebf",
+            "locator": {
+                "page": 2,
+                "box": [
+                    383.9590148925781,
+                    260.9639892578125,
+                    497.9590148925781,
+                    373.4639892578125
+                ],
+                "archive_member": null,
+                "xref": 41
+            },
+            "alt": "Original complete Ancient Messages illustration, including all labels",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and current browser pages compared. The original 2011 World Finals publication header, problem letter, published English title and code, full body wording, mathematical bounds/indices, input/output rules, sample whitespace, figures and publication footers remain retained. All native nonspace glyphs are independently accounted once in editable text; source emphasis, mathematical italics and script offsets are checked. Computer Modern PDF text-layer errors are explicitly corrected to the printed symbols (56 less-or-equal signs, 9 multiplication signs and 8 right arrows across this batch), with glyph traces proving no mathematical symbols are lost as whitespace. All native image color/gray and separate alpha samples, compressed streams and source bounds remain retained; source vector graphics are checked separately. Catalog titles, including Korean and typographic-ligature variants, are preserved; the original English publication is identified by its problem letter/code/footer and exact catalog judge/download ID bindings. All six hieroglyph bitmaps retain their original pixels and separate transparency masks. The six labels and seventeen original lookup-grid rules are editable and retain their source geometry. The printed legend Akeht and output name Akhet differ in the original and both spellings are copied as printed. The topology footnote and its marker/rule remain complete. The statement intentionally abbreviates its samples: all four literal omission markers and the explanation of omitted lines are preserved; no missing sample lines are invented."
+}

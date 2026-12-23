@@ -1,0 +1,84 @@
+{
+    "schema_version": 1,
+    "problem_id": "8d0c9a47-0e4b-4592-98de-9a2cd866de97",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "027ef64d-4bc4-45eb-a0af-4d7cebe6aaba",
+        "source_sha256": "38a3b00d49decf2a08f25849524b274c4ee8af30b99f0969e17864bf7d306de4",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "60f6388a-665f-5ec2-b2e1-b4418ee93057",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0,
+                        0,
+                        595.2760009765625,
+                        402.02
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0.0,
+                        585.58,
+                        595.2760009765625,
+                        750.0
+                    ]
+                },
+                {
+                    "page": 5,
+                    "box": [
+                        0,
+                        750,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        209.44
+                    ]
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        750,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem H: Score Values"
+        }
+    },
+    "pdf_sha256": "ec680c9a843131c08c8d642ca0d665de59c716a38ae67384beecf23d72f972f6",
+    "markdown_sha256": "8856ba514edefe4b6f3ac9f412ee44bc903993efe579bb34dbfb7b3e7a0501dc",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Visually reviewed all source booklet pages 1–8 and the complete content selected for this task. Retained the full publication/disclaimer block, authors, congratulations, note about solution sizes, task heading, all published statistics, prose, numbered/bulleted lists, formulas, and apparent source errors. Checked fractions, powers, subscripts, inequalities and complexity bounds against the rendered pages. Joined line/page-wrap hyphenation; printed page numbers are retained in order at the end of the task body. The source declares itself unofficial, so the kind is community. There are no standalone figures in this booklet. Normalized prose, mathematical identifiers and numbers match the PDF text exactly; mathematical operator counts also match."
+}

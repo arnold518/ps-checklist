@@ -1,0 +1,110 @@
+{
+    "schema_version": 1,
+    "problem_id": "0ca57b6b-1d82-4490-a293-108cfab75537",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "pdf_sha256": "4cd6ddb3e3b56298c9baf4d087324630ae1befa0b1516a5780fbf33e8bd74640",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16969&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0305d9dc-45ca-4f9b-90d5-48d77efecc13",
+        "source_sha256": "4cd6ddb3e3b56298c9baf4d087324630ae1befa0b1516a5780fbf33e8bd74640",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "437c7567-327b-590c-ae5c-60a7db2e5994",
+        "locator": null
+    },
+    "markdown_sha256": "f56c6c0f576c805805ec7fea6b555a61d6742171b1451faa6ae319b012ee5bec",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a.jpeg",
+            "sha256": "fa87b9c0201d80e6f95b58eabce1ab30da41eb889b353c2cae77d7a4512fd74a",
+            "source_url": "https://qoj.ac/download.php?id=16969&type=statement",
+            "source_sha256": "4cd6ddb3e3b56298c9baf4d087324630ae1befa0b1516a5780fbf33e8bd74640",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    35.99996566772461,
+                    523.3599853515625,
+                    60.5999755859375
+                ],
+                "archive_member": null,
+                "xref": 5
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 1",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323.jpeg",
+            "sha256": "cf91a928167b59bcb32a15dbff652be983c1d70a98418b29e7778cfe71f98323",
+            "source_url": "https://qoj.ac/download.php?id=16969&type=statement",
+            "source_sha256": "4cd6ddb3e3b56298c9baf4d087324630ae1befa0b1516a5780fbf33e8bd74640",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    60.60002517700195,
+                    523.3599853515625,
+                    85.1400146484375
+                ],
+                "archive_member": null,
+                "xref": 6
+            },
+            "alt": "Original 2009 World Finals Stockholm publication header, tile 2",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7f8c80f30166aa35dbeaeac79c023eb2e6cb45093d9cb16fef76480024e3b6b8.png",
+            "sha256": "7f8c80f30166aa35dbeaeac79c023eb2e6cb45093d9cb16fef76480024e3b6b8",
+            "source_url": "https://qoj.ac/download.php?id=16969&type=statement",
+            "source_sha256": "4cd6ddb3e3b56298c9baf4d087324630ae1befa0b1516a5780fbf33e8bd74640",
+            "locator": {
+                "page": 1,
+                "box": [
+                    103.04000091552734,
+                    401.8399658203125,
+                    492.81500244140625,
+                    604.4199829101562
+                ],
+                "archive_member": null,
+                "xref": 12
+            },
+            "alt": "Original complete Fare and Balanced illustration, including all labels",
+            "image_copy_version": 2
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b0131306c116c7ec6aa6460dbc74cb1860fbd906b6fe4fb212ea493e40559ee8.png",
+            "sha256": "b0131306c116c7ec6aa6460dbc74cb1860fbd906b6fe4fb212ea493e40559ee8",
+            "source_url": "https://qoj.ac/download.php?id=16969&type=statement",
+            "source_sha256": "4cd6ddb3e3b56298c9baf4d087324630ae1befa0b1516a5780fbf33e8bd74640",
+            "locator": {
+                "page": 1,
+                "box": [
+                    103.68000030517578,
+                    603.780029296875,
+                    491.6999816894531,
+                    604.260009765625
+                ],
+                "archive_member": null,
+                "xref": 13
+            },
+            "alt": "Original complete Fare and Balanced illustration, including all labels",
+            "image_copy_version": 2
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete native source and browser pages reviewed. All body wording, publication header tiles, titles, input filenames, mathematical bounds/indices, explanations, native illustrations and captions, paired samples and literal whitespace retained. Every nonspace glyph is independently covered once, either in editable text or in the complete composite circuit figure. Font emphasis and all 46 native script positions are checked. Original link annotations remain recorded and back-reference the exact retained source PDF pages. All original encoded image components and compressed streams remain retained. The original image has a separate alpha mask: every unassociated color and alpha sample is retained, with its overlapping thin bitmap and original white backdrop. The printed sample heading omits the word the and is copied as printed."
+}

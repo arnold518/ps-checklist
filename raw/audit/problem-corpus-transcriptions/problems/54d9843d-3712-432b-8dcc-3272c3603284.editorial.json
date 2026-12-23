@@ -1,0 +1,102 @@
+{
+    "schema_version": 1,
+    "problem_id": "54d9843d-3712-432b-8dcc-3272c3603284",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "official",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "80cd7a51-ae24-411d-824a-d66dc9839b83",
+        "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "e74ce028-76d9-5101-b1c9-3ae59bf7b909",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 18,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ]
+                },
+                {
+                    "page": 19,
+                    "box": [
+                        0.0,
+                        0.0,
+                        453.5429992675781,
+                        255.1179962158203
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "B: Badge Relay"
+        }
+    },
+    "pdf_sha256": "a6e8827d8c747f3f66ebcfeeea162af374698f4b2f32c7343e03b3557f26fad6",
+    "markdown_sha256": "06b7f5f5f6a43ded42c26cf9dc2f0d1628a791745c92bedafcfbe29aa3981420",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "review_notes": "Visually compared the common cover (physical page 1), all task frames [18], and all closing credits (physical page 19). Preserved repeated slide headings, proposer and setter names, header graphics, wording, emphasis, constraints, formulas, tips, diagrams, and printed pagination. All excerpt regions retain source order, and the shared first and last pages are explicitly context. The official organizer page https://icpckorea.org/archives/3431/ links https://static.icpckorea.net/2025/regional/writeups.pdf; its bytes match the archived source SHA-256. The header bar plots are retained without assigning them an interpretation not supplied on the slide.",
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3197692f759ec502d13ed0cfc38f12de6412d9bf8e744c99816b62ee14ef882c.png",
+            "sha256": "3197692f759ec502d13ed0cfc38f12de6412d9bf8e744c99816b62ee14ef882c",
+            "source_url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+            "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    340,
+                    174,
+                    440,
+                    246
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Asia Seoul logo and icpc.foundation label."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/82e4bbb9d151a52e5226a52f2b849ed9212f82a36791970c4ad226030917b267.png",
+            "sha256": "82e4bbb9d151a52e5226a52f2b849ed9212f82a36791970c4ad226030917b267",
+            "source_url": "https://qoj.ac/download.php?id=2673&r=1&type=attachments",
+            "source_sha256": "f3be73a0857a2dafd395ab09803061848124e94d47b93a6a8dbda0353bb2304f",
+            "locator": {
+                "page": 18,
+                "box": [
+                    210.71786499023438,
+                    12.167078018188477,
+                    427.6444091796875,
+                    50.07099151611328
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Colored bars and baseline in the source slide header."
+        }
+    ],
+    "issues": []
+}

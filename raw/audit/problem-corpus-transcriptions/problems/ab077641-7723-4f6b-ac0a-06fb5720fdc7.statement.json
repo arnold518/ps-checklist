@@ -1,0 +1,65 @@
+{
+    "schema_version": 1,
+    "problem_id": "ab077641-7723-4f6b-ac0a-06fb5720fdc7",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15101&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "778e829c-caf2-4f4d-ad46-9dbee44d3f21",
+        "source_sha256": "c2688fa53d2672f9fb3d00d0d88aeabe290e850984bd24f8e2aed4f256015887",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "c2688fa53d2672f9fb3d00d0d88aeabe290e850984bd24f8e2aed4f256015887",
+    "markdown_sha256": "695d9a1150afb4d21105d28d6b4f510e676a04cfcf0f238edbf564d53e211297",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/570d65edc642c6236e2000c60aafafaf605a05bce55c03e84caf7f7c6ba886aa.svg",
+            "sha256": "570d65edc642c6236e2000c60aafafaf605a05bce55c03e84caf7f7c6ba886aa",
+            "source_url": "https://qoj.ac/download.php?id=15101&type=statement",
+            "source_sha256": "c2688fa53d2672f9fb3d00d0d88aeabe290e850984bd24f8e2aed4f256015887",
+            "locator": {
+                "page": 2,
+                "box": [
+                    94,
+                    336,
+                    495,
+                    545
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The second optics example: material boundaries, red solid and blue dashed laser trajectories, and all three height labels",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Both source pages reviewed. Editable refraction formula, ell/angle variables, id and ang, arcseconds, error tolerance and both complete samples match. Full native vector artwork retains dots, boundaries, arrowheads, red solid and blue dashed paths and three height labels. No booklet substitution.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    },
+    "source_render_review": {
+        "native_pages": [
+            "f0ba6c30b5e4b819605fa5f3e2ee0c325830f23951fa2770570c7ee129eefaec",
+            "2ed1502fc60ce6e83576456b461d01d1aa8dc028e7a0e880e2cb82acfaf324be"
+        ],
+        "render_report_sha256": "d047966fb16bcd60e4462d26945b36db49588a6919db48ac1d5a84bcbabf389a",
+        "combined_preview_sha256": "fcccd9d16771a8b995591144ad1b80e85394c9868a3b7f851bf607ed44d1960e",
+        "prose_and_sample_comparison_sha256": "7e13c5b0ae5904026a201c030d6dbe881799cf58763a9a52621736007502ff98",
+        "all_combined_preview_pages_actually_viewed": 16,
+        "interactive_AI_authorship_and_visual_review_are_separate_costs": true
+    }
+}

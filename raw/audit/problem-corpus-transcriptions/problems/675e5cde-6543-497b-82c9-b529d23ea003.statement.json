@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "675e5cde-6543-497b-82c9-b529d23ea003",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15107&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d6c7686c-1c9c-4f0c-a304-692f7c5ca29f",
+        "source_sha256": "2b3e281f5e3975ea8bf2f665d75a967d4d94e8e25f93be092e83fdc3f51a20e6",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "553b6f81-9bc2-5fcc-916e-690e0c519ab7",
+        "locator": null
+    },
+    "pdf_sha256": "2b3e281f5e3975ea8bf2f665d75a967d4d94e8e25f93be092e83fdc3f51a20e6",
+    "markdown_sha256": "cc65d19f39383df7aef7ec0bd1e3c467efc4535a4f17569f18ba5502f8805b68",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [],
+    "review_notes": "Base-b notation, minimum-largest objective, CD3 with subscript16, both samples and route-list note reviewed.",
+    "transcription_method": {
+        "kind": "interactive-AI-transcription-from-pinned-PDF",
+        "source_capture_sha256": "70dffed380d7db6bd9ab47f8615d207dc1b8b6038c83f8a19ab4149cf9c68378",
+        "pipeline_model_call_count_does_not_measure_interactive_AI_authorship": true
+    },
+    "source_render_review": {
+        "native_pages": [
+            "05cd8ff6f25363168a6db02c426c021b76a59e3275238f8cf93c31fdb4b30df7"
+        ],
+        "render_report_sha256": "d047966fb16bcd60e4462d26945b36db49588a6919db48ac1d5a84bcbabf389a",
+        "combined_preview_sha256": "fcccd9d16771a8b995591144ad1b80e85394c9868a3b7f851bf607ed44d1960e",
+        "prose_and_sample_comparison_sha256": "7e13c5b0ae5904026a201c030d6dbe881799cf58763a9a52621736007502ff98",
+        "all_combined_preview_pages_actually_viewed": 16,
+        "interactive_AI_authorship_and_visual_review_are_separate_costs": true
+    }
+}

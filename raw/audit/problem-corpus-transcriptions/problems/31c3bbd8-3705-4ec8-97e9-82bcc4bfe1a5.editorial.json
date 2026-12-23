@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "problem_id": "31c3bbd8-3705-4ec8-97e9-82bcc4bfe1a5",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "kind": null,
+    "task_mode": null,
+    "source": {
+        "url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "af8d0a72-dc0f-4258-959e-7f0484f12242",
+        "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "668aa3e2-5396-507f-9bc2-9a0bec3c29f2",
+        "locator": {
+            "archive_member": "gloves-sol-en.pdf"
+        }
+    },
+    "pdf_sha256": "b6d5784fa73f7d359ebbdca85c40399180ac491deeba1b7e18581325c88baf97",
+    "markdown_sha256": "b30c334d807c1ced082d920035ebc4f15714f72dfa36a578e2f31c29561e5b05",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5005dbed55c07836c6a4510a7a703928d98ff7b4d9ed034aa6fd562fa2479a55.svg",
+            "sha256": "5005dbed55c07836c6a4510a7a703928d98ff7b4d9ed034aa6fd562fa2479a55",
+            "source_url": "https://boi.cses.fi/files/boi2008_solutions.zip",
+            "source_sha256": "16544678aa6fe8a28fdaf43af0ce0ef3f7b62683703d49c3c902504e02e175eb",
+            "locator": {
+                "page": 2,
+                "box": [
+                    194,
+                    444,
+                    381,
+                    637
+                ],
+                "archive_member": "gloves-sol-en.pdf",
+                "xref": null
+            },
+            "alt": "Original shaded staircase with its A/B axes, arrows, dotted grid, boundary and large S label.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "source_links": [],
+    "review_notes": "The complete original source PDF and full rendered native Markdown have been actually compared. All5initialrendered tiles/200math compared; native pages1/2/3/4/6 reopened. Equations1-7/full proof/cases/quantifiers/Re^2/sum-of-rectangles/native staircase, labelled pseudocode1/1a/1b/2-5/all slower and incorrect methods/complexities/23tests/full statistics/performance/limits/changes/remarks retained. Literal underscores and italic variable style match native. Editorial64MB/10^9 stays distinct from statement32MB/10^8. Source Markdown already contains all required bold program-name spans; the preview CSS-only correction has now restored that existing source emphasis and all changed regions have been actually reviewed. All source wording, mathematics, literal whitespace, source versions, styles, diagrams, tables, limits and credits are preserved. All17exampleblocks match native characters/spaces/line breaks/order. All15native source/browser asset comparisons were actually viewed; native vectors and clipping, four original JPEG payloads, original Flate image stream and both ICC profiles are retained. The same-browser preview CSS correction restores36native-bold-code spans in7roles; all other screenshot pixels are identical, and every changed snippet was actually viewed. Ready source review is pinned in ready-transcription-source-review-v1.json, with native source-reading, literal, asset, full-role and corrected-style evidence. No source algorithm, printed error or statement/editorial version difference was corrected. Source fidelity is not independent algorithm correctness certification. Root metadata/taskmode, source selectors, contest materials and all PDF bytes are preserved."
+}

@@ -1,0 +1,99 @@
+{
+    "schema_version": 1,
+    "problem_id": "a8cc2c7c-f013-4ad5-bc50-607595a51fed",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17157&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4c582031-d324-4108-b1fb-9f6e07b4933b",
+        "source_sha256": "c5463e183552aa60bc68da509bae1d8ead05f6809bc25ec9a1efc1bbb17b19c4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "87fbe19e-4da0-5cde-b165-07f125239c9f",
+        "locator": null
+    },
+    "pdf_sha256": "c5463e183552aa60bc68da509bae1d8ead05f6809bc25ec9a1efc1bbb17b19c4",
+    "markdown_sha256": "f709e8613d02d93aeccbc4af2b48802b810be2ea43f4803dfada90a1132b7c5d",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c491bde7a73b38e3c468ea762c9491890fb0e0a84d735eeb5cdd6b84ad838ec6.svg",
+            "sha256": "c491bde7a73b38e3c468ea762c9491890fb0e0a84d735eeb5cdd6b84ad838ec6",
+            "source_url": "https://qoj.ac/download.php?id=17157&type=statement",
+            "source_sha256": "c5463e183552aa60bc68da509bae1d8ead05f6809bc25ec9a1efc1bbb17b19c4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    29,
+                    565,
+                    100
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "ICPC Foundation, EUC2026 Warsaw and host institution logos",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b00e59debf25e18bd59529945d005a0fbd6c9ba7a39614123e50f4bc07f228d7.svg",
+            "sha256": "b00e59debf25e18bd59529945d005a0fbd6c9ba7a39614123e50f4bc07f228d7",
+            "source_url": "https://qoj.ac/download.php?id=17157&type=statement",
+            "source_sha256": "c5463e183552aa60bc68da509bae1d8ead05f6809bc25ec9a1efc1bbb17b19c4",
+            "locator": {
+                "page": 2,
+                "box": [
+                    74,
+                    533,
+                    485,
+                    724
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete plank cutting diagram, measurement scale, colored pieces, arrow and all four wall widths",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/254cbf8931fc34904b8cf9e02cfdc4f8ba296695265c9e78de7073f7c932eace.svg",
+            "sha256": "254cbf8931fc34904b8cf9e02cfdc4f8ba296695265c9e78de7073f7c932eace",
+            "source_url": "https://qoj.ac/download.php?id=17157&type=statement",
+            "source_sha256": "c5463e183552aa60bc68da509bae1d8ead05f6809bc25ec9a1efc1bbb17b19c4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    30,
+                    753,
+                    565,
+                    815
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete native ICPC sponsor credits and logos",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Plank constraints, real lengths, error inequality, all three vertically stacked samples, two construction bullets and complete cutting/measurement/wall diagram checked. All selected native pages and combined preview pages inspected. Original EUC2026 header/date, printed limits, host artwork and sponsor credits retained; repeated identical artwork appears once.",
+    "source_render_review": {
+        "render_report_sha256": "ede97f6f259406a8714e4931b657714bdf9db135f4bd30c82a8b20382757ca9c",
+        "comparison_sha256": "2fdc563ae591ff02f8b49f2c353bea3f61b59e23085d48061e9991807e1e9901",
+        "native_source_pages": [
+            "b33685487f1c9c5cb1405c1d7d9093c225f922c3ae5c1022ff75970d4c90eb12",
+            "251485486584a7fa48554beb71a0289223947c2830c0bb0cd0191c290b891945"
+        ],
+        "source_selection_changed": false,
+        "interactive_AI_authorship_and_review_use_tokens": true
+    }
+}

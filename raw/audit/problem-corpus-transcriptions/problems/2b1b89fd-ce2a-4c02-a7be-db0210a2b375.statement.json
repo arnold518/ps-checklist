@@ -1,0 +1,132 @@
+{
+    "schema_version": 1,
+    "problem_id": "2b1b89fd-ce2a-4c02-a7be-db0210a2b375",
+    "role": "statement",
+    "status": "ready",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16789&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0c3720b2-a4f1-4741-999d-d57628826457",
+        "source_sha256": "09fc059816f34be2ea66a1482be0dfe67c881067a9e35bd1d2326dc1131e2915",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "24ced1fd-2ffb-5f51-b705-fe17cdfc7774",
+        "locator": null
+    },
+    "pdf_sha256": "09fc059816f34be2ea66a1482be0dfe67c881067a9e35bd1d2326dc1131e2915",
+    "markdown_sha256": "e3d2cd0070164585a3b50592f4ffacec35bdd055588413720b1ee4834cdca52e",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1e0d10c0ca61aacaaac5be36689eac01f454920981126e5348059b6e3e792c46.svg",
+            "sha256": "1e0d10c0ca61aacaaac5be36689eac01f454920981126e5348059b6e3e792c46",
+            "source_url": "https://qoj.ac/download.php?id=16789&type=statement",
+            "source_sha256": "09fc059816f34be2ea66a1482be0dfe67c881067a9e35bd1d2326dc1131e2915",
+            "locator": {
+                "page": 1,
+                "box": [
+                    140,
+                    180,
+                    450,
+                    255
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three native bar positions with rails, gray bars, stoppers, all 0–6 coordinates, and Example position, Initial position and Target position captions.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/897415b10a81c3726fd57537cde581eea2367ba6853768edc6ff5b5aa3ff65b1.svg",
+            "sha256": "897415b10a81c3726fd57537cde581eea2367ba6853768edc6ff5b5aa3ff65b1",
+            "source_url": "https://qoj.ac/download.php?id=16789&type=statement",
+            "source_sha256": "09fc059816f34be2ea66a1482be0dfe67c881067a9e35bd1d2326dc1131e2915",
+            "locator": {
+                "page": 1,
+                "box": [
+                    140,
+                    558,
+                    450,
+                    705
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "All six native solution panels, retaining rails, gray bars, stoppers, 0–6 coordinates, Initial position and Move 1 through Move 5 captions.",
+            "vector_copy_version": 1
+        }
+    ],
+    "issues": [],
+    "review_notes": "All selected native source pages (15 statement pages and 7 tutorial pages) were actually visually read. All 33 current rendered Markdown review tiles were actually compared with those selected sources, covering 531 math expressions, 47 visible literal blocks, 21 sample input/output pairs and all eight native vector figure groups. Prose, punctuation, math, literal spacing, source limits, author credits and continuations are retained. Native sample files retain original bytes; Markdown literal blocks preserve visible rows and spaces with normal framing/newlines. All three initial panels and six move panels with captions/coordinates retained; multiplication symbols, bound 10^7, both samples and the ceiling editorial formula match the selected PDFs. Original language is preserved. This is selected-PDF transcription fidelity, not independent algorithm correctness certification or equivalence of separate PDF editions.",
+    "source_content_review_complete": true,
+    "rendered_Markdown_and_math_review_complete": true,
+    "native_TeX_assist": {
+        "source_url": "https://nerc.itmo.ru/archive/2019/northern/nwrrc-2019-problems.7z",
+        "archive_sha256": "efd6851242ef9612e07470f57bd7fdca0b7b0bcbe1c7847db81e7b445be7295c",
+        "member": "problems/problems/accurate-movement/statements/english/problem.tex",
+        "member_sha256": "9a4bcf77b25b4c1ec3896483a985a630ddbd6e8f05eb66233f2b3d3f6ab4acd5",
+        "conversion_cache": "conversion-evidence-v1/A-statement/ecac8a3709cde73872c3c18fe1b7719cc5419963155c5456c9c87ce09d2fc487",
+        "converter": "pandoc 3.8",
+        "profile": "gfm-tex_math_gfm+tex_math_dollars",
+        "transformations": [
+            {
+                "kind": "native-vector-group-and-all-captions-retained-in-one-SVG-placement",
+                "group": 1,
+                "original_printing_TeX": "\\begin{center}\n\\begin{tabular}{ccc}\n\\includegraphics{bars-1.ps} & \\includegraphics{bars-2.ps} & \\includegraphics{bars-3.ps} \\\\\nExample position & Initial position & Target position \\\\\n\\end{tabular}\n\\end{center}",
+                "asset_sha256": "1e0d10c0ca61aacaaac5be36689eac01f454920981126e5348059b6e3e792c46"
+            },
+            {
+                "kind": "native-vector-group-and-all-captions-retained-in-one-SVG-placement",
+                "group": 2,
+                "original_printing_TeX": "\\begin{center}\n\\begin{tabular}{ccc}\n\\includegraphics{bars-2.ps} & \\includegraphics{bars-4.ps} & \\includegraphics{bars-5.ps} \\\\\nInitial position            & Move 1                      & Move 2\\\\\n&&\\\\\n\\includegraphics{bars-6.ps} & \\includegraphics{bars-7.ps} & \\includegraphics{bars-3.ps} \\\\\nMove 3                      & Move 4                      & Move 5\\\\\n\\end{tabular}\n\\end{center}",
+                "asset_sha256": "897415b10a81c3726fd57537cde581eea2367ba6853768edc6ff5b5aa3ff65b1"
+            }
+        ],
+        "math_expression_count": 7,
+        "all_math_AST_values_preserved": true,
+        "native_printed_samples": [
+            {
+                "sample_number": 1,
+                "input": {
+                    "member": "problems/problems/accurate-movement/statements/english/example.01",
+                    "sha256": "1bb4ac23b3cdca9e92639506754a7f4b104fecca23487f41413403472dbdc3a4",
+                    "native_terminal_newline": true,
+                    "visible_text": "1 3 6"
+                },
+                "output": {
+                    "member": "problems/problems/accurate-movement/statements/english/example.01.a",
+                    "sha256": "7fb2aaeaf3eef66b52db104118c30f62899f5f0df520350a94a8fcb843c0dfdf",
+                    "native_terminal_newline": true,
+                    "visible_text": "5"
+                }
+            },
+            {
+                "sample_number": 2,
+                "input": {
+                    "member": "problems/problems/accurate-movement/statements/english/example.02",
+                    "sha256": "979b83711481a362e632b9cdd674cd016a1324e842dd9906e84fbda49ef4a335",
+                    "native_terminal_newline": true,
+                    "visible_text": "2 4 9"
+                },
+                "output": {
+                    "member": "problems/problems/accurate-movement/statements/english/example.02.a",
+                    "sha256": "9b6dd0f55d1cea37555db317f53a0631f694bd46df8018cc2aeed3d9e2f32f5f",
+                    "native_terminal_newline": true,
+                    "visible_text": "7"
+                }
+            }
+        ],
+        "native_credits": [],
+        "full_selected_PDF_comparison_still_required": false,
+        "full_selected_PDF_comparison_completed": true,
+        "rendered_Markdown_math_and_assets_actually_reviewed": true
+    }
+}

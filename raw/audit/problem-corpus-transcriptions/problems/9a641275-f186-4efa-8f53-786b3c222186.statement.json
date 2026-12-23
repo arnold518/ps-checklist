@@ -1,0 +1,100 @@
+{
+    "schema_version": 1,
+    "problem_id": "9a641275-f186-4efa-8f53-786b3c222186",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11790&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "17dfc551-b574-455d-bd16-9b2513c90b65",
+        "source_sha256": "4c5c18ad1b94e6e4c9a58b4518c6b47c95414d8294b2f26cc1407866649c0573",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fdadb5de-9ff7-5b13-8001-67b9b4f9da57",
+        "locator": null
+    },
+    "pdf_sha256": "4c5c18ad1b94e6e4c9a58b4518c6b47c95414d8294b2f26cc1407866649c0573",
+    "markdown_sha256": "fececb48378c47d2c137c7e385a495d1f51f9f13a2a4455bbd7ea578660829e8",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fc15f2a4719fdc56bc555297c3a5599bb46fd087ed9a49454f89f3585a410054.svg",
+            "sha256": "fc15f2a4719fdc56bc555297c3a5599bb46fd087ed9a49454f89f3585a410054",
+            "source_url": "https://qoj.ac/download.php?id=11790&type=statement",
+            "source_sha256": "4c5c18ad1b94e6e4c9a58b4518c6b47c95414d8294b2f26cc1407866649c0573",
+            "locator": {
+                "page": 1,
+                "box": [
+                    103,
+                    244,
+                    182,
+                    323
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The four rotations of an L-shaped block",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa653f856423c06ef5cb70a3e20200b07f853d2d4a2d49603777a368bf796ad0.svg",
+            "sha256": "fa653f856423c06ef5cb70a3e20200b07f853d2d4a2d49603777a368bf796ad0",
+            "source_url": "https://qoj.ac/download.php?id=11790&type=statement",
+            "source_sha256": "4c5c18ad1b94e6e4c9a58b4518c6b47c95414d8294b2f26cc1407866649c0573",
+            "locator": {
+                "page": 1,
+                "box": [
+                    256,
+                    244,
+                    334,
+                    324
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The first final-level example",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a1c4c085a578a55b562b8d7bba00af7af2d49b513bc631327f44d8c765136061.svg",
+            "sha256": "a1c4c085a578a55b562b8d7bba00af7af2d49b513bc631327f44d8c765136061",
+            "source_url": "https://qoj.ac/download.php?id=11790&type=statement",
+            "source_sha256": "4c5c18ad1b94e6e4c9a58b4518c6b47c95414d8294b2f26cc1407866649c0573",
+            "locator": {
+                "page": 1,
+                "box": [
+                    409,
+                    244,
+                    486,
+                    324
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The second final-level example",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "Reviewed the complete selected native PDF pages, deterministic official TeX conversion and all seventeen combined rendered preview pages. Checked all formulas and source styles visually; literal prose and all nineteen input/output sample cases also pass row/token comparison. Eleven explicitly bound native SVG figures pass word/vector/bitmap crop guards and visual review, including all eleven Box nets and full coordinate axes. Preserved source quirks: Hack nine-line listing without a return, percent operators, interactive query formats and limits, Connections singular Example and Laminar Family strikethrough and original F_k notation. Native source archive alone did not establish PDF edition equivalence. Conversion/rendering use no model calls; interactive AI development and review are accounted separately.",
+    "native_source_conversion": {
+        "archive_url": "https://nerc.itmo.ru/archive/2017/neerc-2017-archive.zip",
+        "archive_sha256": "a0e74e8b893bd2dfd48ecbe2268ec78341d5268c03acb0dbdfe034e483b5b98f",
+        "member": "archive/final/final.tex",
+        "member_sha256": "a6c4c610cf0df0a9f0f64e709807aa4f6933820f819cd35eeb0cf7141c8a54ab",
+        "converter_sha256": "fa006ea69d1cdd9a5dc360b0b433c66edd45fa51bbc1ca6529c7455b3eba8d1d",
+        "conversion_receipt": {
+            "path": "native-tex-drafts/F.json",
+            "sha256": "f9406a4236bdf7b46ead36303c01b94a6ea47d63f75e34b176cf0c4b85e0c328"
+        },
+        "wording_comparison_sha256": "7a3ee8f9f76611197e4f2f913112c8ee8c06f705cf765a6f44a37d697ebc287b"
+    }
+}

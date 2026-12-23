@@ -1,0 +1,55 @@
+{
+    "schema_version": 1,
+    "problem_id": "0d7dd29c-0fab-49af-a6ca-6b87957dce35",
+    "role": "statement",
+    "source": {
+        "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+        "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                3,
+                4
+            ],
+            "heading": "Problem C. Cactus Revolution"
+        }
+    },
+    "pdf_sha256": "23974a2b0f417e72881d75f9567696036f0d3515c55f70047211db2f9fef1a47",
+    "markdown_sha256": "47abc41c2c0059c34b913470a3874e303c11db685c06383520566f5d9035b96c",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6ec2decea5fe155219c3e22bd6f021e242af14d624159a1cbcf3941d4586caf8.svg",
+            "sha256": "6ec2decea5fe155219c3e22bd6f021e242af14d624159a1cbcf3941d4586caf8",
+            "source_url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+            "locator": {
+                "page": 3,
+                "box": [
+                    220,
+                    340,
+                    375,
+                    515
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Fifteen numbered caves and the three shaded districts",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All 13 complete-edition native pages and all 14 combined preview pages compared, including all 202 editable formulae, 18 editable sample cases and 8 native vector assets. Native wording and apparent source mistakes retained. A sample remains native vector artwork to preserve every visible space marker. G outer table border crop expanded and rechecked; K legend excludes preceding-line glyph bounds. Initial and corrected receipts retained. Approval is source-bound to this staged alternate edition; it does not change global source selection."
+}

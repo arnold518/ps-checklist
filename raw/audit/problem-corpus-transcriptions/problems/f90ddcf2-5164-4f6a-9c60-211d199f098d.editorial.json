@@ -1,0 +1,178 @@
+{
+    "schema_version": 1,
+    "problem_id": "f90ddcf2-5164-4f6a-9c60-211d199f098d",
+    "role": "editorial",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": "community",
+    "pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+    "source": {
+        "url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e275b721-478c-424d-8de6-f7705a9353db",
+        "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "box": [
+                        0.0,
+                        0.0,
+                        595.2760009765625,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 6,
+                    "box": [
+                        0,
+                        67.17,
+                        595.2760009765625,
+                        525.83
+                    ]
+                }
+            ],
+            "heading": "Problem F: Tilting Tiles",
+            "source_index": "F",
+            "judge_url": "https://codeforces.com/gym/105255/problem/F"
+        }
+    },
+    "markdown_sha256": "b79cfa7ed54c88572d7231a49908fc13a2a2696759f7803a45cf030a1b8efda3",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c6cac225c49131faebca837555f0bd77e9c8151eac67d61c737b88b901d5092d.png",
+            "sha256": "c6cac225c49131faebca837555f0bd77e9c8151eac67d61c737b88b901d5092d",
+            "source_url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+            "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+            "locator": {
+                "page": 1,
+                "box": [
+                    72.0,
+                    413.0724182128906,
+                    270.56146240234375,
+                    558.425048828125
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original problem submission statistics with all problem letters, numeric ticks and AC/WA/TLE/RTE legends"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9efffff5a7195a2ac5da58fd5d73605ff1d64af7cdd0f4d4b0d9ac4596f6680d.png",
+            "sha256": "9efffff5a7195a2ac5da58fd5d73605ff1d64af7cdd0f4d4b0d9ac4596f6680d",
+            "source_url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+            "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+            "locator": {
+                "page": 1,
+                "box": [
+                    324.7130126953125,
+                    415.316162109375,
+                    523.271728515625,
+                    558.425048828125
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original programming-language submission statistics with cpp/other categories, numeric ticks and AC/WA/TLE/RTE legends"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6c1b821fab31ea4ee77db5fa5351583b9037dd4932e64fef8d501f864206276c.png",
+            "sha256": "6c1b821fab31ea4ee77db5fa5351583b9037dd4932e64fef8d501f864206276c",
+            "source_url": "https://icpc.global/worldfinals/problems/2023-ICPC-World-Finals/finals2023solutions.pdf",
+            "source_sha256": "bafed68200c35ce473cca0d4163b805308737383ced78060bd5c01a6395b135b",
+            "locator": {
+                "page": 6,
+                "box": [
+                    314.2250061035156,
+                    83.60884857177734,
+                    517.2996215820312,
+                    174.93304443359375
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Original team activity chart for problem F with every minute tick, accepted/rejected bar, color and AC/WA/TLE/RTE legend"
+        }
+    ],
+    "embedded_fonts": [
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 9,
+            "native_font_name": "NimbusSanL-Regu",
+            "source_font_program_sha256": "d4fbec3e0b5f71c7d1e7ee1df7832a0e59165df75dbe9087899b19e273a06913",
+            "embedded_browser_font_sha256": "36be982c004fd9aa838c1ab75e39fba30e66cca9ed94e06132b004a7011eaee2",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        },
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 15,
+            "native_font_name": "URWPalladioL-Bold",
+            "source_font_program_sha256": "5d868c7797325973847bb171806fdc56cbcaa9eb80f14efba624c827e2767fb7",
+            "embedded_browser_font_sha256": "a14a2183c25c0df48d9f443a082b509eda17f6c7016eba7fa2a5b378d84c2bad",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        },
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 20,
+            "native_font_name": "URWPalladioL-Ital",
+            "source_font_program_sha256": "2004a3889e4919b824c558767ea04299cb5943abb13396ed0e4800983dafcc56",
+            "embedded_browser_font_sha256": "77720dfa7dea4ce57f45e2ca1bfafa505c2b5bf20c844118c3cbd14d95c6acb1",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        },
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 25,
+            "native_font_name": "NimbusMonL-ReguObli",
+            "source_font_program_sha256": "7e83c9f3e94ed7b2a737f6c8aa9dd5df44c771236fbf8811950ed9757920dc76",
+            "embedded_browser_font_sha256": "8efc48ac41bafa2af4fe644b178e8ff3508dceb41163251a36ae43d061891297",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        },
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 30,
+            "native_font_name": "URWPalladioL-Roma",
+            "source_font_program_sha256": "5fffbc391c248683318601c855c683dd3f21794e9ce4d052ae7e4266c34c0cbd",
+            "embedded_browser_font_sha256": "51f5e7c9f123a9353b1abfb602c84626c34334c03da7adc135a0b2b03992930d",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        },
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 96,
+            "native_font_name": "CMSY10",
+            "source_font_program_sha256": "331f22ea0cc0cce23c30199adac517e5ad3301d2fa34f68ad7f0e851cf2b3ac6",
+            "embedded_browser_font_sha256": "d36c80d16affd83962bcf1f25e3d7c8a78982b3be4c350278c8404965ee8676c",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        },
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 101,
+            "native_font_name": "CMR10",
+            "source_font_program_sha256": "16b3fbdf80763f338893e9d86eac858ec5834a4fce21450ad3538a1ddf2798da",
+            "embedded_browser_font_sha256": "d662d29a1deefc9aebb1364fad039c831e2da190733704f1b455de8591ec70f3",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        },
+        {
+            "font_pdf_sha256": "1dcf59d15a5407b63df4eb6677cb6ecd1d05a1dba34d7b103095f160cfc32fe0",
+            "font_xref_in_selected_pdf": 106,
+            "native_font_name": "CMEX10",
+            "source_font_program_sha256": "2a90bd06a3d10c76a978dcbbf524d797751b26e4d0a9c186be07590e31448552",
+            "embedded_browser_font_sha256": "e22dd2b5d6ada2810793cc41d82423868176724312d12f666b06c36b8ba94171",
+            "original_freetype_glyph_order_and_native_outlines_checked": true
+        }
+    ],
+    "issues": [],
+    "review_notes": "Complete original booklet and all selected content regions visually compared with the current browser rendering. Every one of the 27 selected PDF pages independently matches a CropBox rendering of the pinned original. The full applicable introductory context remains first, including the explicit unofficial-analysis disclaimer, all four article authors, publication title, historical statistics, explanation of plot legends and solution sizes. Problem headings, original letters, authors, solved-team counts, first-solve times where printed, judge/team solution-size statistics, all prose, mathematical arguments, source errors and physical page footers are retained. Across this batch, all 34617 source semantic characters are accounted: 33387 remain editable as 33316 native glyph clusters, including 71 original fi/fl ligatures with their full expanded source text retained, while 1230 chart characters remain inside complete original plots. Seventy-seven native body-font records retain independently checked original FreeType glyph orders, outlines, cmap bindings and source notices. Four native math rules, 265 small mathematical characters and six legacy brace/radical instances are checked. All 6574 drawing objects are accounted, including 3201 within original plot figures and 3369 originally clipped objects that are kept clipped. Thirty plot placements from twelve complete vector regions match fresh original renders. Original Type3 font dictionaries, CharProcs, Form matrices, clipping, resource definitions and compressed/decoded streams remain retained with the original PDF. This is a community solution-sketch publication, as explicitly stated by its authors; no missing proof is invented and hosting-domain branding does not change classification. Canonical UUIDs and every existing contest membership/letter remain unchanged, including four problems reused under different letters in the combined 2022 listing. All corner configurations, four-move permutation cycle, string matching, linear congruences, Chinese Remainder consistency argument and original square-root bound are complete. The native radical glyph and its separate overbar are preserved."
+}

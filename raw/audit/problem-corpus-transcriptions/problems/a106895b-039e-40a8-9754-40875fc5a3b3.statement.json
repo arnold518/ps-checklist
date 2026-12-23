@@ -1,0 +1,84 @@
+{
+    "schema_version": 1,
+    "problem_id": "a106895b-039e-40a8-9754-40875fc5a3b3",
+    "role": "statement",
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6096&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "684b18a4-b133-490d-bf80-cf9500416286",
+        "source_sha256": "5909ed2c7917a67ec62087b556a530892512e8f88f869e6c94dfe4268497c570",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e372badb-015d-5d5d-b42a-c482c4fdf2b1",
+        "locator": null
+    },
+    "pdf_sha256": "5909ed2c7917a67ec62087b556a530892512e8f88f869e6c94dfe4268497c570",
+    "markdown_sha256": "ea3d56b55a39007a0baf9b85291569562f03613ba888b029335ab32eeb17cc23",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2a350bcc1de0f5ba68547cad14635fca376f25bd4c85e081b85bcec4c7cd7c0b.svg",
+            "sha256": "2a350bcc1de0f5ba68547cad14635fca376f25bd4c85e081b85bcec4c7cd7c0b",
+            "source_url": "https://qoj.ac/download.php?id=6096&type=statement",
+            "source_sha256": "5909ed2c7917a67ec62087b556a530892512e8f88f869e6c94dfe4268497c570",
+            "locator": {
+                "page": 1,
+                "box": [
+                    153,
+                    219,
+                    438,
+                    494
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete nineteen-by-nineteen initial board with every black/white mark, coordinate labels and caption",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ba6a6b35f6d3d7d809015b6b1862b522d3ca6d763cc4086ca07aa5cd6360eded.svg",
+            "sha256": "ba6a6b35f6d3d7d809015b6b1862b522d3ca6d763cc4086ca07aa5cd6360eded",
+            "source_url": "https://qoj.ac/download.php?id=6096&type=statement",
+            "source_sha256": "5909ed2c7917a67ec62087b556a530892512e8f88f869e6c94dfe4268497c570",
+            "locator": {
+                "page": 2,
+                "box": [
+                    153,
+                    420,
+                    438,
+                    698
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Complete nineteen-by-nineteen final board with every black/white mark, coordinate labels and caption",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All19-by-19 board cells, every mark and coordinate, both captions checked. Winning/score/tie-breaking rules and all exponents,100-game condition, four protocol steps, flush/termination behavior, bold warning and nine aligned sample input rows/eight output rows with final blank checked. Interactive statement and protocol remain explicit in body; existing catalog root metadata retained. All15 selected source pages and18 final MathJax preview pages inspected. Printed2014 context, file names, headings, source wording and errors retained; unprinted time field omitted. PDF ff ligature extraction issues are corrected only in comparison evidence.",
+    "source_render_review": {
+        "render_report_sha256": "1c39bc279c918a05c8b6d0c9bfda11717623ad3d6205f707c3f6e781e3391ce7",
+        "native_comparison_sha256": "02e51a571e19bde22719a8c5d991c3ed02da5f010291ae5f5e8b03537c5a9be7",
+        "source_profile_sha256": "55286d93c6bb17828b45c24cc4ab2f72a8511951611960feefe72169cd60cbc8",
+        "explicit_review_renderer_sha256": "f9ae30ece562cd1c9b27136eacf032086d3040b12aa1c93e290eb265bf94b1a4",
+        "native_source_pages": [
+            "b9e37ba347cec20530f151481dff362f4466ad32a44c5dffe2e60e7509232763",
+            "8a2417fe7274dabe13c61576cbba79b8e24108ad588b6d0e712279dee4046eb3"
+        ],
+        "native_task_mode": "interactive",
+        "existing_catalog_root_metadata_preserved": true,
+        "source_selections_changed": false,
+        "native_TeX_conversion_model_calls": 0,
+        "interactive_AI_source_and_render_review_uses_tokens": true
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "problem_id": "4fbc567d-628e-4d77-8cc5-90f2c4b51d22",
+    "role": "statement",
+    "source": {
+        "url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "5539a049-9d2b-5d17-a017-0c5b8b62423e",
+        "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "cae06283-5ac1-55cd-8119-976d3a173fd3",
+        "locator": {
+            "pages": [
+                5,
+                5
+            ],
+            "heading": "Problem D. Dome of Circus"
+        }
+    },
+    "pdf_sha256": "c2892dc6ea075fa39767598d65f53e139398b91c111c406ec4033ea4f8537ced",
+    "markdown_sha256": "9a206b3953d5aab84c127b55d56dfdbbde671abf0058f5f9e6c86ae3b0385917",
+    "status": "ready",
+    "issues": [],
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "language": "en",
+    "task_mode": null,
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a4c796dadd805d944ba5e0f4e311405e27afaedc5c3d268f54fd948beff72e75.svg",
+            "sha256": "a4c796dadd805d944ba5e0f4e311405e27afaedc5c3d268f54fd948beff72e75",
+            "source_url": "https://avt.vogu35.ru/problems/statements/neerc2010/problems.pdf",
+            "source_sha256": "8d07c8d0009aeedf78de86135b23ad98b9e1578c0fbfc8686376a19de7175924",
+            "locator": {
+                "page": 5,
+                "box": [
+                    190,
+                    300,
+                    455,
+                    449
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Circus dome cone with points and coordinate axes",
+            "vector_copy_version": 1
+        }
+    ],
+    "review_notes": "All 13 complete-edition native pages and all 14 combined preview pages compared, including all 202 editable formulae, 18 editable sample cases and 8 native vector assets. Native wording and apparent source mistakes retained. A sample remains native vector artwork to preserve every visible space marker. G outer table border crop expanded and rechecked; K legend excludes preceding-line glyph bounds. Initial and corrected receipts retained. Approval is source-bound to this staged alternate edition; it does not change global source selection."
+}
