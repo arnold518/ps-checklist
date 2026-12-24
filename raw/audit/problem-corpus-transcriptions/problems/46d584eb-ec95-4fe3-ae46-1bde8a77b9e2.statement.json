@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "46d584eb-ec95-4fe3-ae46-1bde8a77b9e2",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8683&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "90971281-68e1-4c34-a861-6ae472193a4a",
+        "source_sha256": "affac4135ff54009ee9b0acf3d1ab7b05b02e648b4bf5db5898639c8b996cab3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "affac4135ff54009ee9b0acf3d1ab7b05b02e648b4bf5db5898639c8b996cab3",
+    "markdown_sha256": "0b2e53fe915a11d3754b76fedbd958565cb09bb607e141a4c89421983378c733",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5d15a73e4dd7ecea64145692b316b2d5159c38ef896665a88b10dcff26278306.jpeg",
+            "sha256": "5d15a73e4dd7ecea64145692b316b2d5159c38ef896665a88b10dcff26278306",
+            "source_url": "https://qoj.ac/download.php?id=8683&type=statement",
+            "source_sha256": "affac4135ff54009ee9b0acf3d1ab7b05b02e648b4bf5db5898639c8b996cab3",
+            "locator": {
+                "page": 1,
+                "box": [
+                    324.7130126953125,
+                    176.27598571777344,
+                    523.2767944335938,
+                    323.2349853515625
+                ],
+                "archive_member": null,
+                "xref": 8
+            },
+            "alt": "A narrow wire footbridge attached to a tree trunk beside a river in a forest, with a yellow warning sign."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

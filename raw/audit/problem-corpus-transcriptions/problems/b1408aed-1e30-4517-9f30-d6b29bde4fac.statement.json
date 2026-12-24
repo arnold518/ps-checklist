@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "b1408aed-1e30-4517-9f30-d6b29bde4fac",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8682&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "40253d05-70fa-4f78-aec5-1e3f5692d27a",
+        "source_sha256": "c59f8e20262700ab426125cbdc88dd43052458379bd77329ed5defdd1b7db86d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "c59f8e20262700ab426125cbdc88dd43052458379bd77329ed5defdd1b7db86d",
+    "markdown_sha256": "8390d020dea623605d74f039dba755107096219ffe6d72515e8fe5e63e438684",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7d072bbe51ce9bf567d412f830042146744c7830cc58035414f8ae8887554f53.png",
+            "sha256": "7d072bbe51ce9bf567d412f830042146744c7830cc58035414f8ae8887554f53",
+            "source_url": "https://qoj.ac/download.php?id=8682&type=statement",
+            "source_sha256": "c59f8e20262700ab426125cbdc88dd43052458379bd77329ed5defdd1b7db86d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    351.78900146484375,
+                    249.7165069580078,
+                    523.2774658203125,
+                    420.2200012207031
+                ],
+                "archive_member": null,
+                "xref": 10
+            },
+            "alt": "A sphere with a vertical rotating axis. A red slice of width d = 12 degrees runs from pole to pole and is cut by n = 10 equal-height segments into areas labeled A1 to A10.",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

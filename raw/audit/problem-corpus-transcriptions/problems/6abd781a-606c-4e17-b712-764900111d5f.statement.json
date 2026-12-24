@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "6abd781a-606c-4e17-b712-764900111d5f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2360&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6d5e577e-72bb-4b84-89d4-a9c6a164f965",
+        "source_sha256": "bf43a2865be0895b94a4acae07f825d4fa7e3011d8f6e787e4b1090555bc01e7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "bf43a2865be0895b94a4acae07f825d4fa7e3011d8f6e787e4b1090555bc01e7",
+    "markdown_sha256": "16d2cef507ce5c14a0b3d6e14e9d1dfc07484f7a7b53d326a33e1866617be751",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/df38734eab52c2e2af82c721f39d158110c931a002a9353e3b25534b20bbd4b9.jpeg",
+            "sha256": "df38734eab52c2e2af82c721f39d158110c931a002a9353e3b25534b20bbd4b9",
+            "source_url": "https://qoj.ac/download.php?id=2360&type=statement",
+            "source_sha256": "bf43a2865be0895b94a4acae07f825d4fa7e3011d8f6e787e4b1090555bc01e7",
+            "locator": {
+                "page": 1,
+                "box": [
+                    365.32598876953125,
+                    136.2493896484375,
+                    523.2779541015625,
+                    241.63299560546875
+                ],
+                "archive_member": null,
+                "xref": 44
+            },
+            "alt": "A glowing plasma ball with purple and pink filaments radiating from a bright center."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

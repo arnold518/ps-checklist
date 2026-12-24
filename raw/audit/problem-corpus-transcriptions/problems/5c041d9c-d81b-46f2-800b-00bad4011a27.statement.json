@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "5c041d9c-d81b-46f2-800b-00bad4011a27",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2368&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e5d02771-6fd3-4ab8-b53c-7f32125268f1",
+        "source_sha256": "b34a09609e978863a0ec084f278416cd91f4603b8b92306967adb83d1dd3759a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "b34a09609e978863a0ec084f278416cd91f4603b8b92306967adb83d1dd3759a",
+    "markdown_sha256": "432ed5c6251cf57b0a0cf5cccb741ee9810fdb2aee1856ad684df2265adbc73d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/58cdbc7e9823b4998641a6a07b60bdff1cb70f2ca3a3c16010e342e039d4018d.jpeg",
+            "sha256": "58cdbc7e9823b4998641a6a07b60bdff1cb70f2ca3a3c16010e342e039d4018d",
+            "source_url": "https://qoj.ac/download.php?id=2368&type=statement",
+            "source_sha256": "b34a09609e978863a0ec084f278416cd91f4603b8b92306967adb83d1dd3759a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    365.32598876953125,
+                    136.2525634765625,
+                    523.2686767578125,
+                    254.63201904296875
+                ],
+                "archive_member": null,
+                "xref": 52
+            },
+            "alt": "A bright blue lake surrounded by rugged green and brown mountains."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

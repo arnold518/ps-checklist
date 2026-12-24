@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "1e96f6ec-5608-4cda-a59e-2007d618ca18",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8676&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "87c6c762-2223-40a9-b8a8-fb0a5ea24d3a",
+        "source_sha256": "70e35c54f1774bbf7d242986c1113e8aba259c1c0352173ac1c5bdb2c7d1bd25",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "70e35c54f1774bbf7d242986c1113e8aba259c1c0352173ac1c5bdb2c7d1bd25",
+    "markdown_sha256": "81968a27e07e04b39635eb0c6be32f0aaebcefe2842be49d3b5a16ce9395f3a9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d22c06b2ab3a3a22077c5600e56239439af2a40d17d8d04b85d585962069d482.jpeg",
+            "sha256": "d22c06b2ab3a3a22077c5600e56239439af2a40d17d8d04b85d585962069d482",
+            "source_url": "https://qoj.ac/download.php?id=8676&type=statement",
+            "source_sha256": "70e35c54f1774bbf7d242986c1113e8aba259c1c0352173ac1c5bdb2c7d1bd25",
+            "locator": {
+                "page": 1,
+                "box": [
+                    365.32598876953125,
+                    175.25390625,
+                    523.2796020507812,
+                    280.6090087890625
+                ],
+                "archive_member": null,
+                "xref": 8
+            },
+            "alt": "A pile of colorful polyhedral dice of many shapes."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

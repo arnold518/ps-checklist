@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "bf286264-7709-4893-a43b-e823f2490a58",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2369&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c52b236c-506b-474b-bd80-bf90db31488a",
+        "source_sha256": "32cf6ee2c45a98e00dfd1c8038b1ac0f533905e78e8cab687b88178a39123e4a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "32cf6ee2c45a98e00dfd1c8038b1ac0f533905e78e8cab687b88178a39123e4a",
+    "markdown_sha256": "ac7773d470bf4b4b66a712ecddfd1b524754699686dfdbea44a2be00aedae1fc",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/279b915062a9a1e55e52757d9115eaa7ee5802fedd1f6a6725320da1756de7d4.jpeg",
+            "sha256": "279b915062a9a1e55e52757d9115eaa7ee5802fedd1f6a6725320da1756de7d4",
+            "source_url": "https://qoj.ac/download.php?id=2369&type=statement",
+            "source_sha256": "32cf6ee2c45a98e00dfd1c8038b1ac0f533905e78e8cab687b88178a39123e4a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    351.78900146484375,
+                    136.4776611328125,
+                    523.2504272460938,
+                    250.74798583984375
+                ],
+                "archive_member": null,
+                "xref": 40
+            },
+            "alt": "A mole emerging from freshly dug brown soil surrounded by dry grass."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

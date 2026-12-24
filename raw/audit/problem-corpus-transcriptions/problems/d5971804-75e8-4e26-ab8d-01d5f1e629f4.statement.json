@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "d5971804-75e8-4e26-ab8d-01d5f1e629f4",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2362&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "62d3ec10-fdbb-4284-8200-13a8720d021e",
+        "source_sha256": "a600123bc6081168eb73a75fd9c353040e82eede4b44a383ba47c952ed51c4d1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "a600123bc6081168eb73a75fd9c353040e82eede4b44a383ba47c952ed51c4d1",
+    "markdown_sha256": "cd5dc94af1f75d08be795f0ae8adba21177d34d7d1dee9c80b69be900d49cfb6",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c01a0009dfc48938d0e8bacab3fe6397d0a255a198aa8efacae39a4cf1f9d9f3.jpeg",
+            "sha256": "c01a0009dfc48938d0e8bacab3fe6397d0a255a198aa8efacae39a4cf1f9d9f3",
+            "source_url": "https://qoj.ac/download.php?id=2362&type=statement",
+            "source_sha256": "a600123bc6081168eb73a75fd9c353040e82eede4b44a383ba47c952ed51c4d1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    387.8919982910156,
+                    137.5201416015625,
+                    523.2781372070312,
+                    227.42498779296875
+                ],
+                "archive_member": null,
+                "xref": 47
+            },
+            "alt": "A crowd of brightly colored balloons."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

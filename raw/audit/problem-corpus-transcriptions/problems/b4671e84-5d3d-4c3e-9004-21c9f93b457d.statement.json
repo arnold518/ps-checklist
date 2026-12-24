@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "problem_id": "b4671e84-5d3d-4c3e-9004-21c9f93b457d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "communication",
+    "kind": null,
+    "source": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/data.cms.ioi-jp.org/open-2024/library3/2024-open-library3-statement-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a23bc629-74c5-481a-94df-58986fcf60cd",
+        "source_sha256": "d23b663b382e70ea2503323f11fe5cc5218ceeeaa3325ecaac3a63c6dec0c0eb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "157d052f-e233-5ac9-ad75-c78cbff6b392",
+        "locator": null
+    },
+    "pdf_sha256": "d23b663b382e70ea2503323f11fe5cc5218ceeeaa3325ecaac3a63c6dec0c0eb",
+    "markdown_sha256": "61128c6f055f239070f8d847a0c062b9b8d56a2d67340fd224350b409b8f69b8",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. The solution is a library linked with a grader, so the task mode is communication. The judge page only added a link to the sample grader archive, which stays available through the judge link."
+}

@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "7528f936-c87c-4652-8c32-aa59d4dc490e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2361&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "06536314-e9ec-4366-ad1d-7623f1faf689",
+        "source_sha256": "47d2360d0eceb0f7ee87fe63baf23abdcddbb2224f9d5c7a6aea2a3b9ee9aa24",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "47d2360d0eceb0f7ee87fe63baf23abdcddbb2224f9d5c7a6aea2a3b9ee9aa24",
+    "markdown_sha256": "0f798ea53a9cba5eabeee86346a1d05aa198cd555a80eb69a244165244092102",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1f2dbc89e9acb34a99359e325612142646490af8453458f9e5bc0e7b50a1a72c.svg",
+            "sha256": "1f2dbc89e9acb34a99359e325612142646490af8453458f9e5bc0e7b50a1a72c",
+            "source_url": "https://qoj.ac/download.php?id=2361&type=statement",
+            "source_sha256": "47d2360d0eceb0f7ee87fe63baf23abdcddbb2224f9d5c7a6aea2a3b9ee9aa24",
+            "locator": {
+                "page": 1,
+                "box": [
+                    79.0,
+                    407.0,
+                    517.0,
+                    471.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three configurations of block stacks on a hatched ground line, side by side. On the left the stack heights are 3, 5, 3, 4, 1, 1, 0, 0, 1, 1 with labelled blocks A, B, C stacked in the second column, D on the third column and F above E on the fourth. In the middle and on the right the labelled blocks have moved one and two steps to the right, with E and F dropping into gaps.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

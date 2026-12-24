@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "f995abb0-463c-4764-b8c8-f89f9ded1936",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2367&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "127bbe03-c7a7-4fd9-8d09-1cc72aa42c95",
+        "source_sha256": "d7503016b71455e3da5116f176f5e7e9a527b95c436cbfba632884b04f4ce1c3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "d7503016b71455e3da5116f176f5e7e9a527b95c436cbfba632884b04f4ce1c3",
+    "markdown_sha256": "aec54988803ade60cd42623196ac2aea1c1ee69ac1720cc40fc7382e2bdb43da",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/401a685ab9db389758b4bb04e9b44bb258022b37fe4f11402830b53da7181c43.jpeg",
+            "sha256": "401a685ab9db389758b4bb04e9b44bb258022b37fe4f11402830b53da7181c43",
+            "source_url": "https://qoj.ac/download.php?id=2367&type=statement",
+            "source_sha256": "d7503016b71455e3da5116f176f5e7e9a527b95c436cbfba632884b04f4ce1c3",
+            "locator": {
+                "page": 1,
+                "box": [
+                    365.32598876953125,
+                    136.72500610351562,
+                    523.2779541015625,
+                    225.572998046875
+                ],
+                "archive_member": null,
+                "xref": 51
+            },
+            "alt": "Steam rising over a blue geothermal lagoon among dark volcanic rocks, with a snowy hill behind."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

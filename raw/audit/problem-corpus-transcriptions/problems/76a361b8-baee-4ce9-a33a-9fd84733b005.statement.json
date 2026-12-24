@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "76a361b8-baee-4ce9-a33a-9fd84733b005",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8680&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "60b28ebd-a562-4ff9-976c-c2af758f7875",
+        "source_sha256": "a7e26591f72cc97af97118817e7e1afc5546eaf507805093ddee25589bfb34cd",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "a7e26591f72cc97af97118817e7e1afc5546eaf507805093ddee25589bfb34cd",
+    "markdown_sha256": "9604731b1ef6f9fc234838e71c386e07005b0eadeec2c185179b50199fc7daec",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/831bfaccb13b8d5b526e40ae602f60d2608039ca2f16446bddfc5b2ee20540d4.svg",
+            "sha256": "831bfaccb13b8d5b526e40ae602f60d2608039ca2f16446bddfc5b2ee20540d4",
+            "source_url": "https://qoj.ac/download.php?id=8680&type=statement",
+            "source_sha256": "a7e26591f72cc97af97118817e7e1afc5546eaf507805093ddee25589bfb34cd",
+            "locator": {
+                "page": 1,
+                "box": [
+                    85.0,
+                    210.0,
+                    511.0,
+                    291.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Eight light bulbs in a row, colored and lettered G, B, R, B, R, R, R, G.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

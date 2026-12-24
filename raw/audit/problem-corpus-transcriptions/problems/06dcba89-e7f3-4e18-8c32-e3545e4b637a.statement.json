@@ -1,0 +1,30 @@
+{
+    "schema_version": 1,
+    "problem_id": "06dcba89-e7f3-4e18-8c32-e3545e4b637a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8681&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2f791801-315b-4524-8997-6d26bef81648",
+        "source_sha256": "32d0cac807b78d8385620fbdcece4e473c2a72ffa931151de607851d3659014d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "32d0cac807b78d8385620fbdcece4e473c2a72ffa931151de607851d3659014d",
+    "markdown_sha256": "9560b452259d3ccaad0e91150fdf972e1ac3eeb8c875fc405c54fa0356475f03",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces."
+}

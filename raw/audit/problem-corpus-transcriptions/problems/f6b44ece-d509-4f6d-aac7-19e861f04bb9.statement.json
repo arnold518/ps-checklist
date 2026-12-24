@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "f6b44ece-d509-4f6d-aac7-19e861f04bb9",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "interactive",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2363&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3a6a1f2b-51f0-44d7-a11b-c52f8220df36",
+        "source_sha256": "def2cda81e633aa9a22da1ccfc8411ba34fd64a61012d525456871c3ca59cbe5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "def2cda81e633aa9a22da1ccfc8411ba34fd64a61012d525456871c3ca59cbe5",
+    "markdown_sha256": "aa3b5e780790cd1be9ea06147afb9ca1f784e99c8e7e97481c3c3aaafe5f54e8",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/34430d37a0c4575b40a87a9d0870cd9635350190c5e06d9bc133d965a89f80f2.png",
+            "sha256": "34430d37a0c4575b40a87a9d0870cd9635350190c5e06d9bc133d965a89f80f2",
+            "source_url": "https://qoj.ac/download.php?id=2363&type=statement",
+            "source_sha256": "def2cda81e633aa9a22da1ccfc8411ba34fd64a61012d525456871c3ca59cbe5",
+            "locator": {
+                "page": 1,
+                "box": [
+                    387.8919982910156,
+                    136.24984741210938,
+                    523.2777099609375,
+                    251.84600830078125
+                ],
+                "archive_member": null,
+                "xref": 44
+            },
+            "alt": "Seven orange glass balls with red stars lying on yellow satin in an open box.",
+            "image_copy_version": 2
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF. The task is interactive; the sample exchanges are shown as Read/Write tables."
+}

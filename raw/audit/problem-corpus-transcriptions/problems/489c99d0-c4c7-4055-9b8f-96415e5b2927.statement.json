@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "489c99d0-c4c7-4055-9b8f-96415e5b2927",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2365&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "afe9712e-159d-4ba3-a53e-07babcd29bc5",
+        "source_sha256": "39aea64afa445e9db90b9c4bf0816643234e4797ec34ac43fde15b66ab26a8fe",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "39aea64afa445e9db90b9c4bf0816643234e4797ec34ac43fde15b66ab26a8fe",
+    "markdown_sha256": "ff71118ea7cc32c58ccb4d3a44a51a3649c7b3b185d8297132684b12cea2ced7",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dfc3c8b9aabeec1508fbd15678ac95be4de27bd087301f1905907a3f0069a118.jpeg",
+            "sha256": "dfc3c8b9aabeec1508fbd15678ac95be4de27bd087301f1905907a3f0069a118",
+            "source_url": "https://qoj.ac/download.php?id=2365&type=statement",
+            "source_sha256": "39aea64afa445e9db90b9c4bf0816643234e4797ec34ac43fde15b66ab26a8fe",
+            "locator": {
+                "page": 1,
+                "box": [
+                    374.35400390625,
+                    136.72950744628906,
+                    523.265380859375,
+                    248.41302490234375
+                ],
+                "archive_member": null,
+                "xref": 48
+            },
+            "alt": "A white quadcopter drone carrying a brown cardboard parcel in front of trees."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

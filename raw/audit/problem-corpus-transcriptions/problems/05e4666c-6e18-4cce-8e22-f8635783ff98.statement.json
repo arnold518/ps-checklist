@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "05e4666c-6e18-4cce-8e22-f8635783ff98",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8684&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d1ba8626-4066-4824-95b4-819b581877be",
+        "source_sha256": "9e6bd727524c36cb4ab51de43ddebd7a30cc6f695e2393f3a1f6b8d4bf4dbeb7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "9e6bd727524c36cb4ab51de43ddebd7a30cc6f695e2393f3a1f6b8d4bf4dbeb7",
+    "markdown_sha256": "887fe33f7cf8350c553fc6e227d4b940400a5e58ba77201aa65086e1e3b735eb",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4816dd85068f5ff1657e3f78a077ba1c64c8ce48fa680237f2bbd5526df9411b.svg",
+            "sha256": "4816dd85068f5ff1657e3f78a077ba1c64c8ce48fa680237f2bbd5526df9411b",
+            "source_url": "https://qoj.ac/download.php?id=8684&type=statement",
+            "source_sha256": "9e6bd727524c36cb4ab51de43ddebd7a30cc6f695e2393f3a1f6b8d4bf4dbeb7",
+            "locator": {
+                "page": 1,
+                "box": [
+                    87.0,
+                    226.0,
+                    508.0,
+                    346.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Five wooden dice whose top faces show the red letters P, E, A, C, E. The visible side faces show B and A; H and O; I and S; S and C; F and D.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

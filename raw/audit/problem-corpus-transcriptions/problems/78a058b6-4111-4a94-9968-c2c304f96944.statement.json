@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "78a058b6-4111-4a94-9968-c2c304f96944",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8677&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "fb99403e-7703-4bc5-8d7e-15694e01cc9a",
+        "source_sha256": "8b08c8df053a884c1e5a00a5c52cb600c4089e3187ae484490a646f69f8a1d11",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "8b08c8df053a884c1e5a00a5c52cb600c4089e3187ae484490a646f69f8a1d11",
+    "markdown_sha256": "752f893226f137bd465190da10053c1a88e16444807e83aeb29c98c7f9be68ed",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2b447d71e12a33aa1e20b4f44173d02530b89fcaf2e20716f5d8e798c336d3e1.svg",
+            "sha256": "2b447d71e12a33aa1e20b4f44173d02530b89fcaf2e20716f5d8e798c336d3e1",
+            "source_url": "https://qoj.ac/download.php?id=8677&type=statement",
+            "source_sha256": "8b08c8df053a884c1e5a00a5c52cb600c4089e3187ae484490a646f69f8a1d11",
+            "locator": {
+                "page": 1,
+                "box": [
+                    173.0,
+                    308.0,
+                    424.0,
+                    530.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Top view on a coordinate grid of a small blue square base with corners (0,0) and (10,10) and a larger tilted red square base, with a black path running from the center of one to the center of the other.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

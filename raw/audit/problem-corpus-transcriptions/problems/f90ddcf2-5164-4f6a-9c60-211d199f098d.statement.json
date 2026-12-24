@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "problem_id": "f90ddcf2-5164-4f6a-9c60-211d199f098d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=8679&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9baa6fee-aae7-424b-bec4-84958ae88f54",
+        "source_sha256": "c8e91091971f5ecbec3dbf96573c2b06c1eb3350f913ea243c37a2d5508f3b7e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "624c6083-9d05-4555-9e59-d9c6f264e77b",
+        "locator": null
+    },
+    "pdf_sha256": "c8e91091971f5ecbec3dbf96573c2b06c1eb3350f913ea243c37a2d5508f3b7e",
+    "markdown_sha256": "b26302ac0bcb09321197d09f079a4fdcb6ba8cdce6964fbe3af19365ee5707d6",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/acee58d95b7ad6a9a7e64a0a35dc431f49bbfb5d488ef10d92045977895cbd2b.svg",
+            "sha256": "acee58d95b7ad6a9a7e64a0a35dc431f49bbfb5d488ef10d92045977895cbd2b",
+            "source_url": "https://qoj.ac/download.php?id=8679&type=statement",
+            "source_sha256": "c8e91091971f5ecbec3dbf96573c2b06c1eb3350f913ea243c37a2d5508f3b7e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    234.0,
+                    223.0,
+                    362.0,
+                    352.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A 4 by 4 wooden tray holding lettered color tiles. The rows from the top are: empty, r, empty, empty; r, g, y, b; empty, b, empty, empty; empty, y, r, empty.",
+            "vector_copy_version": 1
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9f56a1f1f466c9fe5550bfd8597ea6c07f32468bdfa0d8e59cc86e4155d20818.svg",
+            "sha256": "9f56a1f1f466c9fe5550bfd8597ea6c07f32468bdfa0d8e59cc86e4155d20818",
+            "source_url": "https://qoj.ac/download.php?id=8679&type=statement",
+            "source_sha256": "c8e91091971f5ecbec3dbf96573c2b06c1eb3350f913ea243c37a2d5508f3b7e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    80.0,
+                    480.0,
+                    519.0,
+                    554.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four trays in sequence, each following a labeled arrow. Tilt left gives rows r...; rgyb; b...; yr.. and tilt towards you gives r...; r...; bg..; yryb and tilt right gives ...r; ...r; ..bg; yryb and tilt away from you gives yrbr; ..yr; ...g; ...b.",
+            "vector_copy_version": 1
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

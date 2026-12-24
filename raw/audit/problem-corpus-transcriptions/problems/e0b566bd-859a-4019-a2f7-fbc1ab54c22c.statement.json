@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "e0b566bd-859a-4019-a2f7-fbc1ab54c22c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2364&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "842c6e05-e61e-49f0-8baf-63ec561fa444",
+        "source_sha256": "bf0f7616ed1dc54ac2c995738c293b3b9eb5557264b61d13d68f7a9546afda72",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "bf0f7616ed1dc54ac2c995738c293b3b9eb5557264b61d13d68f7a9546afda72",
+    "markdown_sha256": "f5898e0eab99b7589ce4cc9a7a6e0bd153f7efd3eef37258071ca908746a80fe",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/faae5dd6ddf589fd89093410a72955cc547f8f111b847a7654cb48d02b22cacb.jpeg",
+            "sha256": "faae5dd6ddf589fd89093410a72955cc547f8f111b847a7654cb48d02b22cacb",
+            "source_url": "https://qoj.ac/download.php?id=2364&type=statement",
+            "source_sha256": "bf0f7616ed1dc54ac2c995738c293b3b9eb5557264b61d13d68f7a9546afda72",
+            "locator": {
+                "page": 1,
+                "box": [
+                    351.78900146484375,
+                    136.2509765625,
+                    523.27880859375,
+                    232.446044921875
+                ],
+                "archive_member": null,
+                "xref": 48
+            },
+            "alt": "A dark chess king standing beside a light pawn on a chessboard."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}

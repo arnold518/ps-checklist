@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "8b5beaca-3e10-49f3-acd5-1a0799a9413c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": "batch",
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2370&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a87da661-cecd-47c9-a86c-c9a9d16e6436",
+        "source_sha256": "36208e05cd3b0716bc0a4d62029da38c1272f67c90b3ccef60a730afaae69568",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "929b6b3e-5ed1-5418-a5e7-c5d2d205b4da",
+        "locator": null
+    },
+    "pdf_sha256": "36208e05cd3b0716bc0a4d62029da38c1272f67c90b3ccef60a730afaae69568",
+    "markdown_sha256": "2217561f9f8a41cb085463e7ed61ee55c6302f58f25c0c0d7250fd5557f0a712",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/756ea8d3a1fdc19ec867d9f190e884cec7d1f35259cf33fe4ca6a73fc724195e.jpeg",
+            "sha256": "756ea8d3a1fdc19ec867d9f190e884cec7d1f35259cf33fe4ca6a73fc724195e",
+            "source_url": "https://qoj.ac/download.php?id=2370&type=statement",
+            "source_sha256": "36208e05cd3b0716bc0a4d62029da38c1272f67c90b3ccef60a730afaae69568",
+            "locator": {
+                "page": 1,
+                "box": [
+                    342.76800537109375,
+                    136.2520294189453,
+                    523.27197265625,
+                    226.5040283203125
+                ],
+                "archive_member": null,
+                "xref": 39
+            },
+            "alt": "A waffle shaped like a computer keyboard on a plate, with butter and syrup."
+        }
+    ],
+    "source_links": [],
+    "issues": [],
+    "review_notes": "Transcribed from every page of the archived organizer PDF, because the previously selected judge page holds only the title, limits and samples. Wording, apparent source errors, emphasis, formulas, captions and credits follow the PDF; page headers, footers and page breaks are not repeated. Exponents, subscripts and fractions were read from the rendered pages. Sample text was rebuilt from the native character positions, keeping blank lines and repeated spaces. Figures are native images or vector copies from the PDF."
+}
