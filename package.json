@@ -4,7 +4,7 @@
     "type": "module",
     "engines": {"node": ">=22"},
     "scripts": {
-        "test": "node tests/test_worker.mjs && node tests/test_frontend.mjs",
+        "test": "node tests/app/test_worker.mjs && node tests/app/test_frontend.mjs",
         "build": "python3 scripts/build_pages.py",
         "worker:dev": "wrangler dev --config deploy/worker/wrangler.jsonc",
         "worker:deploy": "wrangler deploy --config deploy/worker/wrangler.jsonc"

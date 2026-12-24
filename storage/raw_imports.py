@@ -43,7 +43,7 @@ def list_rows(app):
             url = contest['link'].get(source)
             if url:
                 by_link.setdefault((source, url), set()).add(contest['id'])
-    from scripts.fetch_raw_contests import request_for
+    from catalog.fetch_raw_contests import request_for
     entries = []
     for index, raw in enumerate(rows, 1):
         receipt = receipt_for(index)
@@ -99,7 +99,7 @@ def review_row(app, handler):
     if not path.is_file():
         return {'row': index, 'raw': raw, 'draft': None}
     artifact = json.loads(path.read_text())
-    from scripts.fetch_raw_contests import request_for
+    from catalog.fetch_raw_contests import request_for
     if artifact.get('row') != index or artifact.get('raw') != raw or artifact.get('requestKey') != request_for(raw).request_key:
         raise StorageError('This fetch result no longer matches its CSV row.', 409, 'RAW_BATCH_CHANGED')
     if receipt and receipt.get('status') in ('published', 'existing') and receipt.get('requestKey') == artifact['requestKey']:

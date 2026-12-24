@@ -8,7 +8,7 @@ StartLimitBurst=3
 [Service]
 Type=simple
 WorkingDirectory=/home/arnold/arnold/github/ps-checklist
-ExecStart=/home/arnold/arnold/github/ps-checklist/.venv/bin/python /home/arnold/arnold/github/ps-checklist/scripts/fetch_raw_contests.py --workers 3 --base-pass
+ExecStart=/home/arnold/arnold/github/ps-checklist/.venv/bin/python /home/arnold/arnold/github/ps-checklist/catalog/fetch_raw_contests.py --workers 3 --base-pass
 Restart=on-failure
 RestartSec=900
 UMask=0077

@@ -351,7 +351,7 @@ class AdminFetchService(FetchService):
             return self.native(request)
         context = FetchContext(max(300, self.timeout))
         links = dict(request.links)
-        from scripts.official_joisc_legacy import source_scope, scope_atcoder_source
+        from catalog.official_joisc_legacy import source_scope, scope_atcoder_source
         legacy_joisc_day = source_scope(request)
         for value in list(links.values()):
             found = contest_link(value)
