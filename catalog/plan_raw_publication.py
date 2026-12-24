@@ -13,7 +13,7 @@ from storage.admin import make_draft, validate_form  # noqa: E402
 from storage.problem_merge import resolve_choices  # noqa: E402
 
 
-OUTPUT = ROOT / 'outputs/raw-fetch'
+OUTPUT = ROOT / 'local/contest-import/raw-fetch'
 EMPTY_CATALOG = {'contests': [], 'problems': [],
                  'versions': {'contests': {}, 'problems': {}}, 'usages': {}}
 

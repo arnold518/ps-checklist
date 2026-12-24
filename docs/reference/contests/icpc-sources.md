@@ -1,12 +1,12 @@
 # ICPC sources and coverage
 
 Base sources checked on 2026-10-12, with World Finals sites checked on
-2026-10-17. [contests.csv](../../../data/contests.csv) contains 342 ICPC
+2026-10-17. [contests.csv](../../../contests/contests.csv) contains 342 ICPC
 editions with their category paths, reference years, and selected judge links.
 The [CSV format and source policy](format.md) defines resource roles and list
-requirements; [resource checks](../../../data/catalog/resource-checks.csv) record counts and
+requirements; [resource checks](../../../contests/link-records/resource-checks.csv) record counts and
 native order. [Standings rules](standings-rules.md) define scoreboard priority,
-and [the source audit](../../../data/catalog/link-sources.csv) retains corrections and alternatives.
+and [the source audit](../../../contests/link-records/link-sources.csv) retains corrections and alternatives.
 
 ## ICPC coverage
 
@@ -46,7 +46,7 @@ and [the source audit](../../../data/catalog/link-sources.csv) retains correctio
   problem links. The 2022 and 2023 editions were both held in Luxor in April
   2024; the URLs follow their distinct ICPC edition years.
 - The [2009](https://news.icpc.global/wf2009/) and [2010](https://news.icpc.global/wf2010/) ICPC News pages link complete official problem-set PDFs. Their eleven titles and order were checked against the native lists, filling the last two World Finals unified-statement gaps. The community [ICPC Archives index](https://icpcarchive.github.io/ICPC-World-Finals/index.html) helped locate these editions; the selected PDFs come directly from ICPC.
-- The all-ICPC [archive coverage audit](../../../data/catalog/icpcarchive-coverage.csv) compares all 342 raw ICPC rows with 19 relevant community archive series. It matched 130 edition years; 123 years are absent from the indexed series, 87 rows belong to unindexed series, and NERC 2020's two divisions remain ambiguous under the archive's single-year entry. The index still points to 60 statement and 65 editorial leads missing in raw. These are discovery leads, not selected sources, unless an organizer original is verified.
+- The all-ICPC [archive coverage audit](../../../contests/link-records/icpcarchive-coverage.csv) compares all 342 raw ICPC rows with 19 relevant community archive series. It matched 130 edition years; 123 years are absent from the indexed series, 87 rows belong to unindexed series, and NERC 2020's two divisions remain ambiguous under the archive's single-year entry. The index still points to 60 statement and 65 editorial leads missing in raw. These are discovery leads, not selected sources, unless an organizer original is verified.
 - Organizer originals found during that review fill [Taiwan 2021](https://www.icpc.tw/en/events/2021/problem-statement/) and [Taiwan 2023](https://www.icpc.tw/en/events/2023/problem-statement-2/) unified statements, plus all 13 [Jakarta 2023](https://competition.binus.ac.id/icpc2023/) per-problem statement PDFs. The original Kattis contest pages now provide official links for Vietnam 2018–2020. Jakarta 2023's organizer analysis was already selected; its site link was the missing field. Those six regional rows remain unpublished in the saved batch.
 - The organizer's [SWERC 2023 results](https://swerc.eu/2023/results/), [2020 problems](https://swerc.eu/2020/problems/), [2019 problems](https://swerc.eu/2019/problems/), and [2018 problems](https://swerc.eu/2018/problems/) pages provide four more complete contest problem-set PDFs. They exclude the separate practice sets and match the native problem lists. Their analysis slides were not selected because the reviewed publication does not establish complete explanations for every problem. These four rows remain unpublished.
 - Japan and the Asia Pacific Championship use the organizer's [file archive](https://fileserv.icpc.jp/) and [history table](https://icpc.jp/about/history/). Its linked Google Cloud Storage objects are organizer files. Domestic qualifiers and rehearsals are excluded from regional materials.
@@ -216,5 +216,5 @@ problem list and attached through CSV paste, as described in the
 [CSV format](format.md#individual-problem-documents). Catalog
 metadata establishes the links; the admin fetch prepares the draft for review.
 
-The [original ICPC CSV](../../../data/reference/icpc-original.csv)
+The [original ICPC CSV](../../../contests/original/icpc-original.csv)
 is retained as the prototype input snapshot.

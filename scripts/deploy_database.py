@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 from storage.app import StorageApp, read_environment  # noqa: E402
 from storage.catalog_order import raw_order  # noqa: E402
 
-OUTPUT = ROOT / 'outputs/deployment'
+OUTPUT = ROOT / 'local/database-exports'
 INTERRUPTED_WORKSPACES_SQL = """
     UPDATE app_private.admin_workspaces w SET payload=jsonb_set(payload,'{rows}',
         (SELECT COALESCE(jsonb_object_agg(key,CASE WHEN value->>'status' IN ('queued','running')
@@ -135,7 +135,7 @@ def order(config):
     app = StorageApp(config)
     catalog = app.rpc('catalog','read_catalog',{},privileged=True)
     positions = {'id:'+key:value for key,value in raw_order(catalog['contests']).items()}
-    with (ROOT/'data/contests.csv').open(newline='',encoding='utf-8-sig') as stream:
+    with (ROOT/'contests/contests.csv').open(newline='',encoding='utf-8-sig') as stream:
         for position,row in enumerate(csv.DictReader(stream),1):
             for source in ('cf','atcoder','qoj','ojuz'):
                 if row.get('link.'+source):

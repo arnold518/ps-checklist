@@ -176,7 +176,7 @@ The original Day 2 has three tasks, Gondola, Friend, and Holiday. The
 organizer publishes one Gondola task with three groups of subtasks. BOJ
 publishes those groups as three separate problems with their own input,
 output, and samples. oj.uz publishes one combined Gondola entry. The
-[curated Day 2 input](../../data/contests.csv) also contains three ordered
+[curated Day 2 input](../../contests/contests.csv) also contains three ordered
 official documents, one per original task. [Official Gondola statement](https://ioinformatics.org/files/ioi2014problem4.pdf) · [oj.uz Day 2](https://oj.uz/problems/source/ioi2014day2)
 
 | BOJ label | BOJ problem | Role within the original Gondola task |

@@ -1,4 +1,4 @@
-// One data/contests.csv record can be pasted into the individual admin fetch form.
+// One contests/contests.csv record can be pasted into the individual admin fetch form.
 import {keepField} from './adminWorkspaceModel.js';
 
 export const CSV_COLUMNS = ['category','year','contest_label','link.qoj','link.cf','link.atcoder','link.ojuz',
@@ -59,7 +59,7 @@ export function parseContestCsvRow(text) {
     }
     columns ||= [CSV_COLUMNS,LEGACY_CSV_COLUMNS].find(keys=>parsed[0]?.length===keys.length);
     if(parsed.length!==1 || !columns || parsed[0].length!==columns.length)
-        throw new Error('Paste one complete data/contests.csv row, optionally with its header.');
+        throw new Error('Paste one complete contests/contests.csv row, optionally with its header.');
     const row=Object.fromEntries(CSV_COLUMNS.map(key=>[key,'']));
     columns.forEach((key,index)=>{row[key]=parsed[0][index].trim();});
     const category=row.category.split('>').map(part=>part.trim());

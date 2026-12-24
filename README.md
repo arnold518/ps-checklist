@@ -3,30 +3,38 @@
 A checklist of ICPC and Olympiad contest problems with links, materials and
 practice records. Work happens on the `beta` branch.
 
-The repository holds three parts:
-
-| Part | What it does | Where |
-|---|---|---|
-| **Website** | Browse contests, track progress, edit the shared catalog | `index.html`, `src/`, `assets/`, `preview.py`, `crawler/`, `storage/`, `supabase/`, `deploy/` |
-| **Contest catalog** | Collect contests from judges and organizers and publish them | `catalog/`, `data/contests.csv`, `data/catalog/` |
-| **Markdown library** | Turn every statement and editorial into Markdown that works offline | `corpus/`, `data/corpus/` |
+This folder is the **website**. The [`markdown/`](markdown/README.md) folder is a separate
+subproject that turns the same problems into an offline Markdown library. It reads the
+website's PDFs; the website never uses anything from it.
 
 ## Folders
 
 | Folder | Contents |
 |---|---|
-| `src/`, `assets/`, `problemlists/` | Frontend code, icons and fonts, and three sample contests |
+| `index.html`, `src/`, `assets/`, `problemlists/` | The pages, icons and fonts, and three sample contests |
+| `preview.py` | The local server |
 | `crawler/` | Fetches contest and problem data from the judges |
-| `storage/` | Database, file archive and admin code |
-| `supabase/` | Database migrations |
-| `deploy/` | Cloudflare Worker and background services |
-| `catalog/` | Contest import and publication commands |
-| `corpus/` | Markdown pipeline: `sources/` reads each kind of source, `batches/` handles reviewed batches |
-| `scripts/` | Maintenance: backup, database deployment, page build, copy of the hosted catalog |
-| `data/` | Hand-checked inputs, kept in Git. [Details](data/README.md) |
-| `outputs/` | Everything generated or downloaded. Not in Git; the local site needs `outputs/archive` and `outputs/notes` |
-| `tests/` | `app/`, `catalog/`, `corpus/`, and `live/` for tests that need running services |
+| `storage/`, `supabase/` | Database, files and admin code, and the database migrations |
+| `catalog/` | Programs that import and publish contests |
+| `contests/` | The contest list and link records those programs use. [Details](contests/README.md) |
+| `deploy/`, `scripts/` | Cloudflare Worker, background services, backup and other maintenance |
+| `local/` | **Not in Git.** This computer's files, below |
+| `tests/` | `app/`, `catalog/`, and `live/` for tests that need running services |
 | `docs/` | [Guides, reference and history](docs/README.md) |
+| `markdown/` | [The Markdown library](markdown/README.md) |
+
+`local/` holds what the site needs on this computer:
+
+| Folder | Contents |
+|---|---|
+| `local/files/` | PDFs and attachments. The Markdown library reads these too |
+| `local/notes/` | Private notes written on the local site |
+| `local/contest-import/` | Results of fetching and publishing contests |
+| `local/database-exports/` | Saved database copies. They can contain accounts |
+| `local/old/` | Old experiments and logs that no code uses |
+
+Contests, accounts and practice records are in the database: Supabase for the public
+site, and Docker for the local one.
 
 ## Run the site locally
 
@@ -51,10 +59,6 @@ python3 scripts/pull_hosted_catalog.py --apply
 
 Run it again to pick up later changes. Keep production keys out of `.env.storage`.
 
-## Build the Markdown library
-
-See the [library guide](docs/guides/library.md). The result is `outputs/markdown-library`.
-
 ## Publish
 
 A push to `beta` that changes the frontend deploys it to GitHub Pages. The
@@ -66,8 +70,6 @@ A push to `beta` that changes the frontend deploys it to GitHub Pages. The
 npm test
 .venv/bin/python -m unittest discover -s tests/app
 .venv/bin/python -m unittest discover -s tests/catalog
-~/.venvs/ps-checklist-corpus/bin/python -m unittest discover -s tests/corpus
 ```
 
-Storage tests use the local Docker database. Corpus tests need `requirements-corpus.txt`
-and the local corpus in `outputs/`.
+Storage tests use the local Docker database.

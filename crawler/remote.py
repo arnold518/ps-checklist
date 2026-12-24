@@ -78,7 +78,7 @@ class RemoteQueue:
     """The existing admin editor consumes this same submit/get interface."""
     def __init__(self, client):
         self.client = client
-        self.path = ROOT / 'outputs/remote-queue'
+        self.path = ROOT / 'local/remote-queue'
         self.workspace_namespace = 'hosted:' + client.url
         self._stop = threading.Event()
 

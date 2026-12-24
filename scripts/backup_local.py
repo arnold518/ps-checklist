@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 BACKUPS = Path.home() / ".local/share/ps-checklist/backups"
-ARCHIVE = ROOT / "outputs/archive"
+ARCHIVE = ROOT / "local/files"
 CONTAINER = "supabase_db_ps-checklist-beta"
 KEEP_SNAPSHOTS = 14
 MIN_FREE_BYTES = 2 * 1024**3
@@ -118,8 +118,8 @@ def main():
                                  ("crawler-credential.json", ROOT / "crawler/credential.json")):
                 if source.exists():
                     copy_private(source, temporary / name)
-            if (ROOT / "outputs/notes").is_dir():
-                shutil.copytree(ROOT / "outputs/notes", temporary / "notes")
+            if (ROOT / "local/notes").is_dir():
+                shutil.copytree(ROOT / "local/notes", temporary / "notes")
             archive_count = copy_archive()
             files = sorted(path for path in temporary.iterdir() if path.is_file())
             checksums = "".join(f"{digest(path)}  {path.name}\n" for path in files)

@@ -1,0 +1,10 @@
+# The Markdown library tools. Install in their own environment, and
+# install pandoc 3.8 and Playwright's Chromium separately. Saved reviews
+# depend on these exact versions: Beautiful Soup picks page encodings with chardet,
+# and lxml 6 reads the USACO archive pages differently.
+-r ../requirements.txt
+beautifulsoup4==4.13.3
+chardet==5.2.0
+lxml==5.4.0
+playwright==1.60.0
+fonttools==4.60.1

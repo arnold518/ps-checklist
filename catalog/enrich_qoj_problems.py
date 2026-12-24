@@ -156,7 +156,7 @@ def apply_known(path, artifact, known):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, default=ROOT / 'outputs/raw-fetch')
+    parser.add_argument('--output', type=Path, default=ROOT / 'local/contest-import/raw-fetch')
     parser.add_argument('--max-pages', type=int, default=300)
     args = parser.parse_args()
     if args.max_pages < 1:

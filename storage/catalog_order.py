@@ -6,7 +6,7 @@ from .app import ROOT
 
 
 SOURCES = ('qoj', 'cf', 'atcoder', 'ojuz')
-CSV = ROOT / 'data/contests.csv'
+CSV = ROOT / 'contests/contests.csv'
 
 
 def raw_order(contests):

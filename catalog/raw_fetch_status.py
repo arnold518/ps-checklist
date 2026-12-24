@@ -7,7 +7,7 @@ import time
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / 'outputs/raw-fetch'
+OUTPUT = ROOT / 'local/contest-import/raw-fetch'
 
 
 def main():

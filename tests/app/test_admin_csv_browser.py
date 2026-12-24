@@ -12,8 +12,8 @@ from preview import PreviewHandler
 
 
 ROOT=Path(__file__).resolve().parents[2]
-ROW=list(csv.DictReader((ROOT/'data/contests.csv').open(newline='',encoding='utf-8')))[571]
-LINES=(ROOT/'data/contests.csv').read_text().splitlines()
+ROW=list(csv.DictReader((ROOT/'contests/contests.csv').open(newline='',encoding='utf-8')))[571]
+LINES=(ROOT/'contests/contests.csv').read_text().splitlines()
 CONTESTS=json.loads((ROOT/'problemlists/contestlist.json').read_text())
 PROBLEMS=json.loads((ROOT/'problemlists/problems.json').read_text())
 CATALOG={'contests':CONTESTS,'problems':PROBLEMS,

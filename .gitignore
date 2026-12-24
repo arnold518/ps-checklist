@@ -17,3 +17,6 @@ dist/
 /supabase/.temp/
 /supabase/.branches/
 /outputs/
+/local/
+/markdown/library/
+/markdown/work/

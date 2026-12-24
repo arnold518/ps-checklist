@@ -76,7 +76,7 @@ collection stays in `link.editorial`; neither is repeated as an array entry.
 Incomplete statement or editorial sets stay out of the
 complete-list cell and are recorded as individual references in the audit.
 
-[resource-checks.csv](../../../data/catalog/resource-checks.csv) records the count,
+[resource-checks.csv](../../../contests/link-records/resource-checks.csv) records the count,
 ordered problem titles, and resource format for every row. It identifies partial
 native collections, whose count covers the selected judge collection rather
 than every problem in the original competition. It records the unified
@@ -184,7 +184,7 @@ fetching through its curated metadata fields.
 
 ## Resource source preferences
 
-The original [ICPC raw CSV](../../../data/reference/icpc-original.csv)
+The original [ICPC raw CSV](../../../contests/original/icpc-original.csv)
 is retained unchanged and supplies the initial edition/resource relationships.
 Its organizer packets and original scoreboards are strong references; links are
 refreshed when an organizer moves its archive or replaces an obsolete URL.
@@ -198,7 +198,7 @@ define the priority, verification, and review columns.
 
 ## Source audit
 
-[link-sources.csv](../../../data/catalog/link-sources.csv) records the selected URL,
+[link-sources.csv](../../../contests/link-records/link-sources.csv) records the selected URL,
 supporting source, source type, and verification status for each selected
 resource and oj.uz link, plus the Olympiad judge links. Array entries have one
 audit record per URL, including their position and problem title.

@@ -84,9 +84,9 @@ def main():
     parser.add_argument('--check-archives', action='store_true',
                         help='verify current selected local archive files')
     args = parser.parse_args()
-    manifest, artifacts = load_batch(ROOT / 'data/contests.csv',
-                                     ROOT / 'outputs/raw-fetch')
-    receipt_dir = ROOT / 'outputs/raw-publish/rows'
+    manifest, artifacts = load_batch(ROOT / 'contests/contests.csv',
+                                     ROOT / 'local/contest-import/raw-fetch')
+    receipt_dir = ROOT / 'local/contest-import/raw-publish/rows'
     paths = sorted(receipt_dir.glob('*.json'))
     if len(paths) != len(artifacts):
         raise RuntimeError(f'Expected {len(artifacts)} receipts; found {len(paths)}.')

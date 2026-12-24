@@ -34,7 +34,7 @@ def load_bindings(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--manifest', type=Path, default=ROOT / 'data/catalog/doj-archive-bindings.csv')
+    parser.add_argument('--manifest', type=Path, default=ROOT / 'contests/link-records/doj-archive-bindings.csv')
     parser.add_argument('--env-file', type=Path, default=ROOT / '.env.storage')
     parser.add_argument('--apply', action='store_true', help='Write the reviewed links to the selected Supabase project.')
     args = parser.parse_args()

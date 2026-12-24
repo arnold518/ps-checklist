@@ -8,9 +8,9 @@ from urllib.parse import parse_qs, urlsplit
 from .app import ROOT, StorageError
 
 
-CSV = ROOT / 'data/contests.csv'
-FETCHED = ROOT / 'outputs/raw-fetch'
-RECEIPTS = ROOT / 'outputs/raw-publish/rows'
+CSV = ROOT / 'contests/contests.csv'
+FETCHED = ROOT / 'local/contest-import/raw-fetch'
+RECEIPTS = ROOT / 'local/contest-import/raw-publish/rows'
 
 
 def batch():

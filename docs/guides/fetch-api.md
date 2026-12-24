@@ -126,7 +126,7 @@ Pass `--env-file .env.deployment` for the hosted catalog and R2 archive. Omit
 preserves existing selections, skips archived links, and records per-file receipts.
 
 DOJ's public Categories archive lists ICPC and Olympiad problem sets. The
-[reviewed archive bindings](../../data/catalog/doj-archive-bindings.csv) record
+[reviewed archive bindings](../../contests/link-records/doj-archive-bindings.csv) record
 which problem IDs and editions correspond to the existing catalog. DOJ's
 archived letters can shift when a problem is omitted, so the publication
 keeps the existing checklist labels, titles, and IDs.

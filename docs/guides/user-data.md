@@ -230,7 +230,7 @@ python3 preview.py
 The setup script uses pinned Supabase CLI 2.120.0, applies migrations, creates a
 loopback-bound local Docker network, and preserves the database volume. It writes
 generated keys to ignored `.env.storage` with private file permissions. CLI
-output containing keys stays in ignored `outputs/supabase-start.log`.
+output containing keys stays in ignored `local/supabase-start.log`.
 Initial local catalog data comes from the existing three display contests and
 four shared problems, only when the catalog is empty. These fixtures still
 represent selected problems rather than complete real-event imports.

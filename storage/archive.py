@@ -22,7 +22,7 @@ from .app import ROOT, StorageError, read_environment
 MAX_FILE = 64 * 1024 * 1024
 MAX_TOTAL = 256 * 1024 * 1024
 MAX_LINKS = 200
-LOCAL_ROOT = ROOT / 'outputs/archive'
+LOCAL_ROOT = ROOT / 'local/files'
 
 
 def selected_materials(contest):

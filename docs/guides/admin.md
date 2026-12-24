@@ -23,7 +23,7 @@ reject anonymous and ordinary authenticated roles.
 ## Raw import queue and catalog editor
 
 The admin page has two distinct sections. **Raw import queue** reads the local
-`data/contests.csv` batch, saved fetch checkpoints, and publication receipts. It
+`contests/contests.csv` batch, saved fetch checkpoints, and publication receipts. It
 shows every CSV row, including rows blocked before publication, with the original
 judge links and the blocking reason. **Review saved fetch** opens the saved
 discovery in the normal editor; it does not publish by itself. If no usable fetch
@@ -37,7 +37,7 @@ publication does not appear to have updated the batch receipt.
 Edits to a new raw row remain in the browser until they are published; leaving
 the editor discards those unpublished edits.
 In the public contest tree, published contests with a unique judge-link match
-to `data/contests.csv` follow CSV row order. Contests without a unique match
+to `contests/contests.csv` follow CSV row order. Contests without a unique match
 follow afterward in their existing catalog order.
 
 For a fresh local checkout:
@@ -54,7 +54,7 @@ The running local preview has the migration applied and uses the project
 
 ## Add using links
 
-The initial form accepts one pasted `data/contests.csv` row, with or without its
+The initial form accepts one pasted `contests/contests.csv` row, with or without its
 header, or individual fields. It includes curated category, year, official site,
 statement, editorial, standings, CF contest/Gym, QOJ, AtCoder, and oj.uz links.
 At least one fetch link is required.
@@ -250,7 +250,7 @@ rows. The official USACO HTML links stay at their source during attachment
 archiving.
 
 Recent editions can use a separate standard CSV batch, preserving the historical
-`data/contests.csv`. Give both fetch and publish commands the same `--csv` and
+`contests/contests.csv`. Give both fetch and publish commands the same `--csv` and
 artifact directory. `publish_raw_contests.py --env-file .env.deployment` targets
 the hosted database and its configured private R2 archive. Use a separate
 `--receipts` directory for each batch.
@@ -267,7 +267,7 @@ Normal editor publication renders the complete catalog once after all writes.
 official documents. Each review must match the complete native roster and judge
 URLs. A reviewed complete statement packet can cover missing QOJ page discovery;
 its downloaded checksum and size must match before publication. The December 2026
-batch and its review records live in `data/catalog/2026-additions/2026-contest-*-20261206.*`.
+batch and its review records live in `contests/link-records/2026-additions/2026-contest-*-20261206.*`.
 `publish_reviewed_contests.py` handles explicitly reviewed official PDF rosters
 and individual organizer days split from an annual judge list, using the same
 editor validation, private archive and publication function. Optional
@@ -331,7 +331,7 @@ same URL is successfully archived. For raw CSV batches, an older
 `CATEGORY_UNKNOWN` warning is also resolved when
 the validated category in the saved fetch request, fetch result, and CSV row
 matches exactly. Other source warnings remain review blocks.
-The local preview writes bytes to ignored `outputs/archive/`. A hosted
+The local preview writes bytes to ignored `local/files/`. A hosted
 server needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, and
 `R2_PRIVATE_BUCKET` in its server environment file, plus the `boto3` dependency
 from `requirements.txt`. SQL registration and catalog publication happen in one

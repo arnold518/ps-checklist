@@ -43,7 +43,7 @@ construct an unchecked URL by appending `/standings`.
 
 ## Review records
 
-[resource-checks.csv](../../../data/catalog/resource-checks.csv) has four standings
+[resource-checks.csv](../../../contests/link-records/resource-checks.csv) has four standings
 review columns, kept outside the minimal admin-input CSV:
 
 - `standings_source_tier`: `official_static`, `external_provider`, or `empty`. `judge_mirror` is a historical audit value, not a selected source.
@@ -51,7 +51,7 @@ review columns, kept outside the minimal admin-input CSV:
 - `standings_scope`: original contest, division, combined days/exams, top teams, top scorers, or mirror rankings. `original_top_scorers` marks a limited published score list, including USA pre-college promotion/certified-score subsets.
 - `standings_verification`: checked score data, checked data requiring login, or no usable scoreboard verified.
 
-[link-sources.csv](../../../data/catalog/link-sources.csv) records each selection's
+[link-sources.csv](../../../contests/link-records/link-sources.csv) records each selection's
 supporting source, priority, scope, and verification method. Alternatives remain
 references. The original ICPC CSV remains unchanged and supplies strong edition
 and source references, including its CLIST links.
