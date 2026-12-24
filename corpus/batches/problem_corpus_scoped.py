@@ -28,7 +28,7 @@ def save(path, value):
 
 def run(corpus, stage, output):
     corpus, stage, output = (Path(p).resolve() for p in (corpus, stage, output))
-    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'raw'):
+    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'data'):
         raise ValueError('Use isolated output outside global corpus and raw inputs.')
     report = read_json(stage/'report.json')
     cid = report['contest_id']
@@ -44,7 +44,7 @@ def run(corpus, stage, output):
                 raise ValueError('The pilot must contain complete problem memberships.')
             if ids != {r['problemId'] for r in report['records']}:
                 raise ValueError('Native stage does not match the full scoped contest.')
-            selected = read_json(ROOT/'raw/audit/problem-corpus-sources.json')
+            selected = read_json(ROOT/'data/corpus/sources.json')
             proposals = read_json(stage/'source-selection-proposals.json')
             for pid, roles in proposals.items():
                 for role, locator in roles.items():
@@ -116,7 +116,7 @@ def run(corpus, stage, output):
 
 def main():
     parser=ArgumentParser(description=__doc__)
-    parser.add_argument('--corpus',type=Path,default=ROOT/'storage/output/problem-corpus')
+    parser.add_argument('--corpus',type=Path,default=ROOT/'outputs/problem-corpus')
     parser.add_argument('--stage',type=Path,required=True);parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args();run(args.corpus,args.stage,args.output)
 

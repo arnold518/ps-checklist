@@ -132,7 +132,7 @@ def run(corpus, transcriptions, approval_path, output, selections=None, *, role_
     corpus,transcriptions,output=(Path(p).resolve() for p in (corpus,transcriptions,output))
     if (output.is_relative_to(corpus) or corpus.is_relative_to(output)
             or output.is_relative_to(transcriptions) or transcriptions.is_relative_to(output)
-            or output.is_relative_to(ROOT/'raw')):
+            or output.is_relative_to(ROOT/'data')):
         raise ValueError('A reviewed scope must use isolated output.')
     approval=read_json(approval_path)
     rows=approval['records']
@@ -170,7 +170,7 @@ def run(corpus, transcriptions, approval_path, output, selections=None, *, role_
             save(output/'inputs/catalog.json',{'ok':True,'data':{
                 'contests':list(contests.values()),'problems':list(problems.values())}})
             write_file(output/'inputs/archive-index.json',(corpus/'inputs/archive-index.json').read_bytes())
-            selector=Path(selections).resolve() if selections is not None else ROOT/'raw/audit/problem-corpus-sources.json'
+            selector=Path(selections).resolve() if selections is not None else ROOT/'data/corpus/sources.json'
             write_file(output/'inputs/source-selections.json',selector.read_bytes())
             retain_scope_sources(corpus,output,scoped)
             for pid in ids:

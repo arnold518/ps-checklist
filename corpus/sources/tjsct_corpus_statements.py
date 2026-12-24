@@ -12,7 +12,7 @@ import fitz
 
 BASE = 'https://tjsct.wikidot.com'
 INDEX = BASE + '/usaco'
-DEFAULT_ALIASES = Path(__file__).resolve().parents[2] / 'raw/audit/problem-corpus-source-aliases.json'
+DEFAULT_ALIASES = Path(__file__).resolve().parents[2] / 'data/corpus/source-aliases.json'
 MONTHS = {'October': 'oct', 'November': 'nov', 'December': 'dec', 'January': 'jan',
           'February': 'feb', 'March': 'mar', 'US Open': 'open'}
 HEADER = re.compile(r'(?m)^Problem (\d+):[ \t]+([^\n]+)')

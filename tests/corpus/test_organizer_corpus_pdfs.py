@@ -13,7 +13,7 @@ from corpus.sources.organizer_corpus_pdfs import CONTESTS, FORMAT, TASKS, valida
 from corpus.sources.published_corpus_pdfs import bindings, materialize_pdf, validate_review
 
 ROOT = Path(__file__).resolve().parents[2]
-SAVED = ROOT / 'storage/output/problem-corpus-ceoi2006-native-editorial-drafts'
+SAVED = ROOT / 'outputs/problem-corpus-ceoi2006-native-editorial-drafts'
 
 
 class OrganizerCorpusPdfs(unittest.TestCase):

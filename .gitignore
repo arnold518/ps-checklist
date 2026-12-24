@@ -16,4 +16,4 @@ dist/
 !.dev.vars.example
 /supabase/.temp/
 /supabase/.branches/
-/storage/output/
+/outputs/

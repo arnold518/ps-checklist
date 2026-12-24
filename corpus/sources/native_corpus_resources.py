@@ -10,7 +10,7 @@ from zipfile import ZipFile
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_REQUIREMENTS = ROOT / 'raw/audit/problem-corpus-native-resources.json'
+DEFAULT_REQUIREMENTS = ROOT / 'data/corpus/native-resources.json'
 ROLES = ('required-library', 'solution-code', 'test-data', 'contest-overview')
 
 

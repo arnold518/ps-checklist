@@ -31,7 +31,7 @@ def component_fixture(root):
     save(pilot/'preservation-audit.json',{'status':'reviewed-scope-passed','approval_sha256':sha(approval_path),'new_scoped_ready_roles':1,'counts':{}})
     save(pilot/'export-completed.json',{'manifest_sha256':sha(pilot/'manifest.json')})
     save(pilot/'check-completed.json',{'report_sha256':sha(pilot/'verification.json')})
-    for path in (root/'raw/audit/problem-corpus-sources.json',pilot/'inputs/source-selections.json'):save(path,{'pinned':'sources'})
+    for path in (root/'data/corpus/sources.json',pilot/'inputs/source-selections.json'):save(path,{'pinned':'sources'})
     return {'pilot':str(pilot),'approval':str(approval_path),'transcriptions':str(transcriptions)}
 
 

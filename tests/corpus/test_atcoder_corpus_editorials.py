@@ -12,15 +12,16 @@ from bs4 import BeautifulSoup
 import fitz
 from playwright.sync_api import sync_playwright
 
+from corpus.recorded import recorded_path
 from corpus.sources.atcoder_corpus_editorials import FORMAT, PROFILES, selected, import_editorial, validate_review, verify_pdf
 from corpus.sources.classic_bzoj_corpus_statements import digest, signature
 from corpus.export_problem_corpus import catalog_records, read_json, write_file
 from corpus.sources.qoj_corpus_statements import CSS
 
 ROOT = Path(__file__).resolve().parents[2]
-WORK = ROOT / 'storage/output/problem-corpus/inputs/atcoder-native-editorials'
-RESEARCH = ROOT / 'storage/output/problem-corpus/inputs/atcoder-editorial-source-inventory'
-OUTPUT = ROOT / read_json(WORK / 'draft-preparation.json')['output']
+WORK = ROOT / 'outputs/problem-corpus/inputs/atcoder-native-editorials'
+RESEARCH = ROOT / 'outputs/problem-corpus/inputs/atcoder-editorial-source-inventory'
+OUTPUT = recorded_path(read_json(WORK / 'draft-preparation.json')['output'])
 RENDERINGS = RESEARCH / 'renderings-v1'
 PLANET = 'f4510142-87a3-4b86-88d3-a72a1dfcad7c'
 DISTRIBUTION = '36ae87ee-ddfe-4c10-996a-37ea668bfb90'

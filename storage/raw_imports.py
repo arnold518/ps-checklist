@@ -8,9 +8,9 @@ from urllib.parse import parse_qs, urlsplit
 from .app import ROOT, StorageError
 
 
-CSV = ROOT / 'raw/contests.csv'
-FETCHED = ROOT / 'storage/output/raw-fetch'
-RECEIPTS = ROOT / 'storage/output/raw-publish/rows'
+CSV = ROOT / 'data/contests.csv'
+FETCHED = ROOT / 'outputs/raw-fetch'
+RECEIPTS = ROOT / 'outputs/raw-publish/rows'
 
 
 def batch():
@@ -50,7 +50,7 @@ def list_rows(app):
         path = FETCHED / 'rows' / f'{index:04d}.json'
         artifact = json.loads(path.read_text()) if path.is_file() else None
         request_key = request_for(raw).request_key
-        valid = artifact and artifact.get('row') == index and artifact.get('raw') == raw \
+        valid = artifact and artifact.get('row') == index and artifact.get('data') == raw \
             and artifact.get('requestKey') == request_key
         if not valid or (receipt and (receipt.get('row') != index or receipt.get('requestKey') != request_key)):
             status = 'stale' if artifact or receipt else 'not_fetched'
@@ -100,7 +100,7 @@ def review_row(app, handler):
         return {'row': index, 'raw': raw, 'draft': None}
     artifact = json.loads(path.read_text())
     from catalog.fetch_raw_contests import request_for
-    if artifact.get('row') != index or artifact.get('raw') != raw or artifact.get('requestKey') != request_for(raw).request_key:
+    if artifact.get('row') != index or artifact.get('data') != raw or artifact.get('requestKey') != request_for(raw).request_key:
         raise StorageError('This fetch result no longer matches its CSV row.', 409, 'RAW_BATCH_CHANGED')
     if receipt and receipt.get('status') in ('published', 'existing') and receipt.get('requestKey') == artifact['requestKey']:
         catalog = app.rpc('catalog', 'admin_catalog', {}, privileged=True)

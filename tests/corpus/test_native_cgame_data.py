@@ -18,7 +18,7 @@ from corpus.sources.classic_bzoj_corpus_statements import digest
 class NativeCgameData(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        source=ROOT/'storage/output/problem-corpus/inputs/usaco-following-native-release-inventory/feb08.zip'
+        source=ROOT/'outputs/problem-corpus/inputs/usaco-following-native-release-inventory/feb08.zip'
         with ZipFile(source) as archive:
             cls.files={CARRIER:archive.read(CARRIER)}
             soup=BeautifulSoup(archive.read('feb08/task/gold_en.htm'),'html5lib')

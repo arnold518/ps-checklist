@@ -220,7 +220,7 @@ def match(artifact, index):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, default=ROOT / 'storage/output/raw-fetch')
+    parser.add_argument('--output', type=Path, default=ROOT / 'outputs/raw-fetch')
     parser.add_argument('--rebuild-index', action='store_true')
     args = parser.parse_args()
     output = args.output.resolve()

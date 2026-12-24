@@ -13,15 +13,16 @@ from bs4 import BeautifulSoup
 import fitz
 from playwright.sync_api import sync_playwright
 
+from corpus.recorded import recorded_path
 from corpus.sources.atcoder_linked_editorials import PROFILES, selected, import_editorial, validate_review, verify_pdf
 from corpus.sources.classic_bzoj_corpus_statements import digest, visible
 from corpus.export_problem_corpus import catalog_records, read_json, write_file
 from corpus.sources.native_unicode_code import measure, verify as verify_code
 
 ROOT = Path(__file__).resolve().parents[2]
-WORK = ROOT / 'storage/output/problem-corpus/inputs/atcoder-linked-native-editorials'
-RESEARCH = ROOT / 'storage/output/problem-corpus/inputs/atcoder-fiber-linked-editorial-research'
-OUTPUT = ROOT / read_json(WORK / 'draft-preparation.json')['output']
+WORK = ROOT / 'outputs/problem-corpus/inputs/atcoder-linked-native-editorials'
+RESEARCH = ROOT / 'outputs/problem-corpus/inputs/atcoder-fiber-linked-editorial-research'
+OUTPUT = recorded_path(read_json(WORK / 'draft-preparation.json')['output'])
 RENDERINGS = RESEARCH / 'first-print-v1'
 PID = 'a25c8335-ee54-4c84-a573-6cbb0f297a5b'
 

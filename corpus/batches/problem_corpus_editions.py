@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT))
 
 import fitz
 
+from corpus.recorded import recorded_path
 from corpus.check_problem_corpus import same_region, same_region_links
 from corpus.export_problem_corpus import PdfStore, insert_pdf_pages, read_json, write_file
 from corpus.problem_corpus_pipeline import save, sha, single_writer
@@ -90,7 +91,7 @@ def stage(corpus, profile_path, output):
     corpus, output = Path(corpus).resolve(), Path(output).resolve()
     profile = read_json(profile_path)
     if (corpus == output or output.is_relative_to(corpus) or corpus.is_relative_to(output)
-            or output.is_relative_to(ROOT/'raw')):
+            or output.is_relative_to(ROOT/'data')):
         raise ValueError('Use isolated edition staging outside the corpus and raw registries.')
     if sha(corpus/'manifest.json') != profile['baseline_manifest_sha256']:
         raise ValueError('The reviewed edition baseline changed.')
@@ -101,7 +102,7 @@ def stage(corpus, profile_path, output):
     contest = manifest['contests'][cid]
     if contest['problems'] != profile['catalog_lineup']:
         raise ValueError('The reviewed edition lineup changed.')
-    paths = {key: ROOT/profile[key]['path'] for key in ('original', 'alternative')}
+    paths = {key: recorded_path(profile[key]['path']) for key in ('original', 'alternative')}
     for key, path in paths.items():
         if sha(path) != profile[key]['sha256']:
             raise ValueError('Native edition bytes changed: '+key)

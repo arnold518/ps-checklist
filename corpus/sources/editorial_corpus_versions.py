@@ -6,7 +6,7 @@ import re
 from uuid import UUID
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_BINDINGS = ROOT / 'raw/audit/problem-corpus-editorial-versions.json'
+DEFAULT_BINDINGS = ROOT / 'data/corpus/editorial-versions.json'
 FORMAT = 'repository-published-editorial-versions-v1'
 HEX = re.compile(r'[0-9a-f]{64}')
 

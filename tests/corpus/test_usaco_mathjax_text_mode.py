@@ -11,7 +11,7 @@ from corpus.sources.import_usaco_corpus_html import legacy_mathjax_text, render_
 
 
 ROOT = Path(__file__).resolve().parents[2]
-MATHJAX = ROOT / 'storage/output/problem-corpus/inputs/renderers/mathjax-3.2.2-tex-svg-full.js'
+MATHJAX = ROOT / 'outputs/problem-corpus/inputs/renderers/mathjax-3.2.2-tex-svg-full.js'
 LEGACY_SCRIPT = '<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>'
 MODERN_SCRIPT = '<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>'
 

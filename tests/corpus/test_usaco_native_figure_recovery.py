@@ -15,7 +15,7 @@ from corpus.sources.usaco_release_zip import verify_native_jpegs
 class NativeFigureRecovery(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.directory=ROOT/'storage/output/problem-corpus/inputs/usaco-nine-native-releases/native-figure-probes-v1'
+        cls.directory=ROOT/'outputs/problem-corpus/inputs/usaco-nine-native-releases/native-figure-probes-v1'
         cls.report=read_json(cls.directory/'report.json')
         assert cls.report['status']=='passed' and len(cls.report['completed'])==4
 

@@ -46,7 +46,7 @@ def run(corpus, stage, output):
     if (ids != {r['problem_id'] for r in report['records']}
             or any(memberships[p] != all_memberships[p] for p in ids)):
         raise ValueError('Native stage does not close over complete problem memberships.')
-    selected = read_json(ROOT / 'raw/audit/problem-corpus-sources.json')
+    selected = read_json(ROOT / 'data/corpus/sources.json')
     for pid, source in read_json(stage / 'native-source-locators.json')['editorial'].items():
         if selected.get(pid, {}).get('editorial'):
             raise ValueError('Existing selections need explicit reconciliation.')
@@ -110,7 +110,7 @@ def run(corpus, stage, output):
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument('--corpus', type=Path, default=ROOT / 'storage/output/problem-corpus')
+    parser.add_argument('--corpus', type=Path, default=ROOT / 'outputs/problem-corpus')
     parser.add_argument('--stage', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()

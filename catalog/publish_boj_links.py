@@ -89,7 +89,7 @@ def publish(app, manifest, apply):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--manifest', type=Path, default=ROOT / 'raw/audit/boj-bindings.json.gz')
+    parser.add_argument('--manifest', type=Path, default=ROOT / 'data/catalog/boj-bindings.json.gz')
     parser.add_argument('--apply', action='store_true', help='write to the configured catalog')
     args = parser.parse_args()
     with gzip.open(args.manifest, 'rt', encoding='utf-8') as stream:

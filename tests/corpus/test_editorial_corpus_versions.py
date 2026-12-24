@@ -22,7 +22,7 @@ from corpus.sources.repository_corpus_editorials import validate_review as repos
 from storage.archive import LOCAL_ROOT
 
 ROOT = Path(__file__).resolve().parents[2]
-CORPUS = ROOT / 'storage/output/problem-corpus'
+CORPUS = ROOT / 'outputs/problem-corpus'
 NATIVE = CORPUS / 'inputs/sua2025-ecfinal-original-source-recovery'
 WORK = CORPUS / 'inputs/sua2025-selected-statement-transcriptions'
 SNAPSHOT = WORK / 'E-editorial-version-evidence-v1'

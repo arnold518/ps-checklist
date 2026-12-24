@@ -203,7 +203,7 @@ def prepare_markdown_only(args):
     preserve_scope(before,after,targets,pilot/'baseline-markdown',pilot,transcriptions)
     baseline=read_json(corpus/'manifest.json')
     expected=compose(baseline,None,before,after,targets)
-    selector=ROOT/'raw/audit/problem-corpus-sources.json'
+    selector=ROOT/'data/corpus/sources.json'
     if (pilot/'inputs/source-selections.json').read_bytes()!=selector.read_bytes():
         raise ValueError('Markdown-only integration cannot change source selections.')
     pins=read_json(previous/'review-input-sha256.json')
@@ -349,7 +349,7 @@ def main():
     parser=ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest='command',required=True)
     prep=sub.add_parser('prepare')
     prep.add_argument('--pdf-work',type=Path)
-    prep.add_argument('--corpus',type=Path,default=ROOT/'storage/output/problem-corpus')
+    prep.add_argument('--corpus',type=Path,default=ROOT/'outputs/problem-corpus')
     prep.add_argument('--previous-checkpoint',type=Path)
     for name in ('review-pilot','approval','transcriptions','work'):prep.add_argument('--'+name,type=Path,required=True)
     prep.add_argument('--name',required=True)

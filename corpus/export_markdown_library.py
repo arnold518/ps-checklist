@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT))
 from corpus.convert_corpus_pdfs import english  # noqa: E402
 from corpus.export_problem_corpus import CONVERTED, DEFAULT_OUTPUT, ROLES, read_json, split_problem  # noqa: E402
 
-DEFAULT_LIBRARY = ROOT / 'storage/output/markdown-library'
+DEFAULT_LIBRARY = ROOT / 'outputs/markdown-library'
 LOCAL = re.compile(r'\.\./((?:assets|attachments)/[A-Za-z0-9._-]+)')
 REMOTE_IMAGE = re.compile(r'!\[[^\]]*\]\(\s*<?https?://|<img\b[^>]*\bsrc\s*=\s*["\x27]?https?://', re.I)
 PAGE_LAYOUT = re.compile(r'position:\s*absolute|class="source-page"', re.I)

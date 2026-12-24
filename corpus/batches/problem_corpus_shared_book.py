@@ -167,7 +167,7 @@ def glyph_selection(document, regions):
 
 def stage_book(corpus, output, contest_id, *, archive=LOCAL_ROOT, compare_reviewed=False):
     corpus, output = Path(corpus).resolve(), Path(output).resolve()
-    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT / 'raw'):
+    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT / 'data'):
         raise ValueError('Shared booklet preparation requires an isolated output.')
     started = time.monotonic()
     manifest_hash = sha(corpus / 'manifest.json')

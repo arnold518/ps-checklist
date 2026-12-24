@@ -117,7 +117,7 @@ def main():
     args=parser.parse_args()
     # Keep benchmark outputs outside immutable corpus input/checkpoint trees.
     output=args.output.resolve()
-    corpus=(ROOT/'storage/output/problem-corpus').resolve()
+    corpus=(ROOT/'outputs/problem-corpus').resolve()
     if output.is_relative_to(corpus):
         raise ValueError('Write replay reports outside the canonical/frozen corpus.')
     rows=[replay(work.resolve()) for work in args.replay_work]

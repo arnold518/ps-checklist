@@ -193,7 +193,7 @@ def propose(document, members, titles, year):
 
 def stage(corpus, output, contest_id, manifest_path=None, *, compare_reviewed=False):
     corpus, output = Path(corpus).resolve(), Path(output).resolve()
-    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'raw'):
+    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'data'):
         raise ValueError('Use isolated native staging outside the global corpus.')
     manifest_path = Path(manifest_path or corpus/'manifest.json')
     raw = manifest_path.read_bytes()

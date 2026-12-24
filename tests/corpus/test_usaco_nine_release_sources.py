@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup,NavigableString
 from playwright.sync_api import sync_playwright,Page
 
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
-from corpus.recorded import recorded_module
+from corpus.recorded import recorded_module, recorded_path
 from corpus.export_problem_corpus import read_json,catalog_records,write_file
 from corpus.sources.classic_bzoj_corpus_statements import digest,signature
 from corpus.sources.qoj_corpus_statements import statement
@@ -23,9 +23,9 @@ from corpus.sources.native_cgame_data import UNRESOLVED_ISSUE
 class NineNativeReleases(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.work=ROOT/'storage/output/problem-corpus/inputs/usaco-nine-native-releases'
-        cls.output=ROOT/read_json(cls.work/'draft-preparation.json')['output']
-        cls.research=ROOT/'storage/output/problem-corpus/inputs/usaco-following-native-release-inventory'
+        cls.work=ROOT/'outputs/problem-corpus/inputs/usaco-nine-native-releases'
+        cls.output=recorded_path(read_json(cls.work/'draft-preparation.json')['output'])
+        cls.research=ROOT/'outputs/problem-corpus/inputs/usaco-following-native-release-inventory'
         cls.contests,cls.problems,cls.memberships=catalog_records(read_json(cls.output/'inputs/catalog.json'),set())
         cls.statements=read_json(cls.work/'statement-bindings.json')
         cls.editorials=read_json(cls.work/'draft-bindings.json')

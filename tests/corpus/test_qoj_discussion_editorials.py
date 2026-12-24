@@ -16,7 +16,7 @@ import fitz
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-from corpus.recorded import recorded_module
+from corpus.recorded import RecordedJson, recorded_module, recorded_path
 from corpus.sources.classic_bzoj_corpus_statements import digest, visible
 from corpus.export_problem_corpus import catalog_records, export, split_problem
 from corpus.sources.native_inline_links import measure as measure_links, verify as verify_links
@@ -24,11 +24,11 @@ from corpus.sources.qoj_discussion_editorials import (PROFILES, RUNTIME_FILES, R
     selected, validate_review, import_editorial, verify_pdf)
 
 ROOT = Path(__file__).resolve().parents[2]
-WORK = ROOT / 'storage/output/problem-corpus/inputs/qoj-discussion-native-editorials'
-RESEARCH = ROOT / 'storage/output/problem-corpus/inputs/qoj-discussion-editorial-source-inventory'
+WORK = ROOT / 'outputs/problem-corpus/inputs/qoj-discussion-native-editorials'
+RESEARCH = ROOT / 'outputs/problem-corpus/inputs/qoj-discussion-editorial-source-inventory'
 PREPARATION = json.loads((WORK / 'draft-preparation-fifty-current.json').read_text())
-OUTPUT = ROOT / PREPARATION['output']
-REGISTRY = ROOT / PREPARATION['registry']
+OUTPUT = recorded_path(PREPARATION['output'])
+REGISTRY = recorded_path(PREPARATION['registry'])
 SQRT = '97916cda-89b8-44ee-8e29-27fa64b53629'
 IMAGE = 'd264461a-9d5e-47c3-9078-734111dfcc3e'
 BROKEN = 'f3195acd-b71d-4c09-a0c0-e1bdf5b7e1f0'
@@ -280,7 +280,7 @@ class QOJDiscussionEditorialTests(unittest.TestCase):
 
     def test_linked_native_math_fragments_match_source_node_and_text_boxes(self):
         builder = recorded_module(RESEARCH / 'native-pdf-candidate-v2.py')
-        row = next(r for r in json.loads((RESEARCH / 'native-article-inventory-v1.json').read_text())['rows'] if r['problem_id'] == WORLD)
+        row = next(r for r in RecordedJson.loads((RESEARCH / 'native-article-inventory-v1.json').read_text())['rows'] if r['problem_id'] == WORLD)
         value = builder.selected(RESEARCH, row)
         profile = json.loads((RESEARCH / 'native-math-link-refinements-v3/source-print-math-links.json').read_text())
         with fitz.open(RESEARCH / 'native-math-anchor-first-PDF-v2' / WORLD / 'editorial.pdf') as document:

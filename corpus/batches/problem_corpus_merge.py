@@ -184,7 +184,7 @@ def prepare(args):
     audit = read_json(pilot / 'preservation-audit.json')
     if audit.get('counts') != scoped['counts'] or not audit.get('status', '').endswith('passed'):
         raise ValueError('The pilot needs a successful preservation audit with the same counts.')
-    selectors = ROOT / 'raw/audit/problem-corpus-sources.json'
+    selectors = ROOT / 'data/corpus/sources.json'
     before, after = read_json(selectors), read_json(pilot / 'inputs/source-selections.json')
     validate_selector_delta(before, after, ids, args.role)
     receipt = read_json(args.source_archive.with_suffix('.receipt.json'))

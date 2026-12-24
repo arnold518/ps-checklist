@@ -9,14 +9,15 @@ from unittest.mock import patch
 
 from bs4 import BeautifulSoup
 
+from corpus.recorded import recorded_path
 from corpus.export_problem_corpus import read_json,catalog_records,write_file
 from corpus.sources.classic_bzoj_corpus_statements import digest
 from corpus.sources.usaco_snapshot_editorials import (FORMAT,PROFILES,HEADER_SHA,literal_variant,
     original_url,replay_identity,selected)
 
 ROOT=Path(__file__).resolve().parents[2]
-WORK=ROOT/'storage/output/problem-corpus/inputs/usaco-damaged-analysis-source-recovery'
-OUTPUT=ROOT/read_json(WORK/'draft-preparation.json')['output']
+WORK=ROOT/'outputs/problem-corpus/inputs/usaco-damaged-analysis-source-recovery'
+OUTPUT=recorded_path(read_json(WORK/'draft-preparation.json')['output'])
 
 class OriginalSnapshotTests(unittest.TestCase):
     @classmethod

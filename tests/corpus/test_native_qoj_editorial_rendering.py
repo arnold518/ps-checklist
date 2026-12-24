@@ -2,7 +2,6 @@
 
 import copy
 from functools import lru_cache
-import json
 from pathlib import Path
 import re
 import unittest
@@ -11,7 +10,7 @@ from unittest.mock import patch
 import fitz
 from playwright.sync_api import sync_playwright
 
-from corpus.recorded import recorded_module
+from corpus.recorded import RecordedJson, recorded_module
 from corpus.sources.classic_bzoj_corpus_statements import digest, visible
 from corpus.sources.import_qoj_corpus_statements import render_statement
 from corpus.sources.native_inline_links import verify as verify_links
@@ -19,7 +18,7 @@ from corpus.sources.native_math_frames import verify as verify_frames
 from corpus.sources.native_unicode_code import verify as verify_code
 
 ROOT = Path(__file__).resolve().parents[2]
-WORK = ROOT / 'storage/output/problem-corpus/inputs/qoj-discussion-editorial-source-inventory'
+WORK = ROOT / 'outputs/problem-corpus/inputs/qoj-discussion-editorial-source-inventory'
 RENDERINGS = WORK / 'first-native-PDF-probes-v1'
 CODE = 'a5e8af81-7708-487d-9c11-e5a7016e0a73'
 IMAGE = 'd264461a-9d5e-47c3-9078-734111dfcc3e'
@@ -31,14 +30,14 @@ class NativeQOJEditorialRenderingTests(unittest.TestCase):
     def setUpClass(cls):
         cls.builder = recorded_module(WORK / 'native-pdf-candidate-v1.py')
         cls.css = cls.builder.RENDERER_CSS
-        cls.rows = {r['problem_id']: r for r in json.loads((WORK / 'native-article-inventory-v2.json').read_text())['native_editorial_posts']}
+        cls.rows = {r['problem_id']: r for r in RecordedJson.loads((WORK / 'native-article-inventory-v2.json').read_text())['native_editorial_posts']}
 
     @lru_cache(maxsize=None)
     def selected(self, pid=CODE):
         return self.builder.selected(WORK, self.rows[pid])
 
     def profile(self, name, pid=CODE):
-        return json.loads((RENDERINGS / pid / ('source-' + name + '.json')).read_text())
+        return RecordedJson.loads((RENDERINGS / pid / ('source-' + name + '.json')).read_text())
 
     def document(self, pid=CODE):
         return fitz.open(RENDERINGS / pid / 'editorial.pdf')

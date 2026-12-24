@@ -20,7 +20,7 @@ def start():
     exists = subprocess.run(['docker','network','inspect',NETWORK],capture_output=True).returncode == 0
     if not exists:
         subprocess.run(['docker','network','create','-o','com.docker.network.bridge.host_binding_ipv4=127.0.0.1',NETWORK],capture_output=True,check=True)
-    output = ROOT/'storage/output'
+    output = ROOT/'outputs'
     output.mkdir(parents=True,exist_ok=True)
     log = output/'supabase-start.log'
     with log.open('w') as stream:
@@ -28,7 +28,7 @@ def start():
         for arguments in [['start','--network-id',NETWORK,'--exclude',EXCLUDED],['migration','up','--local']]:
             completed = subprocess.run(CLI+arguments,cwd=ROOT,stdout=stream,stderr=subprocess.STDOUT)
             if completed.returncode:
-                raise SystemExit('Local Supabase setup failed; inspect the ignored storage/output/supabase-start.log.')
+                raise SystemExit('Local Supabase setup failed; inspect the ignored outputs/supabase-start.log.')
     completed = subprocess.run(CLI+['status','--output','json'],cwd=ROOT,capture_output=True,text=True,check=True)
     status = json.loads(completed.stdout)
     previous.update({'SUPABASE_URL':status['API_URL'],'SUPABASE_ANON_KEY':status['ANON_KEY'],

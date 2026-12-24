@@ -63,7 +63,7 @@ def prepare(args):
     catalog_path=corpus/'inputs/catalog.json';catalog=read_json(catalog_path);new_catalog=copy.deepcopy(catalog)
     matched=[c for c in new_catalog['data']['contests'] if c['id']==cid];assert len(matched)==1
     matched[0]['materials'].append(material)
-    archive_path=corpus/'inputs/archive-index.json';selector_path=ROOT/'raw/audit/problem-corpus-sources.json';coverage_path=ROOT/'raw/audit/problem-corpus-coverage.json'
+    archive_path=corpus/'inputs/archive-index.json';selector_path=ROOT/'data/corpus/sources.json';coverage_path=ROOT/'data/corpus/coverage.json'
     new_archives,new_selectors,new_coverage=(read_json(scope/'inputs'/name) for name in ('archive-index.json','source-selections.json','coverage-reviews.json'))
     input_revisions(catalog,new_catalog,read_json(archive_path),new_archives,read_json(selector_path),new_selectors,
         read_json(coverage_path),new_coverage,contest_id=cid,material=material,metadata=metadata,ids=ids)
@@ -247,7 +247,7 @@ def run(work):
 
 def main():
     p=ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True);prep=sub.add_parser('prepare')
-    prep.add_argument('--corpus',type=Path,default=ROOT/'storage/output/problem-corpus')
+    prep.add_argument('--corpus',type=Path,default=ROOT/'outputs/problem-corpus')
     for name in ('previous-checkpoint','scope','statements','work'):prep.add_argument('--'+name,type=Path,required=True)
     prep.add_argument('--name',required=True);execute=sub.add_parser('run');execute.add_argument('--work',type=Path,required=True)
     a=p.parse_args();prepare(a) if a.command=='prepare' else run(a.work)

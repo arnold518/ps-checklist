@@ -45,7 +45,7 @@ def load_component(corpus,component,baseline_hash):
             or not audit['status'].endswith('passed') or audit['approval_sha256']!=sha(approval_path)
             or audit['new_scoped_ready_roles']!=len(rows) or audit['counts']!=after['counts']
             or checked['counts']!=after['counts']
-            or (pilot/'inputs/source-selections.json').read_bytes()!=(ROOT/'raw/audit/problem-corpus-sources.json').read_bytes()):
+            or (pilot/'inputs/source-selections.json').read_bytes()!=(ROOT/'data/corpus/sources.json').read_bytes()):
         raise ValueError('A component lacks matching approved export, check or baseline evidence.')
     preserve_scope(before,after,targets,pilot/'baseline-markdown',pilot,transcriptions)
     for row in rows:
@@ -63,7 +63,7 @@ def load_component(corpus,component,baseline_hash):
 
 def publication(corpus,batch_path,output):
     corpus,output=Path(corpus).resolve(),Path(output).resolve()
-    if (output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'raw')):
+    if (output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'data')):
         raise ValueError('Use isolated publication staging outside the corpus and source registries.')
     batch=read_json(batch_path);baseline_hash=sha(corpus/'manifest.json')
     if batch['baseline_manifest_sha256']!=baseline_hash or not 2<=len(batch['components'])<=20:
@@ -124,7 +124,7 @@ def publication(corpus,batch_path,output):
 
 def main():
     parser=ArgumentParser(description=__doc__)
-    parser.add_argument('--corpus',type=Path,default=ROOT/'storage/output/problem-corpus')
+    parser.add_argument('--corpus',type=Path,default=ROOT/'outputs/problem-corpus')
     parser.add_argument('--batch',type=Path,required=True)
     parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args();publication(args.corpus,args.batch,args.output)

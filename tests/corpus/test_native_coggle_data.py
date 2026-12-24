@@ -19,7 +19,7 @@ from corpus.sources.native_scrabble_data import (DICTIONARY_SHA,URL,embed_requir
 class NativeCoggleData(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.research=ROOT/'storage/output/problem-corpus/inputs/usaco-following-native-release-inventory'
+        cls.research=ROOT/'outputs/problem-corpus/inputs/usaco-following-native-release-inventory'
         with ZipFile(cls.research/'09feb.zip') as archive:
             cls.files={n:archive.read(n) for n in (CARRIER,'09feb/feb/task/bronze.htm')}
         cls.body,cls.review,cls.cases=dictionary_source(cls.files[CARRIER])
@@ -49,7 +49,7 @@ class NativeCoggleData(unittest.TestCase):
         self.assertEqual(again['native_cases_reproduced'],12)
         self.assertEqual(answers[0]['word_count'],8)
         from corpus.sources import native_scrabble_data as scrabble
-        with ZipFile(ROOT/'storage/output/problem-corpus/inputs/usaco-release-archives/09jan/release.zip') as archive:
+        with ZipFile(ROOT/'outputs/problem-corpus/inputs/usaco-release-archives/09jan/release.zip') as archive:
             carrier=archive.read(scrabble.CARRIER)
         _,review,cases=scrabble.dictionary_source(carrier)
         review['native_cases_reproduced']=0;cases[0]['native_answer']='CHANGED'

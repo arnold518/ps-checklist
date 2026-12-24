@@ -1133,9 +1133,9 @@ def main():
     parser.add_argument('--direct-db', action='store_true', help='use the hosted PostgreSQL maintenance connection')
     parser.add_argument('--materials-review', type=Path)
     parser.add_argument('--allow-warnings', action='store_true', help='include rows with source warnings')
-    parser.add_argument('--csv', type=Path, default=ROOT / 'raw/contests.csv')
-    parser.add_argument('--fetched', type=Path, default=ROOT / 'storage/output/raw-fetch')
-    parser.add_argument('--receipts', type=Path, default=ROOT / 'storage/output/raw-publish')
+    parser.add_argument('--csv', type=Path, default=ROOT / 'data/contests.csv')
+    parser.add_argument('--fetched', type=Path, default=ROOT / 'outputs/raw-fetch')
+    parser.add_argument('--receipts', type=Path, default=ROOT / 'outputs/raw-publish')
     parser.add_argument('--row', type=int, action='append', help='process only this CSV row (repeatable)')
     args = parser.parse_args()
     publication_lock = None

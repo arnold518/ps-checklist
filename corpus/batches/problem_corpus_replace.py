@@ -73,7 +73,7 @@ def prepare(args):
     old_archives = read_json(corpus/'inputs/archive-index.json')
     if aid in old_archives or after_archives != {**old_archives, aid: after_archives[aid]}:
         raise ValueError('Archive metadata may add only the checked native publication.')
-    selectors_path = ROOT/'raw/audit/problem-corpus-sources.json'
+    selectors_path = ROOT/'data/corpus/sources.json'
     selectors, new_selectors = read_json(selectors_path), read_json(stage/'scope/inputs/source-selections.json')
     reconstructed = copy.deepcopy(selectors)
     for pid in targets:
@@ -84,7 +84,7 @@ def prepare(args):
         reconstructed[pid]['statement'] = selection
     if reconstructed != new_selectors:
         raise ValueError('An unrelated source selection changed.')
-    coverage_path = ROOT/'raw/audit/problem-corpus-coverage.json'
+    coverage_path = ROOT/'data/corpus/coverage.json'
     coverage, new_coverage = read_json(coverage_path), read_json(stage/'scope/inputs/coverage-reviews.json')
     if ({k: v for k, v in coverage.items() if k != 'sources'} != {
             k: v for k, v in new_coverage.items() if k != 'sources'}
@@ -337,7 +337,7 @@ def run(work):
 def main():
     parser = ArgumentParser(description=__doc__); commands = parser.add_subparsers(dest='command', required=True)
     prep = commands.add_parser('prepare')
-    prep.add_argument('--corpus', type=Path, default=ROOT/'storage/output/problem-corpus')
+    prep.add_argument('--corpus', type=Path, default=ROOT/'outputs/problem-corpus')
     for name in ('previous-checkpoint', 'stage', 'work'): prep.add_argument('--'+name, type=Path, required=True)
     prep.add_argument('--name', required=True)
     execute = commands.add_parser('run'); execute.add_argument('--work', type=Path, required=True)

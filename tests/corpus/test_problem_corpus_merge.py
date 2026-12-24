@@ -149,7 +149,7 @@ class MergeTests(unittest.TestCase):
     def test_non_test_input_cannot_use_unrelated_test_revision(self):
         with tempfile.TemporaryDirectory(dir='/tmp') as temporary:
             work=Path(temporary)
-            for name in ['raw/audit/problem-corpus-sources.json','../tests/test_escape.py','']:
+            for name in ['data/corpus/sources.json','../tests/test_escape.py','']:
                 row={'path':name,'reason':'Not an allowed test-only revision.'}
                 save(work/'reviewed-test-input-revisions.json',{'revisions':[row]})
                 with self.assertRaisesRegex(ValueError,'reviewed Python test'):

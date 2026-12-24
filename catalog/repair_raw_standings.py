@@ -25,9 +25,9 @@ from storage.refresh import policy  # noqa: E402
 
 
 def candidates(catalog, wanted):
-    source = ROOT / 'raw/contests.csv'
-    fetched = ROOT / 'storage/output/raw-fetch'
-    receipts = ROOT / 'storage/output/raw-publish/rows'
+    source = ROOT / 'data/contests.csv'
+    fetched = ROOT / 'outputs/raw-fetch'
+    receipts = ROOT / 'outputs/raw-publish/rows'
     manifest = json.loads((fetched / 'manifest.json').read_text())
     if hashlib.sha256(source.read_bytes()).hexdigest() != manifest['sourceSha256']:
         raise RuntimeError('The raw CSV differs from the fetched batch.')

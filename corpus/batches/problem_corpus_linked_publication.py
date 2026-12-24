@@ -60,7 +60,7 @@ def prepare(corpus, previous, scopes, work, name):
         raise ValueError('Requested baseline is not the current verified checkpoint.')
     baseline = read_json(corpus / 'manifest.json')
     combined = {**baseline, 'problems': {}, 'contests': {}}
-    selected = read_json(ROOT / 'raw/audit/problem-corpus-sources.json')
+    selected = read_json(ROOT / 'data/corpus/sources.json')
     components = []
     for scope in map(lambda p: Path(p).resolve(), scopes):
         prep = read_json(scope / 'preparation.json')
@@ -96,7 +96,7 @@ def prepare(corpus, previous, scopes, work, name):
         components.append((scope, stage, audit))
     expected = merge_pdf_recovery(baseline, combined, 'editorial')
     ids = set(combined['problems'])
-    validate_selector_delta(read_json(ROOT / 'raw/audit/problem-corpus-sources.json'), selected, ids, 'editorial')
+    validate_selector_delta(read_json(ROOT / 'data/corpus/sources.json'), selected, ids, 'editorial')
     pins = read_json(previous / 'review-input-sha256.json')
     for number, (path, fingerprint) in enumerate(pins.items(), 1):
         if sha(ROOT / path) != fingerprint:
@@ -109,7 +109,7 @@ def prepare(corpus, previous, scopes, work, name):
         raise ValueError('Previously checked canonical Markdown changed.')
     work.mkdir(parents=True)
     save(work / 'source-selections-after.json', selected)
-    write_file(work / 'source-selections-before.json', (ROOT / 'raw/audit/problem-corpus-sources.json').read_bytes())
+    write_file(work / 'source-selections-before.json', (ROOT / 'data/corpus/sources.json').read_bytes())
     save(work / 'baseline-markdown-sha256.json', hashes)
     write_file(work / 'expected-manifest.json.gz', gzip.compress(json_text(expected).encode(), mtime=0))
     objects = set()
@@ -142,7 +142,7 @@ def prepare(corpus, previous, scopes, work, name):
         'corpus/packet_corpus_equivalence.py', 'corpus/presentation_corpus_navigation.py',
         'tests/corpus/test_problem_corpus_linked_slides.py', 'tests/corpus/test_problem_corpus_linked_runtime.py',
     ]
-    revision = {'path': 'raw/audit/problem-corpus-sources.json',
+    revision = {'path': 'data/corpus/sources.json',
         'before_sha256': sha(work / 'source-selections-before.json'),
         'after_sha256': sha(work / 'source-selections-after.json'), 'target_ids': sorted(ids), 'role': 'editorial'}
     save(work / 'plan.json', {'status': 'prepared', 'corpus': str(corpus), 'previous_checkpoint': str(previous),
@@ -312,7 +312,7 @@ def main():
     parser = ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='operation', required=True)
     prep = commands.add_parser('prepare')
-    prep.add_argument('--corpus', type=Path, default=ROOT / 'storage/output/problem-corpus')
+    prep.add_argument('--corpus', type=Path, default=ROOT / 'outputs/problem-corpus')
     prep.add_argument('--previous', type=Path, required=True)
     prep.add_argument('--scope', type=Path, action='append', required=True)
     prep.add_argument('--work', type=Path, required=True)

@@ -13,8 +13,8 @@ Restart=on-failure
 RestartSec=900
 UMask=0077
 NoNewPrivileges=yes
-StandardOutput=append:/home/arnold/arnold/github/ps-checklist/storage/output/raw-fetch-run.log
-StandardError=append:/home/arnold/arnold/github/ps-checklist/storage/output/raw-fetch-run.log
+StandardOutput=append:/home/arnold/arnold/github/ps-checklist/outputs/raw-fetch-run.log
+StandardError=append:/home/arnold/arnold/github/ps-checklist/outputs/raw-fetch-run.log
 
 [Install]
 WantedBy=default.target

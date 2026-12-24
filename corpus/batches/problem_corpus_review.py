@@ -29,7 +29,7 @@ def render_batch(corpus, transcriptions, batch_path, output):
     corpus, transcriptions, output = (Path(p).resolve() for p in (corpus, transcriptions, output))
     if (output.is_relative_to(corpus) or corpus.is_relative_to(output)
             or output.is_relative_to(transcriptions) or transcriptions.is_relative_to(output)
-            or output.is_relative_to(ROOT / 'raw')):
+            or output.is_relative_to(ROOT / 'data')):
         raise ValueError('Use isolated review output outside corpus and source transcriptions.')
     batch = read_json(batch_path)
     manifest_hash = sha(corpus / 'manifest.json')

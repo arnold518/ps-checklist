@@ -105,7 +105,7 @@ def scope_atcoder_source(native, year, day):
 
 def reviewed(artifact):
     """Accept only the exact 20 curated day slices and their PDF provenance."""
-    raw = artifact.get('raw') or {}
+    raw = artifact.get('data') or {}
     try:
         year = int(raw['year'])
         day = int(raw['contest_label'].removeprefix('Day '))

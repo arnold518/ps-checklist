@@ -21,8 +21,8 @@ from corpus.sources.usaco_release_zip import verify_native_jpegs, verify_stateme
 class NativeReleaseTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.output = ROOT / 'storage/output/problem-corpus-oct08-drafts'
-        work = ROOT / 'storage/output/problem-corpus/inputs/usaco-oct08-native-repair'
+        cls.output = ROOT / 'outputs/problem-corpus-oct08-drafts'
+        work = ROOT / 'outputs/problem-corpus/inputs/usaco-oct08-native-repair'
         cls.statements = read_json(work / 'statement-bindings.json')
         cls.editorials = read_json(work / 'draft-bindings.json')
         cls.contests, cls.problems, cls.memberships = catalog_records(

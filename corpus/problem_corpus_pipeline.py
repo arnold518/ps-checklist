@@ -151,7 +151,7 @@ class Pipeline:
         self.output = Path(output).resolve()
         if (self.output.is_relative_to(self.corpus)
                 or self.corpus.is_relative_to(self.output)
-                or self.output.is_relative_to((ROOT / 'raw').resolve())):
+                or self.output.is_relative_to((ROOT / 'data').resolve())):
             raise ValueError('Use an isolated output outside the corpus and raw inputs.')
         self.archive = Path(archive)
         self.transcriptions = Path(transcriptions)

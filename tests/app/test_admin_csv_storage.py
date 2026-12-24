@@ -13,7 +13,7 @@ from storage.admin import validate_form
 
 ROOT=Path(__file__).resolve().parents[2]
 MIGRATIONS=ROOT/'supabase/migrations'
-ROWS=list(csv.DictReader((ROOT/'raw/contests.csv').open(newline='',encoding='utf-8')))
+ROWS=list(csv.DictReader((ROOT/'data/contests.csv').open(newline='',encoding='utf-8')))
 ROW=ROWS[571]  # CSV line 573
 
 

@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 BACKUPS = Path.home() / ".local/share/ps-checklist/backups"
-ARCHIVE = ROOT / "storage/output/archive"
+ARCHIVE = ROOT / "outputs/archive"
 CONTAINER = "supabase_db_ps-checklist-beta"
 KEEP_SNAPSHOTS = 14
 MIN_FREE_BYTES = 2 * 1024**3

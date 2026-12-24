@@ -11,6 +11,7 @@ import fitz
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from corpus.recorded import recorded_path
 from corpus.sources.archived_usaco_editorials import selected, verify_code_grid
 from corpus.sources.classic_bzoj_corpus_statements import visible
 from corpus.export_problem_corpus import catalog_records, read_json
@@ -21,8 +22,8 @@ from corpus.sources.usaco_release_zip import content, archive_contents, verify_s
 class ThreeNativeReleases(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.work = ROOT / 'storage/output/problem-corpus/inputs/usaco-three-release-29-editorials'
-        cls.output = ROOT / read_json(cls.work / 'draft-preparation.json')['output']
+        cls.work = ROOT / 'outputs/problem-corpus/inputs/usaco-three-release-29-editorials'
+        cls.output = recorded_path(read_json(cls.work / 'draft-preparation.json')['output'])
         cls.statements = read_json(cls.work / 'statement-bindings.json')
         cls.editorials = read_json(cls.work / 'draft-bindings.json')
         cls.contests, cls.problems, cls.memberships = catalog_records(
@@ -62,7 +63,7 @@ class ThreeNativeReleases(unittest.TestCase):
             self.assertEqual([m['catalog_index'] for m in members], list('ABCD'[:len(members)]))
 
     def test_all_original_prefixes_retained_and_14_context_findings_covered(self):
-        findings = read_json(ROOT / 'storage/output/problem-corpus/inputs/usaco-next-native-release-inventory/native-vs-mirror-completeness-v1.json')
+        findings = read_json(ROOT / 'outputs/problem-corpus/inputs/usaco-next-native-release-inventory/native-vs-mirror-completeness-v1.json')
         missing = {r['problem_id'] for r in findings['findings']}
         self.assertEqual(len(missing), 14)
         self.assertTrue(missing <= {s['problem_id'] for s in self.statements})

@@ -14,7 +14,7 @@ import fitz
 from corpus.sources.published_corpus_pdfs import LINKED_MARKDOWN_FORMAT, NATIVE_TEXT_FORMATS
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_BINDINGS = ROOT / 'raw/audit/problem-corpus-repository-editorials.json'
+DEFAULT_BINDINGS = ROOT / 'data/corpus/repository-editorials.json'
 CONVERTER_VERSION = 1
 
 

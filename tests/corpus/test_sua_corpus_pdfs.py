@@ -14,7 +14,7 @@ from corpus.sources.published_corpus_pdfs import bindings, materialize_pdf, vali
 from corpus.sources.sua_corpus_pdfs import CONTEST, PACKET_SHA256, STATEMENT_SHA256
 
 ROOT = Path(__file__).resolve().parents[2]
-CORPUS = ROOT / 'storage/output/problem-corpus'
+CORPUS = ROOT / 'outputs/problem-corpus'
 WORK = CORPUS / 'inputs/sua2025-ecfinal-original-source-recovery'
 
 

@@ -42,7 +42,7 @@ CLEAR_ACCOUNTS_SQL = """
     UPDATE app_private.catalog_boj_contests SET reviewed_by=NULL WHERE reviewed_by IS NOT NULL;
     UPDATE app_private.catalog_boj_problems SET reviewed_by=NULL WHERE reviewed_by IS NOT NULL;
 """
-# The copied files are read from storage/output/archive instead of R2.
+# The copied files are read from outputs/archive instead of R2.
 LOCAL_FILES_SQL = """
     UPDATE archive.objects SET payload=jsonb_set(payload,'{backend}','"local"') WHERE payload->>'backend'='r2';
 """

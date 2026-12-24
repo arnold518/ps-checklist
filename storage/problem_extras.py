@@ -29,7 +29,7 @@ class NoteStore:
     def path(key):
         if not KEY.fullmatch(key):
             raise StorageError('Invalid note location.')
-        return ROOT / 'storage/output' / key
+        return ROOT / 'outputs' / key
 
     def put(self, key, content):
         path = self.path(key)

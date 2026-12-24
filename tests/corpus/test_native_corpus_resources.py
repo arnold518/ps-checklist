@@ -15,7 +15,7 @@ from corpus.export_problem_corpus import Pdf, PdfStore, export, reviewed_transcr
 from corpus.sources.native_corpus_resources import load_requirements, validate
 
 ROOT = Path(__file__).resolve().parents[2]
-RECOVERY = ROOT / 'storage/output/problem-corpus/inputs/ceoi2006-official-source-recovery'
+RECOVERY = ROOT / 'outputs/problem-corpus/inputs/ceoi2006-official-source-recovery'
 
 
 def digest(body):

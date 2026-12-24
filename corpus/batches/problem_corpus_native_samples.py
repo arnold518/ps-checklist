@@ -136,9 +136,9 @@ def extract(document,index,*,headers=HEADERS):
 def main():
     parser=ArgumentParser(description=__doc__)
     parser.add_argument('--inventory',type=Path,required=True);parser.add_argument('--output',type=Path,required=True)
-    parser.add_argument('--corpus',type=Path,default=ROOT/'storage/output/problem-corpus');args=parser.parse_args()
+    parser.add_argument('--corpus',type=Path,default=ROOT/'outputs/problem-corpus');args=parser.parse_args()
     output=args.output.resolve();corpus=args.corpus.resolve()
-    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'raw'):
+    if output.is_relative_to(corpus) or corpus.is_relative_to(output) or output.is_relative_to(ROOT/'data'):
         raise ValueError('Use isolated sample evidence outside canonical/frozen corpus.')
     rows=[];exceptions=[]
     for target in read_json(args.inventory)['records']:

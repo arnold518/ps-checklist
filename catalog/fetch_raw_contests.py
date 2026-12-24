@@ -58,8 +58,8 @@ def request_for(row):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--csv', type=Path, default=ROOT / 'raw/contests.csv')
-    parser.add_argument('--output', type=Path, default=ROOT / 'storage/output/raw-fetch')
+    parser.add_argument('--csv', type=Path, default=ROOT / 'data/contests.csv')
+    parser.add_argument('--output', type=Path, default=ROOT / 'outputs/raw-fetch')
     parser.add_argument('--workers', type=int, default=3)
     parser.add_argument('--retry-errors', action='store_true')
     parser.add_argument('--retry-partial', action='store_true',

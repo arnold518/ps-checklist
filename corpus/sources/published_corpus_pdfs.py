@@ -15,7 +15,7 @@ from corpus.sources.organizer_corpus_pdfs import FORMAT as ORGANIZER_FORMAT
 from corpus.packet_corpus_equivalence import EXCERPT_NAVIGATION, PRESENTATION_NAVIGATION, selected_page_navigation
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_BINDINGS = ROOT / 'raw/audit/problem-corpus-published-pdfs.json'
+DEFAULT_BINDINGS = ROOT / 'data/corpus/published-pdfs.json'
 FORMAT = 'boi-repository-pdf-v1'
 REVIEWED_FORMAT = 'boi-repository-reviewed-pdf-v1'
 SELECTED_FORMAT = 'boi-repository-selected-pdf-v1'

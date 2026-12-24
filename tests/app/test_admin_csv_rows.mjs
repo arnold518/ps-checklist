@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {CSV_COLUMNS,parseContestCsvRow,parseUrlList,mapOrderedMaterials,attachOrderedMaterials} from '../../src/adminCsv.js';
 import {contestLabel as displayContestLabel} from '../../src/state.js';
 
-const lines=readFileSync(new URL('../../raw/contests.csv',import.meta.url),'utf8').trimEnd().split(/\r?\n/);
+const lines=readFileSync(new URL('../../data/contests.csv',import.meta.url),'utf8').trimEnd().split(/\r?\n/);
 assert.equal(lines[0],CSV_COLUMNS.join(','));
 
 for(const number of [2,128,233,345,573]) {

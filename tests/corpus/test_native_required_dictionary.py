@@ -11,6 +11,7 @@ import fitz
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from corpus.recorded import recorded_path
 from corpus.sources.archived_usaco_editorials import selected
 from corpus.sources.classic_bzoj_corpus_statements import digest
 from corpus.export_problem_corpus import catalog_records, read_json
@@ -22,8 +23,8 @@ from corpus.sources.usaco_release_zip import archive_contents, content
 class RequiredNativeDictionary(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.work = ROOT / 'storage/output/problem-corpus/inputs/usaco-three-release-29-editorials'
-        cls.output = ROOT / read_json(cls.work / 'draft-preparation.json')['output']
+        cls.work = ROOT / 'outputs/problem-corpus/inputs/usaco-three-release-29-editorials'
+        cls.output = recorded_path(read_json(cls.work / 'draft-preparation.json')['output'])
         cls.pid = 'a2ac36fd-3f2e-4eda-97c8-8205808f3272'
         cls.contests, cls.problems, cls.memberships = catalog_records(read_json(cls.output / 'inputs/catalog.json'), set())
         cls.statement = next(s for s in read_json(cls.work / 'statement-bindings.json') if s['problem_id'] == cls.pid)

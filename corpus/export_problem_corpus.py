@@ -62,10 +62,10 @@ from corpus.sources.native_corpus_resources import (  # noqa: E402
 
 FAMILIES = ('ICPC', 'Olympiad')
 ROLES = ('statement', 'editorial')
-DEFAULT_OUTPUT = ROOT / 'storage/output/problem-corpus'
-DEFAULT_SELECTIONS = ROOT / 'raw/audit/problem-corpus-sources.json'
-DEFAULT_COVERAGE_REVIEWS = ROOT / 'raw/audit/problem-corpus-coverage.json'
-DEFAULT_TRANSCRIPTIONS = ROOT / 'raw/audit/problem-corpus-transcriptions'
+DEFAULT_OUTPUT = ROOT / 'outputs/problem-corpus'
+DEFAULT_SELECTIONS = ROOT / 'data/corpus/sources.json'
+DEFAULT_COVERAGE_REVIEWS = ROOT / 'data/corpus/coverage.json'
+DEFAULT_TRANSCRIPTIONS = ROOT / 'data/corpus/transcriptions'
 CONVERTED = 'tex_pdf'           # Markdown made by corpus/convert_corpus_pdfs.py without a reviewer
 ASSET_PATH = re.compile(r'\.\./assets/[0-9a-f]{64}\.[a-zA-Z0-9]+')
 PACKET_COPY_VERSION = 3

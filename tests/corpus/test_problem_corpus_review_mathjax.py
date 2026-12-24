@@ -17,7 +17,7 @@ class ExplicitMathReviewTests(unittest.TestCase):
             browser=playwright.chromium.launch()
             try:
                 pdf=render_with_mathjax(browser,'',markdown,{},include_title=False,renderer_info=info,
-                    mathjax=Path('storage/output/problem-corpus/inputs/renderers/mathjax-3.2.2-tex-svg-full.js'))
+                    mathjax=Path('outputs/problem-corpus/inputs/renderers/mathjax-3.2.2-tex-svg-full.js'))
             finally:browser.close()
         self.assertEqual(info['engine'],'mathjax')
         self.assertEqual(markdown,original)

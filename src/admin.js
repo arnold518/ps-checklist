@@ -367,10 +367,10 @@ function linksForm(current = null,prefill = null) {
     editorTab='summary';
     const header=element('div','content-header');header.appendChild(element('h1',null,current ? 'Fetch updated information' : 'Add global contest'));
     root.replaceChildren(header);
-    root.appendChild(element('p','admin-help','One link is enough. Paste one raw/contests.csv row or fill the fields, then fetch and review.'));
+    root.appendChild(element('p','admin-help','One link is enough. Paste one data/contests.csv row or fill the fields, then fetch and review.'));
     const form = element('form','admin-links-form');
     const csv=element('details','admin-csv-paste');csv.appendChild(element('summary',null,'Paste one CSV row'));
-    const csvInput=element('textarea','form-input');csvInput.rows=4;csvInput.placeholder='Paste a row from raw/contests.csv, with or without the header';
+    const csvInput=element('textarea','form-input');csvInput.rows=4;csvInput.placeholder='Paste a row from data/contests.csv, with or without the header';
     csvInput.setAttribute('aria-label','One contest CSV row');csv.appendChild(csvInput);
     csv.appendChild(button('Fill fields from row',() => {
         try {

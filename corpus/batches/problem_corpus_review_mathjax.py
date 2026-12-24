@@ -39,7 +39,7 @@ def render_batch(corpus,transcriptions,batch,output):
 
 def main():
     parser=ArgumentParser(description=__doc__)
-    parser.add_argument('--corpus',type=Path,default=ROOT/'storage/output/problem-corpus')
+    parser.add_argument('--corpus',type=Path,default=ROOT/'outputs/problem-corpus')
     for name in ('transcriptions','batch','output'):parser.add_argument('--'+name,type=Path,required=True)
     args=parser.parse_args();render_batch(args.corpus,args.transcriptions,args.batch,args.output)
 

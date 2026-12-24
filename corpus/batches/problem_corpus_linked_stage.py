@@ -76,7 +76,7 @@ def stage(corpus, checkpoint, contest_id, output):
 
 def main():
     parser=ArgumentParser(description=__doc__)
-    parser.add_argument('--corpus',type=Path,default=ROOT/'storage/output/problem-corpus')
+    parser.add_argument('--corpus',type=Path,default=ROOT/'outputs/problem-corpus')
     parser.add_argument('--checkpoint',type=Path,required=True)
     parser.add_argument('--contest',required=True)
     parser.add_argument('--output',type=Path,required=True)

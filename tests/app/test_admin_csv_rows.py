@@ -10,7 +10,7 @@ from test_admin import NativeFixture
 
 
 ROOT=Path(__file__).resolve().parents[2]
-ROWS=list(csv.DictReader((ROOT/'raw/contests.csv').open(newline='',encoding='utf-8')))
+ROWS=list(csv.DictReader((ROOT/'data/contests.csv').open(newline='',encoding='utf-8')))
 
 
 def request_from_row(row):

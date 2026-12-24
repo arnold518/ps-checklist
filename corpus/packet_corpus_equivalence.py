@@ -10,7 +10,7 @@ from uuid import UUID
 import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_REVIEWS = ROOT / 'raw/audit/problem-corpus-packet-equivalence.json'
+DEFAULT_REVIEWS = ROOT / 'data/corpus/packet-equivalence.json'
 HEX = re.compile(r'[0-9a-f]{64}')
 METHOD = 'whole-page-member-equivalence'
 VERSION = 1
