@@ -19,6 +19,9 @@ Both sections are ready for 1,511 problems. Contest PDFs cover all 1,045 stateme
 sets and 670 editorial sets. The complete goal remains active; unfinished roles
 and unavailable recorded sources remain explicit in checkpoint worklists.
 
+Some tools named below finished their work and were removed on 2026-12-24. Git keeps
+them: `git show 2346741:scripts/<name>.py`.
+
 ## Work allocation
 
 | Stage | Local deterministic work | AI work |
@@ -699,7 +702,7 @@ not unattended fresh-PDF conversion. Interactive AI has been filling that gap.
 The user selected local CPU OCR with no API fees. A separate environment under
 `storage/output/problem-corpus-ocr-env` is installed with
 `marker-pdf==2.2.1`, using its local ONNX fast mode. The bounded worker is
-[`problem_corpus_cpu_ocr.py`](../scripts/problem_corpus_cpu_ocr.py).
+`problem_corpus_cpu_ocr.py`.
 Three exact selected PDFs/four pages test simple statements, editable formulae,
 vector artwork/labels and an alternating interactive sample. Only PDFs go to
 the converter; approved Markdown is held separately for evaluation. Outputs
@@ -719,7 +722,7 @@ versions are retained in the pilot evidence. Interactive setup/evaluation still
 uses AI tokens; the local OCR subprocess makes no model API calls.
 
 The new source-only
-[`problem_corpus_moscow_structure.py`](../scripts/problem_corpus_moscow_structure.py)
+`problem_corpus_moscow_structure.py`
 separately extracts printed header fields, exact sample rows and native SVG
 artwork. On the complete thirteen-problem Moscow family, every header, all
 twenty sample cases, the interactive column/blank-row sequence and the complete
@@ -750,7 +753,7 @@ independent approvals; a production incremental exporter is still pending. See t
 
 ### Connected CPU drafts and accumulated publication (2026-12-11)
 
-[`problem_corpus_hybrid_drafts.py`](../scripts/problem_corpus_hybrid_drafts.py)
+`problem_corpus_hybrid_drafts.py`
 now runs the CPU worker and the explicit Moscow native-structure profile in one
 command. A fresh three-PDF/four-page run took **40.56 seconds**, including
 35.69 seconds in OCR, with no OCR cache hits or model API calls. It restores the
@@ -828,7 +831,7 @@ subsequently verified. The source was traced independently to Warsaw Multiset
 Variance's unchanged embedded math-extension font descriptor (`Ascent 0`,
 `Descent -1400`), and reproduced from the original page and both native artwork
 crops. All thirty-eight new figures regenerate byte for byte. The explicit
-[`problem_corpus_diagnostic_recovery.py`](../scripts/problem_corpus_diagnostic_recovery.py)
+`problem_corpus_diagnostic_recovery.py`
 retains both raw reports, rejects unknown/reordered/missing diagnostics, revalidates
 all new figures and rehashes current PDF/image payloads before freezing the already
 completed check. Four tests pass. The original checker and diagnostic guard remain
@@ -914,7 +917,7 @@ The manifest is
 
 ### Unattended statement draft queue
 
-[`problem_corpus_cpu_queue.py`](../scripts/problem_corpus_cpu_queue.py) now schedules
+`problem_corpus_cpu_queue.py` now schedules
 the remaining **3,904 selected PDF statements** from the prepared publication
 snapshot. All PDF bytes are copied and SHA-256 verified in an isolated queue;
 nine roles with retained native HTML remain in a separate source-review queue.

@@ -249,11 +249,6 @@ as fetched for other contests. Run the publication dry run with
 rows. The official USACO HTML links stay at their source during attachment
 archiving.
 
-`python scripts/repair_usaco_editorials.py` applies the reviewed Silver URL
-corrections for raw rows 808 and 831. It records the new CSV checksum while
-retaining the original batch ID seed, so already published contest IDs remain
-stable.
-
 Recent editions can use a separate standard CSV batch, preserving the historical
 `raw/contests.csv`. Give both fetch and publish commands the same `--csv` and
 artifact directory. `publish_raw_contests.py --env-file .env.deployment` targets
