@@ -34,6 +34,19 @@ python3 -m storage.local start
 python3 preview.py
 ```
 
+A new local database holds three sample contests. With `.env.deployment` filled in,
+copy the published catalog and all its archived files (about 2.5 GB). Hosted is only
+read, and no accounts or personal data are copied:
+
+```bash
+python3 scripts/pull_hosted_catalog.py --apply
+```
+
+Files go to `storage/output/archive/`, so the local site then runs without the hosted
+one. Run it again to pick up later changes; only new files are downloaded.
+Sign up on the local site for a test account; add its ID to `ADMIN_USER_IDS` for
+admin access. Keep production database and R2 keys out of `.env.storage`.
+
 Open **http://127.0.0.1:8001** or use the existing authenticated proxy at
 **https://arnold.dream.ddns-ip.net/absproxy/8001/**. The preview accepts both
 direct requests and the absolute proxy path. To use another port:
