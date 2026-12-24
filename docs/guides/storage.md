@@ -3,10 +3,10 @@
 Status: prepared locally on `beta`. No hosted Supabase project or R2 bucket has
 been configured. The initial shared problem fields are `id`, `title`, and
 `link` containing `cf`, `qoj`, and `atcoder`, as recorded in
-[the API decisions](api-decisions.md).
-The [basic entity model](data-spec-proposal.md) and
-[tab/practice flow](application-model.md) are agreed. The
-[basic catalog JSON mapping](catalog-storage.md) is implemented and tested locally.
+[the API decisions](../reference/api-decisions.md).
+The [basic entity model](../reference/data-model.md) and
+[tab/practice flow](../reference/application-model.md) are agreed. The
+[basic catalog JSON mapping](../reference/catalog-storage.md) is implemented and tested locally.
 The [first user-data implementation](user-data.md) now defines problem status,
 personal platform selections, practice dates, and per-tab preferences, with
 email/password Auth and a persistent local Supabase runtime.
@@ -18,9 +18,9 @@ R2 will hold large assets and historical snapshots. The current SQLite fetch
 queue continues to hold transient job records independently.
 
 The initial migration is
-[`20261006000000_storage_foundation.sql`](../supabase/migrations/20261006000000_storage_foundation.sql).
+[`20261006000000_storage_foundation.sql`](../../supabase/migrations/20261006000000_storage_foundation.sql).
 The follow-up
-[`20261008000000_basic_catalog_json.sql`](../supabase/migrations/20261008000000_basic_catalog_json.sql)
+[`20261008000000_basic_catalog_json.sql`](../../supabase/migrations/20261008000000_basic_catalog_json.sql)
 defines metadata JSONB shapes, ordered memberships/materials, and native SQL
 JSON read/write adapters for the basic catalog. The table count remains 16.
 
@@ -50,7 +50,7 @@ There are 16 application tables. Supabase supplies the separate `auth` schema.
   The first user-data version additionally enforces one practice record per user/contest.
 
 The basic catalog has positions, nullable membership labels, and collection
-knowledge counts, described in [the mapping](catalog-storage.md). The third
+knowledge counts, described in [the mapping](../reference/catalog-storage.md). The third
 migration, `20261009000000_user_records.sql`, adds the approved user formats,
 four prototype statuses, calendar-date validation, and trusted public-round
 ingestion. It adds no tables. Personal difficulty, archive formats, checksums,
@@ -101,8 +101,8 @@ the end of the tests. Test data is synthetic and not a proposed business format.
 
 ```bash
 docker pull postgres:17-alpine
-python3 -m unittest discover -s tests -p 'test_storage.py' -v
-python3 -m unittest discover -s tests -p 'test_catalog_storage.py' -v
+python3 -m unittest discover -s tests/app -p 'test_storage.py' -v
+python3 -m unittest discover -s tests/app -p 'test_catalog_storage.py' -v
 ```
 
 The foundation tests exercise ownership, CRUD restrictions, publication, private
@@ -110,7 +110,7 @@ archives, relationships, timestamps, account deletion, and scaffold flexibility.
 The mapping tests apply both migrations and verify the selected catalog JSON
 shapes, ordered relationships, nullable lists, atomic writes, and RLS reads.
 
-`tests/storage_auth_fixture.sql` provides minimal Auth SQL interfaces only for
+`tests/app/storage_auth_fixture.sql` provides minimal Auth SQL interfaces only for
 the isolated tests. It does not implement sign-in, verify JWT signatures, or test
 Supabase's HTTP API. Production uses Supabase's existing Auth schema and roles.
 
@@ -137,7 +137,7 @@ finalization operation persists completed public-round metadata and selection.
 
 ## R2 boundaries
 
-[`storage/r2-buckets.json`](../storage/r2-buckets.json) reserves two logical targets:
+[`storage/r2-buckets.json`](../../storage/r2-buckets.json) reserves two logical targets:
 
 - `public_assets`: only content approved for public delivery.
 - `private_archive`: historical snapshots and owner-restricted files; public

@@ -11,7 +11,7 @@ This document describes the common problem and contest shapes, based on the
 ownership, publication, and per-user list memberships are defined separately.
 The richer judge-specific responses are documented in
 [API decisions](api-decisions.md). Database ownership, publication, and record
-timestamps are described in [the storage foundation](storage.md).
+timestamps are described in [the storage foundation](../guides/storage.md).
 The selected PostgreSQL storage mapping is implemented in
 [basic catalog JSON storage](catalog-storage.md), preserving the JSON shapes here.
 

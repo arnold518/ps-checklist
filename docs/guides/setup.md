@@ -54,7 +54,7 @@ then changes the hosted archive references to R2. Keep the snapshot and local
 archive until the hosted deployment has been checked.
 Local queued admin drafts are marked for refetch because the local SQLite queue
 is not copied. Pause local edits during this one-time snapshot and cutover.
-Rerun the `order` command after changing the curated `raw/contests.csv` order.
+Rerun the `order` command after changing the curated `data/contests.csv` order.
 
 ## 3. Deploy the API
 

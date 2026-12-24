@@ -10,8 +10,8 @@ source notices, subtask conditions, and sample strings in square brackets are
 explicit placeholders; real responses return the full selected source content.
 No problem list or category entry array is shortened.
 
-For queue submission/polling, see [running the APIs](fetch-api.md). Actual live
-results and additional tested resources are in the [test report](fetch-api-test-report.md).
+For queue submission/polling, see [running the APIs](../guides/fetch-api.md). Actual live
+results and additional tested resources are in the [test report](../history/fetch-api-test-report.md).
 
 See [API decisions](api-decisions.md) for scope, null semantics, errors,
 language selection, and the separate binary download endpoint. Complete status

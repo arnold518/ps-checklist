@@ -7,7 +7,7 @@ contest UUIDs. Contest packets keep the catalog problem order. Each Markdown
 section has its own provenance and review status.
 
 The [Markdown template](problem-markdown-template.md) governs transcription.
-The [raw catalog source policy](../raw/docs/format.md#official-pdf-statements)
+The [raw catalog source policy](contests/format.md#official-pdf-statements)
 governs official CSV inputs. The local corpus can also use catalog archive
 copies, excerpts from checked booklets, individual PDFs from checked ZIP
 members, and clearly identified rendered or compiled PDFs.
@@ -18,14 +18,14 @@ Install `requirements-corpus.txt` in its own environment, plus pandoc 3.8 and
 Playwright's Chromium. Its versions are exact because saved reviews depend on them.
 The exporter reads the public catalog, the metadata of its published archive
 references, and the local content-addressed archive. It writes to the ignored
-`storage/output/problem-corpus/` directory.
+`outputs/problem-corpus/` directory.
 
 ```sh
-python scripts/export_problem_corpus.py --extract --assemble --scan-visuals
+python corpus/export_problem_corpus.py --extract --assemble --scan-visuals
 ```
 
 The full corpus also contains linked slide excerpts, so export and check it with
-`scripts/problem_corpus_linked_review.py export` and `... check`, which take the
+`corpus/problem_corpus_linked_review.py export` and `... check`, which take the
 same options and accept those excerpts.
 
 With `--catalog` and `--archive-index`, the same command works offline. The
@@ -54,13 +54,13 @@ when its body still matches the fingerprint and its source URL and digest are
 unchanged. Manual body edits survive reruns. A reviewed transcription can replace an
 unedited judge page that has no statement text.
 
-`scripts/problem_corpus_content.py` keeps incomplete sections from being ready.
+`corpus/problem_corpus_content.py` keeps incomplete sections from being ready.
 A statement with only a title, limits or samples, an editorial that only refers
 to another analysis, and text read with the wrong encoding become partial with
 the reason in `issues`. The checker rejects a ready section with these problems,
 and the exporter rejects a ready transcription with them.
 Reviewed shared
-PDF selections are in [the source selection file](../raw/audit/problem-corpus-sources.json).
+PDF selections are in [the source selection file](../../data/corpus/sources.json).
 Each selection pins the SHA-256 of the archive from which the pages or member
 were checked. Record earlier shared instructions as `context_pages` when they
 apply to the task. Exported PDFs keep those instructions and retain their
@@ -89,7 +89,7 @@ from the individual PDFs and retains the original bytes and provenance in
 without sufficient member locators stays `unverified`; file presence alone
 does not establish task order or complete coverage.
 
-[Packet equivalence reviews](../raw/audit/problem-corpus-packet-equivalence.json)
+[Packet equivalence reviews](../../data/corpus/packet-equivalence.json)
 can establish coverage and order when each problem PDF was archived separately
 from the original booklet. A review pins the original URL and SHA-256, every
 member PDF's SHA-256 and full source binding, and contiguous physical page
@@ -139,7 +139,7 @@ bytes, and page ranges; `--check-pages` also compares every excerpt page and
 every compiled contest page with its source. PDF availability leaves Markdown
 as a partial draft until its content and figures have been reviewed.
 
-[Source coverage reviews](../raw/audit/problem-corpus-coverage.json) identify
+[Source coverage reviews](../../data/corpus/coverage.json) identify
 which published problem UUIDs a checked resource actually explains. Each review
 pins the source bytes and records its finding. An unarchived article also pins
 its saved evidence under `inputs/`. A mirror of identical archived bytes inherits
@@ -283,18 +283,18 @@ pixel dimensions in the PDF.
 
 ## Automatic PDF conversion
 
-`scripts/convert_corpus_pdfs.py` turns LaTeX-made PDFs into Markdown without a
+`corpus/convert_corpus_pdfs.py` turns LaTeX-made PDFs into Markdown without a
 language model. It handles every unfinished section whose PDF is in English and
 has no reviewed transcription:
 
 ```bash
 PY=~/.venvs/ps-checklist-corpus/bin/python
-W=$PWD/storage/output/problem-corpus
-$PY scripts/convert_corpus_pdfs.py --output $W --role statement --role editorial
-$PY scripts/problem_corpus_linked_review.py export --output $W --catalog $W/inputs/catalog.json \
+W=$PWD/outputs/problem-corpus
+$PY corpus/convert_corpus_pdfs.py --output $W --role statement --role editorial
+$PY corpus/problem_corpus_linked_review.py export --output $W --catalog $W/inputs/catalog.json \
     --archive-index $W/inputs/archive-index.json --extract --assemble --scan-visuals
-$PY scripts/problem_corpus_linked_review.py check --output $W --progress
-$PY scripts/export_markdown_library.py
+$PY corpus/problem_corpus_linked_review.py check --output $W --progress
+$PY corpus/export_markdown_library.py
 ```
 
 The converter reads glyph positions and the embedded fonts' own character names.
@@ -314,12 +314,12 @@ not kept in Git. Their sections record the method `tex_pdf` and
 `converted_pdf_pages`; they never claim to be reviewed. A reviewed transcription
 always takes precedence. The run uses four workers with 2 GB each.
 
-`scripts/problem_corpus_words.txt` lists words of the finished statements. It only
+`corpus/problem_corpus_words.txt` lists words of the finished statements. It only
 decides whether a hyphen at a line end belongs to the word.
 
 ## Standalone library
 
-`scripts/export_markdown_library.py` writes `storage/output/markdown-library`: one
+`corpus/export_markdown_library.py` writes `outputs/markdown-library`: one
 Markdown file per problem, the pictures and attachments that those files use, a
 `README.md` by contest, and `index.json`. The folder needs nothing else. Sections
 that are unfinished, not in English, or only a copy of a page layout are marked as
@@ -328,7 +328,7 @@ not available there.
 ## Reviewed PDF transcriptions
 
 Keep reviewed PDF transcriptions under
-`raw/audit/problem-corpus-transcriptions/problems/<uuid>.<role>.md`, with a
+`data/corpus/transcriptions/problems/<uuid>.<role>.md`, with a
 matching `.json` review. Keep their images in the sibling `assets/` directory
 and use the same `../assets/<sha256>.<ext>` links as the exported problem files.
 The BOI 2003 transcriptions provide examples with bitmap text, a vector diagram,
@@ -366,7 +366,7 @@ or executing archive contents. The public copy uses
 in the Markdown body. Resource records remain attached to the exported section
 and material, and the checker rejects changed or missing public copies.
 
-The optional `raw/audit/problem-corpus-native-resources.json` registry binds a
+The optional `data/corpus/native-resources.json` registry binds a
 problem UUID and role to its exact PDF SHA-256 and `required_resources` hashes.
 Each registry row also has `review_notes`; the file uses `schema_version: 1`
 and a `problems` list. A ready transcription must include every registered
@@ -383,10 +383,10 @@ including math, sample data, and code. Headless Chromium prints the reviewed
 content as a derived PDF.
 
 ```sh
-python scripts/import_usaco_corpus_html.py \
-    --catalog storage/output/problem-corpus/inputs/catalog.json \
+python corpus/sources/import_usaco_corpus_html.py \
+    --catalog outputs/problem-corpus/inputs/catalog.json \
     --contest 5e9836c4-90ae-562a-b999-1ef0aaeb9369 \
-    --source-dir storage/output/problem-corpus/inputs/usaco-2025-january-gold
+    --source-dir outputs/problem-corpus/inputs/usaco-2025-january-gold
 ```
 
 This adapter uses Pandoc and Playwright with Chromium. Install Pandoc through
@@ -439,7 +439,7 @@ rules.
 
 ## Historical CEOI and KOI statements
 
-`scripts/import_judge_corpus_statements.py` reads the cached oj.uz source
+`corpus/sources/import_judge_corpus_statements.py` reads the cached oj.uz source
 pages and their verified attachment entries in
 `inputs/verified-ojuz-statement-inputs.json`. For the CEOI PDFs, the exporter
 keeps the original bytes and records the judge viewer that links to them.
@@ -457,14 +457,14 @@ after importing to include those statements and their PDFs.
 
 ## AtCoder statements
 
-`scripts/import_atcoder_corpus_html.py` follows the published problem links.
+`corpus/sources/import_atcoder_corpus_html.py` follows the published problem links.
 It uses the source's English section when available, otherwise its Japanese
 section, preserves the formulas in `var` elements, and localizes every
 figure. Pages that contain only PDF links or have an empty statement remain
 listed in the import report.
 
 ```sh
-python scripts/import_atcoder_corpus_html.py
+python corpus/sources/import_atcoder_corpus_html.py
 ```
 
 The exporter can replace an unchanged PDF text draft with a checked native
@@ -473,7 +473,7 @@ source separately from the Markdown source.
 
 ## Codeforces statements
 
-`scripts/import_codeforces_corpus_html.py` uses the existing crawler transport
+`corpus/sources/import_codeforces_corpus_html.py` uses the existing crawler transport
 and published problem links. It retains the source heading, time and memory
 limits, I/O filenames, examples, notes, images, and credits. It converts
 Codeforces math delimiters outside code and preserves the visible whitespace
@@ -495,7 +495,7 @@ and literal sample or reference code remain unchanged. The original HTML is
 retained, and unaffected older conversion receipts remain reusable.
 
 ```sh
-python scripts/import_codeforces_corpus_html.py --limit 100
+python corpus/sources/import_codeforces_corpus_html.py --limit 100
 ```
 
 Use `--mathjax` for the local fallback renderer when needed. The source cache
@@ -515,7 +515,7 @@ while the Markdown records the native source and its own image placements.
 
 ## Codeforces editorials
 
-`scripts/import_codeforces_corpus_editorials.py` reviews catalog-linked blog
+`corpus/sources/import_codeforces_corpus_editorials.py` reviews catalog-linked blog
 posts one problem at a time. For dynamically loaded tutorials it saves the
 original blog and the public tutorial JSON response, including the request's
 problem code, URL, method, timestamp, and SHA-256. The response heading must
@@ -523,7 +523,7 @@ match the published task binding. A loading placeholder cannot count as an
 editorial. Session tokens are never saved in these receipts.
 
 ```sh
-python scripts/import_codeforces_corpus_editorials.py \
+python corpus/sources/import_codeforces_corpus_editorials.py \
     --blog 80490 --blog 81919 --blog 82022 --blog 85951 --blog 105126
 ```
 
@@ -554,9 +554,9 @@ retain their published disclaimer and are labeled as community editorials;
 the Markdown and existing official PDF keep their separate source records.
 
 ```sh
-python scripts/import_codeforces_corpus_editorials.py --discover \
+python corpus/sources/import_codeforces_corpus_editorials.py --discover \
     --blog 109642 --blog 114211 \
-    --report storage/output/problem-corpus/inputs/cf-linked-editorials-report.json
+    --report outputs/problem-corpus/inputs/cf-linked-editorials-report.json
 ```
 
 ## Historical USACO statements
@@ -569,7 +569,7 @@ an explicitly recorded subset of a larger catalog lineup. Dated contest titles
 identify the calendar year; historical fall contests may use the following
 season year in the catalog. Translated titles require an explicit reviewed
 alias pinned to the edition, task UUID, native code, number, and source hash in
-`raw/audit/problem-corpus-source-aliases.json`.
+`data/corpus/source-aliases.json`.
 Known mirror breadcrumbs and related-page links are recorded as navigation
 only after checking their edition and sibling-division targets. Unified October
 packets can use a generic parent link labeled "Problems" when the source URL
@@ -577,8 +577,8 @@ and printed packet identify Gold. Printed point values remain in task headings
 and statement text.
 
 ```sh
-python scripts/import_tjsct_corpus_statements.py \
-    --catalog storage/output/problem-corpus/inputs/catalog.json \
+python corpus/sources/import_tjsct_corpus_statements.py \
+    --catalog outputs/problem-corpus/inputs/catalog.json \
     --contest 48c7e8d8-838d-54fc-8069-01b40a25fdeb
 ```
 
@@ -591,7 +591,7 @@ verify its text and every nonblank PDF character's source row and column.
 Nontext figures, incomplete packets, ambiguous titles, and layouts that do
 not fit the bounded renderer remain in the source-review gap report.
 
-Use `--all --manifest storage/output/problem-corpus/manifest.json` to target
+Use `--all --manifest outputs/problem-corpus/manifest.json` to target
 historical contests with missing statement PDFs, and `--report` for a separate
 batch log. A later run checks and reuses unchanged native reviews. These
 mirror sources retain their own publisher and provenance records.
@@ -615,10 +615,10 @@ and source line plus the two-dimensional grid of ASCII text. These mirror
 copies do not establish official hosting or verified original authorship.
 
 ```sh
-python scripts/import_bzoj_corpus_statements.py \
-    --catalog storage/output/problem-corpus/inputs/catalog.json \
+python corpus/sources/import_bzoj_corpus_statements.py \
+    --catalog outputs/problem-corpus/inputs/catalog.json \
     --bindings path/to/reviewed-bindings.json \
-    --output storage/output/problem-corpus
+    --output outputs/problem-corpus
 ```
 
 Bindings record the problem/contest UUIDs, canonical source URL, retained HTML
@@ -730,16 +730,16 @@ the original published order. Malformed source samples, damaged comparison text
 and unreconstructed ASCII diagrams remain separate source-quality gaps.
 
 ```sh
-python scripts/import_classic_bzoj_corpus_statements.py \
-    --catalog storage/output/problem-corpus/inputs/catalog.json \
+python corpus/sources/import_classic_bzoj_corpus_statements.py \
+    --catalog outputs/problem-corpus/inputs/catalog.json \
     --bindings path/to/reviewed-classic-bindings.json \
-    --output storage/output/problem-corpus
+    --output outputs/problem-corpus
 ```
 
 ## Repository editorials
 
 Native BOI Markdown uses `boi-repository-markdown-v1` entries in
-`raw/audit/problem-corpus-repository-editorials.json`. The same pinned
+`data/corpus/repository-editorials.json`. The same pinned
 repository README cell, commit/tree/blob, complete contest lineup and final
 statement URL/hash checks used for native publication PDFs establish the task
 binding. Source-line anchors and a content review retain version and notation
@@ -807,7 +807,7 @@ to page coordinates before comparison. This changes generated navigation only;
 it does not rewrite the archived article, images, formulas or source limitations.
 
 Native editorial PDFs recovered from a publication mirror use a separate,
-reviewed registry, `raw/audit/problem-corpus-published-pdfs.json`. They do not
+reviewed registry, `data/corpus/published-pdfs.json`. They do not
 change the saved public catalog or invent catalog material records. The initial
 `boi-repository-pdf-v1` binding pins the published contest UUID, year, day,
 complete three-task lineup and task index; its catalogued BOI statement URL;
@@ -826,7 +826,7 @@ interaction contract is retained as discovery evidence and does not fill the
 published problem's editorial slot. Applicable proposal analysis keeps its
 proposed scoring distinct from the canonical statement.
 
-`scripts/import_published_corpus_pdfs.py --source-dir <saved-snapshot>` installs
+`corpus/sources/import_published_corpus_pdfs.py --source-dir <saved-snapshot>` installs
 the registered native PDF paths plus `readme.md`, `commit.json` and `tree.json`
 under `inputs/published-pdfs/`. Repeat `--contest <uuid>` to select contests;
 use `--bindings <registry>` for a staged registry. The exporter and checker
@@ -835,7 +835,7 @@ conflicting saved receipts require explicit reconciliation.
 
 A reviewed switch from a native repository editorial to a complete published
 PDF uses `--editorial-versions` on both exporter and checker. Its default registry
-is `raw/audit/problem-corpus-editorial-versions.json`; an absent file enables no
+is `data/corpus/editorial-versions.json`; an absent file enables no
 reconciliations. The `repository-published-editorial-versions-v1` binding pins the
 problem UUID, exact catalog title and contest membership, both publication URLs
 and source hashes, both PDFs, the primary Markdown and transcription-review
@@ -921,7 +921,7 @@ URL. The full original keeps its internal navigation. Markdown preserves the
 footnote, complement bar, boxed chains and native vector tree diagram; it uses
 ordinary prose/list reflow rather than claiming page-image identity.
 
-`scripts/import_organizer_corpus_pdfs.py --bindings <registry> --contest <uuid>`
+`corpus/sources/import_organizer_corpus_pdfs.py --bindings <registry> --contest <uuid>`
 installs receipts for already retained organizer evidence. The exporter and
 checker use the same `--published-pdfs` registry. Reviewed vector-preserving
 excerpt bytes are adopted without reprinting or converting them again; the
@@ -945,7 +945,7 @@ only after a checked transcription covers its content, figures and samples.
 Do not infer official/community classification merely from a mirror's host;
 the classification may remain unknown while native source attribution is kept.
 
-The Codeforces profile in the [repository registry](../raw/audit/problem-corpus-repository-editorials.json)
+The Codeforces profile in the [repository registry](../../data/corpus/repository-editorials.json)
 binds a community editorial to a published problem UUID, Codeforces task and
 contest publication page, repository revision, source path, heading, author,
 and content hashes. This profile handles C++ files whose leading block
@@ -954,7 +954,7 @@ explanation, and reference implementation. Literal text blocks preserve ASCII
 diagrams, formulas, tabs, and blank lines without guessing mathematical markup.
 
 ```sh
-python scripts/import_repository_corpus_editorials.py \
+python corpus/sources/import_repository_corpus_editorials.py \
     --contest 22cdb27a-cde8-5517-b67c-263172db20c2 \
     --source-dir path/to/saved/repository
 ```
@@ -1005,7 +1005,7 @@ can be adopted with `--retained-renderings` after independent identity, DOM,
 source-byte and PDF code-grid verification; unchanged probes need no rerender.
 
 ```sh
-python scripts/check_problem_corpus.py --check-pages
+python corpus/check_problem_corpus.py --check-pages
 ```
 
 Add `--progress` to write page comparison progress to standard error while
@@ -1035,7 +1035,7 @@ diagnostics with the affected PDF slot and verification operation. Archived
 originals keep their recorded bytes even when the reader repairs them in memory.
 
 Focused conversion and provenance regressions run with
-`python -m unittest tests.test_problem_corpus`. The print-layout regression
+`python -m unittest discover -s tests/corpus -p test_problem_corpus.py`. The print-layout regression
 uses the optional browser tools above.
 
 The `usaco-release-zip-v1` profile preserves the pinned native October 2008

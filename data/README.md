@@ -1,4 +1,4 @@
-# Raw contest catalog
+# Hand-checked data
 
 [contests.csv](contests.csv) is the admin input file: **1,045 contest rows**,
 342 ICPC and 703 Olympiad, across 34 series and 40 category paths.
@@ -11,16 +11,16 @@ contest; mirrors share a row, and days/tests/rounds remain separate.
 | Location | Purpose |
 | --- | --- |
 | [contests.csv](contests.csv) | Minimal admin inputs; keep this path stable for CSV paste and existing tooling. |
-| [docs/format.md](docs/format.md) | Column definitions, resource rules, CSV paste, and audit conventions. |
-| [docs/tree-rules.md](docs/tree-rules.md) | Shared tree rules, ICPC hierarchy, and Olympiad division/round placement. |
-| [docs/standings-rules.md](docs/standings-rules.md) | Scoreboard source priority and verification. |
-| [docs/icpc-sources.md](docs/icpc-sources.md) | ICPC coverage, judge matching, archive corrections, and gaps. |
-| [docs/olympiad-sources.md](docs/olympiad-sources.md) | Olympiad and USACO coverage, selected stages, and gaps. |
-| [audit/resource-checks.csv](audit/resource-checks.csv) | One check per contest: native problem order, material counts/formats, and scoreboard scope. |
-| [audit/link-sources.csv](audit/link-sources.csv) | Selected URLs and supporting evidence, including excluded/alternative references. |
-| [audit/icpcarchive-coverage.csv](audit/icpcarchive-coverage.csv) | All 342 ICPC rows compared with the community archive index; discovery leads are not selected inputs. |
-| [audit/boj-contest-coverage.csv](audit/boj-contest-coverage.csv) | One row per contest with the published BOJ link, task coverage, checked source, and unresolved identities. |
-| [audit/boj-bindings.json.gz](audit/boj-bindings.json.gz) | Reviewed BOJ lineup observations and task bindings used to publish the catalog. |
+| [format.md](../docs/reference/contests/format.md) | Column definitions, resource rules, CSV paste, and audit conventions. |
+| [tree-rules.md](../docs/reference/contests/tree-rules.md) | Shared tree rules, ICPC hierarchy, and Olympiad division/round placement. |
+| [standings-rules.md](../docs/reference/contests/standings-rules.md) | Scoreboard source priority and verification. |
+| [icpc-sources.md](../docs/reference/contests/icpc-sources.md) | ICPC coverage, judge matching, archive corrections, and gaps. |
+| [olympiad-sources.md](../docs/reference/contests/olympiad-sources.md) | Olympiad and USACO coverage, selected stages, and gaps. |
+| [catalog/resource-checks.csv](catalog/resource-checks.csv) | One check per contest: native problem order, material counts/formats, and scoreboard scope. |
+| [catalog/link-sources.csv](catalog/link-sources.csv) | Selected URLs and supporting evidence, including excluded/alternative references. |
+| [catalog/icpcarchive-coverage.csv](catalog/icpcarchive-coverage.csv) | All 342 ICPC rows compared with the community archive index; discovery leads are not selected inputs. |
+| [catalog/boj-contest-coverage.csv](catalog/boj-contest-coverage.csv) | One row per contest with the published BOJ link, task coverage, checked source, and unresolved identities. |
+| [catalog/boj-bindings.json.gz](catalog/boj-bindings.json.gz) | Reviewed BOJ lineup observations and task bindings used to publish the catalog. |
 | [reference/icpc-original.csv](reference/icpc-original.csv) | Unmodified original ICPC spreadsheet export. |
 
 ## Use the catalog
@@ -30,7 +30,7 @@ contest; mirrors share a row, and days/tests/rounds remain separate.
 3. Publish the reviewed contest through the admin page.
 
 CSV paste supports the current 13-column format and earlier 12-column rows.
-See [format and resource rules](docs/format.md) and the [admin workflow](../docs/admin.md).
+See [format and resource rules](../docs/reference/contests/format.md) and the [admin workflow](../docs/guides/admin.md).
 Preparing these files does not import or publish contests.
 
 `contest_label` distinguishes multiple contests in a category/year and is empty
@@ -51,8 +51,8 @@ the existing contest membership, other judge links, and expected database
 versions. A second run skips records that already have the reviewed links.
 
 ```sh
-python scripts/publish_boj_links.py
-python scripts/publish_boj_links.py --apply
+python catalog/publish_boj_links.py
+python catalog/publish_boj_links.py --apply
 ```
 
 ## Coverage

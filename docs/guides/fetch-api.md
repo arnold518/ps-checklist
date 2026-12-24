@@ -2,11 +2,11 @@
 
 The `beta` backend implements fourteen version 1 routes. The standalone API
 uses the SQLite job queue and the hosted API uses the leased hosted queue.
-See [API decisions](api-decisions.md) for the common response contract.
+See [API decisions](../reference/api-decisions.md) for the common response contract.
 The first QOJ category API fetches one page and returns its direct children;
 it never traverses them.
 
-See the [BOJ and solved.ac crawler API plan](boj-solvedac-crawler-plan.md)
+See the [BOJ and solved.ac crawler API plan](../history/boj-solvedac-crawler-plan.md)
 for the BOJ and solved.ac design, source checks, and catalog adoption plan.
 
 ## Start
@@ -103,13 +103,13 @@ problems. DOJ titles find candidate records and the crawler verifies the exact
 DOJ problem ID in the solved.ac detail response before saving a tier.
 
 To backfill the shared catalog after applying the DOJ migration, run
-`.venv/bin/python scripts/backfill_doj.py --apply --env-file .env.storage`.
+`.venv/bin/python catalog/backfill_doj.py --apply --env-file .env.storage`.
 Omit `--apply` to validate DOJ data without writing, or pass `--contest dc9`
 to process one contest. The command preserves existing catalog UUIDs and
 leaves each user's saved contest selections to the Platforms import flow.
 
 To refresh files for contests already in the catalog, run
-`.venv/bin/python scripts/backfill_doj_materials.py scan /tmp/doj-materials.jsonl`,
+`.venv/bin/python catalog/backfill_doj_materials.py scan /tmp/doj-materials.jsonl`,
 then run the same script with `apply` and that file. Pass `--env-file .env.deployment`
 to apply the same observations to the hosted catalog. Public contest attachments
 appear in the contest materials list. DOJ can fill an open statement or editorial
@@ -120,19 +120,19 @@ oj.uz → AtCoder, independently for each role. Manual and curated selections
 remain protected.
 
 To download and archive the selected DOJ files after applying the scan, run
-`.venv/bin/python scripts/archive_doj_materials.py --apply --report /tmp/doj-archives.jsonl`.
+`.venv/bin/python catalog/archive_doj_materials.py --apply --report /tmp/doj-archives.jsonl`.
 Pass `--env-file .env.deployment` for the hosted catalog and R2 archive. Omit
 `--apply` to count pending downloads. The command uses the shared file archiver,
 preserves existing selections, skips archived links, and records per-file receipts.
 
 DOJ's public Categories archive lists ICPC and Olympiad problem sets. The
-[reviewed archive bindings](../raw/audit/doj-archive-bindings.csv) record
+[reviewed archive bindings](../../data/catalog/doj-archive-bindings.csv) record
 which problem IDs and editions correspond to the existing catalog. DOJ's
 archived letters can shift when a problem is omitted, so the publication
 keeps the existing checklist labels, titles, and IDs.
 
 Apply the reviewed archive links with
-`.venv/bin/python scripts/publish_doj_archive.py --apply --env-file .env.storage`.
+`.venv/bin/python catalog/publish_doj_archive.py --apply --env-file .env.storage`.
 Use `.env.deployment` for the hosted database. On a fresh deployment, run
 the archive publication after migrations and before the general DOJ
 backfill so the backfill can reuse the curated problem identities.
@@ -248,8 +248,8 @@ Only one process can own a queue database. Stop the server with Ctrl+C.
 ## Verification
 
 ```bash
-python3 -m unittest discover -s tests -p 'test_*.py' -v
-python3 tests/live_fetch.py --base-url http://127.0.0.1:8080
+python3 -m unittest discover -s tests/app -p 'test_*.py' -v
+python3 tests/live/live_fetch.py --base-url http://127.0.0.1:8080
 ```
 
 The live test submits jobs for all seven routes, polls the actual HTTP API, and
@@ -260,14 +260,14 @@ categories. Its public API responses and summary are saved under
 they are never replaced by fixtures or prototype data.
 
 For a run without cached source pages or results, start the server with
-`--cache-ttl 0`. See the [test report](fetch-api-test-report.md) for the recorded run.
+`--cache-ttl 0`. See the [test report](../history/fetch-api-test-report.md) for the recorded run.
 
 Materials are descriptors in these APIs. The planned `/download/material`
 endpoint and PDF extraction are separate from this implementation.
 
 ## oj.uz and contest groups
 
-See [oj.uz design](ojuz.md) for source/category distinctions, anonymous access,
+See [oj.uz design](../reference/ojuz.md) for source/category distinctions, anonymous access,
 HTML/PDF statements, language behavior, and supported context inputs. It uses the
 same queue and error envelope. Parent source archives are categories; leaf day or
 round sources are contests. No recursive source traversal or PDF delivery is added.
@@ -280,7 +280,7 @@ contest discovery can read group-specific judge sources. See [admin workflow](ad
 Verification for this extension:
 
 ```bash
-PYTHONPATH=.:tests .venv/bin/python -m unittest test_ojuz test_contest_groups -q
-PYTHONPATH=. .venv/bin/python tests/live_ojuz.py
-PYTHONPATH=. .venv/bin/python tests/live_contest_groups.py
+PYTHONPATH=.:tests/app .venv/bin/python -m unittest test_ojuz test_contest_groups -q
+PYTHONPATH=. .venv/bin/python tests/live/live_ojuz.py
+PYTHONPATH=. .venv/bin/python tests/live/live_contest_groups.py
 ```

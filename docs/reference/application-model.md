@@ -2,9 +2,9 @@
 
 Date: 2026-10-08 (Asia/Seoul)  
 Status: initial tab roles and first account persistence implemented. See
-[user data](user-data.md) for current formats and access behavior.
+[user data](../guides/user-data.md) for current formats and access behavior.
 
-Use the [basic problem and contest model](data-spec-proposal.md) for the initial
+Use the [basic problem and contest model](data-model.md) for the initial
 implementation and evolve it incrementally.
 
 ## Current display implementation
@@ -60,7 +60,7 @@ The latest frontend pass adds **Platforms** and **Practice Records**:
   newest first, without converting their display through a timezone.
 - The frontend holds `{id, contestId, date}` records in memory while rendering.
   Signed-in rounds, records, status, and preferences are restored from the
-  database, as defined in [user data](user-data.md). The API queue persists only
+  database, as defined in [user data](../guides/user-data.md). The API queue persists only
   jobs and source metadata.
 - The ordinary prototype form's single-record-per-contest guard is retained.
   Repeated-session policy remains a later decision. Deleting a practice record
@@ -69,7 +69,7 @@ The latest frontend pass adds **Platforms** and **Practice Records**:
 
 The following sections describe the broader agreed direction and future
 management proposals. Accounts and public-round ingestion are integrated;
-curated publication tooling remains later work. See [running the frontend](../README.md).
+curated publication tooling remains later work. See [running the frontend](../../README.md).
 
 The [global catalog storage mapping](catalog-storage.md) now has local SQL
 JSON read/write adapters. They preserve the frontend's JSON shapes, use stable
@@ -115,7 +115,7 @@ or Olympiad collections and can select a contest for a practice record.
 
 #### Management workflow
 
-The [admin page](admin.md) implements link-based queued discovery, review,
+The [admin page](../guides/admin.md) implements link-based queued discovery, review,
 publication, shared problem editing, and removal/restoration of global placement.
 An admin can begin with statement, editorial, standings, or judge links; the
 system derives available metadata and asks for missing information in review.
@@ -256,7 +256,7 @@ referenced problem records and contest memberships. Problem data consists of
 
 The contest record describes the event and problems. The user's list membership
 describes which contests they added. A practice record describes a dated activity.
-The current fields and database mappings are defined in [user data](user-data.md).
+The current fields and database mappings are defined in [user data](../guides/user-data.md).
 
 ## 3. Comparison with the cloudflare prototype
 

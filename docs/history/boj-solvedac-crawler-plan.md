@@ -17,8 +17,8 @@ division. A problem can have one catalog UUID and several contest labels.
 | `/fetch/boj/problem` | `url` with `/problem/{id}`, optional `sourceId` and `lang=default` | Global problem and source memberships, with verified context when requested |
 | `/fetch/solvedac/difficulty` | `url` with a BOJ problem URL or a solved.ac problem URL, optional `sub` for an unsuffixed solved.ac ID | Verified provider identity, normalized difficulty measures, and provenance |
 
-Reuse the [version 1 fetch contract](api-decisions.md), the
-[`/enqueue/fetch/…` and result polling flow](fetch-api.md#explicit-background-work),
+Reuse the [version 1 fetch contract](../reference/api-decisions.md), the
+[`/enqueue/fetch/…` and result polling flow](../guides/fetch-api.md#explicit-background-work),
 and the local and hosted queues. A finished partial result returns HTTP 200
 with field warnings. Pending work returns HTTP 202. Difficulty gets a dedicated
 data validator in the same envelope. The existing CF, QOJ, AtCoder, and oj.uz
@@ -176,7 +176,7 @@ The original Day 2 has three tasks, Gondola, Friend, and Holiday. The
 organizer publishes one Gondola task with three groups of subtasks. BOJ
 publishes those groups as three separate problems with their own input,
 output, and samples. oj.uz publishes one combined Gondola entry. The
-[curated Day 2 input](../raw/contests.csv) also contains three ordered
+[curated Day 2 input](../../data/contests.csv) also contains three ordered
 official documents, one per original task. [Official Gondola statement](https://ioinformatics.org/files/ioi2014problem4.pdf) · [oj.uz Day 2](https://oj.uz/problems/source/ioi2014day2)
 
 | BOJ label | BOJ problem | Role within the original Gondola task |

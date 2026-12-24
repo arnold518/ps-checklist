@@ -33,7 +33,7 @@ them: `git show 2346741:scripts/<name>.py`.
 | Verify | Source structure/math/code/table comparisons; native asset/hash/alpha checks; PDF page checks | Compare unresolved source regions against rendered candidates |
 | Integrate | Validate a closed affected scope, accumulate accepted changes, export/check one larger global batch | None |
 
-The first implementation is [problem_corpus_pipeline.py](../scripts/problem_corpus_pipeline.py).
+The first implementation is [problem_corpus_pipeline.py](../../corpus/problem_corpus_pipeline.py).
 It is an offline runner with **no model client and no global installer**. Current
 adapters are native AtCoder statement HTML and archived PDF sources with existing
 task locators. Other source families produce an explicit unsupported outcome.
@@ -113,7 +113,7 @@ claimed from this small regression batch.
 
 ## Pilot and acceptance criteria
 
-The [batch definition](../tests/fixtures/problem-corpus-pilot.json) contains seven
+The [batch definition](../../tests/fixtures/problem-corpus-pilot.json) contains seven
 completed problems / twelve sections:
 
 - All five JOI 2008 Finals statement/editorial pairs: Japanese text, math, literal
@@ -176,14 +176,14 @@ PDF drafts remain partial, including those whose source has no artwork.
 
 ## Bounded fresh PDF review
 
-[problem_corpus_review.py](../scripts/problem_corpus_review.py) validates partial
+[problem_corpus_review.py](../../corpus/batches/problem_corpus_review.py) validates partial
 source-bound candidates with the production transcription validator, renders each
 candidate locally, and caches its Markdown, equation inventory and preview. An
 optional combined preview shares only an exact common publication-context prefix.
 It never grants approval or installs global files. AI authorship and actual visual
 source review are separate from this renderer's zero model calls.
 
-[problem_corpus_review_scope.py](../scripts/problem_corpus_review_scope.py) takes
+[problem_corpus_review_scope.py](../../corpus/batches/problem_corpus_review_scope.py) takes
 explicit approved review files, closes all affected contest memberships, overlays
 them onto retained reviews in an isolated output, and runs the production exporter
 and checker. It requires every native PDF slot, contest record, unrelated role and
@@ -217,7 +217,7 @@ expected counts and runtime pointers are recorded in
 
 ## Shared editorial booklet preparation
 
-[problem_corpus_shared_book.py](../scripts/problem_corpus_shared_book.py) adds a
+[problem_corpus_shared_book.py](../../corpus/batches/problem_corpus_shared_book.py) adds a
 conservative native heading profile. It requires exact task indices/titles for
 the complete contest lineup, aligned task headings, ruled common header/footer
 context, single-contest membership closure and no annotations or navigation.
@@ -331,7 +331,7 @@ test results remain historical.
 The native-only merger handles one closed contest per prepared native archive.
 Global integrations are serialized; independent staging is supported.
 
-The [combined coordinator](../scripts/problem_corpus_integrate.py) now accepts a
+The [combined coordinator](../../corpus/batches/problem_corpus_integrate.py) now accepts a
 prepared native-PDF component and a disjoint approved-Markdown scope. It verifies
 both source snapshots, canonical bodies, native slots and retained artwork, then
 installs their inputs for one full global export/check. The native-only merger
@@ -354,7 +354,7 @@ passed and the checkpoint is now frozen at those totals. The
 records 82 pinned source/current-render evidence files and 598 validated PDF
 transcriptions. The new bodies, native PDFs and unchanged-role guards passed.
 
-The [checkpoint writer](../scripts/problem_corpus_checkpoint.py) recomputes complete
+The [checkpoint writer](../../corpus/batches/problem_corpus_checkpoint.py) recomputes complete
 remaining-work queues and PDF gaps, preserves historical native/source-completeness
 evidence, and retains immutable implementation snapshots with the batch. Runtime
 records remain outside pinned evidence. Long global jobs use an independent
@@ -365,7 +365,7 @@ The subsequent independent check completed successfully.
 
 ## Static slide source profile
 
-[problem_corpus_slides.py](../scripts/problem_corpus_slides.py) adds full-page
+[problem_corpus_slides.py](../../corpus/batches/problem_corpus_slides.py) adds full-page
 selection for static landscape presentations. It requires one known native task
 heading on every content page, complete ordered ownership, consistent heading
 geometry, an explicit review/solutions cover with the catalog year, and no native
@@ -422,7 +422,7 @@ PDF conversion claim. See the
 
 ## Portrait books with shared summaries and statistics
 
-[problem_corpus_portrait.py](../scripts/problem_corpus_portrait.py) identifies the
+[problem_corpus_portrait.py](../../corpus/batches/problem_corpus_portrait.py) identifies the
 upper and lower margin rules repeated across every source page. Additional body
 table rules are retained. It requires matching publication context and contest
 year, exact physical pagination, complete ordered source-bound task headings and
@@ -471,7 +471,7 @@ and [scope audit](benchmarks/problem-corpus-nerc2017-markdown-scope.json).
 
 The shared preview backend previously expected every figure to become a raster
 image in the PDF; Chromium prints SVGs as vector paths. The review-only
-[SVG preview adapter](../scripts/problem_corpus_review_render.py) makes 4x PNG
+[SVG preview adapter](../../corpus/batches/problem_corpus_review_render.py) makes 4x PNG
 references at each SVG's native layout width. Original Markdown and source SVG
 bytes stay unchanged. It checks unchanged prose, math, code and figure-placement
 structure, allowing only outer math whitespace and preview image attributes;
@@ -545,7 +545,7 @@ source RAR. These archives are retained with member hashes; no downloaded build,
 generator or solution code was executed. Prefer source discovery before fresh PDF
 transcription when this kind of material is available.
 
-The new [native TeX converter](../scripts/problem_corpus_latex.py) protects literal
+The new [native TeX converter](../../corpus/batches/problem_corpus_latex.py) protects literal
 samples and numbered code before stripping comments, preserves math and struck
 text, binds every illustration to an explicit native PDF asset, and rejects
 unreviewed prose commands/environments. Pandoc can silently discard unknown TeX
@@ -738,7 +738,7 @@ stages. The standalone worker has not silently changed the old zero-AI pilot's
 dispatch policy.
 
 Full global export/check after each small contest also adds unnecessary repeated
-work. [`problem_corpus_batch_plan.py`](../scripts/problem_corpus_batch_plan.py)
+work. [`problem_corpus_batch_plan.py`](../../corpus/batches/problem_corpus_batch_plan.py)
 now combines independent checked contest closures with a publication budget of
 up to 500 roles while retaining small visual-review chunks. Three historical
 replays (32 roles) reproduce their completed full-export manifest hashes.
@@ -802,7 +802,7 @@ licenses/runtimes and old assets. Two regression tests cover preservation and
 rejection of escapes/changed copies. The two initial Warsaw scope failures are
 retained as evidence; neither changed the global database.
 
-[`problem_corpus_publication.py`](../scripts/problem_corpus_publication.py)
+[`problem_corpus_publication.py`](../../corpus/batches/problem_corpus_publication.py)
 combines the two approved contest scopes into a **twenty-two-role publication**.
 It verifies existing approval/body hashes and completion receipts, requires
 disjoint complete contest ownership, and grants no new source/render approvals.
@@ -861,7 +861,7 @@ sample preserves column alignment and its final blank output row. All thirteen
 existing PDF slots and editorial states remain unchanged.
 
 The initial MathML preview exposed overlapping display-sum limits and prose.
-[`problem_corpus_review_mathjax.py`](../scripts/problem_corpus_review_mathjax.py)
+[`problem_corpus_review_mathjax.py`](../../corpus/batches/problem_corpus_review_mathjax.py)
 provides an explicit local MathJax review mode, with its driver hash and engine
 choice in the stage cache. It changes no candidate math or pinned legacy source.
 Two tests verify actual rendered-ink clearance and restoration of the renderer
@@ -888,7 +888,7 @@ source-bound correction are retained. OCR damaged formulas, samples and artwork;
 its outputs alone did not establish readiness. Interactive source/render review
 still uses AI tokens. See the [recovery benchmark](benchmarks/problem-corpus-neerc2013-CPU-and-native-recovery.json).
 
-The explicit [native sample extractor](../scripts/problem_corpus_native_samples.py)
+The explicit [native sample extractor](../../corpus/batches/problem_corpus_native_samples.py)
 recovers spaces and internal blank rows from glyph coordinates and table borders.
 An independent extraction from the already completed NEERC2014 PDFs exactly
 matches all twenty-one original-TeX sample cases, including wide stacked tables
@@ -980,10 +980,10 @@ records a passing isolated export/check containing twelve approved statements,
 twelve native per-problem editorial PDFs and the complete thirteen-page original
 contest editorial. Twenty-four full-page comparisons preserve every slide and
 the shared credit cover. Existing statement PDF slots and source selections remain
-unchanged. [`problem_corpus_source_addition.py`](../scripts/problem_corpus_source_addition.py)
+unchanged. [`problem_corpus_source_addition.py`](../../corpus/batches/problem_corpus_source_addition.py)
 guards this missing-source transition; eight tests reject unrelated metadata,
 source/PDF replacement, missing covers, changed order and unapproved readiness.
-[`problem_corpus_addition.py`](../scripts/problem_corpus_addition.py) retains exact
+[`problem_corpus_addition.py`](../../corpus/batches/problem_corpus_addition.py) retains exact
 before/after catalog, archive-index, selector and coverage-review bytes and runs
 one complete global export/check before freezing. The legacy exporter, checker
 and earlier workflow modules are unchanged. The combined focused suite passes

@@ -56,7 +56,7 @@ directory.
 
 ## Relationship to the raw data
 
-In [the catalog CSV](../contests.csv), `category` gives the directory path
+In [the catalog CSV](../../../data/contests.csv), `category` gives the directory path
 to a series, using ` > ` as the separator. The QOJ, Codeforces, AtCoder, and oj.uz link
 columns identify the contest edition to fetch; leave unavailable source links
 blank. The CSV supplies the curated year before fetching; review it against the
@@ -191,7 +191,7 @@ contains only directories. Legacy Orange, Green, Blue, and International
 divisions are outside this initial four-division collection; they are not
 reassigned to modern difficulty names.
 
-The [catalog CSV](../contests.csv) uses the series paths above and these KOI
+The [catalog CSV](../../../data/contests.csv) uses the series paths above and these KOI
 and USACO subcategories. Separate judge contests for days or selection exams share a
 category and reference year and have distinct labels such as `Day 1` or `Test 1`.
 Leave the label empty for a single contest in a category and year.

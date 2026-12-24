@@ -23,7 +23,7 @@ reject anonymous and ordinary authenticated roles.
 ## Raw import queue and catalog editor
 
 The admin page has two distinct sections. **Raw import queue** reads the local
-`raw/contests.csv` batch, saved fetch checkpoints, and publication receipts. It
+`data/contests.csv` batch, saved fetch checkpoints, and publication receipts. It
 shows every CSV row, including rows blocked before publication, with the original
 judge links and the blocking reason. **Review saved fetch** opens the saved
 discovery in the normal editor; it does not publish by itself. If no usable fetch
@@ -37,7 +37,7 @@ publication does not appear to have updated the batch receipt.
 Edits to a new raw row remain in the browser until they are published; leaving
 the editor discards those unpublished edits.
 In the public contest tree, published contests with a unique judge-link match
-to `raw/contests.csv` follow CSV row order. Contests without a unique match
+to `data/contests.csv` follow CSV row order. Contests without a unique match
 follow afterward in their existing catalog order.
 
 For a fresh local checkout:
@@ -54,7 +54,7 @@ The running local preview has the migration applied and uses the project
 
 ## Add using links
 
-The initial form accepts one pasted `raw/contests.csv` row, with or without its
+The initial form accepts one pasted `data/contests.csv` row, with or without its
 header, or individual fields. It includes curated category, year, official site,
 statement, editorial, standings, CF contest/Gym, QOJ, AtCoder, and oj.uz links.
 At least one fetch link is required.
@@ -228,16 +228,16 @@ in the source settings and fetch again; **Follow source** resumes automatic orde
 after a manual membership edit.
 
 For previously published KOI contests whose only judge link is oj.uz,
-`python scripts/backfill_ojuz_statements.py` checks their problem pages and
+`python catalog/backfill_ojuz_statements.py` checks their problem pages and
 reports newly found PDF statements. Add `--publish` to archive those selected
 PDFs and attach them without changing contest or problem IDs.
 
-`python scripts/repair_raw_standings.py` reports published rows whose curated
+`python catalog/repair_raw_standings.py` reports published rows whose curated
 CSV scoreboard was replaced by a judge default. Add `--publish` to restore the
 CSV URL only when the existing link is still source managed; manually edited
 standings are left alone. `--rows` limits the check to selected CSV row numbers.
 
-For the saved raw USACO import, `python scripts/usaco_official.py` checks each
+For the saved raw USACO import, `python catalog/usaco_official.py` checks each
 eligible division against the official archive. It requires the full problem
 title order, the official contest URL when present, and every CSV editorial URL
 to agree before adding official statement links. The CSV editorials stay curated;
@@ -245,12 +245,12 @@ the official statement links remain source managed, so a later verified QOJ
 statement can replace them. Rows with any mismatch still need manual review.
 Official coverage completes those rows without marking their QOJ problem pages
 as fetched for other contests. Run the publication dry run with
-`python scripts/publish_raw_contests.py`, then use `--publish` for the verified
+`python catalog/publish_raw_contests.py`, then use `--publish` for the verified
 rows. The official USACO HTML links stay at their source during attachment
 archiving.
 
 Recent editions can use a separate standard CSV batch, preserving the historical
-`raw/contests.csv`. Give both fetch and publish commands the same `--csv` and
+`data/contests.csv`. Give both fetch and publish commands the same `--csv` and
 artifact directory. `publish_raw_contests.py --env-file .env.deployment` targets
 the hosted database and its configured private R2 archive. Use a separate
 `--receipts` directory for each batch.
@@ -267,7 +267,7 @@ Normal editor publication renders the complete catalog once after all writes.
 official documents. Each review must match the complete native roster and judge
 URLs. A reviewed complete statement packet can cover missing QOJ page discovery;
 its downloaded checksum and size must match before publication. The December 2026
-batch and its review records live in `raw/audit/2026-contest-*-20261206.*`.
+batch and its review records live in `data/catalog/2026-additions/2026-contest-*-20261206.*`.
 `publish_reviewed_contests.py` handles explicitly reviewed official PDF rosters
 and individual organizer days split from an annual judge list, using the same
 editor validation, private archive and publication function. Optional
@@ -331,7 +331,7 @@ same URL is successfully archived. For raw CSV batches, an older
 `CATEGORY_UNKNOWN` warning is also resolved when
 the validated category in the saved fetch request, fetch result, and CSV row
 matches exactly. Other source warnings remain review blocks.
-The local preview writes bytes to ignored `storage/output/archive/`. A hosted
+The local preview writes bytes to ignored `outputs/archive/`. A hosted
 server needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, and
 `R2_PRIVATE_BUCKET` in its server environment file, plus the `boto3` dependency
 from `requirements.txt`. SQL registration and catalog publication happen in one
@@ -379,11 +379,11 @@ start` on a fresh checkout.
 ## Verification
 
 ```bash
-python3 -m unittest discover -s tests -p 'test_admin*.py' -v
-python3 -m unittest discover -s tests -p 'test_archive.py' -v
-python3 -m unittest discover -s tests -p 'test_preview.py' -v
-node --experimental-default-type=module tests/test_admin_workspace.mjs
-PYTHONPATH=. python3 tests/live_admin_grid.py
+python3 -m unittest discover -s tests/app -p 'test_admin*.py' -v
+python3 -m unittest discover -s tests/app -p 'test_archive.py' -v
+python3 -m unittest discover -s tests/app -p 'test_preview.py' -v
+node --experimental-default-type=module tests/app/test_admin_workspace.mjs
+PYTHONPATH=. python3 tests/live/live_admin_grid.py
 ```
 
 Tests cover resource-only discovery, PDF headings, stable IDs, material scope,
@@ -398,7 +398,7 @@ restores its temporary title/year edits and removes its account/workspace data;
 it imports no spreadsheet or new contest/problem IDs.
 
 Earlier live metadata checks exercised CF2268, AGC078, QOJ2522, and a statement-only
-ICPC PDF. The separate optional `tests/live_admin.py` exercises a real queued QOJ
+ICPC PDF. The separate optional `tests/live/live_admin.py` exercises a real queued QOJ
 standings-only addition; it can create catalog rows temporarily and is not part
 of the existing-data grid check. This implementation provisions no hosted
 Supabase project or R2 bucket.
@@ -424,8 +424,8 @@ labels. No separate day practice model is introduced.
 Verification:
 
 ```bash
-PYTHONPATH=.:tests .venv/bin/python -m unittest test_contest_groups -q
-PYTHONPATH=. .venv/bin/python tests/live_contest_groups.py
+PYTHONPATH=.:tests/app .venv/bin/python -m unittest test_contest_groups -q
+PYTHONPATH=. .venv/bin/python tests/live/live_contest_groups.py
 ```
 
 The browser check fetches real JOI sources, temporarily publishes to the local

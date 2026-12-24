@@ -148,7 +148,7 @@ problem A still links to its judge statement page. The fetch regression suite
 now passes 47 tests, including matching contest/Gym link discovery and rejection
 of another contest's or another host's links; frontend model checks also pass.
 
-See [running the APIs](fetch-api.md) and [API decisions](api-decisions.md).
+See [running the APIs](../guides/fetch-api.md) and [API decisions](../reference/api-decisions.md).
 
 ## 2026-10-08: AtCoder editorial scopes
 

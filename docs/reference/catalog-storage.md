@@ -2,17 +2,17 @@
 
 Date: 2026-10-08 (Asia/Seoul)  
 Status: implemented, tested locally, and connected to the application through
-the [first user-data implementation](user-data.md).
+the [first user-data implementation](../guides/user-data.md).
 
-This maps the [agreed basic model](data-spec-proposal.md) to the existing
+This maps the [agreed basic model](data-model.md) to the existing
 PostgreSQL foundation. JSONB holds metadata; SQL columns hold identities,
 references, and ordering. Reads return the existing JSON shapes.
 
 Migration:
-[`20261008000000_basic_catalog_json.sql`](../supabase/migrations/20261008000000_basic_catalog_json.sql).
+[`20261008000000_basic_catalog_json.sql`](../../supabase/migrations/20261008000000_basic_catalog_json.sql).
 It follows the original storage migration, adds no tables, and changes no user
 payload formats, Auth providers, fetch routes, or archive configuration.
-The subsequent [user-data implementation](user-data.md) connects these JSON
+The subsequent [user-data implementation](../guides/user-data.md) connects these JSON
 adapters to the application, adds stable public-round ingestion, and restores
 personal references through real Auth sessions in the persistent local runtime.
 
@@ -100,7 +100,7 @@ the explicit positions preserve each contest's problem and material array order.
 
 The application gateway exposes these database readers as native catalog JSON.
 Static JSON files remain the minimal local seed and the storage-disabled fallback.
-The [admin page](admin.md) adds protected link discovery and transactional catalog
+The [admin page](../guides/admin.md) adds protected link discovery and transactional catalog
 maintenance using the same canonical model.
 
 ## Atomic write operation
@@ -149,8 +149,8 @@ of queued fetch results.
 ## Local validation
 
 ```bash
-python3 -m unittest discover -s tests -p 'test_catalog_storage.py' -v
-python3 -m unittest discover -s tests -p 'test_storage.py' -v
+python3 -m unittest discover -s tests/app -p 'test_catalog_storage.py' -v
+python3 -m unittest discover -s tests/app -p 'test_storage.py' -v
 ```
 
 The mapping suite applies both migrations in a temporary PostgreSQL 17 container

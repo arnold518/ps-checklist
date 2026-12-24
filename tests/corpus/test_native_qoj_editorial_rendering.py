@@ -4,13 +4,14 @@ import copy
 from functools import lru_cache
 from pathlib import Path
 import re
+import json
 import unittest
 from unittest.mock import patch
 
 import fitz
 from playwright.sync_api import sync_playwright
 
-from corpus.recorded import RecordedJson, recorded_module
+from corpus.recorded import old_layout, recorded_module
 from corpus.sources.classic_bzoj_corpus_statements import digest, visible
 from corpus.sources.import_qoj_corpus_statements import render_statement
 from corpus.sources.native_inline_links import verify as verify_links
@@ -28,16 +29,17 @@ SQRT = '97916cda-89b8-44ee-8e29-27fa64b53629'
 class NativeQOJEditorialRenderingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        cls.enterClassContext(old_layout())
         cls.builder = recorded_module(WORK / 'native-pdf-candidate-v1.py')
         cls.css = cls.builder.RENDERER_CSS
-        cls.rows = {r['problem_id']: r for r in RecordedJson.loads((WORK / 'native-article-inventory-v2.json').read_text())['native_editorial_posts']}
+        cls.rows = {r['problem_id']: r for r in json.loads((WORK / 'native-article-inventory-v2.json').read_text())['native_editorial_posts']}
 
     @lru_cache(maxsize=None)
     def selected(self, pid=CODE):
         return self.builder.selected(WORK, self.rows[pid])
 
     def profile(self, name, pid=CODE):
-        return RecordedJson.loads((RENDERINGS / pid / ('source-' + name + '.json')).read_text())
+        return json.loads((RENDERINGS / pid / ('source-' + name + '.json')).read_text())
 
     def document(self, pid=CODE):
         return fitz.open(RENDERINGS / pid / 'editorial.pdf')

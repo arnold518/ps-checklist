@@ -1,4 +1,4 @@
-"""Back up the local beta database, admin queue, credentials, and archive.
+"""Back up the local beta database, notes, admin queue, credentials, and archive.
 
 Run on the host with Docker access. Snapshots stay in
 ~/.local/share/ps-checklist/backups and must not be served by the web app.
@@ -118,6 +118,8 @@ def main():
                                  ("crawler-credential.json", ROOT / "crawler/credential.json")):
                 if source.exists():
                     copy_private(source, temporary / name)
+            if (ROOT / "outputs/notes").is_dir():
+                shutil.copytree(ROOT / "outputs/notes", temporary / "notes")
             archive_count = copy_archive()
             files = sorted(path for path in temporary.iterdir() if path.is_file())
             checksums = "".join(f"{digest(path)}  {path.name}\n" for path in files)

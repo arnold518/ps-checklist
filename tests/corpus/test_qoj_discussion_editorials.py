@@ -16,7 +16,7 @@ import fitz
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-from corpus.recorded import RecordedJson, recorded_module, recorded_path
+from corpus.recorded import old_layout, recorded_module, recorded_path
 from corpus.sources.classic_bzoj_corpus_statements import digest, visible
 from corpus.export_problem_corpus import catalog_records, export, split_problem
 from corpus.sources.native_inline_links import measure as measure_links, verify as verify_links
@@ -279,8 +279,9 @@ class QOJDiscussionEditorialTests(unittest.TestCase):
                 measure_links(browser, self.select(), renderer_css=RENDERER_CSS, print_page_width_pt=900)
 
     def test_linked_native_math_fragments_match_source_node_and_text_boxes(self):
+        self.enterContext(old_layout())
         builder = recorded_module(RESEARCH / 'native-pdf-candidate-v2.py')
-        row = next(r for r in RecordedJson.loads((RESEARCH / 'native-article-inventory-v1.json').read_text())['rows'] if r['problem_id'] == WORLD)
+        row = next(r for r in json.loads((RESEARCH / 'native-article-inventory-v1.json').read_text())['rows'] if r['problem_id'] == WORLD)
         value = builder.selected(RESEARCH, row)
         profile = json.loads((RESEARCH / 'native-math-link-refinements-v3/source-print-math-links.json').read_text())
         with fitz.open(RESEARCH / 'native-math-anchor-first-PDF-v2' / WORLD / 'editorial.pdf') as document:

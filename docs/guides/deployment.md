@@ -84,10 +84,10 @@ references; local files and snapshots are retained.
 
 ```bash
 npm test
-python3 -m unittest discover -s tests -p test_remote_agent.py
-python3 -m unittest discover -s tests -p test_deployment_storage.py
-python3 -m unittest discover -s tests -p test_preview.py
-python3 tests/live_hosted.py
+python3 -m unittest discover -s tests/app -p test_remote_agent.py
+python3 -m unittest discover -s tests/app -p test_deployment_storage.py
+python3 -m unittest discover -s tests/app -p test_preview.py
+python3 tests/live/live_hosted.py
 ```
 
 The SQL suite uses isolated PostgreSQL 17. `live_hosted.py` needs the running

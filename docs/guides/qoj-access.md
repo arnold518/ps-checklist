@@ -53,7 +53,7 @@ login errors are not printed.
 ## Verification and current limits
 
 ```bash
-python3 -m unittest discover -s tests -p 'test_qoj_access.py' -v
+python3 -m unittest discover -s tests/app -p 'test_qoj_access.py' -v
 ```
 
 The tests simulate HTTPS responses through the actual urllib cookie and redirect
@@ -86,4 +86,4 @@ The client fetches HTML only. The HTTP service now parses categories, contests,
 and problems through it and uses one persistent session for queued QOJ work.
 Document downloading remains a separate planned step. The fetch contracts and
 seven full response examples are recorded in
-[API decisions](api-decisions.md) and [API response examples](api-response-examples.md).
+[API decisions](../reference/api-decisions.md) and [API response examples](../reference/api-response-examples.md).

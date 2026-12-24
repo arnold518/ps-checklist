@@ -24,7 +24,7 @@ identities.
   string label, and optional group. Progress, votes, and notes point to the
   problem UUID. A practice attempt can also point to the membership UUID.
   A catalog merge or lineup rewrite can therefore affect user records.
-  [Storage foundation](../supabase/migrations/20261006000000_storage_foundation.sql)
+  [Storage foundation](../../supabase/migrations/20261006000000_storage_foundation.sql)
 - The admin flow fetches into a draft, resolves identities, and publishes under
   expected-version checks. `storage/problem_merge.py` can merge judge entries
   by unique titles within a contest. The initial BOJ integration should make
@@ -32,12 +32,12 @@ identities.
   derives completeness from the number of returned references. A BOJ result
   can satisfy that count check while carrying an unresolved slot, so preserve
   the crawler's slot and partial-result information in the draft.
-  [Admin workflow](admin.md#fetch-review-and-publish)
+  [Admin workflow](../guides/admin.md#fetch-review-and-publish)
 - `GET /api/problem/difficulty` currently returns the community vote count,
   average, and caller's vote. Both preview and the hosted Worker read these
   through the same SQL function. The crawler's solved.ac caches live in
   memory. The crawler jobs and their result objects have their own retention.
-  [Deployed API contract](deployment.md#api-and-ownership)
+  [Deployed API contract](../guides/deployment.md#api-and-ownership)
 
 ## PostgreSQL model
 

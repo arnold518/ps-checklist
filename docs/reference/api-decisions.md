@@ -6,10 +6,10 @@ Status: version 1 fetch contracts implemented on `beta`; local HTTP service with
 
 These decisions follow reviews of Codeforces, AtCoder, the prototype,
 and authenticated QOJ pages. The service reuses the authenticated
-[QOJ access client](qoj-access.md). Full illustrative examples for all seven fetch APIs are in
+[QOJ access client](../guides/qoj-access.md). Full illustrative examples for all seven fetch APIs are in
 [API response examples](api-response-examples.md). The user authorized evolving
-these documents. See [running the APIs](fetch-api.md) and the
-[implementation test report](fetch-api-test-report.md) for actual execution and results.
+these documents. See [running the APIs](../guides/fetch-api.md) and the
+[implementation test report](../history/fetch-api-test-report.md) for actual execution and results.
 
 ## 1. Decisions and revisions
 
@@ -52,7 +52,7 @@ grouping the judge links under `link`:
 | `link.atcoder` | AtCoder problem link |
 
 One problem can have links to multiple judges. The user accepted the
-[basic problem and contest model](data-spec-proposal.md) as the initial model,
+[basic problem and contest model](data-model.md) as the initial model,
 to evolve later. The user excluded `index` from problem data; labels belong to
 the contest's problem entries. The [application model](application-model.md)
 records globally managed ICPC/Olympiad catalogs, personal Codeforces/AtCoder
@@ -63,7 +63,7 @@ response contracts are described in sections 4–7.
 The current frontend uses a small static sample `contestlist.json` and shared
 problem records for read-only display, per the user's latest scope instruction.
 The proposed importer and database publication are future steps;
-see [running the display](../README.md).
+see [running the display](../../README.md).
 
 ## 2. Endpoints and inputs
 
@@ -437,7 +437,7 @@ HEAD 403 results do not establish what authenticated GET returns or file format.
 - For challenged HTML, try one Chrome-profile `curl_cffi` read within the
   existing deadline. Reuse the in-memory session after successful recovery;
   keep native API reads separate. Persistent challenges remain explicit
-  unavailable fields/errors. See [runtime access behavior](fetch-api.md#codeforces-access-challenges).
+  unavailable fields/errors. See [runtime access behavior](../guides/fetch-api.md#codeforces-access-challenges).
 
 | Resource | Evidence |
 |---|---|
@@ -662,7 +662,7 @@ login/challenge/error pages. A block is not evidence of absence.
 - Codeforces API calls are spaced by at least 2.1 seconds; other source requests
   are spaced by at least 0.3 seconds. Categories do not schedule additional jobs.
 
-See [fetch-api.md](fetch-api.md) for commands, polling, configuration, and examples.
+See [fetch-api.md](../guides/fetch-api.md) for commands, polling, configuration, and examples.
 
 ## 12. Remaining steps
 
@@ -675,9 +675,9 @@ See [fetch-api.md](fetch-api.md) for commands, polling, configuration, and examp
 4. Broaden official external-index parsers if needed; the initial supported
    index is the linked JOI materials page. Avoid task-by-task contest expansion.
 5. Broaden verified CF/QOJ languages only with evidence.
-6. The [storage foundation](storage.md) is prepared locally: private user tables,
+6. The [storage foundation](../guides/storage.md) is prepared locally: private user tables,
    shared catalog tables, and archive references. The
-   [basic entity model](data-spec-proposal.md) and
+   [basic entity model](data-model.md) and
    [tab/practice flow](application-model.md) are agreed. Database field mappings,
    user record formats, persistence APIs, data import, and hosted provisioning
    await later instructions.

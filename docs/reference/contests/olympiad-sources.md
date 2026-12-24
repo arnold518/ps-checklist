@@ -1,12 +1,12 @@
 # Olympiad sources and coverage
 
 Sources checked on **2026-10-12**; the 2007–2011 JOISC days were checked again
-on **2026-10-21**. [contests.csv](../contests.csv) contains **703 rows**
+on **2026-10-21**. [contests.csv](../../../data/contests.csv) contains **703 rows**
 for the nine original series and USACO after the 342 ICPC rows. KOI uses three division
 subcategories and USACO uses four difficulty divisions plus its 2026 championship,
 giving the Olympiad portion sixteen category paths. The exact paths
 are in [the Olympiad tree rules](tree-rules.md#olympiad).
-[link-sources.csv](../audit/link-sources.csv) records selected sources,
+[link-sources.csv](../../../data/catalog/link-sources.csv) records selected sources,
 full source editions, partial collections, and resource limitations. The main
 CSV's `contest_label` distinguishes day/test/round rows sharing a category and year.
 
@@ -149,7 +149,7 @@ instead of repeating one page in the official, statement, and editorial columns.
 
 Material lists and organizer-source requirements follow the
 [CSV format and source policy](format.md#individual-problem-documents).
-[Resource checks](../audit/resource-checks.csv) record native problem counts and
+[Resource checks](../../../data/catalog/resource-checks.csv) record native problem counts and
 order. [Standings rules](standings-rules.md) define source priority and scope;
 partial materials and alternative sources remain in the audit.
 

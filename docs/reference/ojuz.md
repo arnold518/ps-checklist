@@ -119,8 +119,8 @@ matching still occurs in the admin adapter, not in the native fetch response.
 Compatibility verification for metadata from the retired personal experiment:
 
 ```bash
-PYTHONPATH=.:tests .venv/bin/python -m unittest test_ojuz_import -v
-node --experimental-default-type=module tests/test_frontend.mjs
+PYTHONPATH=.:tests/app .venv/bin/python -m unittest test_ojuz_import -v
+node --experimental-default-type=module tests/app/test_frontend.mjs
 ```
 
 The earlier live experiment saved IOI 2024 Day 1 (Nile, Message, Tree; native

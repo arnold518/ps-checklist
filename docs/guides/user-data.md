@@ -230,7 +230,7 @@ python3 preview.py
 The setup script uses pinned Supabase CLI 2.120.0, applies migrations, creates a
 loopback-bound local Docker network, and preserves the database volume. It writes
 generated keys to ignored `.env.storage` with private file permissions. CLI
-output containing keys stays in ignored `storage/output/supabase-start.log`.
+output containing keys stays in ignored `outputs/supabase-start.log`.
 Initial local catalog data comes from the existing three display contests and
 four shared problems, only when the catalog is empty. These fixtures still
 represent selected problems rather than complete real-event imports.
@@ -256,11 +256,11 @@ configuration pointing elsewhere.
 ## Verification
 
 ```bash
-python3 -m unittest discover -s tests -p 'test_user_storage.py' -v
-python3 -m unittest discover -s tests -p 'test_judge_submission_storage.py' -v
-node --experimental-default-type=module tests/test_frontend.mjs
-PYTHONPATH=. python3 tests/live_user_api.py
-PYTHONPATH=. python3 tests/live_user_data.py
+python3 -m unittest discover -s tests/app -p 'test_user_storage.py' -v
+python3 -m unittest discover -s tests/app -p 'test_judge_submission_storage.py' -v
+node --experimental-default-type=module tests/app/test_frontend.mjs
+PYTHONPATH=. python3 tests/live/live_user_api.py
+PYTHONPATH=. python3 tests/live/live_user_data.py
 ```
 
 Browser checks require Playwright and Chromium (`python3 -m playwright install
@@ -282,5 +282,5 @@ public preview also passed email signup, status persistence, reload, Secure and
 HttpOnly cookies, mobile account navigation, and logout.
 
 Schema changes are in
-[`20261009000000_user_records.sql`](../supabase/migrations/20261009000000_user_records.sql).
+[`20261009000000_user_records.sql`](../../supabase/migrations/20261009000000_user_records.sql).
 The application does not import prototype Firebase accounts or saved records.
