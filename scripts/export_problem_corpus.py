@@ -45,6 +45,7 @@ from scripts.editorial_corpus_versions import (  # noqa: E402
     DEFAULT_BINDINGS as DEFAULT_EDITORIAL_VERSIONS, bindings as editorial_version_bindings,
     reconcile as reconcile_editorial_versions, matches_previous as matches_previous_editorial,
 )
+from scripts.problem_corpus_content import NO_STATEMENT, content_issues  # noqa: E402
 from scripts.packet_corpus_equivalence import (  # noqa: E402
     DEFAULT_REVIEWS as DEFAULT_PACKET_REVIEWS, load_reviews as load_packet_reviews,
     packet_order as equivalent_packet_order, validate_binding as validate_packet_binding,
@@ -65,6 +66,7 @@ DEFAULT_OUTPUT = ROOT / 'storage/output/problem-corpus'
 DEFAULT_SELECTIONS = ROOT / 'raw/audit/problem-corpus-sources.json'
 DEFAULT_COVERAGE_REVIEWS = ROOT / 'raw/audit/problem-corpus-coverage.json'
 DEFAULT_TRANSCRIPTIONS = ROOT / 'raw/audit/problem-corpus-transcriptions'
+CONVERTED = 'tex_pdf'           # Markdown made by scripts/convert_corpus_pdfs.py without a reviewer
 ASSET_PATH = re.compile(r'\.\./assets/[0-9a-f]{64}\.[a-zA-Z0-9]+')
 PACKET_COPY_VERSION = 3
 NAVIGATION_COPY_VERSION = 1
@@ -628,7 +630,7 @@ class PdfStore:
             result.append(record)
         return result
 
-    def figure(self, pdf, source, locator, selection, *, write=True):
+    def figure(self, pdf, source, locator, selection, *, write=True, assets=None):
         source_page = physical_page(locator, selection['page'])
         material = {'archiveId': source.get('archive_id')}
         original = self.archive_pdf(material)
@@ -690,7 +692,7 @@ class PdfStore:
                     raise ValueError(f'Unexpected embedded image format {extension}.')
         digest = hashlib.sha256(image).hexdigest()
         name = f'{digest}.{extension}'
-        destination = self.output / 'assets' / name
+        destination = (assets or self.output / 'assets') / name
         if write and not destination.exists():
             write_file(destination, image, keep=True)
         return {
@@ -995,7 +997,13 @@ def reviewed_transcription(root, store, problem_id, role, pdf, source, *, instal
         count = document.page_count
     status = review.get('status')
     issues = review.get('issues', [])
-    pages = review.get('reviewed_pdf_pages', [])
+    if status == 'ready' and (found := content_issues(role, body)):
+        raise ValueError(f'Ready transcription is incomplete: {relative}. {" ".join(found)}')
+    converter = review.get('converter')
+    if converter is not None and (role not in ROLES or 'reviewed_pdf_pages' in review
+            or not isinstance(converter, dict) or set(converter) != {'name', 'version'}):
+        raise ValueError(f'An automatic conversion must name its converter and claim no review: {relative}.')
+    pages = review.get('converted_pdf_pages' if converter else 'reviewed_pdf_pages', [])
     if (status not in ('partial', 'ready') or not isinstance(issues, list)
             or not isinstance(pages, list) or not pages or pages != sorted(set(pages))
             or any(not isinstance(page, int) or not 1 <= page <= count for page in pages)
@@ -1040,7 +1048,7 @@ def reviewed_transcription(root, store, problem_id, role, pdf, source, *, instal
     if 'resources' in review or resource_requirement is not None:
         validate_native_resources(store.output, resources, body, pdf_sha256=pdf.digest,
             requirement=resource_requirement if status == 'ready' else None, install=install_assets)
-    evidence = {**source, 'method': 'manual', 'language': review['language'],
+    evidence = {**source, 'method': CONVERTED if converter else 'manual', 'language': review['language'],
                 'locator': source.get('locator') or {'pages': [1, count]},
                 'transcription_review': {'path': str(relative) + '.json',
                     'sha256': hashlib.sha256(review_bytes).hexdigest(),
@@ -1048,6 +1056,17 @@ def reviewed_transcription(root, store, problem_id, role, pdf, source, *, instal
     return {'source': evidence, 'body': body, 'assets': assets, 'status': status,
             'issues': issues, 'task_mode': review.get('task_mode'), 'kind': review.get('kind'),
             **({'resources': resources} if resources else {})}
+
+
+def section_transcription(root, store, problem_id, role, pdf, source, *, install_assets=False,
+                          resource_requirement=None):
+    """Prefer a reviewed transcription; otherwise use an automatic conversion of the same PDF."""
+    result = reviewed_transcription(root, store, problem_id, role, pdf, source, install_assets=install_assets,
+                                    resource_requirement=resource_requirement)
+    if result or resource_requirement is not None:
+        return result
+    return reviewed_transcription(store.output / 'conversions', store, problem_id, role, pdf, source,
+                                  install_assets=install_assets)
 
 
 def split_problem(text, problem_id):
@@ -1113,19 +1132,25 @@ def make_problem(output, problem, memberships, sections, bodies, reviewed, repla
                     and existing[role]['sources'][0]['url'] == sections[role]['sources'][0]['url']
                     and ((existing[role]['sources'][0]['method'] in ('pdf_text', 'markdown', 'html')
                           and sections[role]['sources'][0]['method'] in ('markdown', 'html'))
-                         or (existing[role]['sources'][0]['method'] in ('pdf_text', 'markdown', 'html', 'manual')
-                             and sections[role]['sources'][0]['method'] == 'manual'
+                         or (existing[role]['sources'][0]['method'] in ('pdf_text', 'markdown', 'html', 'manual', CONVERTED)
+                             and sections[role]['sources'][0]['method'] in ('manual', CONVERTED)
                              and sections[role]['sources'][0].get('transcription_review'))))
             unchanged_native = same_native_source and (
                 current[role].strip('\n') == bodies[role].strip('\n')
                 or existing[role].get('generated_sha256') == body_sha256(current[role])
             )
+            # A judge page without its statement text gives way to a reviewed
+            # transcription of the task PDF, unless somebody edited the section.
+            incomplete_page = (
+                role == 'statement' and any(source.get('transcription_review') for source in sections[role]['sources'])
+                and existing[role].get('generated_sha256') == body_sha256(current[role])
+                and NO_STATEMENT in content_issues(role, current[role]))
             reconciled_previous = matches_previous_editorial(
                 existing[role], current[role], (reconciliations or {}).get(role))
             if empty_section(existing, current, role) or reconciled_previous or (
                 role in replacements and existing[role]['status'] == 'partial'
                 and current[role] == replacements[role]
-            ) or unchanged_native:
+            ) or unchanged_native or incomplete_page:
                 sections[role]['generated_sha256'] = body_sha256(bodies[role])
                 changed = changed or (current[role].strip('\n') != bodies[role].strip('\n')
                                       or existing[role] != sections[role])
@@ -1376,7 +1401,7 @@ def export(args, payload, configs):
                 pdf_evidence = evidence.copy()
                 pdf_locator = evidence['locator']
                 published_sources[role] = published['source']
-            transcription = reviewed_transcription(getattr(args, 'transcriptions', DEFAULT_TRANSCRIPTIONS),
+            transcription = section_transcription(getattr(args, 'transcriptions', DEFAULT_TRANSCRIPTIONS),
                 store, problem_id, role, pdf, pdf_evidence, install_assets=True,
                 resource_requirement=native_requirements.get((problem_id, role)))
             if transcription:
@@ -1417,16 +1442,19 @@ def export(args, payload, configs):
                 evidence['method'] = 'pdf_text'
             if html:
                 evidence, body, rendered, assets, issues = html
+                issues = issues or content_issues(role, body)
                 pdf = pdf or rendered
                 status = 'partial' if issues else 'ready'
                 reviewed.add(role)
             if judge and judge[1]:
                 evidence, body, native_pdf, assets, issues = judge
+                issues = issues or content_issues(role, body)
                 pdf = pdf or native_pdf
                 status = 'partial' if issues else 'ready'
                 reviewed.add(role)
             if repository:
                 evidence, body, rendered, assets, issues = repository
+                issues = issues or content_issues(role, body)
                 pdf = pdf or rendered
                 status = 'partial' if issues else 'ready'
                 reviewed.add(role)

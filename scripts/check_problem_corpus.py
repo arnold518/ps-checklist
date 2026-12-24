@@ -19,11 +19,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from scripts.export_problem_corpus import (  # noqa: E402
-    ASSET_PATH, DEFAULT_COVERAGE_REVIEWS, DEFAULT_OUTPUT, DEFAULT_REPOSITORY_EDITORIALS, DEFAULT_SELECTIONS, DEFAULT_TRANSCRIPTIONS, MAX_FILE,
+    ASSET_PATH, CONVERTED, DEFAULT_COVERAGE_REVIEWS, DEFAULT_OUTPUT, DEFAULT_REPOSITORY_EDITORIALS, DEFAULT_SELECTIONS, DEFAULT_TRANSCRIPTIONS, MAX_FILE,
     Pdf, PdfStore, ROLES, NAVIGATION_COPY_VERSION, catalog_records, checked_regions,
     coverage_review, insert_pdf_pages, load_coverage_reviews, material_sources, original_packet_coverage,
-    original_packet_order, physical_page, read_json, reviewed_transcription, scoped_problem_sources,
-    source_info, split_problem, verify_assets, reviewed_judge_original,
+    original_packet_order, physical_page, read_json, scoped_problem_sources,
+    section_transcription, source_info, split_problem, verify_assets, reviewed_judge_original,
 )
 from storage.archive import LOCAL_ROOT  # noqa: E402
 from scripts.codeforces_corpus_editorials import validate_review as validate_cf_editorial  # noqa: E402
@@ -47,6 +47,7 @@ from scripts.editorial_corpus_versions import (  # noqa: E402
     reconcile as reconcile_editorial_versions,
 )
 
+from scripts.problem_corpus_content import content_issues  # noqa: E402
 from scripts.packet_corpus_equivalence import (  # noqa: E402
     DEFAULT_REVIEWS as DEFAULT_PACKET_REVIEWS, load_reviews as load_packet_reviews,
     page_navigation, same_navigation, same_page,
@@ -207,7 +208,7 @@ def check_corpus(args):
     published_presentation = Counter()
     render_scales = Counter()
     excluded_edges = 0
-    transcription_count = 0
+    transcription_count = conversion_count = 0
     navigation_excerpts, navigation_links = 0, 0
     published_links = 0
     published_reviews = {}
@@ -269,7 +270,7 @@ def check_corpus(args):
                 if fingerprint not in checked_figures:
                     check_pdf_figure(store, pdf, asset)
                     checked_figures.add(fingerprint)
-            transcription = reviewed_transcription(getattr(args, 'transcriptions', DEFAULT_TRANSCRIPTIONS), store,
+            transcription = section_transcription(getattr(args, 'transcriptions', DEFAULT_TRANSCRIPTIONS), store,
                 pid, role, Pdf(pdf['sha256'], (output / pdf['path']).resolve(), pdf['kind']) if pdf else None,
                 pdf.get('source') if pdf else None,
                 resource_requirement=native_requirements.get((pid, role)))
@@ -304,7 +305,10 @@ def check_corpus(args):
                         or (transcription['task_mode'] is not None
                             and metadata.get('task_mode') != transcription['task_mode'])):
                     raise ValueError(f'Transcription differs from the corpus for {pid} {role}.')
-                transcription_count += 1
+                if transcription['source']['method'] == CONVERTED:
+                    conversion_count += 1
+                else:
+                    transcription_count += 1
             elif any(source.get('transcription_review') for source in section['sources']):
                 raise ValueError(f'Transcription review files are unavailable for {pid} {role}.')
             selection = selections.get(pid, {}).get(role) or {}
@@ -324,6 +328,8 @@ def check_corpus(args):
             if status == 'ready':
                 if not contents[role].strip() or not section['sources'] or section['issues']:
                     raise ValueError(f'Ready section lacks content or has unresolved issues for {pid} {role}.')
+                if found := content_issues(role, contents[role]):
+                    raise ValueError(f'Ready section is incomplete for {pid} {role}. {" ".join(found)}')
                 if references != {asset['path'] for asset in material['assets']}:
                     raise ValueError(f'Image links differ from their provenance records for {pid} {role}.')
                 if re.search(r'!\[[^\]]*\]\(https?://|<img\b[^>]*src=["\x27]https?://', contents[role]):
@@ -351,7 +357,7 @@ def check_corpus(args):
                     assets.update(asset['sha256'] for asset in version['section']['assets'])
                     retained_version_count += 1
             if repository:
-                expected_issues = repository['review'].get('issues', [])
+                expected_issues = repository['review'].get('issues', []) or content_issues(role, repository['markdown'])
                 expected_status = 'partial' if expected_issues else 'ready'
                 if not reconciliation and (section['sources'] != [repository['source']]
                         or material['preferred_source'] != repository['source']
@@ -437,8 +443,9 @@ def check_corpus(args):
                         and pdf['sha256'] != review['pdf_sha256']):
                     raise ValueError(f'The PDF slot uses an older native rendering for {pid} {role}.')
                 if has_markdown and not transcription:
-                    expected_status = 'partial' if review.get('issues') else 'ready'
-                    if status != expected_status or section['issues'] != review.get('issues', []):
+                    expected_issues = review.get('issues') or content_issues(role, contents[role])
+                    expected_status = 'partial' if expected_issues else 'ready'
+                    if status != expected_status or section['issues'] != expected_issues:
                         raise ValueError(f'Checked Markdown review status differs from the corpus for {pid} {role}.')
                     if receipt.with_suffix('.md').read_text().strip('\n') != contents[role].strip('\n'):
                         raise ValueError(f'Reviewed Markdown differs from the corpus for {pid} {role}.')
@@ -461,7 +468,11 @@ def check_corpus(args):
                                 raise ValueError(f'Embedded media provenance differs from the source for {pid} {role}.')
                 if review.get('math_renderer'):
                     tool = review['math_renderer']
-                    if sha256(Path(tool['path']).resolve()) != tool['sha256']:
+                    renderer = Path(tool['path'])
+                    if not renderer.is_file():
+                        # Receipts can name the path on another computer.
+                        renderer = output / 'inputs/renderers' / renderer.name
+                    if sha256(renderer.resolve()) != tool['sha256']:
                         raise ValueError(f'Math renderer bytes changed for {pid} {role}.')
                 html_receipts[family] += 1
 
@@ -744,6 +755,7 @@ def check_corpus(args):
             'published_pdf_named_viewer_actions': published_presentation['named_viewer_actions'],
             'published_pdf_page_transitions': published_presentation['page_transitions'],
             'reviewed_pdf_transcriptions': transcription_count,
+            'converted_pdf_sections': conversion_count,
             'full_page_comparison_scales': dict(render_scales),
             'page_content_checked': bool(args.check_pages), 'archive_member_pdfs_checked': archive_member_count,
             'pdf_diagnostics': pdf_diagnostics, 'counts': dict(counts)}

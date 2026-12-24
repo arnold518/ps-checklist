@@ -5,16 +5,17 @@ Markdown per problem, plus statement and editorial PDFs per problem and contest.
 The canonical UUID Markdown, separate reviewed transcriptions, source versions,
 native assets and attachments remain authoritative. Source errors stay as printed.
 
-Latest verified snapshot: **2026-12-12 08:49 UTC**, 6,133 Global ICPC/Olympiad
-problems in 1,045 contests. The latest batch adds 22 ready editorials with 14 native
-SVG assets, preserving all existing PDF slots, statements and unrelated metadata.
+Latest verified snapshot: **2026-12-24** (`2026-12-24-automatic-conversions`), 6,133
+Global ICPC/Olympiad problems in 1,045 contests. `scripts/convert_corpus_pdfs.py` added
+1,810 statements and 116 editorials from LaTeX PDFs without a language model or a
+reviewer; `conversions/report.json` lists the sections it queued, with reasons.
 
 | Problem role | PDF available | Markdown ready |
 | --- | ---: | ---: |
-| Statement | 6,133 / 6,133 (100%) | 2,265 / 6,133 (36.9%) |
-| Editorial | 2,726 / 6,133 (44.4%) | 1,452 / 6,133 (23.7%) |
+| Statement | 6,133 / 6,133 (100%) | 4,075 / 6,133 (66.4%) |
+| Editorial | 2,726 / 6,133 (44.4%) | 1,565 / 6,133 (25.5%) |
 
-Both sections are ready for 1,417 problems. Contest PDFs cover all 1,045 statement
+Both sections are ready for 1,511 problems. Contest PDFs cover all 1,045 statement
 sets and 670 editorial sets. The complete goal remains active; unfinished roles
 and unavailable recorded sources remain explicit in checkpoint worklists.
 
@@ -25,7 +26,7 @@ and unavailable recorded sources remain explicit in checkpoint worklists.
 | Inventory | Read catalog and manifests; deduplicate source bytes; prioritize missing roles | None |
 | Acquire | Cache referenced original documents and all assets; record URL/hash/version | Investigate ambiguous or unavailable sources only |
 | Bind | Match exact task IDs and complete contest lineup; propose heading/page/region locators | Resolve ambiguous mappings and shared context |
-| Convert | Use a source-family HTML/Markdown/TeX adapter; copy native PDFs and media; preserve literal blocks | Transcribe unsupported PDF fragments and resolve specific discrepancies |
+| Convert | Convert LaTeX PDFs with `convert_corpus_pdfs.py`; use a source-family HTML/Markdown/TeX adapter; copy native PDFs and media; preserve literal blocks | Transcribe unsupported PDF fragments and resolve specific discrepancies |
 | Verify | Source structure/math/code/table comparisons; native asset/hash/alpha checks; PDF page checks | Compare unresolved source regions against rendered candidates |
 | Integrate | Validate a closed affected scope, accumulate accepted changes, export/check one larger global batch | None |
 

@@ -802,8 +802,8 @@ class CorpusTests(unittest.TestCase):
                     pid = item['problem_id']
                     prefix = inputs / 'html' / pid / role
                     prefix.parent.mkdir(parents=True, exist_ok=True)
-                    html = ('<p>' + item['title'] + ' ' + role + '</p>').encode()
-                    markdown = item['title'] + ' ' + role + '\n'
+                    html = ('<p>' + item['title'] + ' ' + role + '. Given a list of numbers, print the largest sum of two different elements.</p>').encode()
+                    markdown = item['title'] + ' ' + role + '. Given a list of numbers, print the largest sum of two different elements.\n'
                     with fitz.open() as document:
                         document.new_page().insert_text((20, 40), markdown.strip())
                         pdf = document.tobytes()
@@ -1443,7 +1443,7 @@ class CorpusTests(unittest.TestCase):
             (transcriptions / 'assets').mkdir()
             image_path = transcriptions / 'assets' / Path(asset['path']).name
             image_path.write_bytes((root / 'problems' / asset['path']).read_bytes())
-            body = ('Published task.\n\n![Task diagram](' + asset['path']
+            body = ('Published task. Given a list of numbers, print the largest sum of two different elements.\n\n![Task diagram](' + asset['path']
                     + ')\n\nBound $N\\le10$. Sample:\n\n```text\n\t1\n\n```\n')
             md = transcriptions / 'problems' / (pid + '.statement.md')
             md.write_text(body)
@@ -2142,7 +2142,7 @@ class CorpusTests(unittest.TestCase):
             with fitz.open() as document:
                 document.new_page().insert_text((30, 30), 'Source task')
                 pdf = document.tobytes()
-            parts = {'html': b'<p>Source task</p>', 'md': b'Exact source text.\n', 'pdf': pdf}
+            parts = {'html': b'<p>Source task</p>', 'md': b'Exact source text. Given a list of numbers, print the largest sum of two different elements.\n', 'pdf': pdf}
             source = {'contest_id': cid, 'url': 'https://www.biko.kr/problem/1',
                       'judge_url': 'https://oj.uz/problem/view/TASK', 'method': 'markdown', 'language': 'ko',
                       'locator': {'revision': 1}, 'assets': [],
@@ -2163,12 +2163,12 @@ class CorpusTests(unittest.TestCase):
             metadata, _, contents = split_problem(path.read_text(), pid)
             self.assertEqual(metadata['statement']['sources'][0]['method'], 'markdown')
             self.assertEqual(metadata['statement']['status'], 'ready')
-            self.assertEqual(contents['statement'].strip(), 'Exact source text.')
+            self.assertEqual(contents['statement'].strip(), 'Exact source text. Given a list of numbers, print the largest sum of two different elements.')
             self.assertEqual(result['problems'][pid]['materials']['statement']['markdown_sources'],
                              metadata['statement']['sources'])
             # A converter correction can refresh an unchanged generated body and
             # its review status without mistaking later manual edits for output.
-            corrected = b'Exact source text.\n\nRestored source paragraph.\n'
+            corrected = b'Exact source text. Given a list of numbers, print the largest sum of two different elements.\n\nRestored source paragraph.\n'
             receipt.with_suffix('.md').write_bytes(corrected)
             source['md_sha256'] = hashlib.sha256(corrected).hexdigest()
             source['issues'] = ['A source formula still needs review.']
@@ -2178,7 +2178,7 @@ class CorpusTests(unittest.TestCase):
             self.assertEqual(contents['statement'].strip(), corrected.decode().strip())
             self.assertEqual(metadata['statement']['status'], 'partial')
             self.assertEqual(metadata['statement']['issues'], source['issues'])
-            edited = path.read_text().replace('Exact source text.', 'Reviewed source text.')
+            edited = path.read_text().replace('Exact source text. Given a list of numbers, print the largest sum of two different elements.', 'Reviewed source text.')
             path.write_text(edited)
             export(args, catalog, {})
             self.assertEqual(path.read_text(), edited)
@@ -2190,7 +2190,7 @@ class CorpusTests(unittest.TestCase):
             archive = root / 'archive'
             archive.mkdir()
             with fitz.open() as document:
-                document.new_page().insert_text((30, 30), 'Original statement')
+                document.new_page().insert_text((30, 30), 'Original statement. Given a list of numbers, print the largest sum of two different elements.')
                 pdf = document.tobytes()
             sha = hashlib.sha256(pdf).hexdigest()
             (archive / sha).write_bytes(pdf)
@@ -2211,7 +2211,7 @@ class CorpusTests(unittest.TestCase):
             self.assertEqual(first['problems'][pid]['materials']['statement']['markdown_status'], 'partial')
             target = root / 'inputs/judge-statements' / pid / 'statement'
             target.parent.mkdir(parents=True)
-            parts = {'html': b'<p>Original statement</p>', 'md': b'Original statement\n', 'pdf': pdf}
+            parts = {'html': b'<p>Original statement. Given a list of numbers, print the largest sum of two different elements.</p>', 'md': b'Original statement. Given a list of numbers, print the largest sum of two different elements.\n', 'pdf': pdf}
             receipt = {'judge': 'atcoder', 'judge_url': judge_url, 'url': judge_url, 'contest_id': cid,
                        'language': 'en', 'method': 'html', 'locator': {'anchor': 'task-statement'}, 'assets': [],
                        **{name + '_sha256': hashlib.sha256(body).hexdigest() for name, body in parts.items()}}
@@ -2234,7 +2234,7 @@ class CorpusTests(unittest.TestCase):
             with fitz.open() as document:
                 document.new_page().insert_text((30, 30), 'Contest cover')
                 page = document.new_page()
-                page.insert_text((30, 30), 'Original statement')
+                page.insert_text((30, 30), 'Original statement. Given a list of numbers, print the largest sum of two different elements.')
                 page.draw_rect(fitz.Rect(40, 60, 100, 110), fill=(1, 0, 0))
                 raw = document.tobytes()
             digest = hashlib.sha256(raw).hexdigest()
@@ -2263,10 +2263,10 @@ class CorpusTests(unittest.TestCase):
             native_asset = {'kind': 'image', 'path': figure['path'], 'sha256': figure['sha256'],
                             'source_url': 'https://example.org/figure.png', 'locator': {'ordinal': 1},
                             'alt': 'Source figure'}
-            markdown = f'Original statement\n\n![Source figure]({figure["path"]})\n'
+            markdown = f'Original statement. Given a list of numbers, print the largest sum of two different elements.\n\n![Source figure]({figure["path"]})\n'
             target = root / 'inputs/judge-statements' / pid / 'statement'
             target.parent.mkdir(parents=True)
-            parts = {'html': b'<p>Original statement</p><img src="figure.png">',
+            parts = {'html': b'<p>Original statement. Given a list of numbers, print the largest sum of two different elements.</p><img src="figure.png">',
                      'md': markdown.encode(), 'pdf': raw}
             receipt = {'judge': 'cf', 'judge_url': judge_url, 'url': judge_url + '?locale=en',
                        'contest_id': cid, 'language': 'en', 'method': 'html',

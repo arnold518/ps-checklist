@@ -150,7 +150,7 @@ class NativeCorpusResources(unittest.TestCase):
         before = export(args, catalog, {})
         directory = transcriptions / 'problems'
         directory.mkdir()
-        body = 'Library task. Use the [original sample library](' + self.resource['path'] + ').\n'
+        body = 'Library task. Given a list of numbers, print the largest sum of two different elements. Use the [original sample library](' + self.resource['path'] + ').\n'
         (directory / (pid + '.statement.md')).write_text(body)
         review = {'schema_version': 1, 'problem_id': pid, 'role': 'statement', 'status': 'ready',
             'source': before['problems'][pid]['materials']['statement']['pdf']['source'],

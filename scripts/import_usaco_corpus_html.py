@@ -5,6 +5,7 @@ import base64
 from collections import Counter
 import hashlib
 import html
+from html.entities import html5 as HTML5_ENTITIES
 import json
 import mimetypes
 from pathlib import Path
@@ -31,7 +32,41 @@ HTML = 'html+tex_math_dollars-native_divs-native_spans'
 MARKDOWN = 'gfm-tex_math_gfm'
 MAX_SOURCE_SIZE = 16 * 1024 * 1024
 RENDER_VERSION = 9
+SOURCE_MARKUP_VERSION = 1
 TEX_GRAPHICS = re.compile(r'\\(?:hline|cline|boxed|fbox|cancel|xcancel|bcancel|enclose)\b|\\begin\{array\}\{[^}]*\|')
+
+
+HTML5_NAMES = {name.rstrip(';') for name in HTML5_ENTITIES}
+BARE_NAMES = tuple(name for name in HTML5_ENTITIES if not name.endswith(';'))
+
+
+def source_markup(body):
+    """Return page markup that Beautiful Soup reads as a browser would.
+
+    Beautiful Soup can guess windows-1252 for a UTF-8 page that has only a few
+    non-ASCII characters. It also expands every known entity name without a
+    semicolon, so C++ such as &order[i] loses its text; browsers do this only
+    for the legacy names in the HTML standard.
+    """
+    def escape(match):
+        name = match[2].decode('ascii') if match[2] else ''
+        if name not in HTML5_NAMES or name.startswith(BARE_NAMES):
+            return match[0]
+        return b'&amp;' + match[2]
+
+    markup = re.sub(rb'(?is)<(script|style)\b.*?</\1\s*>|&([A-Za-z][A-Za-z0-9]*)(?![A-Za-z0-9;])', escape, body)
+    try:
+        return markup.decode('utf-8-sig')
+    except UnicodeDecodeError:
+        return markup
+
+
+def misread_source(body):
+    """Check a page imported before source_markup for text that it changes."""
+    markup = source_markup(body)
+    if body.isascii() and markup == body.decode('ascii'):
+        return False
+    return BeautifulSoup(body, 'html.parser').get_text() != BeautifulSoup(markup, 'html.parser').get_text()
 
 
 def legacy_mathjax_text(body):
@@ -149,6 +184,7 @@ def comparable(value, *, from_html):
 
 
 def source_fragment(body, url, title, role, inputs, output, division=None):
+    body = source_markup(body)
     html_page = BeautifulSoup(body, 'html.parser')
     source_heading = ''
     if role == 'statement':
@@ -573,7 +609,8 @@ def import_section(problem_id, contest_id, title, role, url, source_id, inputs, 
         identity = {'contest_id': contest_id, 'url': url}
         if organizer_binding:
             identity.update(organizer='usaco', organizer_binding=organizer_binding)
-        if same_html_review(target, saved, identity):
+        if (same_html_review(target, saved, identity)
+                and (saved.get('source_markup_version') or not misread_source(target.with_suffix('.html').read_bytes()))):
             for asset in saved['assets']:
                 path = output / 'assets' / Path(asset['path']).name
                 if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != asset['sha256']:
@@ -590,7 +627,7 @@ def import_section(problem_id, contest_id, title, role, url, source_id, inputs, 
     receipt = {
         'contest_id': contest_id, 'url': url, 'language': 'en',
         'locator': {'anchor': 'probtext-text'} if role == 'statement' else None,
-        'render_version': RENDER_VERSION,
+        'render_version': RENDER_VERSION, 'source_markup_version': SOURCE_MARKUP_VERSION,
         'assets': sorted((location for asset in assets.values() for location in asset['locations']),
                          key=lambda item: item['locator']['ordinal']),
         **{f'{extension}_sha256': hashlib.sha256(content).hexdigest() for extension, content in parts.items()},

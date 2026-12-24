@@ -14,7 +14,8 @@ members, and clearly identified rendered or compiled PDFs.
 
 ## Export
 
-Use the repository Python environment with the existing requirements installed.
+Install `requirements-corpus.txt` in its own environment, plus pandoc 3.8 and
+Playwright's Chromium. Its versions are exact because saved reviews depend on them.
 The exporter reads the public catalog, the metadata of its published archive
 references, and the local content-addressed archive. It writes to the ignored
 `storage/output/problem-corpus/` directory.
@@ -22,6 +23,10 @@ references, and the local content-addressed archive. It writes to the ignored
 ```sh
 python scripts/export_problem_corpus.py --extract --assemble --scan-visuals
 ```
+
+The full corpus also contains linked slide excerpts, so export and check it with
+`scripts/problem_corpus_linked_review.py export` and `... check`, which take the
+same options and accept those excerpts.
 
 With `--catalog` and `--archive-index`, the same command works offline. The
 catalog input is the JSON response from the catalog API. The archive index maps
@@ -46,7 +51,15 @@ refresh unchanged extraction drafts when the selected excerpt changes. A
 fingerprinted HTML review can fill a previously empty section. Native sections
 also record `generated_sha256`. A converter correction can refresh that section
 when its body still matches the fingerprint and its source URL and digest are
-unchanged. Manual body edits survive reruns. Reviewed shared
+unchanged. Manual body edits survive reruns. A reviewed transcription can replace an
+unedited judge page that has no statement text.
+
+`scripts/problem_corpus_content.py` keeps incomplete sections from being ready.
+A statement with only a title, limits or samples, an editorial that only refers
+to another analysis, and text read with the wrong encoding become partial with
+the reason in `issues`. The checker rejects a ready section with these problems,
+and the exporter rejects a ready transcription with them.
+Reviewed shared
 PDF selections are in [the source selection file](../raw/audit/problem-corpus-sources.json).
 Each selection pins the SHA-256 of the archive from which the pages or member
 were checked. Record earlier shared instructions as `context_pages` when they
@@ -268,6 +281,50 @@ rebuilt when their selected preformatted source is affected.
 The HTML renderer fits tall figures on one PDF page and retains their original
 pixel dimensions in the PDF.
 
+## Automatic PDF conversion
+
+`scripts/convert_corpus_pdfs.py` turns LaTeX-made PDFs into Markdown without a
+language model. It handles every unfinished section whose PDF is in English and
+has no reviewed transcription:
+
+```bash
+PY=~/.venvs/ps-checklist-corpus/bin/python
+W=$PWD/storage/output/problem-corpus
+$PY scripts/convert_corpus_pdfs.py --output $W --role statement --role editorial
+$PY scripts/problem_corpus_linked_review.py export --output $W --catalog $W/inputs/catalog.json \
+    --archive-index $W/inputs/archive-index.json --extract --assemble --scan-visuals
+$PY scripts/problem_corpus_linked_review.py check --output $W --progress
+$PY scripts/export_markdown_library.py
+```
+
+The converter reads glyph positions and the embedded fonts' own character names.
+It never guesses: anything it does not fully recognise becomes a reason, and a
+section with a reason is queued instead of accepted. An accepted section has also
+passed these checks:
+
+- every letter and digit of the PDF is in the text, in a figure, or in a
+  recognised running header or footer, and none is repeated;
+- every formula renders with the pinned local MathJax;
+- every figure matches a fresh render of the original PDF;
+- the text is English, and the title matches the catalog when that title is English.
+
+Results are in `<output>/conversions`, and `report.json` there lists each queued
+section with its reasons. Conversions can be rebuilt from the PDFs, so they are
+not kept in Git. Their sections record the method `tex_pdf` and
+`converted_pdf_pages`; they never claim to be reviewed. A reviewed transcription
+always takes precedence. The run uses four workers with 2 GB each.
+
+`scripts/problem_corpus_words.txt` lists words of the finished statements. It only
+decides whether a hyphen at a line end belongs to the word.
+
+## Standalone library
+
+`scripts/export_markdown_library.py` writes `storage/output/markdown-library`: one
+Markdown file per problem, the pictures and attachments that those files use, a
+`README.md` by contest, and `index.json`. The folder needs nothing else. Sections
+that are unfinished, not in English, or only a copy of a page layout are marked as
+not available there.
+
 ## Reviewed PDF transcriptions
 
 Keep reviewed PDF transcriptions under
@@ -359,6 +416,10 @@ one statement and one solution link. A saved `organizer_binding` records the
 archive, section, and task-row fingerprints; the exporter and checker
 revalidate these against the current catalog. This adds reviewed sources to
 the corpus without rewriting the published catalog snapshot.
+Pages that are valid UTF-8 are read as UTF-8, and an entity name without a
+semicolon is expanded only when the HTML standard allows it, so C++ such as
+`&order[i]` stays intact. `source_markup_version` records this in the receipt.
+A rerun converts an older import again only if its text would change.
 For TeX that Pandoc cannot render, `--mathjax` accepts a local
 `tex-svg-full.js` bundle. Its digest is recorded in the import receipt.
 The renderer flags any expressions it still cannot typeset and keeps their
