@@ -1,0 +1,91 @@
+{
+    "schema_version": 1,
+    "problem_id": "c63c51e0-4f46-42c6-a6a9-3e603e716f72",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "fcf18d31-dab5-40b5-852e-0fc892194159",
+        "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0e66137d-fe13-5dfc-83ee-3023acb5d5ef",
+        "locator": {
+            "pages": [
+                9,
+                9
+            ],
+            "heading": "Problem I"
+        }
+    },
+    "pdf_sha256": "d56b7db690d94ce67303b9faa1323d80016624a93dbd01b946d6e73cf4aa5405",
+    "markdown_sha256": "738d062ab6e79e8c51a13205f40bec7aa41bcd52f4552f689784aec94e2cd4bc",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/441b569fd394a7cd14c7ff5dd40609a1c4176d2366245bcf7b0d11969111c4f8.png",
+            "sha256": "441b569fd394a7cd14c7ff5dd40609a1c4176d2366245bcf7b0d11969111c4f8",
+            "source_url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+            "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+            "locator": {
+                "page": 9,
+                "box": [
+                    337,
+                    458,
+                    541,
+                    558
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Worked conversion with the applied rule numbers"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Reassembled the two grammars in their own order, restored the eight rules, and recovered the sample and its caption from the surrounding prose. Differences explained: only on the page: ingruleq[→]ronaform (The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.); only on the page: asalistV[1V2…Vnof]variable (The PDF extracts the three subscripts after the axioms list. Markdown places them below their respective V.); only on the page: FAk1…kn0[n>]0whereFi (The example table and caption are alongside this paragraph in the PDF. Their extracted text interrupts the paragraph. Markdown places the full sample after it.); only on the page: oreachki[i=]1nthepro (The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.); only on the page: Fandifki[>]0printst (The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.); only on the page: ntedifki[<]0Whitesp (The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.); only in the PDF: tRomania[acmacm]October1 (The extracted letters are part of the ACM logo. The statement retains the printed contest heading.); only in the PDF: ingruleq[□]ronaform (The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.); only in the PDF: aformula[□F□]meanstos (These squares are unnamed spacing characters next to the inline formula symbols. The symbols remain in the text.); only in the PDF: apartofF[□]thatmatc (These squares are unnamed spacing characters next to the inline formula symbols. The symbols remain in the text.); only in the PDF: ichorder[1~~F□F2~FS□+~F~S3~+FS□~F~+S4+F□F5+s+Ss□+sSs6F□F7sSs□sSs8s+FSs□+sFss+Ss]Asetofax (The eight rewriting rules follow this paragraph in fenced code. The PDF compares them as prose because its arrow glyph has no name.); only in the PDF: asalistV[V…Vof12n]variable (The PDF extracts the three subscripts after the axioms list. Markdown places them below their respective V.); only in the PDF: FAk1…kn0[bc−3110+~x~y~y−210n□]0whereFi (The example table and caption are alongside this paragraph in the PDF. Their extracted text interrupts the paragraph. Markdown places the full sample after it.); only in the PDF: utsample[i□]1nthepro (The example table and caption are alongside this paragraph in the PDF. Their extracted text interrupts the paragraph. Markdown places the full sample after it.); only in the PDF: Fandifki[□]0printst (The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.); only in the PDF: ntedifki[□]0Whitesp (The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.); sample line not in the PDF: 1. ~~F→F (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: 2. ~(*FS)→(+~F~(*S)) (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: 3. ~(+FS)→(*~F~(+S)) (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: 4. (+F)→F (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: 5. (+s(+S)s')→(+sSs') (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: 6. (*F)→F (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: 7. (*s(*S)s')→(*sSs') (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: 8. (*s(+FS)s')→(+(*sFs')(*s(+S)s')) (Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.); sample line not in the PDF: (bc) -3 1 1 0 (The negative numbers in the sample use a typographic minus in the PDF. The fenced input uses the ASCII minus for those same numbers.); sample line not in the PDF: (+~x~y~y) () -2 1 0 (The negative numbers in the sample use a typographic minus in the PDF. The fenced input uses the ASCII minus for those same numbers.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: ingruleq[→]ronaform": "The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.",
+            "only on the page: asalistV[1V2…Vnof]variable": "The PDF extracts the three subscripts after the axioms list. Markdown places them below their respective V.",
+            "only on the page: FAk1…kn0[n>]0whereFi": "The example table and caption are alongside this paragraph in the PDF. Their extracted text interrupts the paragraph. Markdown places the full sample after it.",
+            "only on the page: oreachki[i=]1nthepro": "The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.",
+            "only on the page: Fandifki[>]0printst": "The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.",
+            "only on the page: ntedifki[<]0Whitesp": "The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.",
+            "only in the PDF: tRomania[acmacm]October1": "The extracted letters are part of the ACM logo. The statement retains the printed contest heading.",
+            "only in the PDF: ingruleq[□]ronaform": "The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.",
+            "only in the PDF: aformula[□F□]meanstos": "These squares are unnamed spacing characters next to the inline formula symbols. The symbols remain in the text.",
+            "only in the PDF: apartofF[□]thatmatc": "These squares are unnamed spacing characters next to the inline formula symbols. The symbols remain in the text.",
+            "only in the PDF: ichorder[1~~F□F2~FS□+~F~S3~+FS□~F~+S4+F□F5+s+Ss□+sSs6F□F7sSs□sSs8s+FSs□+sFss+Ss]Asetofax": "The eight rewriting rules follow this paragraph in fenced code. The PDF compares them as prose because its arrow glyph has no name.",
+            "only in the PDF: asalistV[V…Vof12n]variable": "The PDF extracts the three subscripts after the axioms list. Markdown places them below their respective V.",
+            "only in the PDF: FAk1…kn0[bc−3110+~x~y~y−210n□]0whereFi": "The example table and caption are alongside this paragraph in the PDF. Their extracted text interrupts the paragraph. Markdown places the full sample after it.",
+            "only in the PDF: utsample[i□]1nthepro": "The example table and caption are alongside this paragraph in the PDF. Their extracted text interrupts the paragraph. Markdown places the full sample after it.",
+            "only in the PDF: Fandifki[□]0printst": "The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.",
+            "only in the PDF: ntedifki[□]0Whitesp": "The PDF uses an unnamed comparison or arrow glyph here. The Markdown follows its visible printed form.",
+            "sample line not in the PDF: 1. ~~F→F": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: 2. ~(*FS)→(+~F~(*S))": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: 3. ~(+FS)→(*~F~(+S))": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: 4. (+F)→F": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: 5. (+s(+S)s')→(+sSs')": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: 6. (*F)→F": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: 7. (*s(*S)s')→(*sSs')": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: 8. (*s(+FS)s')→(+(*sFs')(*s(+S)s'))": "Each rewrite rule is on its own code line. The PDF prints the rules across two columns and uses an unnamed arrow glyph.",
+            "sample line not in the PDF: (bc) -3 1 1 0": "The negative numbers in the sample use a typographic minus in the PDF. The fenced input uses the ASCII minus for those same numbers.",
+            "sample line not in the PDF: (+~x~y~y) () -2 1 0": "The negative numbers in the sample use a typographic minus in the PDF. The fenced input uses the ASCII minus for those same numbers."
+        },
+        "corrected_in_second_reading": [
+            "Reassembled the two grammars in their own order, restored the eight rules, and recovered the sample and its caption from the surrounding prose."
+        ]
+    }
+}

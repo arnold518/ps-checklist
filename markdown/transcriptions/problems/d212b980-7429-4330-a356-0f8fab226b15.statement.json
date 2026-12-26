@@ -1,0 +1,66 @@
+{
+    "schema_version": 1,
+    "problem_id": "d212b980-7429-4330-a356-0f8fab226b15",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "fcf18d31-dab5-40b5-852e-0fc892194159",
+        "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0e66137d-fe13-5dfc-83ee-3023acb5d5ef",
+        "locator": {
+            "pages": [
+                7,
+                7
+            ],
+            "heading": "Problem G"
+        }
+    },
+    "pdf_sha256": "16f97eacbe5eaf3dabaaa4c7bb1f7b5906694a1734993d409350bf04aa472c4b",
+    "markdown_sha256": "f4031ccf891bc2d53aeb61c86f4fdb1a22eb789e19b1a855990cc7e9a4955509",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/52077d95764373308652b616e39adada92dda8c3214cf77f70be22a529c80806.png",
+            "sha256": "52077d95764373308652b616e39adada92dda8c3214cf77f70be22a529c80806",
+            "source_url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+            "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+            "locator": {
+                "page": 7,
+                "box": [
+                    325.5,
+                    250.5,
+                    519.8,
+                    348.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: only on the page: modules3[≤N≤]1024Then (The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.); only in the PDF: [acmacm]Buchares (The extracted letters are part of the ACM logo. The statement retains the printed contest heading.); only in the PDF: modules3[□N□]1024Then (The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: modules3[≤N≤]1024Then": "The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.",
+            "only in the PDF: [acmacm]Buchares": "The extracted letters are part of the ACM logo. The statement retains the printed contest heading.",
+            "only in the PDF: modules3[□N□]1024Then": "The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,116 @@
+{
+    "schema_version": 1,
+    "problem_id": "4f094198-7b22-4c16-84dc-2360626bdc00",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3201&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "146a23a3-6acf-4f55-818b-d750ddf5dec9",
+        "source_sha256": "51e2bcbfb859a10df55947aa122725ec605fed24152a98e261b7fb42bc9f46fd",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "dac590a7-527b-5131-9d9b-b469e2dac672",
+        "locator": null
+    },
+    "pdf_sha256": "51e2bcbfb859a10df55947aa122725ec605fed24152a98e261b7fb42bc9f46fd",
+    "markdown_sha256": "f16005395106d7e3f1db69885ba8a2fa3822094a8548cf6c86a9b568c87944d1",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/28385713f3f658a9cb79e94d0dcbd90ae80406cf3cb0424beec9e400d8d2f2dd.png",
+            "sha256": "28385713f3f658a9cb79e94d0dcbd90ae80406cf3cb0424beec9e400d8d2f2dd",
+            "source_url": "https://qoj.ac/download.php?id=3201&type=statement",
+            "source_sha256": "51e2bcbfb859a10df55947aa122725ec605fed24152a98e261b7fb42bc9f46fd",
+            "locator": {
+                "page": 1,
+                "box": [
+                    400.4,
+                    161.7,
+                    543.2,
+                    268.9
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8e7270b9bc95861492ded4a066ea30e74f4e0fdd4af01ae426819ddca79ed775.png",
+            "sha256": "8e7270b9bc95861492ded4a066ea30e74f4e0fdd4af01ae426819ddca79ed775",
+            "source_url": "https://qoj.ac/download.php?id=3201&type=statement",
+            "source_sha256": "51e2bcbfb859a10df55947aa122725ec605fed24152a98e261b7fb42bc9f46fd",
+            "locator": {
+                "page": 1,
+                "box": [
+                    68,
+                    324,
+                    535,
+                    469
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 2"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7aa2075b27dcb186f3f7613a812e72fda7e58cc82571e094bd7a52e703d27e68.png",
+            "sha256": "7aa2075b27dcb186f3f7613a812e72fda7e58cc82571e094bd7a52e703d27e68",
+            "source_url": "https://qoj.ac/download.php?id=3201&type=statement",
+            "source_sha256": "51e2bcbfb859a10df55947aa122725ec605fed24152a98e261b7fb42bc9f46fd",
+            "locator": {
+                "page": 2,
+                "box": [
+                    336.1,
+                    235.6,
+                    536.1,
+                    384.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 3"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Separated the two sample columns. Widened the second crop to retain the four diagram captions and restored the figure reference in the prose. Differences explained: only on the page: rwhiteor[fi]lledingr (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: snosuper[fl]uouspent (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: ridorwas[fi]lledinth (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: ridorThe[fi]gureabov (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: ngsInthe[fi]rstthree (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: ridorsof[fi]guresaan (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: theonein[fi]gurecisn (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: scouldbe[fi]lledinan (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: sshownin[fi]guresaan (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: InputThe[fi]rstlineo (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: ionkhasa[fi]rstlinew (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: tedinthe[fi]gurebelo (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); only on the page: lings1≤Σ[k=1T]Nk≤250To (The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.); only on the page: lines1≤Σ[k=1T]Mk≤250To (The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.); only in the PDF: lings1≤Σ[Tk=1]Nk≤250To (The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.); only in the PDF: lines1≤Σ[Tk=1]Mk≤250To (The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.); margin text that is not on the page: Problem G Problem G | SWERC'2016 Universidade do Porto 15 | SWERC'2016 Universidade do Porto 16 (The running headers and footers carry the problem letter, contest, university and page numbers.); text inside a figure on page 1: (a) Minimal corridor (b) Minimal corridor (c) No minimal (d) No corridor (These are the four captions of the example tilings, retained in the crop with their tiles.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: rwhiteor[fi]lledingr": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: snosuper[fl]uouspent": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: ridorwas[fi]lledinth": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: ridorThe[fi]gureabov": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: ngsInthe[fi]rstthree": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: ridorsof[fi]guresaan": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: theonein[fi]gurecisn": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: scouldbe[fi]lledinan": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: sshownin[fi]guresaan": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: InputThe[fi]rstlineo": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: ionkhasa[fi]rstlinew": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: tedinthe[fi]gurebelo": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "only on the page: lings1≤Σ[k=1T]Nk≤250To": "The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.",
+            "only on the page: lines1≤Σ[k=1T]Mk≤250To": "The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.",
+            "only in the PDF: lings1≤Σ[Tk=1]Nk≤250To": "The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.",
+            "only in the PDF: lines1≤Σ[Tk=1]Mk≤250To": "The lower and upper limits of the sum are extracted in reverse order. The PDF shows k = 1 below and T above.",
+            "margin text that is not on the page: Problem G Problem G | SWERC'2016 Universidade do Porto 15 | SWERC'2016 Universidade do Porto 16": "The running headers and footers carry the problem letter, contest, university and page numbers.",
+            "text inside a figure on page 1: (a) Minimal corridor (b) Minimal corridor (c) No minimal (d) No corridor": "These are the four captions of the example tilings, retained in the crop with their tiles."
+        },
+        "corrected_in_second_reading": [
+            "Separated the two sample columns. Widened the second crop to retain the four diagram captions and restored the figure reference in the prose."
+        ]
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "b6a485ea-1da3-4eb9-99f7-091d16b25e28",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "fcf18d31-dab5-40b5-852e-0fc892194159",
+        "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0e66137d-fe13-5dfc-83ee-3023acb5d5ef",
+        "locator": {
+            "pages": [
+                6,
+                6
+            ],
+            "heading": "Problem F"
+        }
+    },
+    "pdf_sha256": "20209ffa3733fd7bac860c327136d6cbaedb37234f836f0c03356437c56683ec",
+    "markdown_sha256": "eaaab917336f5630194d2719f40ed1cf463adc11db19d68d42edc850c0e95253",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Restored the sample line breaks and separated the explanation from the sample columns. Differences explained: only on the page: rsRandC1[≤RC≤]1000deno (The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.); only in the PDF: [acmacm]Buchares (The extracted letters are part of the ACM logo. The statement retains the printed contest heading.); only in the PDF: rsRandC1[□RC□]1000deno (The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.); only in the PDF: thecityS[ampleSample]Explanat (The source table has one header for each sample column. Markdown uses distinct headings above each code block.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: rsRandC1[≤RC≤]1000deno": "The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.",
+            "only in the PDF: [acmacm]Buchares": "The extracted letters are part of the ACM logo. The statement retains the printed contest heading.",
+            "only in the PDF: rsRandC1[□RC□]1000deno": "The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.",
+            "only in the PDF: thecityS[ampleSample]Explanat": "The source table has one header for each sample column. Markdown uses distinct headings above each code block."
+        },
+        "corrected_in_second_reading": [
+            "Restored the sample line breaks and separated the explanation from the sample columns."
+        ]
+    }
+}

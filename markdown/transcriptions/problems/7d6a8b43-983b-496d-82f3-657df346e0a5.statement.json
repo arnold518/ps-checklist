@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "7d6a8b43-983b-496d-82f3-657df346e0a5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "fcf18d31-dab5-40b5-852e-0fc892194159",
+        "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0e66137d-fe13-5dfc-83ee-3023acb5d5ef",
+        "locator": {
+            "pages": [
+                1,
+                1
+            ],
+            "heading": "Problem A"
+        }
+    },
+    "pdf_sha256": "462c7c8d571da553c0dc4691b117a9925719ff9b986971d99482ac04589fade7",
+    "markdown_sha256": "dbe9eca0b2af308395c17b3596352ec559d1c14e7f89f8b2718a7db0adc7cb3d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: only in the PDF: [acmacm]Buchares (The extracted letters are part of the ACM logo. The statement retains the printed contest heading.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only in the PDF: [acmacm]Buchares": "The extracted letters are part of the ACM logo. The statement retains the printed contest heading."
+        },
+        "corrected_in_second_reading": []
+    }
+}

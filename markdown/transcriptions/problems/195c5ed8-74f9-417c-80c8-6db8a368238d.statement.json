@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "195c5ed8-74f9-417c-80c8-6db8a368238d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3199&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "364ab3f0-1471-403c-ab53-235378ddb8a9",
+        "source_sha256": "3799f20eba6c1049ee48467182e61ba57545b6ecb825be352768257e10286578",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "dac590a7-527b-5131-9d9b-b469e2dac672",
+        "locator": null
+    },
+    "pdf_sha256": "3799f20eba6c1049ee48467182e61ba57545b6ecb825be352768257e10286578",
+    "markdown_sha256": "429e789d9256e92321d01f9905449e64d1766d5090a0c4da184dcd8d303eba72",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/320d5d2bebf8e56ceea4aeb4340fd81c0ce822eab13d2c82601a77f15a1f448c.png",
+            "sha256": "320d5d2bebf8e56ceea4aeb4340fd81c0ce822eab13d2c82601a77f15a1f448c",
+            "source_url": "https://qoj.ac/download.php?id=3199&type=statement",
+            "source_sha256": "3799f20eba6c1049ee48467182e61ba57545b6ecb825be352768257e10286578",
+            "locator": {
+                "page": 1,
+                "box": [
+                    400.4,
+                    161.7,
+                    543.2,
+                    234.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: only on the page: 33tSpeci[f]icallyso | owmanydi[ff]erentval | mberofdi[ff]erentval | InputThe[fi]rstlinec (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); margin text that is not on the page: Problem E Problem E | SWERC'2016 Universidade do Porto 11 | SWERC'2016 Universidade do Porto 12 (The running headers and footers carry the problem letter, contest, university and page numbers.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: 33tSpeci[f]icallyso | owmanydi[ff]erentval | mberofdi[ff]erentval | InputThe[fi]rstlinec": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "margin text that is not on the page: Problem E Problem E | SWERC'2016 Universidade do Porto 11 | SWERC'2016 Universidade do Porto 12": "The running headers and footers carry the problem letter, contest, university and page numbers."
+        },
+        "corrected_in_second_reading": []
+    }
+}

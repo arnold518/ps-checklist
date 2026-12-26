@@ -1,0 +1,57 @@
+{
+    "schema_version": 1,
+    "problem_id": "c841597a-dcd7-4c6e-b319-acfdec151a7e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16756&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "1ddcd73c-3358-493d-8aea-e2cae72e1233",
+        "source_sha256": "4c3a470c5796d352fa84f82637e47aa2e7ac364297652264297ac28428e935f1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c3af0a78-2cbb-5e3d-b40e-5da856b60a21",
+        "locator": null
+    },
+    "pdf_sha256": "4c3a470c5796d352fa84f82637e47aa2e7ac364297652264297ac28428e935f1",
+    "markdown_sha256": "489939451ce8889211cbaf109c855b78cd590dfc1d55721cc2218b4b9af66d43",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Drafted with local OCR and checked visually. The samples were transcribed directly from the table. Differences explained: only on the page: [ProblemCCharismaandSkillInputfilestdinOutputfilestdoutTimelimit1secondMemorylimit256megabytesPavelPetrovichworksasacoachinapingpongclubintheRodinapalaceofcultureTherearetwobrothersintheclubArtyomandRodionPodavalovArtyomtrainsalotandeventhoughhecouldlosetoanyoneinthetowninhisfirstdaysnowheisthebestandcanbeateveryoneHisbrotherRodionhadanadvancedskillbeforebuthisaddictiontoACMcontestsprevailedoverhisaspirationforpingpongandnowhejustspendsallhisfreetimeattheuniversitySohissportabilitiesremainonthesamelevelnowButArtyomdoesntwanttoplayinpairwithanybodyotherthanRodioninspiteoftalksthatRodionisspoilinghisplayArtyombelievesinnumberssoPavelPetrovichhasdecidedtousehelpofhisfriendApollonVladimirovichfromthePolytechnicCollegetoconvinceArtyomofbadinfluenceofhispartnerApollonacceptedthetaskwithdueresponsibilityandproposedastochasticmodelHeproposedtomeasurethevalueofthepingpongskillasaprobability0≤p≤1ofvictoryoverarandomopponentTheprobabilityofvictoryforapairalsodependsonthecharismarelationoftheplayerssecondplayeroverthefirst0≤α≤1andequals]q=p1·1−α (The prose is printed as images, absent from extracted text. I checked it against the original.); only on the page: 1−α+p2·α[wherep1andp2aretheskilllevelsofthefirstandthesecondplayerArtyomandRodionrespectivelyApollonsuggestedthatthelevelofArtyomsskillinthefirstgamewas0inthelastgameitbecame1anditdidntdecreasethroughthegamesRodionsskillaswellashisrelativecharismawasconstantGiventherecordofvictoriesanddefeatsinapairofthesetwoplayersyouhavetofindtheseconstantvaluesusingmaximumlikelihoodestimationMoreformallyyouhavetofindvaluesp2andαsothatthereexistsanondecreasingsequenceofvaluesofArtyomsskillstartingfrom0andendingin1suchthattheproduct]P1·P2…PN (The prose is printed as images, absent from extracted text. I checked it against the original.); only on the page: P1·P2…PN[ismaximizedwherePiistheprobabilityofknownoutcomeofithgameTheproductismaximizedoutofallpossiblevaluesof]0≤p2α≤1a (The prose is printed as images, absent from extracted text. I checked it against the original.); only on the page: f0≤p2α≤1[andallpossiblenondecreasingsequencesofNvaluesofArtyomsskillsuchthattheirfirstelementis0andtheirlastNthelementis1InputThefirstlineofinputcontainsoneintegerNthenumberofgamesintherecord2≤N≤106ThesecondlinecontainsNintegersrepresentingtheoutcomesofgamesifithgamehasbeenlostithnumberinthesequenceis0otherwiseitis1OutputYouhavetooutputtwonumberswithabsoluteorrelativeprecision10−9thelevelofRodionsskillandhisrelativecharismaIfsomeofthesenumberscannotbeuniquelydeterminedoutput−1insteadofsuchnumberExamples] (The prose is printed as images, absent from extracted text. I checked it against the original.); only in the PDF: [0≤p≤10≤α≤1]q=p1·1−α (The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.); only in the PDF: 1−α+p2·α[p1p2p2α01]P1·P2…PN (The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.); only in the PDF: P1·P2…PN[Pii]0≤p2α≤1N (The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.); only in the PDF: i0≤p2α≤1[N0N1N≤N≤106Nii0110−9−1] (The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.); pictures that are not figures on page 1: 1959, at 199,32; at 207,32; at 214,32; at 230,32 (The PDF stores individual letters as images. There is no separate diagram.); raised or lowered only on the page: ctP_1 (The subscript in the product P_1 through P_N follows text drawn as images. Both versions show 1 below P.); raised or lowered only in the PDF: 01P_1 (The subscript in the product P_1 through P_N follows text drawn as images. Both versions show 1 below P.); sample line not in the PDF: 3 (This sample is printed as glyph images. I copied it from the table.); sample line not in the PDF: 1 0 0 (This sample is printed as glyph images. I copied it from the table.); sample line not in the PDF: 7 (This sample is printed as glyph images. I copied it from the table.); sample line not in the PDF: 1 0 1 0 1 1 0 (This sample is printed as glyph images. I copied it from the table.); sample line not in the PDF: -1 0 (This sample is printed as glyph images. I copied it from the table.); sample line not in the PDF: 0.3333333333 1.0000000000 (The sample row is printed as glyph images. The 300 dpi crop confirms ten digits after each decimal point.); sample line not in the PDF: 0.6000000000 0.8333333333 (The sample row is printed as glyph images. The 300 dpi crop confirms ten digits after each decimal point.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: [ProblemCCharismaandSkillInputfilestdinOutputfilestdoutTimelimit1secondMemorylimit256megabytesPavelPetrovichworksasacoachinapingpongclubintheRodinapalaceofcultureTherearetwobrothersintheclubArtyomandRodionPodavalovArtyomtrainsalotandeventhoughhecouldlosetoanyoneinthetowninhisfirstdaysnowheisthebestandcanbeateveryoneHisbrotherRodionhadanadvancedskillbeforebuthisaddictiontoACMcontestsprevailedoverhisaspirationforpingpongandnowhejustspendsallhisfreetimeattheuniversitySohissportabilitiesremainonthesamelevelnowButArtyomdoesntwanttoplayinpairwithanybodyotherthanRodioninspiteoftalksthatRodionisspoilinghisplayArtyombelievesinnumberssoPavelPetrovichhasdecidedtousehelpofhisfriendApollonVladimirovichfromthePolytechnicCollegetoconvinceArtyomofbadinfluenceofhispartnerApollonacceptedthetaskwithdueresponsibilityandproposedastochasticmodelHeproposedtomeasurethevalueofthepingpongskillasaprobability0≤p≤1ofvictoryoverarandomopponentTheprobabilityofvictoryforapairalsodependsonthecharismarelationoftheplayerssecondplayeroverthefirst0≤α≤1andequals]q=p1·1−α": "The prose is printed as images, absent from extracted text. I checked it against the original.",
+            "only on the page: 1−α+p2·α[wherep1andp2aretheskilllevelsofthefirstandthesecondplayerArtyomandRodionrespectivelyApollonsuggestedthatthelevelofArtyomsskillinthefirstgamewas0inthelastgameitbecame1anditdidntdecreasethroughthegamesRodionsskillaswellashisrelativecharismawasconstantGiventherecordofvictoriesanddefeatsinapairofthesetwoplayersyouhavetofindtheseconstantvaluesusingmaximumlikelihoodestimationMoreformallyyouhavetofindvaluesp2andαsothatthereexistsanondecreasingsequenceofvaluesofArtyomsskillstartingfrom0andendingin1suchthattheproduct]P1·P2…PN": "The prose is printed as images, absent from extracted text. I checked it against the original.",
+            "only on the page: P1·P2…PN[ismaximizedwherePiistheprobabilityofknownoutcomeofithgameTheproductismaximizedoutofallpossiblevaluesof]0≤p2α≤1a": "The prose is printed as images, absent from extracted text. I checked it against the original.",
+            "only on the page: f0≤p2α≤1[andallpossiblenondecreasingsequencesofNvaluesofArtyomsskillsuchthattheirfirstelementis0andtheirlastNthelementis1InputThefirstlineofinputcontainsoneintegerNthenumberofgamesintherecord2≤N≤106ThesecondlinecontainsNintegersrepresentingtheoutcomesofgamesifithgamehasbeenlostithnumberinthesequenceis0otherwiseitis1OutputYouhavetooutputtwonumberswithabsoluteorrelativeprecision10−9thelevelofRodionsskillandhisrelativecharismaIfsomeofthesenumberscannotbeuniquelydeterminedoutput−1insteadofsuchnumberExamples]": "The prose is printed as images, absent from extracted text. I checked it against the original.",
+            "only in the PDF: [0≤p≤10≤α≤1]q=p1·1−α": "The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.",
+            "only in the PDF: 1−α+p2·α[p1p2p2α01]P1·P2…PN": "The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.",
+            "only in the PDF: P1·P2…PN[Pii]0≤p2α≤1N": "The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.",
+            "only in the PDF: i0≤p2α≤1[N0N1N≤N≤106Nii0110−9−1]": "The text layer joins isolated numbers and formulas without the intervening prose. The symbols appear in the statement with the intervening words restored.",
+            "pictures that are not figures on page 1: 1959, at 199,32; at 207,32; at 214,32; at 230,32": "The PDF stores individual letters as images. There is no separate diagram.",
+            "raised or lowered only on the page: ctP_1": "The subscript in the product P_1 through P_N follows text drawn as images. Both versions show 1 below P.",
+            "raised or lowered only in the PDF: 01P_1": "The subscript in the product P_1 through P_N follows text drawn as images. Both versions show 1 below P.",
+            "sample line not in the PDF: 3": "This sample is printed as glyph images. I copied it from the table.",
+            "sample line not in the PDF: 1 0 0": "This sample is printed as glyph images. I copied it from the table.",
+            "sample line not in the PDF: 7": "This sample is printed as glyph images. I copied it from the table.",
+            "sample line not in the PDF: 1 0 1 0 1 1 0": "This sample is printed as glyph images. I copied it from the table.",
+            "sample line not in the PDF: -1 0": "This sample is printed as glyph images. I copied it from the table.",
+            "sample line not in the PDF: 0.3333333333 1.0000000000": "The sample row is printed as glyph images. The 300 dpi crop confirms ten digits after each decimal point.",
+            "sample line not in the PDF: 0.6000000000 0.8333333333": "The sample row is printed as glyph images. The 300 dpi crop confirms ten digits after each decimal point."
+        },
+        "corrected_in_second_reading": [
+            "Restored the tenth decimal place in both sample answers after checking a higher-resolution crop."
+        ]
+    }
+}

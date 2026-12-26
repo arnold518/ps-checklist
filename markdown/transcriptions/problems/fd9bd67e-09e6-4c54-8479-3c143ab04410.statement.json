@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "problem_id": "fd9bd67e-09e6-4c54-8479-3c143ab04410",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "fcf18d31-dab5-40b5-852e-0fc892194159",
+        "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0e66137d-fe13-5dfc-83ee-3023acb5d5ef",
+        "locator": {
+            "pages": [
+                10,
+                10
+            ],
+            "heading": "Problem J"
+        }
+    },
+    "pdf_sha256": "a31917c7b45ba28638036a9692938f7a365b4835407dc6363c156a870d1cbe84",
+    "markdown_sha256": "497f777f3eae34803b6b65d75c3956f0a11ef6e387e7588b78da21f8a2039e53",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: only on the page: aluesof1[≤N≤]10000and (The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.); only on the page: 0000and1[≤S≤]109intha (The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.); only in the PDF: [acm]Buchares (The extracted letters are part of the ACM logo. The statement retains the printed contest heading.); only in the PDF: tRomania[acm]October1 (The extracted letters are part of the ACM logo. The statement retains the printed contest heading.); only in the PDF: aluesof1[□N□]10000and (The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.); only in the PDF: 0000and1[□S□]109intha (The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.); raised or lowered only on the page: ≤10^9 (The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.); raised or lowered only in the PDF: □10^9 (The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: aluesof1[≤N≤]10000and": "The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.",
+            "only on the page: 0000and1[≤S≤]109intha": "The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.",
+            "only in the PDF: [acm]Buchares": "The extracted letters are part of the ACM logo. The statement retains the printed contest heading.",
+            "only in the PDF: tRomania[acm]October1": "The extracted letters are part of the ACM logo. The statement retains the printed contest heading.",
+            "only in the PDF: aluesof1[□N□]10000and": "The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.",
+            "only in the PDF: 0000and1[□S□]109intha": "The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.",
+            "raised or lowered only on the page: ≤10^9": "The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown.",
+            "raised or lowered only in the PDF: □10^9": "The PDF stores the less-than-or-equal signs in a symbol font. The printed bounds and the exponent on ten match the Markdown."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "84bc0b3f-c16e-41a7-8e4c-a549499f56ed",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3197&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "62bf4d6b-8e5d-4dfd-b335-0f13a90d4545",
+        "source_sha256": "7f0dd10607e87b7bef0674c9154c4f15e9de90536078a012e7bf0c50d2d24a4a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "dac590a7-527b-5131-9d9b-b469e2dac672",
+        "locator": null
+    },
+    "pdf_sha256": "7f0dd10607e87b7bef0674c9154c4f15e9de90536078a012e7bf0c50d2d24a4a",
+    "markdown_sha256": "f60fbb08d780578f4f38da3f4ae0bd4bf7c0363c5db0c7aeae4de8f74ed23973",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bdcd35f81d169eaf4626394a9a813385311a6820a29a4ee00ab64e408b060083.png",
+            "sha256": "bdcd35f81d169eaf4626394a9a813385311a6820a29a4ee00ab64e408b060083",
+            "source_url": "https://qoj.ac/download.php?id=3197&type=statement",
+            "source_sha256": "7f0dd10607e87b7bef0674c9154c4f15e9de90536078a012e7bf0c50d2d24a4a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    400.4,
+                    161.7,
+                    543.2,
+                    334.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: only on the page: helpRita[fi]xthenumb | venthedi[ff]erencebe | Theosbox[fi]ndouthow | InputThe[fi]rstlineo | gtothedi[ff]erencebe | 1≤D≤20Di[ff]erencebe (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); margin text that is not on the page: Problem C Problem C | SWERC'2016 Universidade do Porto 7 | SWERC'2016 Universidade do Porto 8 (The running headers and footers carry the problem letter, contest, university and page numbers.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: helpRita[fi]xthenumb | venthedi[ff]erencebe | Theosbox[fi]ndouthow | InputThe[fi]rstlineo | gtothedi[ff]erencebe | 1≤D≤20Di[ff]erencebe": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "margin text that is not on the page: Problem C Problem C | SWERC'2016 Universidade do Porto 7 | SWERC'2016 Universidade do Porto 8": "The running headers and footers carry the problem letter, contest, university and page numbers."
+        },
+        "corrected_in_second_reading": []
+    }
+}

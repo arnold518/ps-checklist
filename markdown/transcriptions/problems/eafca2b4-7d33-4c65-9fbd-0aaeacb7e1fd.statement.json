@@ -1,0 +1,46 @@
+{
+    "schema_version": 1,
+    "problem_id": "eafca2b4-7d33-4c65-9fbd-0aaeacb7e1fd",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100109/attachments/download/1283/20122013-acmicpc-neerc-southern-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e1327c2f-80ea-44c5-8a90-e373f1ddb5ab",
+        "source_sha256": "0897d0e24e9a8cc73849487ce739df1712e5c66e62800c35958288d3b4230633",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "bd0ef475-815f-587b-a2f8-4b0bba41083f",
+        "locator": {
+            "pages": [
+                16,
+                17
+            ],
+            "heading": "Tree Queries Online"
+        }
+    },
+    "pdf_sha256": "30c8ca363784d7fc42bd6f3aae2a6958524dabe48faf99dc720ee3c75f849abc",
+    "markdown_sha256": "7c9f4c4e59b553f1ce31f3ebd4a59663c11f0ae905c26dbd43a8770b12ae8bef",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: the PDF has 11 characters without a name; written there: tini/obu[ff]erForexa | nctionin[C]++callSy | afterthe[fi]rstreque | ersfrom0[до]99990000 | treamThe[fi]rstinput (The embedded Type 3 font leaves ligatures and punctuation unnamed. I checked the missing letters and signs against the printed page. The original prints “0 до 99990000” with Cyrillic до and uses the function names fflush, System.out.flush and flush.); margin text that is not on the page: ACM ICPC 2012-2013, NEERC, Southern Subregional Contest | Russia, Saratov, October, 19, 2012 (The running header gives the contest, place and date.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "the PDF has 11 characters without a name; written there: tini/obu[ff]erForexa | nctionin[C]++callSy | afterthe[fi]rstreque | ersfrom0[до]99990000 | treamThe[fi]rstinput": "The embedded Type 3 font leaves ligatures and punctuation unnamed. I checked the missing letters and signs against the printed page. The original prints “0 до 99990000” with Cyrillic до and uses the function names fflush, System.out.flush and flush.",
+            "margin text that is not on the page: ACM ICPC 2012-2013, NEERC, Southern Subregional Contest | Russia, Saratov, October, 19, 2012": "The running header gives the contest, place and date."
+        },
+        "corrected_in_second_reading": []
+    }
+}

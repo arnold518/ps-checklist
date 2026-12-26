@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "problem_id": "e01c9394-e58e-4730-85f5-405f9df76e57",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100109/attachments/download/1283/20122013-acmicpc-neerc-southern-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e1327c2f-80ea-44c5-8a90-e373f1ddb5ab",
+        "source_sha256": "0897d0e24e9a8cc73849487ce739df1712e5c66e62800c35958288d3b4230633",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "bd0ef475-815f-587b-a2f8-4b0bba41083f",
+        "locator": {
+            "pages": [
+                18,
+                18
+            ],
+            "heading": "Preparing Problem"
+        }
+    },
+    "pdf_sha256": "09f75006efbfa6d3ab1c9b3147adcc66766b1e5cb97ab1341f0e9755f53c4b92",
+    "markdown_sha256": "403ddc9b9ffd913e262bb5a52b361471ab793af60061923a8cdce2ecd77d82ca",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: the PDF has 16 characters without a name; written there: tproblem[A+B]needsatl | plePetya[fi]nisheswr | itinghis[fi]rstsolut | tyaVasya[fi]nisheswr | erefully[fi]nishedex | llsurely[fi]nishitPe | knonstop[fi]ndhowman | utionwas[fi]nishedTh | whichwas[fi]nishedla | utionwas[fi]nishedEx | oteInthe[fi]rstsampl | plePetya[fi]nishedhi | and6They[fi]nishedwr (The embedded Type 3 font leaves ligatures and punctuation unnamed. I checked the missing letters and signs against the printed page.); margin text that is not on the page: ACM ICPC 2012-2013, NEERC, Southern Subregional Contest | Russia, Saratov, October, 19, 2012 (The running header gives the contest, place and date.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "the PDF has 16 characters without a name; written there: tproblem[A+B]needsatl | plePetya[fi]nisheswr | itinghis[fi]rstsolut | tyaVasya[fi]nisheswr | erefully[fi]nishedex | llsurely[fi]nishitPe | knonstop[fi]ndhowman | utionwas[fi]nishedTh | whichwas[fi]nishedla | utionwas[fi]nishedEx | oteInthe[fi]rstsampl | plePetya[fi]nishedhi | and6They[fi]nishedwr": "The embedded Type 3 font leaves ligatures and punctuation unnamed. I checked the missing letters and signs against the printed page.",
+            "margin text that is not on the page: ACM ICPC 2012-2013, NEERC, Southern Subregional Contest | Russia, Saratov, October, 19, 2012": "The running header gives the contest, place and date."
+        },
+        "corrected_in_second_reading": []
+    }
+}

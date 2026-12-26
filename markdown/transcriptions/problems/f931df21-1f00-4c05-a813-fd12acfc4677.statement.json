@@ -1,0 +1,119 @@
+{
+    "schema_version": 1,
+    "problem_id": "f931df21-1f00-4c05-a813-fd12acfc4677",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3195&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "811dcd03-b996-41fa-8130-9c36e4d81510",
+        "source_sha256": "0d15f1afb1a7aede65709c34810ccefd5588b765bb0aa8ad05fcb162a4633923",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "dac590a7-527b-5131-9d9b-b469e2dac672",
+        "locator": null
+    },
+    "pdf_sha256": "0d15f1afb1a7aede65709c34810ccefd5588b765bb0aa8ad05fcb162a4633923",
+    "markdown_sha256": "19d884e1ae9d53416209c2ee71015f25fe83aa552eafe6b279ba08c5ffb5628c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5044abd7daa05db0c979b84b7f490b9151f199cef7fe69a5e12051bc302d5a15.png",
+            "sha256": "5044abd7daa05db0c979b84b7f490b9151f199cef7fe69a5e12051bc302d5a15",
+            "source_url": "https://qoj.ac/download.php?id=3195&type=statement",
+            "source_sha256": "0d15f1afb1a7aede65709c34810ccefd5588b765bb0aa8ad05fcb162a4633923",
+            "locator": {
+                "page": 1,
+                "box": [
+                    400.4,
+                    170.6,
+                    543.2,
+                    265.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ce77de454696fc05c568b20bf7a533534705d6a3bc343e785f3c253eed31e87a.png",
+            "sha256": "ce77de454696fc05c568b20bf7a533534705d6a3bc343e785f3c253eed31e87a",
+            "source_url": "https://qoj.ac/download.php?id=3195&type=statement",
+            "source_sha256": "0d15f1afb1a7aede65709c34810ccefd5588b765bb0aa8ad05fcb162a4633923",
+            "locator": {
+                "page": 2,
+                "box": [
+                    67.1,
+                    425.6,
+                    235.4,
+                    509.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 3"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b2e4b06bb8118ff7adb734049bd7f003c3b837f399f615d408795a53ecf74a88.png",
+            "sha256": "b2e4b06bb8118ff7adb734049bd7f003c3b837f399f615d408795a53ecf74a88",
+            "source_url": "https://qoj.ac/download.php?id=3195&type=statement",
+            "source_sha256": "0d15f1afb1a7aede65709c34810ccefd5588b765bb0aa8ad05fcb162a4633923",
+            "locator": {
+                "page": 2,
+                "box": [
+                    67.1,
+                    547.9,
+                    235.4,
+                    631.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 4"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f8a689bff214562576285845e9db09c1fc83686aa313d099baa53df110e2eb7c.png",
+            "sha256": "f8a689bff214562576285845e9db09c1fc83686aa313d099baa53df110e2eb7c",
+            "source_url": "https://qoj.ac/download.php?id=3195&type=statement",
+            "source_sha256": "0d15f1afb1a7aede65709c34810ccefd5588b765bb0aa8ad05fcb162a4633923",
+            "locator": {
+                "page": 2,
+                "box": [
+                    331.2,
+                    311.0,
+                    499.6,
+                    394.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 2"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Separated the two samples and restored the order of their output diagrams. Differences explained: only on the page: udingcon[fi]guration | lateacon[fi]guration | InputThe[fi]rstlinec | tfromthe[fi]xedpoint | maynotdi[ff]erbymore | leOutput[2] (The font loses fi and ff in extraction. The standalone 2 is in the source’s caption under the diagram for Sample Output 2.); margin text that is not on the page: Problem A Problem A | SWERC'2016 Universidade do Porto 3 | SWERC'2016 Universidade do Porto 4 (The running headers and footers carry the problem letter, contest, university and page numbers.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: udingcon[fi]guration | lateacon[fi]guration | InputThe[fi]rstlinec | tfromthe[fi]xedpoint | maynotdi[ff]erbymore | leOutput[2]": "The font loses fi and ff in extraction. The standalone 2 is in the source’s caption under the diagram for Sample Output 2.",
+            "margin text that is not on the page: Problem A Problem A | SWERC'2016 Universidade do Porto 3 | SWERC'2016 Universidade do Porto 4": "The running headers and footers carry the problem letter, contest, university and page numbers."
+        },
+        "corrected_in_second_reading": [
+            "Separated the two samples and restored the order of their output diagrams."
+        ]
+    }
+}

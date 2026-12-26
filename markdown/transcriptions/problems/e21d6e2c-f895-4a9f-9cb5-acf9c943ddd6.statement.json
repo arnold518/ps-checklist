@@ -1,0 +1,46 @@
+{
+    "schema_version": 1,
+    "problem_id": "e21d6e2c-f895-4a9f-9cb5-acf9c943ddd6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101464/attachments/download/5778/20102011-acmicpc-southeastern-european-regional-programming-contest-seerc-2010-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "fcf18d31-dab5-40b5-852e-0fc892194159",
+        "source_sha256": "e3c53d76b20f72a15e7110f5d3d7fcb4bda2492c3cb2bbea69df062a7e6f0338",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0e66137d-fe13-5dfc-83ee-3023acb5d5ef",
+        "locator": {
+            "pages": [
+                8,
+                8
+            ],
+            "heading": "Problem H"
+        }
+    },
+    "pdf_sha256": "d0a9a8717a5ec88b3e0dda79a505adfff29da79034ee5d7662cffe5d588068bd",
+    "markdown_sha256": "da18e18baa32d3f3b72931b8315158ac6e510c0490fd2d8e31ddfcca2c8e80c4",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: only on the page: numbernn[≤]1000them (The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.); only in the PDF: [acmacm]Buchares (The extracted letters are part of the ACM logo. The statement retains the printed contest heading.); only in the PDF: numbernn[□]1000them (The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: numbernn[≤]1000them": "The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound.",
+            "only in the PDF: [acmacm]Buchares": "The extracted letters are part of the ACM logo. The statement retains the printed contest heading.",
+            "only in the PDF: numbernn[□]1000them": "The inequality sign in the source uses a symbol font. The Markdown preserves its printed orientation and bound."
+        },
+        "corrected_in_second_reading": []
+    }
+}

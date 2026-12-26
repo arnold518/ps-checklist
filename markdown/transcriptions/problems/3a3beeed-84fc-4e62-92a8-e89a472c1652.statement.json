@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "3a3beeed-84fc-4e62-92a8-e89a472c1652",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16759&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d1f20831-d335-49f9-a423-f50a9d849258",
+        "source_sha256": "c4ce977d94f0b28c7db6b559154cacf02fa6e0a539170970a6fb1edf67ba06c0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c3af0a78-2cbb-5e3d-b40e-5da856b60a21",
+        "locator": null
+    },
+    "pdf_sha256": "c4ce977d94f0b28c7db6b559154cacf02fa6e0a539170970a6fb1edf67ba06c0",
+    "markdown_sha256": "5139b4b527ddebe095b4ffb84ec67c23b62ef25269d91b7af147ec6060a3cdf0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Drafted with local OCR and checked visually. The samples were transcribed directly from the table. Differences explained: The PDF has no readable text, so nothing could be compared. (The PDF has no usable text layer. I checked the wording, notation, bounds and every sample against the page image.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "The PDF has no readable text, so nothing could be compared.": "The PDF has no usable text layer. I checked the wording, notation, bounds and every sample against the page image."
+        },
+        "corrected_in_second_reading": []
+    }
+}

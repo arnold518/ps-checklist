@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "dd8c69de-17e4-4857-be9c-7f53af498965",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3198&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6d5bc941-5a01-46e0-b696-bbb67baedde1",
+        "source_sha256": "2d8f4b6f1b0d7e5b661f3a145c73a8a6aa2f31cd8989bb26138b89c86f0dcc29",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "dac590a7-527b-5131-9d9b-b469e2dac672",
+        "locator": null
+    },
+    "pdf_sha256": "2d8f4b6f1b0d7e5b661f3a145c73a8a6aa2f31cd8989bb26138b89c86f0dcc29",
+    "markdown_sha256": "13b59f020f79104d23eb1393f3f59e097d5c12616a004ff50ecb9bf91613beff",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8d623b89739017668d260c703cb92046653b20628e4a309adac47ed576ece256.png",
+            "sha256": "8d623b89739017668d260c703cb92046653b20628e4a309adac47ed576ece256",
+            "source_url": "https://qoj.ac/download.php?id=3198&type=statement",
+            "source_sha256": "2d8f4b6f1b0d7e5b661f3a145c73a8a6aa2f31cd8989bb26138b89c86f0dcc29",
+            "locator": {
+                "page": 1,
+                "box": [
+                    400.4,
+                    161.7,
+                    543.2,
+                    281.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Restored the line breaks in both sample inputs. Differences explained: only on the page: hplayers[fi]nishatth | rotedown[fi]ndtheexp | InputThe[fi]rstlineo | er2Inthe[fi]rstround (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); margin text that is not on the page: Problem D Problem D | SWERC'2016 Universidade do Porto 9 | SWERC'2016 Universidade do Porto 10 (The running headers and footers carry the problem letter, contest, university and page numbers.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: hplayers[fi]nishatth | rotedown[fi]ndtheexp | InputThe[fi]rstlineo | er2Inthe[fi]rstround": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "margin text that is not on the page: Problem D Problem D | SWERC'2016 Universidade do Porto 9 | SWERC'2016 Universidade do Porto 10": "The running headers and footers carry the problem letter, contest, university and page numbers."
+        },
+        "corrected_in_second_reading": [
+            "Restored the line breaks in both sample inputs."
+        ]
+    }
+}

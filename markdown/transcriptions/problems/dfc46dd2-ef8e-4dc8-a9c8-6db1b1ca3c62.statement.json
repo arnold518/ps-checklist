@@ -1,0 +1,100 @@
+{
+    "schema_version": 1,
+    "problem_id": "dfc46dd2-ef8e-4dc8-a9c8-6db1b1ca3c62",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3202&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "ee2f8897-6ab1-4824-a3a9-e025e881076c",
+        "source_sha256": "1d96f4409d461861379efe9b5fd2f7d4ddec78c077a0a65d9aa67e9d5502ec60",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "dac590a7-527b-5131-9d9b-b469e2dac672",
+        "locator": null
+    },
+    "pdf_sha256": "1d96f4409d461861379efe9b5fd2f7d4ddec78c077a0a65d9aa67e9d5502ec60",
+    "markdown_sha256": "85ef670819139171457138c5c489f5edf972ecf9498dc6193f192498b6357a16",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a3fc383adf41f6dd9d1cb343a0dc7d4ba71e59b2d6dec8810423136b11a56e1b.png",
+            "sha256": "a3fc383adf41f6dd9d1cb343a0dc7d4ba71e59b2d6dec8810423136b11a56e1b",
+            "source_url": "https://qoj.ac/download.php?id=3202&type=statement",
+            "source_sha256": "1d96f4409d461861379efe9b5fd2f7d4ddec78c077a0a65d9aa67e9d5502ec60",
+            "locator": {
+                "page": 1,
+                "box": [
+                    400.4,
+                    161.7,
+                    543.2,
+                    293.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/91671358308188df8a32d021115f430324a229e6cf3300034c9fcf64b7caf3df.png",
+            "sha256": "91671358308188df8a32d021115f430324a229e6cf3300034c9fcf64b7caf3df",
+            "source_url": "https://qoj.ac/download.php?id=3202&type=statement",
+            "source_sha256": "1d96f4409d461861379efe9b5fd2f7d4ddec78c077a0a65d9aa67e9d5502ec60",
+            "locator": {
+                "page": 1,
+                "box": [
+                    183,
+                    294,
+                    273,
+                    372
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Pascal’s triangle"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0bc0264ac85a0ca8d5bc28db05fd37287975c1644d59857a6f53f24e47dff41b.png",
+            "sha256": "0bc0264ac85a0ca8d5bc28db05fd37287975c1644d59857a6f53f24e47dff41b",
+            "source_url": "https://qoj.ac/download.php?id=3202&type=statement",
+            "source_sha256": "1d96f4409d461861379efe9b5fd2f7d4ddec78c077a0a65d9aa67e9d5502ec60",
+            "locator": {
+                "page": 1,
+                "box": [
+                    111,
+                    525,
+                    496,
+                    620
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Plane cuts for z from 0 through 4"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Codex from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Restored the spatial arrangement and bold entries of the triangle and plane cuts. Differences explained: only on the page: ollowing[fi]guredepi | tainedby[fi]xingthev (The PDF font uses control codes for these ligatures. The printed words match the Markdown.); margin text that is not on the page: Problem H Problem H | SWERC'2016 Universidade do Porto 17 | SWERC'2016 Universidade do Porto 18 (The running headers and footers carry the problem letter, contest, university and page numbers.).",
+    "transcribed": {
+        "batch": "statements-06",
+        "date": "2026-12-26",
+        "author": "Codex",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: ollowing[fi]guredepi | tainedby[fi]xingthev": "The PDF font uses control codes for these ligatures. The printed words match the Markdown.",
+            "margin text that is not on the page: Problem H Problem H | SWERC'2016 Universidade do Porto 17 | SWERC'2016 Universidade do Porto 18": "The running headers and footers carry the problem letter, contest, university and page numbers."
+        },
+        "corrected_in_second_reading": [
+            "Restored the spatial arrangement and bold entries of the triangle and plane cuts."
+        ]
+    }
+}
