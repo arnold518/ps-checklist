@@ -54,6 +54,23 @@ systemd-run --user --scope -p MemoryMax=12G -p MemorySwapMax=0
 `work/current/conversions/report.json` lists every PDF the converter did not accept, with
 the reason. Those need a page in `transcriptions/`, which always takes precedence.
 
+## Write the pages the converter rejects
+
+One batch at a time, with `corpus/transcribe.py`. Its files are in `work/transcribe/<batch>/`,
+one folder per page.
+
+| Step | Who | What happens |
+|---|---|---|
+| `prepare <batch> --count 50` | Program | Saves pictures of the PDF pages and a rough draft |
+| Write | AI or person | Corrects `page.md` against the pictures, following the [template](docs/problem-markdown-template.md) |
+| `compare <batch>` | Program | Lists every letter, number, sign and sample line that differs from the PDF. Each one is fixed, or explained in `notes.json` |
+| `look <batch>` | Program | Draws the PDF beside the finished page |
+| Second reading | AI or person | Compares the two sides and writes `second.json`. This finds wrong layout, which `compare` cannot see |
+| `accept <batch>` | Program | Copies the pages that passed both checks to `transcriptions/`. The rest stay behind with a reason |
+
+Then rebuild as above. `audit` runs the same comparison on pages that are already in
+`transcriptions/`, or with `--converted` on the converter's pages, and changes nothing.
+
 ## Test
 
 ```bash

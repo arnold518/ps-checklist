@@ -1,0 +1,46 @@
+{
+    "schema_version": 1,
+    "problem_id": "663da36b-38cd-4db1-9684-e9b19c198899",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4932&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3cc38e5a-28a4-48de-bff3-7a20154334b2",
+        "source_sha256": "f0ddc4127c0bfce394591989544c8093a9a879818569ef830cc29ecd80886928",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5c567e29-d5cd-50bc-8d1a-a184e396534a",
+        "locator": null
+    },
+    "pdf_sha256": "f0ddc4127c0bfce394591989544c8093a9a879818569ef830cc29ecd80886928",
+    "markdown_sha256": "60081b5981e7f9965720c2c44bd1560737577b2fcecd06453bdec4202d38d284",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: oonS1S=S[ifS=1]S2−S1S3− instead of sfollows[SifS=1]moonS1S= (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image); margin text that is not on the page: The 2020 ICPC Asia Jakarta Regional Contest Problem B. Moon and Sun (running header or footer of the contest booklet); pictures that are not figures on page 1: 1, at 72,32 (logo or page background, not part of the statement); pictures that are not figures on page 2: 1, at 72,32 (logo or page background, not part of the statement); raised or lowered only on the page: =1S_2 (index of the first case in a formula with two cases; read in the page image); raised or lowered only in the PDF: S=S_2 (index of the first case in a formula with two cases; read in the page image).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: oonS1S=S[ifS=1]S2−S1S3− instead of sfollows[SifS=1]moonS1S=": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image",
+            "margin text that is not on the page: The 2020 ICPC Asia Jakarta Regional Contest Problem B. Moon and Sun": "running header or footer of the contest booklet",
+            "pictures that are not figures on page 1: 1, at 72,32": "logo or page background, not part of the statement",
+            "pictures that are not figures on page 2: 1, at 72,32": "logo or page background, not part of the statement",
+            "raised or lowered only on the page: =1S_2": "index of the first case in a formula with two cases; read in the page image",
+            "raised or lowered only in the PDF: S=S_2": "index of the first case in a formula with two cases; read in the page image"
+        },
+        "corrected_in_second_reading": [
+            "a long formula ran out of the page"
+        ]
+    }
+}

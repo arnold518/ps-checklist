@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "aa9a7234-58b2-4d5d-82d9-bb0fb75d4908",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1820&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "eec8a9ad-2b01-4f19-b9cb-22ff33495445",
+        "source_sha256": "7de6f5c0836048714fc9c881422b1b1ea8506787a8c118fc17b6f413e0669afb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c5e83c97-d27c-5b6c-b898-0e6483e3bc7a",
+        "locator": null
+    },
+    "pdf_sha256": "7de6f5c0836048714fc9c881422b1b1ea8506787a8c118fc17b6f413e0669afb",
+    "markdown_sha256": "fb3a36a334bb9fb555d6239934da032ccea55f09cc84a8094fa4370894519917",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: 41th Petrozavodsk Programming Camp, Summer 2021 | Day 2: The American Contest, Tuesday, August 24, 2021 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: 41th Petrozavodsk Programming Camp, Summer 2021 | Day 2: The American Contest, Tuesday, August 24, 2021": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "underlined term was plain"
+        ]
+    }
+}

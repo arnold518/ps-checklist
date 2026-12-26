@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "26c6c720-03d3-45eb-9785-7e80acf67c74",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3564&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "45ad1efe-8068-4a28-bfcc-d9b6db07574f",
+        "source_sha256": "b0ea1a6d5e4936d0611c704020caf04b80ff3c773717e53177dae5c8c39b0ce7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "6d800732-18e8-5a4c-a1a2-c3bcd438aee3",
+        "locator": null
+    },
+    "pdf_sha256": "b0ea1a6d5e4936d0611c704020caf04b80ff3c773717e53177dae5c8c39b0ce7",
+    "markdown_sha256": "8e3c4ddf1160757736e3edaa35a4f01583d4d0bcf08420c6eca4e9ad2c76fb85",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/58814da1daf3c654a46e0f6f0dd119c12e1b6b0ae3eba417562861ab4ad3a3d7.png",
+            "sha256": "58814da1daf3c654a46e0f6f0dd119c12e1b6b0ae3eba417562861ab4ad3a3d7",
+            "source_url": "https://qoj.ac/download.php?id=3564&type=statement",
+            "source_sha256": "b0ea1a6d5e4936d0611c704020caf04b80ff3c773717e53177dae5c8c39b0ce7",
+            "locator": {
+                "page": 1,
+                "box": [
+                    181.0,
+                    425.1,
+                    421.9,
+                    615.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: NWERC 2012 Problem A: Admiral (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: NWERC 2012 Problem A: Admiral": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "sample headings missing"
+        ]
+    }
+}

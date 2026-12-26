@@ -1,0 +1,65 @@
+{
+    "schema_version": 1,
+    "problem_id": "503cb094-3223-4b14-9406-223676ec62a1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://ceoi2014.informatik-olympiade.de/wp-content/uploads/2014/06/fangorn.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "08f3ea8b-479b-4a07-a6ce-2ae3ac80a72e",
+        "source_sha256": "1e44df97f722420321d3be25c082d9426d6066cef3a72add5d3974dc4b0b154a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "2148aed8-dc1a-5ddf-be16-5340ba2a9ca6",
+        "locator": null
+    },
+    "pdf_sha256": "1e44df97f722420321d3be25c082d9426d6066cef3a72add5d3974dc4b0b154a",
+    "markdown_sha256": "62911ca371415e0daf702ef38c4089464f066075fbbb8ad3c315fa6ceecf6cf1",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ac14c87d81a9a97b59e3620296d03f0a3b8a99a7d63dfd8df2c58907b5701a88.png",
+            "sha256": "ac14c87d81a9a97b59e3620296d03f0a3b8a99a7d63dfd8df2c58907b5701a88",
+            "source_url": "https://ceoi2014.informatik-olympiade.de/wp-content/uploads/2014/06/fangorn.pdf",
+            "source_sha256": "1e44df97f722420321d3be25c082d9426d6066cef3a72add5d3974dc4b0b154a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    202.2,
+                    558.8,
+                    402.2,
+                    661.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The first testcase: camps 1, 2 and 3 on the border, four trees, and a path from G to camp 1 and to camp 3"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: CEOI 2014 | Day 1 | Task: fangorn | Language: EN (running header or footer of the contest booklet); pictures that are not figures on page 1: 1, at 0,0 (logo or page background, not part of the statement); pictures that are not figures on page 2: 1, at 0,0 (logo or page background, not part of the statement); pictures that are not figures on page 3: 1, at 0,0 (logo or page background, not part of the statement).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: CEOI 2014 | Day 1 | Task: fangorn | Language: EN": "running header or footer of the contest booklet",
+            "pictures that are not figures on page 1: 1, at 0,0": "logo or page background, not part of the statement",
+            "pictures that are not figures on page 2: 1, at 0,0": "logo or page background, not part of the statement",
+            "pictures that are not figures on page 3: 1, at 0,0": "logo or page background, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "paragraphs, subtasks, samples and feedback were inside picture crops"
+        ]
+    }
+}

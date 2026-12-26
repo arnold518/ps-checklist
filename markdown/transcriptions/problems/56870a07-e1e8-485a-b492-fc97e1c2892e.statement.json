@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "56870a07-e1e8-485a-b492-fc97e1c2892e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11084&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "418b37d6-b3af-4339-8d73-0819f4d34412",
+        "source_sha256": "733bc63003fcb56f1c070225ee713b6d1995ab2a4e57729790ccb34adb6f6031",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "2fe97b9b-7bc6-56e9-b0cd-192924c5feb4",
+        "locator": null
+    },
+    "pdf_sha256": "733bc63003fcb56f1c070225ee713b6d1995ab2a4e57729790ccb34adb6f6031",
+    "markdown_sha256": "f7ad444d635002f30853823015dbb1334ab8a73363a933c7ed60870a74d847ff",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/89a592cbd271d1a575b25d586243e281d7fabba37d5e21db5c8f5ab0cb21f1f4.png",
+            "sha256": "89a592cbd271d1a575b25d586243e281d7fabba37d5e21db5c8f5ab0cb21f1f4",
+            "source_url": "https://qoj.ac/download.php?id=11084&type=statement",
+            "source_sha256": "733bc63003fcb56f1c070225ee713b6d1995ab2a4e57729790ccb34adb6f6031",
+            "locator": {
+                "page": 1,
+                "box": [
+                    105.9,
+                    263.6,
+                    457.2,
+                    410.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The box with the dice inside, seen in perspective, and the bird’s-eye view with the dice at the origin"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: pleinput[inputoutputoutput] (column titles of the samples, written as headings); margin text that is not on the page: Central Europe Regional Contest 2015 | Zagreb, November 13-15, 2015 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: pleinput[inputoutputoutput]": "column titles of the samples, written as headings",
+            "margin text that is not on the page: Central Europe Regional Contest 2015 | Zagreb, November 13-15, 2015": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "a dash had become a bullet",
+            "the two samples were merged side by side"
+        ]
+    }
+}

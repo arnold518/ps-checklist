@@ -1,0 +1,47 @@
+{
+    "schema_version": 1,
+    "problem_id": "064c5ca4-8c9e-4d3c-a932-10ef15c11c36",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://www.icpc.tw/media/2021/problemset.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "42b7bc36-57a2-4af4-a905-84cdd0cf4a5d",
+        "source_sha256": "2d4a7da18e100620a0b785c778671b31ed0a059fd43358522de2b69c9d497126",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "17b02e9b-258a-59b7-ad34-ede7fd7871d6",
+        "locator": {
+            "pages": [
+                21,
+                22
+            ],
+            "heading": "A Big Project"
+        }
+    },
+    "pdf_sha256": "8ce8e1d8ffd99f51864bc2ba9ef890dd9764a9d98293fae5ad7868de7b2645cd",
+    "markdown_sha256": "e878d033b20782a6c873fc6feab19060cb21cdf83a4da9e497cb4d51801e64b0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: 4500≤m≤2[n2] instead of 4500≤m≤2[2n] (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image); margin text that is not on the page: 2021 ICPC Asia Taipei Regional (running header or footer of the contest booklet); raised or lowered only in the PDF: ≤m≤^2 (fraction stored with its parts on other heights; read in the page image).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: 4500≤m≤2[n2] instead of 4500≤m≤2[2n]": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image",
+            "margin text that is not on the page: 2021 ICPC Asia Taipei Regional": "running header or footer of the contest booklet",
+            "raised or lowered only in the PDF: ≤m≤^2": "fraction stored with its parts on other heights; read in the page image"
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,97 @@
+{
+    "schema_version": 1,
+    "problem_id": "19a46735-03a0-4f41-b7e9-aa0803c54ff1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=9967&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7ef4c2de-92c8-4f3b-a756-0a81a81951cb",
+        "source_sha256": "a082da2e8015ac035a8c43e84c64f4abf6ec814f83c09e8b804e71c4916c95ce",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c549b2c7-8636-55d4-9887-80f2fd48cf8a",
+        "locator": null
+    },
+    "pdf_sha256": "a082da2e8015ac035a8c43e84c64f4abf6ec814f83c09e8b804e71c4916c95ce",
+    "markdown_sha256": "11e12b63310e03e410455626494301a1bbbf4f6db4e51b4a0d3b4f6f4a8c1328",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c207146ccabc640d8c1b129409198922f6027f1db5225f9c5a5ccf5e4828f4a6.png",
+            "sha256": "c207146ccabc640d8c1b129409198922f6027f1db5225f9c5a5ccf5e4828f4a6",
+            "source_url": "https://qoj.ac/download.php?id=9967&type=statement",
+            "source_sha256": "a082da2e8015ac035a8c43e84c64f4abf6ec814f83c09e8b804e71c4916c95ce",
+            "locator": {
+                "page": 1,
+                "box": [
+                    160,
+                    678,
+                    430,
+                    710
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The six matches of the first sample: players of one team above the line, the other team below it, the rest on the line"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6d9a84e9f43b497968deb8059d1e6b37c694ce2be8f9679efc0fadfef9c90509.png",
+            "sha256": "6d9a84e9f43b497968deb8059d1e6b37c694ce2be8f9679efc0fadfef9c90509",
+            "source_url": "https://qoj.ac/download.php?id=9967&type=statement",
+            "source_sha256": "a082da2e8015ac035a8c43e84c64f4abf6ec814f83c09e8b804e71c4916c95ce",
+            "locator": {
+                "page": 1,
+                "box": [
+                    138,
+                    752,
+                    452,
+                    784
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The first eight of the fifteen matches of the second sample, drawn in the same way"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a64b509ff273827b54d8a13e7fd2e546fb2a23970fbc01373ef6b1d7697f62c9.png",
+            "sha256": "a64b509ff273827b54d8a13e7fd2e546fb2a23970fbc01373ef6b1d7697f62c9",
+            "source_url": "https://qoj.ac/download.php?id=9967&type=statement",
+            "source_sha256": "a082da2e8015ac035a8c43e84c64f4abf6ec814f83c09e8b804e71c4916c95ce",
+            "locator": {
+                "page": 2,
+                "box": [
+                    158,
+                    50,
+                    432,
+                    86
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The other seven matches of the second sample"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude.",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {},
+        "corrected_in_second_reading": [
+            "diagrams were written as false fractions"
+        ]
+    }
+}

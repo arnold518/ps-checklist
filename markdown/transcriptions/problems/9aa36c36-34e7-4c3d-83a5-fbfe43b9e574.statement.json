@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "9aa36c36-34e7-4c3d-83a5-fbfe43b9e574",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1299&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9f055b3a-159b-4744-8609-38f7e3d19318",
+        "source_sha256": "78dba084ee586e4d4d42e417123c71c58c1d4a0c1d48b0884469e2a4c5752c57",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "75cfe9a7-945e-5bc5-9d99-ba575673b4d1",
+        "locator": null
+    },
+    "pdf_sha256": "78dba084ee586e4d4d42e417123c71c58c1d4a0c1d48b0884469e2a4c5752c57",
+    "markdown_sha256": "50217d2c817b747702bb5ff92531504eb106e8217a4eca790f2a6e47f25517c1",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: NWERC 2018 | NWERC 2018 Problem J: Jinxed Betting 19 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: NWERC 2018 | NWERC 2018 Problem J: Jinxed Betting 19": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "Sample 2 was merged side by side"
+        ]
+    }
+}

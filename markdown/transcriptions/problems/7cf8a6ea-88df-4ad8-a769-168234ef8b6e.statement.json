@@ -1,0 +1,64 @@
+{
+    "schema_version": 1,
+    "problem_id": "7cf8a6ea-88df-4ad8-a769-168234ef8b6e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2011/northern/problems.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "27cecac4-e1b9-4cf3-89ff-d4db2ccf031a",
+        "source_sha256": "44ba52778b94c0ad8bd70578245d317a54c9c48134ead41a11a8dcfb46633faa",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "904fe7c8-7b59-5f30-b361-85f1500cd0c2",
+        "locator": {
+            "pages": [
+                7,
+                7
+            ],
+            "heading": "Flat"
+        }
+    },
+    "pdf_sha256": "f50479745cea67027fdeb2ea909d4701b41faa21676c37ba8d5d4935715095b9",
+    "markdown_sha256": "44c44d398d49312a3220273cd63ff14d7bd524a2a558a9c6656bd3720d376281",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b08aca9da8b1902b35f6b52dc9905f79d57ee03188d47c02c3cb4df82afb878f.png",
+            "sha256": "b08aca9da8b1902b35f6b52dc9905f79d57ee03188d47c02c3cb4df82afb878f",
+            "source_url": "https://nerc.itmo.ru/archive/2011/northern/problems.pdf",
+            "source_sha256": "44ba52778b94c0ad8bd70578245d317a54c9c48134ead41a11a8dcfb46633faa",
+            "locator": {
+                "page": 7,
+                "box": [
+                    133,
+                    706,
+                    457,
+                    763
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Floor plan: rooms of 10, 2, 3, 8, 16 and 7 square metres side by side, with 2 and 3 above 8"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC 2011–2012, NEERC, Northern Subregional Contest | St Petersburg, October 29, 2011 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC 2011–2012, NEERC, Northern Subregional Contest | St Petersburg, October 29, 2011": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}

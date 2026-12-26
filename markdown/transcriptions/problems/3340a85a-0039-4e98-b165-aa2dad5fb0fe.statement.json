@@ -1,0 +1,136 @@
+{
+    "schema_version": 1,
+    "problem_id": "3340a85a-0039-4e98-b165-aa2dad5fb0fe",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6612&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3ce4eea9-6640-498a-985a-f63141ae4de2",
+        "source_sha256": "3a6499994f83465dbb780038a680969649975b0f685398e7d3ed79f098de142e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "918b3acf-239a-58b2-84f4-f17b2fcc261b",
+        "locator": null
+    },
+    "pdf_sha256": "3a6499994f83465dbb780038a680969649975b0f685398e7d3ed79f098de142e",
+    "markdown_sha256": "f4bf2fef0d6ac29277297ac44786ee0188e891b4f9fd8ae80cc35b0ad3a552d2",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a87fd6e56de198b2c964cc1668b9a6f1659db835af8fd0beee0620740f1943fd.png",
+            "sha256": "a87fd6e56de198b2c964cc1668b9a6f1659db835af8fd0beee0620740f1943fd",
+            "source_url": "https://qoj.ac/download.php?id=6612&type=statement",
+            "source_sha256": "3a6499994f83465dbb780038a680969649975b0f685398e7d3ed79f098de142e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    110.7,
+                    234.2,
+                    479.3,
+                    442.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Anime characters gathered at a festive banquet, holding plates of food"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/312714ec98aeb37ceb58c1e2d0c111e480aaf38ae7660a4e7a5a8f1d0ecd903f.png",
+            "sha256": "312714ec98aeb37ceb58c1e2d0c111e480aaf38ae7660a4e7a5a8f1d0ecd903f",
+            "source_url": "https://qoj.ac/download.php?id=6612&type=statement",
+            "source_sha256": "3a6499994f83465dbb780038a680969649975b0f685398e7d3ed79f098de142e",
+            "locator": {
+                "page": 2,
+                "box": [
+                    200.6,
+                    139.3,
+                    416.6,
+                    236.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four overlapping circles in a row; the first is filled"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bce21f2eec0985de725187fb3fe43a4f9f84145c0425ea0376f3118642c3e061.png",
+            "sha256": "bce21f2eec0985de725187fb3fe43a4f9f84145c0425ea0376f3118642c3e061",
+            "source_url": "https://qoj.ac/download.php?id=6612&type=statement",
+            "source_sha256": "3a6499994f83465dbb780038a680969649975b0f685398e7d3ed79f098de142e",
+            "locator": {
+                "page": 2,
+                "box": [
+                    200.6,
+                    286.0,
+                    416.6,
+                    383.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four circles; the first and third are filled"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9b2c81faaf85c9260240b47b52abd78ff6d537c97633f4cb3f03b606c50d1d10.png",
+            "sha256": "9b2c81faaf85c9260240b47b52abd78ff6d537c97633f4cb3f03b606c50d1d10",
+            "source_url": "https://qoj.ac/download.php?id=6612&type=statement",
+            "source_sha256": "3a6499994f83465dbb780038a680969649975b0f685398e7d3ed79f098de142e",
+            "locator": {
+                "page": 2,
+                "box": [
+                    200.6,
+                    434.4,
+                    416.6,
+                    531.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four circles; the first, third and fourth are filled"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6bb82b0255d35e7fe629c6a85bf110e3bb3ddd9c8a99bf9068ea84ecb62af809.png",
+            "sha256": "6bb82b0255d35e7fe629c6a85bf110e3bb3ddd9c8a99bf9068ea84ecb62af809",
+            "source_url": "https://qoj.ac/download.php?id=6612&type=statement",
+            "source_sha256": "3a6499994f83465dbb780038a680969649975b0f685398e7d3ed79f098de142e",
+            "locator": {
+                "page": 2,
+                "box": [
+                    200.6,
+                    582.8,
+                    416.6,
+                    680.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four overlapping filled circles"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: raised or lowered only in the PDF: max_1 (the 1 of max(1, ...) stands in the denominator of a fraction); margin text that is not on the page: The 2021 ICPC Asia Shenyang Regional Contest | Northeastern University, November 21, 2021 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "raised or lowered only in the PDF: max_1": "the 1 of max(1, ...) stands in the denominator of a fraction",
+            "margin text that is not on the page: The 2021 ICPC Asia Shenyang Regional Contest | Northeastern University, November 21, 2021": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "e129aab8-fdcf-443f-9fb2-8f220d53ac8e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5433&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "010864dc-b943-404f-8470-89b35f9a0d13",
+        "source_sha256": "a7cd923ceb8fd7ed8b68475f7ff0ebc86a7c6bf70c7926fa685dba9f83721a48",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a4d61172-021e-5e34-a54a-0e7614e40b07",
+        "locator": null
+    },
+    "pdf_sha256": "a7cd923ceb8fd7ed8b68475f7ff0ebc86a7c6bf70c7926fa685dba9f83721a48",
+    "markdown_sha256": "3da088c56b0daf6e41d8ea7ea184d967809ed472c46fc3d6f8d2d78a436b1651",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: raised or lowered only in the PDF: max_1 (the 1 of max(1, ...) stands in the denominator of a fraction); margin text that is not on the page: The 1st Universal Cup | Stage 1: Shenyang, January 28-29, 2023 (running header or footer of the contest booklet); raised or lowered only in the PDF: dy=^1 (fraction stored with its parts on other heights; read in the page image); raised or lowered only in the PDF: y=1_3 (fraction stored with its parts on other heights; read in the page image).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "raised or lowered only in the PDF: max_1": "the 1 of max(1, ...) stands in the denominator of a fraction",
+            "margin text that is not on the page: The 1st Universal Cup | Stage 1: Shenyang, January 28-29, 2023": "running header or footer of the contest booklet",
+            "raised or lowered only in the PDF: dy=^1": "fraction stored with its parts on other heights; read in the page image",
+            "raised or lowered only in the PDF: y=1_3": "fraction stored with its parts on other heights; read in the page image"
+        },
+        "corrected_in_second_reading": []
+    }
+}

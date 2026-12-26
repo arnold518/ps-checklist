@@ -375,6 +375,29 @@ issue while recovery continues. Use `--native-resources` on the exporter and
 checker for a staged registry. This registry does not infer that other source
 families have complete resource inventories.
 
+### Writing and checking a batch
+
+`corpus/transcribe.py` prepares, compares, draws and accepts batches; the
+[README](../README.md) lists the steps. A page folder holds `info.json`, `page.md`,
+`figures.json` (page, box in PDF points, alt text), `notes.json`, `compare.json` and
+`second.json`. `page.md` refers to a figure as `![alt](figure:0)`.
+
+`compare` reads the glyphs of the PDF and compares them with the page both ways. It lists
+characters that only one side has, raised or lowered digits, sample lines the PDF does not
+print, characters the PDF cannot name, headers and footers that the page leaves out,
+sentences inside a figure, pictures that are no figure, and sample titles with nothing below.
+It never decides that a difference is harmless. `explained` in `notes.json` maps the exact
+text of a difference to a reason, and an explanation that is no longer needed is an open
+difference too.
+
+It cannot see layout: samples merged side by side, lines run together, wrong headings, or a
+diagram written as a formula. Scanned pages have no text to compare. The second reading has to
+find those, so it covers the whole page and not only the listed differences. `second.json`
+holds the hash of the page that was read, the verdict `same`, and the faults `found` before.
+
+`accept` takes a page only if the comparison is current and has no open difference, and the
+second reading is of the same bytes.
+
 ## HTML sources
 
 The USACO adapter reads saved organizer HTML, including the figures it

@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "6e9856e2-62e6-4100-9197-80dd72474ee8",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15535&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2d1433bc-fd9b-4e81-8e61-18ee513b7007",
+        "source_sha256": "936c907a08badb76e4bc73be54c9138c9af8a4d82f918fa3cae1399a2009eb66",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "4271dcce-3bd2-5fb2-96a8-f3b5ed77a0fc",
+        "locator": null
+    },
+    "pdf_sha256": "936c907a08badb76e4bc73be54c9138c9af8a4d82f918fa3cae1399a2009eb66",
+    "markdown_sha256": "11ae1d2c22951f9fabf236ee8ec9c0997c534296dda21ee45df81969adb42c83",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4516ec1c0c0a534c9ce5eac1f588cc13bee1166eb004e5e8def6fad9e8a28952.png",
+            "sha256": "4516ec1c0c0a534c9ce5eac1f588cc13bee1166eb004e5e8def6fad9e8a28952",
+            "source_url": "https://qoj.ac/download.php?id=15535&type=statement",
+            "source_sha256": "936c907a08badb76e4bc73be54c9138c9af8a4d82f918fa3cae1399a2009eb66",
+            "locator": {
+                "page": 2,
+                "box": [
+                    208.1,
+                    313.3,
+                    389.5,
+                    494.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Grid with flooded rectangles and two dashed boat routes between unit squares"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Czech Technical University in Prague | ICPC Foundation | Czech ACM Chapter | Central Europe Regional Contest 2018 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Czech Technical University in Prague | ICPC Foundation | Czech ACM Chapter | Central Europe Regional Contest 2018": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "title had the wrong heading level"
+        ]
+    }
+}

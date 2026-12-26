@@ -1,0 +1,123 @@
+{
+    "schema_version": 1,
+    "problem_id": "c9e35bd9-c6c6-4cde-a5d6-e2ecda4b583a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://ioinformatics.org/files/ioi2023problem4.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0e9a0127-600f-4310-8a69-4824634fdc11",
+        "source_sha256": "01b71dc5b6cca94d1ad946695f59751f41753001ac45d061eb8c2032f0be09bf",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a2ba0abc-998b-5750-a237-1e1fbc88c914",
+        "locator": null
+    },
+    "pdf_sha256": "01b71dc5b6cca94d1ad946695f59751f41753001ac45d061eb8c2032f0be09bf",
+    "markdown_sha256": "e7a9c955c645e9bea4962d9d3a1bed5cd85a28aae380f4e1e2bce6baf218aa9a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/abd5d7e880add7656a6f83f8a7747c6961d9db19c538c02ce513b01f131956b4.png",
+            "sha256": "abd5d7e880add7656a6f83f8a7747c6961d9db19c538c02ce513b01f131956b4",
+            "source_url": "https://ioinformatics.org/files/ioi2023problem4.pdf",
+            "source_sha256": "01b71dc5b6cca94d1ad946695f59751f41753001ac45d061eb8c2032f0be09bf",
+            "locator": {
+                "page": 1,
+                "box": [
+                    91.5,
+                    450.8,
+                    503.5,
+                    710.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The example tree with nodes 0 to 17 and edges colored 1, 2 and 3"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8e5bdb7dfca8922e12709055d0676230aea9a86279a8c94e20870f9fb5e126ce.png",
+            "sha256": "8e5bdb7dfca8922e12709055d0676230aea9a86279a8c94e20870f9fb5e126ce",
+            "source_url": "https://ioinformatics.org/files/ioi2023problem4.pdf",
+            "source_sha256": "01b71dc5b6cca94d1ad946695f59751f41753001ac45d061eb8c2032f0be09bf",
+            "locator": {
+                "page": 3,
+                "box": [
+                    110.2,
+                    44.0,
+                    484.8,
+                    280.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The same tree with the subtree of node 1 highlighted and flags 0 to 6 giving the order in the permutation"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/597865f034ff89f047841197a6d062c8f2ca21a710786dffccfd0a88002f4878.png",
+            "sha256": "597865f034ff89f047841197a6d062c8f2ca21a710786dffccfd0a88002f4878",
+            "source_url": "https://ioinformatics.org/files/ioi2023problem4.pdf",
+            "source_sha256": "01b71dc5b6cca94d1ad946695f59751f41753001ac45d061eb8c2032f0be09bf",
+            "locator": {
+                "page": 4,
+                "box": [
+                    166.4,
+                    304.7,
+                    428.6,
+                    470.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Tree of node 0 with children 1, 2 and 3; the edges have colors 1, 1 and 2"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2e8412922dc6ccb992de4785d826442160681109390737796ab07beb4e7f0e85.png",
+            "sha256": "2e8412922dc6ccb992de4785d826442160681109390737796ab07beb4e7f0e85",
+            "source_url": "https://ioinformatics.org/files/ioi2023problem4.pdf",
+            "source_sha256": "01b71dc5b6cca94d1ad946695f59751f41753001ac45d061eb8c2032f0be09bf",
+            "locator": {
+                "page": 5,
+                "box": [
+                    147.7,
+                    115.2,
+                    447.4,
+                    271.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Tree with nodes 0 to 6 and edges of colors 1 and 2"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: IOI 2023 Day 2 Tasks | English (ISC) | beechtree (1 of 6) | beechtree (2 of 6) | beechtree (3 of 6) | beechtree (4 of 6) | beechtree (5 of 6) | beechtree (6 of 6) (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: IOI 2023 Day 2 Tasks | English (ISC) | beechtree (1 of 6) | beechtree (2 of 6) | beechtree (3 of 6) | beechtree (4 of 6) | beechtree (5 of 6) | beechtree (6 of 6)": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "the line for N was missing",
+            "wrong headings and lists"
+        ]
+    }
+}

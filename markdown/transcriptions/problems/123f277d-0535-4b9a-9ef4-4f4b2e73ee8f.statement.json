@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "123f277d-0535-4b9a-9ef4-4f4b2e73ee8f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://ioinformatics.org/files/ioi2014problem6.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0fb550b0-964d-493e-9cee-d244a3879725",
+        "source_sha256": "37b851e9f85d782f31ccb6aee1babe9ef28bd11609a246a049ba7d89cd75e845",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "3c0e3497-53b9-5a39-9da5-7e92f8f6ef50",
+        "locator": null
+    },
+    "pdf_sha256": "37b851e9f85d782f31ccb6aee1babe9ef28bd11609a246a049ba7d89cd75e845",
+    "markdown_sha256": "6e4d30c52563d49de81b9760ea7a8fd3b225ec52cb32469369727f485cf71940",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: Thereare[n]citiesin (formula that the PDF prints as a small picture; read in the page image); only on the page: yfrom0to[n−1]Forcityi (formula that the PDF prints as a small picture; read in the page image); only on the page: 1Forcity[iwhere0<i<n−1]theadjac (formula that the PDF prints as a small picture; read in the page image); only on the page: itiesare[i−1andi+1]Theonlyc (formula that the PDF prints as a small picture; read in the page image); only on the page: nttocity[n−1iscityn−2]Eachcity (formula that the PDF prints as a small picture; read in the page image); only on the page: oflength[n]attracti (formula that the PDF prints as a small picture; read in the page image); only on the page: nsincity[ifor0≤i≤n−1]Thefunct (formula that the PDF prints as a small picture; read in the page image); only on the page: subtasks[0≤d≤2n+⌊n/2⌋]andthenu (formula that the PDF prints as a small picture; read in the page image); only on the page: skpoints[n]maximumn (formula that the PDF prints as a small picture; read in the page image); only on the page: ngcity17[2≤n≤20]10000000 (formula that the PDF prints as a small picture; read in the page image); only on the page: aints223[2≤n≤100000]100city0 (formula that the PDF prints as a small picture; read in the page image); only on the page: city0317[2≤n≤3000]10000000 (formula that the PDF prints as a small picture; read in the page image); only on the page: aints453[2≤n≤100000]10000000 (formula that the PDF prints as a small picture; read in the page image); pictures that are not figures on page 1: 1, at 57,57 (formulas printed as small pictures, written as formulas; and the logo); only in the PDF: [InternationalOlympiadinInformatics201413−20thJuly2014TaipeiTaiwan]holidayD (contest header); only in the PDF: nholiday[Day−2tasksLanguageenISC]HolidayJ (contest header); only in the PDF: oForcity[where]theadjac (words between formulas that the PDF prints as small pictures; the page has the words with the formulas); only in the PDF: itiesare[and]Theonlyc (words between formulas that the PDF prints as small pictures; the page has the words with the formulas); only in the PDF: nttocity[iscity]Eachcity (words between formulas that the PDF prints as small pictures; the page has the words with the formulas); only in the PDF: nsincity[for]Thefunct (words between formulas that the PDF prints as small pictures; the page has the words with the formulas).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: Thereare[n]citiesin": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: yfrom0to[n−1]Forcityi": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: 1Forcity[iwhere0<i<n−1]theadjac": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: itiesare[i−1andi+1]Theonlyc": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: nttocity[n−1iscityn−2]Eachcity": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: oflength[n]attracti": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: nsincity[ifor0≤i≤n−1]Thefunct": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: subtasks[0≤d≤2n+⌊n/2⌋]andthenu": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: skpoints[n]maximumn": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: ngcity17[2≤n≤20]10000000": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: aints223[2≤n≤100000]100city0": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: city0317[2≤n≤3000]10000000": "formula that the PDF prints as a small picture; read in the page image",
+            "only on the page: aints453[2≤n≤100000]10000000": "formula that the PDF prints as a small picture; read in the page image",
+            "pictures that are not figures on page 1: 1, at 57,57": "formulas printed as small pictures, written as formulas; and the logo",
+            "only in the PDF: [InternationalOlympiadinInformatics201413−20thJuly2014TaipeiTaiwan]holidayD": "contest header",
+            "only in the PDF: nholiday[Day−2tasksLanguageenISC]HolidayJ": "contest header",
+            "only in the PDF: oForcity[where]theadjac": "words between formulas that the PDF prints as small pictures; the page has the words with the formulas",
+            "only in the PDF: itiesare[and]Theonlyc": "words between formulas that the PDF prints as small pictures; the page has the words with the formulas",
+            "only in the PDF: nttocity[iscity]Eachcity": "words between formulas that the PDF prints as small pictures; the page has the words with the formulas",
+            "only in the PDF: nsincity[for]Thefunct": "words between formulas that the PDF prints as small pictures; the page has the words with the formulas"
+        },
+        "corrected_in_second_reading": [
+            "formulas printed as small pictures were missing from the sentences"
+        ]
+    }
+}

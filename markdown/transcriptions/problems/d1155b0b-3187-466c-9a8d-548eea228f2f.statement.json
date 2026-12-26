@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "problem_id": "d1155b0b-3187-466c-9a8d-548eea228f2f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://static.oj.uz/problem/b06dd76c90095323fbf504676c9d7/statement/04be6248eec23efd7df942cc62836a9154248b377a7171ce95950673c4f9c77a/statement_en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": null,
+        "source_sha256": "72e2e3e16da95e35e3084366f7b7117609f378c17e18213174a87a354a7f0572",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d8821890-5002-5224-a053-d8f7989290c6",
+        "locator": {
+            "viewer": "https://oj.uz/problem/view/APIO22_perm",
+            "anchor": "statement",
+            "frame_sha256": "45161528d8c4fa59e2fcfdcb65cfec838ff733107a8f3cc619f6f7a55d980fe1"
+        },
+        "judge_url": "https://oj.uz/problem/view/APIO22_perm",
+        "source_page_sha256": "a8719379ded23adbf9a3d0e4beb7264871b3cdfd0ce9867969044c95ff4f2b9a"
+    },
+    "pdf_sha256": "72e2e3e16da95e35e3084366f7b7117609f378c17e18213174a87a354a7f0572",
+    "markdown_sha256": "5155df26878c2d1372a45c83a4faf275043533f95f7481907e119702cb850aee",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: perm | APIO 2022 Tasks | English (ISC) | perm (1 of 3) | perm (2 of 3) | perm (3 of 3) (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: perm | APIO 2022 Tasks | English (ISC) | perm (1 of 3) | perm (2 of 3) | perm (3 of 3)": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "wrong headings and lists"
+        ]
+    }
+}

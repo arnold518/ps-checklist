@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "74ca3e45-7ead-4eca-9c5d-00e719af6572",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1823&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bb58d2b8-8634-4a20-a92e-5d2e5131b3c1",
+        "source_sha256": "d421756d5d758589e3d4d7c695a350a7bbd559dcbd9fd37102710f3de9e851d4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c5e83c97-d27c-5b6c-b898-0e6483e3bc7a",
+        "locator": null
+    },
+    "pdf_sha256": "d421756d5d758589e3d4d7c695a350a7bbd559dcbd9fd37102710f3de9e851d4",
+    "markdown_sha256": "36aa925d1d946ab9536f0d61773f28bbf183b70d84050e12795d90651a50a44e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 60 characters without a name; written there: rststep1[4324]Atthesec | condstep[11143241323122]Atthethi | irdstep1[11114324132312211132312211122]Givenape (braces of sets, read in the page image); margin text that is not on the page: 41th Petrozavodsk Programming Camp, Summer 2021 | Day 2: The American Contest, Tuesday, August 24, 2021 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 60 characters without a name; written there: rststep1[4324]Atthesec | condstep[11143241323122]Atthethi | irdstep1[11114324132312211132312211122]Givenape": "braces of sets, read in the page image",
+            "margin text that is not on the page: 41th Petrozavodsk Programming Camp, Summer 2021 | Day 2: The American Contest, Tuesday, August 24, 2021": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "underlined term was plain"
+        ]
+    }
+}

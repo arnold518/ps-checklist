@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "problem_id": "90691c1f-d801-4ff0-a163-149541391cc6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15830&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "08c3c0af-d86d-45fd-a8d5-5da5809472e1",
+        "source_sha256": "1ce4001b39a51c6547b9c1d9f38e7b8d8c2ee0233e6a7332d2d6c5909545e34c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a892ba16-1091-596f-a34d-ce1f33fa5d0e",
+        "locator": null
+    },
+    "pdf_sha256": "1ce4001b39a51c6547b9c1d9f38e7b8d8c2ee0233e6a7332d2d6c5909545e34c",
+    "markdown_sha256": "513ff689b1b35458cf0714df3d06f4c89824c52853661088899498c4268b1546",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 1, at 57,34 (logo or page background, not part of the statement); pictures that are not figures on page 2: 1, at 57,34 (logo or page background, not part of the statement).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 57,34": "logo or page background, not part of the statement",
+            "pictures that are not figures on page 2: 1, at 57,34": "logo or page background, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "list lines run together",
+            "samples out of place"
+        ]
+    }
+}

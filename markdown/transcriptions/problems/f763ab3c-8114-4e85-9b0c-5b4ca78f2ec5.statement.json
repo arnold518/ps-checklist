@@ -1,0 +1,64 @@
+{
+    "schema_version": 1,
+    "problem_id": "f763ab3c-8114-4e85-9b0c-5b4ca78f2ec5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5158&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a2f4bfa9-8a05-4c94-ac63-e3f845de0d29",
+        "source_sha256": "eff4c4da4a2ec0df7427a7ae1e97253d23b4fdc99d7b5b7474f882b43c7e77dc",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f231aceb-44d9-533e-a1f2-6afcd5127395",
+        "locator": null
+    },
+    "pdf_sha256": "eff4c4da4a2ec0df7427a7ae1e97253d23b4fdc99d7b5b7474f882b43c7e77dc",
+    "markdown_sha256": "07381d09eda319d87df31bcb92035dcf5e1e9e1a1d7c6f3e1076592f86f224f6",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/da60798a29d27481b530bfecbb126a5c4d57e82bc43ae3a29f32fa8a3e501367.png",
+            "sha256": "da60798a29d27481b530bfecbb126a5c4d57e82bc43ae3a29f32fa8a3e501367",
+            "source_url": "https://qoj.ac/download.php?id=5158&type=statement",
+            "source_sha256": "eff4c4da4a2ec0df7427a7ae1e97253d23b4fdc99d7b5b7474f882b43c7e77dc",
+            "locator": {
+                "page": 1,
+                "box": [
+                    362.9,
+                    119.2,
+                    517.3,
+                    260.1
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A Fizz Buzz program written in the hexagonal language Hexagony"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem I: Interview Question 1 | 2 Problem I: Interview Question (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem I: Interview Question 1 | 2 Problem I: Interview Question": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "time limit out of place",
+            "sequences of Figure I.1 run together",
+            "Sample 1 merged side by side",
+            "an empty figure"
+        ]
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "9c7fafd5-1ac2-475c-98fb-a48666b06fae",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1102&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8b182261-cabf-485d-b8a2-5c492d0baba5",
+        "source_sha256": "aca6f300e44e9e942f3e60f5f35bc4d4a9bd47d5f6bc30ab8e41c5df2fb131b4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "bdd997b0-4cfe-5287-bb10-0d6f9278b4f8",
+        "locator": null
+    },
+    "pdf_sha256": "aca6f300e44e9e942f3e60f5f35bc4d4a9bd47d5f6bc30ab8e41c5df2fb131b4",
+    "markdown_sha256": "99e5c06150490b09bdef71467874a118a867f4f93bb544c049e189604c066609",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Asia-Pacific Informatics Olympiad 2012 | Saturday, May 12th, 2012 | Guard | Guard– 1 / 2 | Guard– 2 / 2 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Asia-Pacific Informatics Olympiad 2012 | Saturday, May 12th, 2012 | Guard | Guard– 1 / 2 | Guard– 2 / 2": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "three constraints and two grading lines run together",
+            "title had the wrong heading level"
+        ]
+    }
+}

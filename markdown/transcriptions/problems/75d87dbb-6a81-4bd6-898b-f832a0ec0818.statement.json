@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "75d87dbb-6a81-4bd6-898b-f832a0ec0818",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=9810&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "ef421ca9-8e01-47a4-ab06-25daf83a276b",
+        "source_sha256": "e529770bfd00e8baa01607609becfb2f29290ee780f159e4690e6e4534feaaa4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "4847ca15-bbf1-5b46-8957-2d8073a65b36",
+        "locator": null
+    },
+    "pdf_sha256": "e529770bfd00e8baa01607609becfb2f29290ee780f159e4690e6e4534feaaa4",
+    "markdown_sha256": "5f947af870d8d71d5d1d6fef227868566f3debc8b87a4d51fc9d74dbec0595d8",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/487fba9030d99f3279da8a9b768b5ee4699b14ce31b0074bb937fa9df85e6c6b.png",
+            "sha256": "487fba9030d99f3279da8a9b768b5ee4699b14ce31b0074bb937fa9df85e6c6b",
+            "source_url": "https://qoj.ac/download.php?id=9810&type=statement",
+            "source_sha256": "e529770bfd00e8baa01607609becfb2f29290ee780f159e4690e6e4534feaaa4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    167.9,
+                    386.7,
+                    422.1,
+                    544.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Figure 1"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude.",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {},
+        "corrected_in_second_reading": [
+            "a pair was half formula, half text"
+        ]
+    }
+}

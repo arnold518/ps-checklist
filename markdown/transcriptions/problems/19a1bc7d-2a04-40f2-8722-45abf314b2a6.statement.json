@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "19a1bc7d-2a04-40f2-8722-45abf314b2a6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=9986&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9847f492-5906-4dc4-b325-ce41b9eeae5f",
+        "source_sha256": "cac6545e752c2151276e5a900f965e4d366bf228d44718cb91821b4926d9ebc3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "609c178e-1f91-5559-a7d0-fc4f125c449b",
+        "locator": null
+    },
+    "pdf_sha256": "cac6545e752c2151276e5a900f965e4d366bf228d44718cb91821b4926d9ebc3",
+    "markdown_sha256": "8c5f5fb0965baa52989f74ed4fad4091abf0df9ce574c1cca734c2cab853135e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: lculateΣ[i=lrai]InputThe instead of esumofth[r]enumbero | lculateΣ[aii=l]InputThe (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: lculateΣ[i=lrai]InputThe instead of esumofth[r]enumbero | lculateΣ[aii=l]InputThe": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image"
+        },
+        "corrected_in_second_reading": []
+    }
+}

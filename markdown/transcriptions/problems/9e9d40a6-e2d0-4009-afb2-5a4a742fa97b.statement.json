@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "9e9d40a6-e2d0-4009-afb2-5a4a742fa97b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=184&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0f4a76bd-6559-4ec7-8a87-b1ca8b2175a6",
+        "source_sha256": "4e62a1f033c2f0a1f78cdf2ddd5fdcfc13f852a306cc22c291eb1d42dc9edc0b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "dbfca966-04ef-5136-9923-21065dfa7f4a",
+        "locator": null
+    },
+    "pdf_sha256": "4e62a1f033c2f0a1f78cdf2ddd5fdcfc13f852a306cc22c291eb1d42dc9edc0b",
+    "markdown_sha256": "266f38ed41e749c5f5dcb90f499d35266365853e8a4d14d7fdcb82a42278e576",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: arex=t+⌊[tB]⌋modAand | nScoring[LetS=Σi=1n]ri−li+1a | +1andL=m[axi=1n]ri−li+1S instead of arex=t+⌊[Bt]⌋modAand | nScoring[nLetS=Σ]ri−li+1a | +1andL=m[i=na1x]ri−li+1i | xri−li+1[i]=1Subtas (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image); margin text that is not on the page: APIO 2019 | Russia, Innopolis, May, 18-19, 2019 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: arex=t+⌊[tB]⌋modAand | nScoring[LetS=Σi=1n]ri−li+1a | +1andL=m[axi=1n]ri−li+1S instead of arex=t+⌊[Bt]⌋modAand | nScoring[nLetS=Σ]ri−li+1a | +1andL=m[i=na1x]ri−li+1i | xri−li+1[i]=1Subtas": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image",
+            "margin text that is not on the page: APIO 2019 | Russia, Innopolis, May, 18-19, 2019": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}

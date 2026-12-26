@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "2dd08b06-b20d-417e-be38-c7e1e3352e0d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15742&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "63c42258-640a-40a3-af64-01ec54b56678",
+        "source_sha256": "9b7281bee571cea3af08c7dca6bab38a61e6b5f8907bf5cab692fa9ec75cd716",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "3ffea463-4f83-5e34-a122-f81ed84e2361",
+        "locator": null
+    },
+    "pdf_sha256": "9b7281bee571cea3af08c7dca6bab38a61e6b5f8907bf5cab692fa9ec75cd716",
+    "markdown_sha256": "674423dc93d34f345118512ce5eb40a26a29f29c94dbd2a0134f8de8dabbaed2",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 6 characters without a name; written there: nothing (bullets of lists; read in the page image); margin text that is not on the page: Southeastern European Regional Programming Contest (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 6 characters without a name; written there: nothing": "bullets of lists; read in the page image",
+            "margin text that is not on the page: Southeastern European Regional Programming Contest": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "cd4f286b-c83a-401b-858a-5901d90e4988",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15757&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8a5ec828-d5d3-4268-8222-aaf72ef754da",
+        "source_sha256": "973c09386ba6a55ff301e81754a305c0e55e807c99bf0cec131544da397143b3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c85ad52e-53b9-5654-8127-db127dff413c",
+        "locator": null
+    },
+    "pdf_sha256": "973c09386ba6a55ff301e81754a305c0e55e807c99bf0cec131544da397143b3",
+    "markdown_sha256": "658c2f27678994d1bb0d114b92e5e8dcdd460687bc6a4f6dd6dbfba2d54704dc",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [acmacmBucharestRomaniaVinnitsaUkraineOctober132012]ProblemH (running header or footer of the contest booklet); margin text that is not on the page: Southeastern European Regional Programming Contest (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [acmacmBucharestRomaniaVinnitsaUkraineOctober132012]ProblemH": "running header or footer of the contest booklet",
+            "margin text that is not on the page: Southeastern European Regional Programming Contest": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "contest header and limits were written as headings"
+        ]
+    }
+}

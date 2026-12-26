@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "498f5d2f-9639-4255-87e1-7499acd4a03a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2388&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "97a61d4f-9cd1-48fd-8932-afd9fa45cf42",
+        "source_sha256": "1ac9a760dfa23dfed6de2b049555fb1cc0264030ca7cdf1b86c28f80f92ba214",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "e87e59ed-9d37-589a-bd48-0c7ae6623cd3",
+        "locator": null
+    },
+    "pdf_sha256": "1ac9a760dfa23dfed6de2b049555fb1cc0264030ca7cdf1b86c28f80f92ba214",
+    "markdown_sha256": "a7e1f2909f8486263b89c9d9592d5fabee3009b012babf431a43940b8c558a6e",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0d87f160f609c5d4f25d18c380b0e5d6e766ba5be8996632a72d2c2846f1e711.png",
+            "sha256": "0d87f160f609c5d4f25d18c380b0e5d6e766ba5be8996632a72d2c2846f1e711",
+            "source_url": "https://qoj.ac/download.php?id=2388&type=statement",
+            "source_sha256": "1ac9a760dfa23dfed6de2b049555fb1cc0264030ca7cdf1b86c28f80f92ba214",
+            "locator": {
+                "page": 1,
+                "box": [
+                    47.6,
+                    715.1,
+                    547.6,
+                    815.1
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The 4 × 4 matrix after each of the seven queries"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Southeastern European Regional Programming Contest | Bucharest, Romania – Vinnytsya, Ukraine | October 20, 2018 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Southeastern European Regional Programming Contest | Bucharest, Romania – Vinnytsya, Ukraine | October 20, 2018": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "limits were written as headings"
+        ]
+    }
+}

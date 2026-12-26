@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "93b4f3f9-9494-40e5-a317-23475eba9982",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11586&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c392e1d6-3c80-46de-a4e7-02e0ecdbd160",
+        "source_sha256": "f2f565d16ef0e7dbd1e7ce441b794fd3cd68ce5bd597607d36ca8b7c38a669b7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "6fd61c4e-441e-597f-9d62-e2b06583733e",
+        "locator": null
+    },
+    "pdf_sha256": "f2f565d16ef0e7dbd1e7ce441b794fd3cd68ce5bd597607d36ca8b7c38a669b7",
+    "markdown_sha256": "b41dad1e56913069ec639966151587cd8be0298c57b8245fe4505f209cd5e531",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 65 characters without a name; written there: [BitsG]enerator | enerator[GEN]Availabl | ebetween[0andm−1]ischosen | variable[z]torepres | inglebit[z=⌊z·a+c/k⌋modmifz<⌊m/2]⌋thenret | enreturn[0]elseretu | sereturn[1]Thenumbe | numbersa[ck]aresomec | ceofbits[b1b2…bn]Nowheisw | ntegersa[ckmandn0≤ac<m1≤k<m2≤m≤10000001≤n≤100000]Thesecon | 0and1the[i]thdigito | tsthebit[bi]OutputYo | ebetween[0andm−1]whichcou (signs of formulas, read in the page image); margin text that is not on the page: �Bits�G�en�er�at�or | GEN (running header or footer of the contest booklet); pictures that are not figures on page 1: 67, at 155,183 after \"therangebetween\"; at 182,185 after \"rangebetweenand\"; at 203,183 after \"angebetweenand−\"; at 134,197 after \"willusevariable\" (signs of formulas printed as small pictures, written as formulas).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 65 characters without a name; written there: [BitsG]enerator | enerator[GEN]Availabl | ebetween[0andm−1]ischosen | variable[z]torepres | inglebit[z=⌊z·a+c/k⌋modmifz<⌊m/2]⌋thenret | enreturn[0]elseretu | sereturn[1]Thenumbe | numbersa[ck]aresomec | ceofbits[b1b2…bn]Nowheisw | ntegersa[ckmandn0≤ac<m1≤k<m2≤m≤10000001≤n≤100000]Thesecon | 0and1the[i]thdigito | tsthebit[bi]OutputYo | ebetween[0andm−1]whichcou": "signs of formulas, read in the page image",
+            "margin text that is not on the page: �Bits�G�en�er�at�or | GEN": "running header or footer of the contest booklet",
+            "pictures that are not figures on page 1: 67, at 155,183 after \"therangebetween\"; at 182,185 after \"rangebetweenand\"; at 203,183 after \"angebetweenand−\"; at 134,197 after \"willusevariable\"": "signs of formulas printed as small pictures, written as formulas"
+        },
+        "corrected_in_second_reading": []
+    }
+}

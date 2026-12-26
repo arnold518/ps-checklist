@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "problem_id": "71a5f809-7a18-4740-9f21-ec8bcbecdc41",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100109/attachments/download/1283/20122013-acmicpc-neerc-southern-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e1327c2f-80ea-44c5-8a90-e373f1ddb5ab",
+        "source_sha256": "0897d0e24e9a8cc73849487ce739df1712e5c66e62800c35958288d3b4230633",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "bd0ef475-815f-587b-a2f8-4b0bba41083f",
+        "locator": {
+            "pages": [
+                9,
+                9
+            ],
+            "heading": "Dumbbells"
+        }
+    },
+    "pdf_sha256": "ed94d46b16c065c8139a0f6bc620dc4e9a1adf38d5b02548092ec268baec2c2d",
+    "markdown_sha256": "d43f626da2019df21cce7c468c77f57753113465715e6b1e6360b116ad7eeb5d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. The PDF cannot name the ligature \"fi\" and the dash; they were read from the picture. Differences explained: the PDF has 6 characters without a name; written there: mHehasto[fi]ndthemax | InputThe[fi]rstlineo | oteInthe[fi]rstsampl | llowsthe[fi]rstsetco | tainsthe[fi]fthandth (the letter pair \"fi\", read in the page image); margin text that is not on the page: ACM ICPC 2012-2013, NEERC, Southern Subregional Contest | Russia, Saratov, October, 19, 2012 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 6 characters without a name; written there: mHehasto[fi]ndthemax | InputThe[fi]rstlineo | oteInthe[fi]rstsampl | llowsthe[fi]rstsetco | tainsthe[fi]fthandth": "the letter pair \"fi\", read in the page image",
+            "margin text that is not on the page: ACM ICPC 2012-2013, NEERC, Southern Subregional Contest | Russia, Saratov, October, 19, 2012": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "schema_version": 1,
+    "problem_id": "5c9ab4d6-b3b9-43d7-888b-9ad717f044bb",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100867/attachments/download/3998/20042005-acmicpc-neerc-moscow-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "aa858edf-b774-4be7-aa28-4b2dd3b9d8ad",
+        "source_sha256": "4553e6501cdb75c6c29d5f70696215f40cf60455365f469b5cd4d2524299d161",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a9d0fe6e-e9a5-5384-8c88-0cc385d0ca5f",
+        "locator": {
+            "regions": [
+                {
+                    "page": 3,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        612.0,
+                        44.75181198120117
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "column": 1,
+                    "box": [
+                        0.0,
+                        329.4251403808594,
+                        297.33447265625,
+                        790.4116821289062
+                    ]
+                },
+                {
+                    "page": 3,
+                    "column": 2,
+                    "box": [
+                        297.33447265625,
+                        44.75181198120117,
+                        612.0,
+                        386.4010925292969
+                    ]
+                },
+                {
+                    "page": 3,
+                    "column": 3,
+                    "box": [
+                        0,
+                        790.4116821289062,
+                        612.0,
+                        792.0
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem E. Expression",
+            "edition": "IFMO Training 12, Moscow Subregion, Modified, October 27, 2004",
+            "publication_url": "https://codeforces.com/gym/100867/attachments"
+        }
+    },
+    "pdf_sha256": "fd1de15facdcb6b7a2129f9a7d871234254d2d56b24b415034c8af13c051a8f5",
+    "markdown_sha256": "b58417196c2eaf901b9b5e23b566c1d9cf801d4ecd751d918daffe6b65e97f68",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [IFMOTraining12ACMICPC2004−2005NEERCMoscowSubregionModifiedOctober272004]ProblemE (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [IFMOTraining12ACMICPC2004−2005NEERCMoscowSubregionModifiedOctober272004]ProblemE": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "Sample 2 was missing"
+        ]
+    }
+}

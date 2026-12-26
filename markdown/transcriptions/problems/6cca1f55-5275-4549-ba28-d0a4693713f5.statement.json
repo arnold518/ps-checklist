@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "6cca1f55-5275-4549-ba28-d0a4693713f5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13033&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2ac678a8-44c2-4374-90ff-885fc8cc8ada",
+        "source_sha256": "dda7789b54280db2c3f40f32528cebd7d2d08e8bc10d3e56fee9cbc93d59442a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "92fcdd79-278b-5f2f-8530-f563761c0b0b",
+        "locator": null
+    },
+    "pdf_sha256": "dda7789b54280db2c3f40f32528cebd7d2d08e8bc10d3e56fee9cbc93d59442a",
+    "markdown_sha256": "f9b1da6beae5c2c4bd6bf7acc7998a3e0da1355d9a83d7d6a159e838599499bb",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: 1080+888[2x10]7+320283 | 4042/2+8[1020605]x1010+22 | 44+48110[9]1/1+9010 | putdata2[6]4theinpu instead of 1080+888[x]7+320283 | 4042/2+8[2060]x1010+22 | putdata2[105]acorrect | resultis[910]Explanat | twiththe[26]inputdat (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image); margin text that is not on the page: Honorary patronage (running header or footer of the contest booklet); pictures that are not figures on page 1: 2, at 497,55; at 121,772 (logo or page background, not part of the statement); pictures that are not figures on page 2: 1, at 121,772 (logo or page background, not part of the statement); pictures that are not figures on page 3: 2, at 497,55; at 121,772 (logo or page background, not part of the statement).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: 1080+888[2x10]7+320283 | 4042/2+8[1020605]x1010+22 | 44+48110[9]1/1+9010 | putdata2[6]4theinpu instead of 1080+888[x]7+320283 | 4042/2+8[2060]x1010+22 | putdata2[105]acorrect | resultis[910]Explanat | twiththe[26]inputdat": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image",
+            "margin text that is not on the page: Honorary patronage": "running header or footer of the contest booklet",
+            "pictures that are not figures on page 1: 2, at 497,55; at 121,772": "logo or page background, not part of the statement",
+            "pictures that are not figures on page 2: 1, at 121,772": "logo or page background, not part of the statement",
+            "pictures that are not figures on page 3: 2, at 497,55; at 121,772": "logo or page background, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

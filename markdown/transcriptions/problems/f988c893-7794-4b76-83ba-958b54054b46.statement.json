@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "f988c893-7794-4b76-83ba-958b54054b46",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3313&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "73b3b7d0-69fd-43d9-8bf1-b852d6e819ca",
+        "source_sha256": "d567ff3fac2bcf2f0fc856e3bcc1c287178b45c9e0ec4c61e8c7a71bce9ed899",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "58d07867-da71-5496-9be5-9148fc85ef65",
+        "locator": null
+    },
+    "pdf_sha256": "d567ff3fac2bcf2f0fc856e3bcc1c287178b45c9e0ec4c61e8c7a71bce9ed899",
+    "markdown_sha256": "62026b5158a5264410d1e488e6adb3dc86cc2dc12ab0106b1c58210b11fa45f9",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bf16bda77f3365031ae788a141076c0dc5cf83a6d8e8b1ccdeb728e4fa0a3aa1.png",
+            "sha256": "bf16bda77f3365031ae788a141076c0dc5cf83a6d8e8b1ccdeb728e4fa0a3aa1",
+            "source_url": "https://qoj.ac/download.php?id=3313&type=statement",
+            "source_sha256": "d567ff3fac2bcf2f0fc856e3bcc1c287178b45c9e0ec4c61e8c7a71bce9ed899",
+            "locator": {
+                "page": 2,
+                "box": [
+                    76,
+                    102,
+                    520,
+                    272
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Seat plans of a five-row car, showing the passengers initially, after step 1 and after step 2"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC — International Collegiate Programming Contest | Asia Regional Contest, Yokohama, 2018–12–09 (running header or footer of the contest booklet); text inside a figure on page 2: Initial After Step 1 After Step 2 (labels that belong to the drawing).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC — International Collegiate Programming Contest | Asia Regional Contest, Yokohama, 2018–12–09": "running header or footer of the contest booklet",
+            "text inside a figure on page 2: Initial After Step 1 After Step 2": "labels that belong to the drawing"
+        },
+        "corrected_in_second_reading": []
+    }
+}

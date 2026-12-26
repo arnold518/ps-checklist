@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "6d860fd7-4d59-406d-9fe2-cebd4f486fe0",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=19714&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6f48bb2b-17ff-4fff-877f-49436d82402d",
+        "source_sha256": "cc7b5ba68e140726159f9fbfe1538676bf0d25d23e4113da982a6adfabe7eb49",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b8612cf8-8312-5bb8-a51e-67afaf14ece2",
+        "locator": null
+    },
+    "pdf_sha256": "cc7b5ba68e140726159f9fbfe1538676bf0d25d23e4113da982a6adfabe7eb49",
+    "markdown_sha256": "078e4bf3c37ca961fc9280c895489f5fcce36d6e38d6235602742198f8922ea7",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/82434c78956582a1cab7d753928cda04c7fea02c8c9a52ddc8bf2b2815ea18fa.png",
+            "sha256": "82434c78956582a1cab7d753928cda04c7fea02c8c9a52ddc8bf2b2815ea18fa",
+            "source_url": "https://qoj.ac/download.php?id=19714&type=statement",
+            "source_sha256": "cc7b5ba68e140726159f9fbfe1538676bf0d25d23e4113da982a6adfabe7eb49",
+            "locator": {
+                "page": 1,
+                "box": [
+                    104,
+                    396,
+                    498,
+                    512
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three floors divided into rectangular tiles, labelled Figure 1, Figure 2 and Figure 3"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 2 characters without a name; written there: oftiles1[≤t≤]100Thefo (signs of formulas, read in the page image); margin text that is not on the page: ProblemsetACMICPCNWERC2002 – D Floors (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 2 characters without a name; written there: oftiles1[≤t≤]100Thefo": "signs of formulas, read in the page image",
+            "margin text that is not on the page: ProblemsetACMICPCNWERC2002 – D Floors": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}

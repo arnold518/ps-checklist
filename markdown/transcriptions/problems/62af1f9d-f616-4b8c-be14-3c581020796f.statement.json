@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "62af1f9d-f616-4b8c-be14-3c581020796f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/camp/2018/2018-sp-tasks/day1/tents-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0bd9679f-f392-4a87-9082-440847ea91b2",
+        "source_sha256": "78526cf3fed474ca15a67a1b2dd734787e51e606c8dd6c5bcb1b8ed0c9423692",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "3044b6a5-de0c-5d66-acb5-4e50b0f01179",
+        "locator": null
+    },
+    "pdf_sha256": "78526cf3fed474ca15a67a1b2dd734787e51e606c8dd6c5bcb1b8ed0c9423692",
+    "markdown_sha256": "4f4d0c03d66b764cfac2cb84f1d9af1228bd50c958ca4c9a9bc1acce3eb3b12b",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d85d213239db0f1e19edf956e4fa1ea395b40a14674f605a0516f16a110a2151.png",
+            "sha256": "d85d213239db0f1e19edf956e4fa1ea395b40a14674f605a0516f16a110a2151",
+            "source_url": "https://www2.ioi-jp.org/camp/2018/2018-sp-tasks/day1/tents-en.pdf",
+            "source_sha256": "78526cf3fed474ca15a67a1b2dd734787e51e606c8dd6c5bcb1b8ed0c9423692",
+            "locator": {
+                "page": 2,
+                "box": [
+                    69,
+                    586,
+                    248,
+                    656
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The nine ways for one row and two columns: one tent facing east, west, south or north on the left, the same on the right, and the pair E W"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 17th Japanese Olympiad in Informatics (JOI 2017/2018) | Spring Training Camp/Qualifying Trial | March 19–25, 2018 (Komaba/Yoyogi, Tokyo) | Contest Day 1 – Tents | Tents– 1 / 2 | Tents– 2 / 2 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 17th Japanese Olympiad in Informatics (JOI 2017/2018) | Spring Training Camp/Qualifying Trial | March 19–25, 2018 (Komaba/Yoyogi, Tokyo) | Contest Day 1 – Tents | Tents– 1 / 2 | Tents– 2 / 2": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "the ninth drawing was written as samples",
+            "mixed italics",
+            "title had the wrong heading level"
+        ]
+    }
+}

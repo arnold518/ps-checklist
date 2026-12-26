@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "35c83a90-3370-468b-9165-d5a5710736e6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=16055&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e9f58b93-5fbd-4a72-a2ba-4e42b1b0a465",
+        "source_sha256": "b5698fb0f6e3ab96d71e745e0ca469d30782f452778cd2a46da0a1ec4280f229",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d0ad5903-5076-57a1-9291-1746e4a34993",
+        "locator": null
+    },
+    "pdf_sha256": "b5698fb0f6e3ab96d71e745e0ca469d30782f452778cd2a46da0a1ec4280f229",
+    "markdown_sha256": "b1c69ca2c2e833a88e91ad4e7234fd0d62871700fdece699cd2f6a65196b4455",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem A: Fair Division 1 (running header or footer of the contest booklet); the same characters in another order: utionsto[1n]thofthet instead of utionsto[n1]thofthet (same characters; a fraction is stored in another order in the PDF; read in the page image).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem A: Fair Division 1": "running header or footer of the contest booklet",
+            "the same characters in another order: utionsto[1n]thofthet instead of utionsto[n1]thofthet": "same characters; a fraction is stored in another order in the PDF; read in the page image"
+        },
+        "corrected_in_second_reading": [
+            "broken formula 1/n",
+            "title had the wrong heading level"
+        ]
+    }
+}

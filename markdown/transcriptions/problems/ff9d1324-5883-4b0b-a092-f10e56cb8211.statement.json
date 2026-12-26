@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "problem_id": "ff9d1324-5883-4b0b-a092-f10e56cb8211",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=144&r=0&type=attachments",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "5c250cc6-2e03-41c6-a506-e62567fb2054",
+        "source_sha256": "dc93bec14236e8b74157335a336fce2d7cd9a7c148d47a9fce79ec791b94d60e",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "f11d2471-f756-5b06-9281-2ffcd14f3846",
+        "locator": {
+            "pages": [
+                7,
+                7
+            ],
+            "heading": "It’s a Mod, Mod, Mod, Mod World"
+        }
+    },
+    "pdf_sha256": "29f2273b620f0ab804222995d7b12bb70b4b331a5171031d9c0ceae0ccff76c7",
+    "markdown_sha256": "09b901ced83d31b47b91566955ed91cc122abe253af34c604401d35f3b255520",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: ndnFindΣ[i=1n]p·imodqT instead of ModWorld[n]Youaregi | hatisthe[i=1]firstnmu (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image); margin text that is not on the page: NAIPC 2019 Problem D: It’s a Mod, Mod, Mod, Mod World 7 (running header or footer of the contest booklet); pictures that are not figures on page 1: 1, at 72,17 (logo or page background, not part of the statement).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: ndnFindΣ[i=1n]p·imodqT instead of ModWorld[n]Youaregi | hatisthe[i=1]firstnmu": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image",
+            "margin text that is not on the page: NAIPC 2019 Problem D: It’s a Mod, Mod, Mod, Mod World 7": "running header or footer of the contest booklet",
+            "pictures that are not figures on page 1: 1, at 72,17": "logo or page background, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "limits of the sum were out of place in the sentence"
+        ]
+    }
+}

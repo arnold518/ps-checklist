@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "problem_id": "0c776fba-34c3-4cb1-8438-c06498337e9b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4227&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b20562dd-8646-4e18-8377-34a33e9ede04",
+        "source_sha256": "05e5fd9704efa1852e9e36cc001c6cfece80acb5b745add172e1205d874e8e03",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "2fa7e52d-b3e6-53f1-895c-6b689d7f90e4",
+        "locator": null
+    },
+    "pdf_sha256": "05e5fd9704efa1852e9e36cc001c6cfece80acb5b745add172e1205d874e8e03",
+    "markdown_sha256": "f5ec34f11a168ba5e3ec538b4d583e96c167172ec9e1e232ada566ac151b10bd",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: 2022 ICPC North America Championship Problem C: Cram 5 | 2022 ICPC North America Championship Problem C: Cram 6 (running header or footer of the contest booklet); pictures that are not figures on page 1: 1, at 72,17 (logo or page background, not part of the statement); pictures that are not figures on page 2: 1, at 72,17 (logo or page background, not part of the statement).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: 2022 ICPC North America Championship Problem C: Cram 5 | 2022 ICPC North America Championship Problem C: Cram 6": "running header or footer of the contest booklet",
+            "pictures that are not figures on page 1: 1, at 72,17": "logo or page background, not part of the statement",
+            "pictures that are not figures on page 2: 1, at 72,17": "logo or page background, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "Sample 2 was missing"
+        ]
+    }
+}

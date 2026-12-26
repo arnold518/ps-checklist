@@ -1,0 +1,81 @@
+{
+    "schema_version": 1,
+    "problem_id": "a051d713-245d-4adc-9558-2fb8dbfbbd40",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3414&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d126b150-6e28-4c63-bda8-f3f6ddc29a13",
+        "source_sha256": "83458bb23f980b59fc1a4f01e39741a4040130ac915b9e190459cde22715e3c6",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "01030592-a578-556c-91d5-c2c2ad96350b",
+        "locator": null
+    },
+    "pdf_sha256": "83458bb23f980b59fc1a4f01e39741a4040130ac915b9e190459cde22715e3c6",
+    "markdown_sha256": "6df4928c45c7ea70e3845bc7cb3c0d1296a6c72df95bded054fffc0804b9e43f",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/52476797aaadf6398946c44e88bc0e837e4a294a726f650eef80ae3c6570d304.png",
+            "sha256": "52476797aaadf6398946c44e88bc0e837e4a294a726f650eef80ae3c6570d304",
+            "source_url": "https://qoj.ac/download.php?id=3414&type=statement",
+            "source_sha256": "83458bb23f980b59fc1a4f01e39741a4040130ac915b9e190459cde22715e3c6",
+            "locator": {
+                "page": 1,
+                "box": [
+                    173.9,
+                    270.1,
+                    429.1,
+                    312.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Six Young diagrams of one to three rows"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f99221162bd7efdbe20daf287e49ae3a7930f31cf97ea79cc7da43bd9947e127.png",
+            "sha256": "f99221162bd7efdbe20daf287e49ae3a7930f31cf97ea79cc7da43bd9947e127",
+            "source_url": "https://qoj.ac/download.php?id=3414&type=statement",
+            "source_sha256": "83458bb23f980b59fc1a4f01e39741a4040130ac915b9e190459cde22715e3c6",
+            "locator": {
+                "page": 1,
+                "box": [
+                    137,
+                    458,
+                    467,
+                    491
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The eight semi-standard Young tableaux for N = 3: rows 1 1 / 2, 1 1 / 3, 1 2 / 2, 1 2 / 3, 1 3 / 2, 1 3 / 3, 2 2 / 3 and 2 3 / 3"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem D: Diagrams & Tableaux (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem D: Diagrams & Tableaux": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": [
+            "the eight tableaux were a broken table",
+            "sample headings missing"
+        ]
+    }
+}

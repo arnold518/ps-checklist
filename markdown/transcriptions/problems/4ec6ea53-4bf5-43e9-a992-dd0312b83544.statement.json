@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "4ec6ea53-4bf5-43e9-a992-dd0312b83544",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://ioinformatics.org/files/ioi2006problem4.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c3fc79df-bb24-4be2-a349-c3d2a9c0ad11",
+        "source_sha256": "ea94d1f0a891c692d9e2813aea7f1d8165f957f458578b57f1c75e8f9acbacec",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "1793cca5-12b6-54df-82c5-25db31642bfd",
+        "locator": null
+    },
+    "pdf_sha256": "ea94d1f0a891c692d9e2813aea7f1d8165f957f458578b57f1c75e8f9acbacec",
+    "markdown_sha256": "8ed3a0b5b63c5fe4138cbc6a59cf5c1f5857893b3644df2c426eb0d60c0308df",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c9171d574375967dd8408bbbc8d8963d397178ccc58b65ec54f707c29f0cadd7.png",
+            "sha256": "c9171d574375967dd8408bbbc8d8963d397178ccc58b65ec54f707c29f0cadd7",
+            "source_url": "https://ioinformatics.org/files/ioi2006problem4.pdf",
+            "source_sha256": "ea94d1f0a891c692d9e2813aea7f1d8165f957f458578b57f1c75e8f9acbacec",
+            "locator": {
+                "page": 1,
+                "box": [
+                    383,
+                    184,
+                    540,
+                    255
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A 5 by 5 box with three deflectors; arrows mark a hole and the deflectors"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f39648f8e248fae3309782fc7bf93beb49fe0c29660c42888ea3952e4374c9c6.png",
+            "sha256": "f39648f8e248fae3309782fc7bf93beb49fe0c29660c42888ea3952e4374c9c6",
+            "source_url": "https://ioinformatics.org/files/ioi2006problem4.pdf",
+            "source_sha256": "ea94d1f0a891c692d9e2813aea7f1d8165f957f458578b57f1c75e8f9acbacec",
+            "locator": {
+                "page": 1,
+                "box": [
+                    160,
+                    294,
+                    425,
+                    386
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three states of the box, a to c: a ball enters on the left, is deflected down, and next time up"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: ouPASCAL[CC++]Throwsab | orPASCAL[C/C++]Resetsev | inthebox[PASCALC/C++]Graceful | =5PASCAL[CC++]Aballist instead of omleftto[C]rightand | position[C/C++PASCAL]Togglese | inthebox[C/C++PASCAL]Graceful | ballhit1[C]deflecto | llexited[C++]throughh (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image); margin text that is not on the page: Blackbox Official version | IOI’06 English | Day 2 – Task 3 Version 1.6 | Number of pages 1 IOI’06 Page 1 | Number of pages 2 IOI’06 Page 2 | Number of pages 3 IOI’06 Page 3 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: ouPASCAL[CC++]Throwsab | orPASCAL[C/C++]Resetsev | inthebox[PASCALC/C++]Graceful | =5PASCAL[CC++]Aballist instead of omleftto[C]rightand | position[C/C++PASCAL]Togglese | inthebox[C/C++PASCAL]Graceful | ballhit1[C]deflecto | llexited[C++]throughh": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image",
+            "margin text that is not on the page: Blackbox Official version | IOI’06 English | Day 2 – Task 3 Version 1.6 | Number of pages 1 IOI’06 Page 1 | Number of pages 2 IOI’06 Page 2 | Number of pages 3 IOI’06 Page 3": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}

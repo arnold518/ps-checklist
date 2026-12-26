@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "problem_id": "7f4ec544-88b8-4f95-87bb-13217636241b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100513/attachments/download/2774/statements.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "4daebbd3-d3a3-4873-9dea-a3f256840fb3",
+        "source_sha256": "68a7367757e8dc0170add739c68cb0db88b056fcac98d15967b969a12218fc9a",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "ced81f74-c96d-5687-b61f-aeebe1897c21",
+        "locator": {
+            "pages": [
+                9,
+                9
+            ],
+            "heading": "FacePalm Accounting"
+        }
+    },
+    "pdf_sha256": "a46e24b8ce9cd56943f8a4af79a2267c2f3982a30811364634ff139c12d19430",
+    "markdown_sha256": "fa2b369ab9b69e3557708453e12f65afa50385425d2109eacef65a899f3b4ff7",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: aluesisΣ[i=1n]ai−aiwhe instead of possible[n]Wewillas | eupdated[i=1]reportYo (same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image); margin text that is not on the page: ACM ICPC 2014-2015, NEERC, Southern Subregional Contest | Saratov, Saratov State University, October 21, 2014 (running header or footer of the contest booklet).",
+    "transcribed": {
+        "batch": "trial-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: aluesisΣ[i=1n]ai−aiwhe instead of possible[n]Wewillas | eupdated[i=1]reportYo": "same characters; a sum, fraction or table is stored in another order in the PDF; read in the page image",
+            "margin text that is not on the page: ACM ICPC 2014-2015, NEERC, Southern Subregional Contest | Saratov, Saratov State University, October 21, 2014": "running header or footer of the contest booklet"
+        },
+        "corrected_in_second_reading": []
+    }
+}
