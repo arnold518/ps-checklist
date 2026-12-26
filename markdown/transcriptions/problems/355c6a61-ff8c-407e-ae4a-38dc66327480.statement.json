@@ -1,0 +1,79 @@
+{
+    "schema_version": 1,
+    "problem_id": "355c6a61-ff8c-407e-ae4a-38dc66327480",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13109&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f35baacd-0c1a-409d-b12e-49098517e6fd",
+        "source_sha256": "cea701ee0067433877cbd6acda4ea8509243304bc66c2da55a3d1c004825ab2a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "776b95c6-a78a-5ae1-95fd-765414e5691e",
+        "locator": null
+    },
+    "pdf_sha256": "cea701ee0067433877cbd6acda4ea8509243304bc66c2da55a3d1c004825ab2a",
+    "markdown_sha256": "cd73dc011b13095379f1d1a434db075c2d7b348ce83008fd2104c4dbbee9f4b8",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/42406dd85e406a3073ba9e7e63d4fc611b769dc5c30f87c2b14d978429bfcd47.png",
+            "sha256": "42406dd85e406a3073ba9e7e63d4fc611b769dc5c30f87c2b14d978429bfcd47",
+            "source_url": "https://qoj.ac/download.php?id=13109&type=statement",
+            "source_sha256": "cea701ee0067433877cbd6acda4ea8509243304bc66c2da55a3d1c004825ab2a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    375.9,
+                    233.5,
+                    538.6,
+                    337.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A map of an island with cities as red dots, joined by blue roads."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0e75579e39dec36642f8775727ddfbea9bd37e89f75c73ba0c406243327a8862.png",
+            "sha256": "0e75579e39dec36642f8775727ddfbea9bd37e89f75c73ba0c406243327a8862",
+            "source_url": "https://qoj.ac/download.php?id=13109&type=statement",
+            "source_sha256": "cea701ee0067433877cbd6acda4ea8509243304bc66c2da55a3d1c004825ab2a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    229.2,
+                    486.0,
+                    366.75,
+                    566.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A graph with the cities 0 to 5 and the roads 0-1, 0-4, 1-2, 1-3, 1-4, 1-5, 2-5, 3-4 and 4-5."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem C: Game Map (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 55,42 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem C: Game Map": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 55,42": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

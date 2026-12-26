@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "53e88429-0e69-47b8-9c06-5b1f63d2d620",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/B_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4a436080-b698-4c45-82a0-a36a20100bd6",
+        "source_sha256": "b39ea9d6a60fd4339b7050bb7255825c164e0ab6d408f186aca70b0439df92c0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "b39ea9d6a60fd4339b7050bb7255825c164e0ab6d408f186aca70b0439df92c0",
+    "markdown_sha256": "38c0ed7a74d957fc73b4d98d89b97263be72080b1b10304e27bc0e823996b513",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem B: Uniform Chemistry SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"niformChemistry\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem B: Uniform Chemistry SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"niformChemistry\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": []
+    }
+}

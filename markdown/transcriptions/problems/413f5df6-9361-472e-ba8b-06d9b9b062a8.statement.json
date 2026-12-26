@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "problem_id": "413f5df6-9361-472e-ba8b-06d9b9b062a8",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12715&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7ec9fad5-2b3e-4760-9c08-2fc9a229466a",
+        "source_sha256": "a38e0632b31f0690b9cc24992d1080a0e215ba15d96f8a192c9e94386be9d2c4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "66e67b8d-6ae8-50fe-a393-4fb4f6633192",
+        "locator": null
+    },
+    "pdf_sha256": "a38e0632b31f0690b9cc24992d1080a0e215ba15d96f8a192c9e94386be9d2c4",
+    "markdown_sha256": "48af8b8a6aaf3121eeed5e0895c65815c1abc234e312a9ef060d729146a39c70",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC 2017–2018, NEERC, Northern Subregional Contest | St Petersburg, November 4, 2017 (The running header or footer: contest name, problem name and page number.); raised or lowered only on the page: t2d_1 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only on the page: y2d_2 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only on the page: a2d_3 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only on the page: h2d_4 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only on the page: g2d_1 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only on the page: +2d_2 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only on the page: +2d_3 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only on the page: +2d_4 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: t2d^1 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: y2d^2 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: a2d^3 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: h2d^4 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: g2d^1 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: +2d^2 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: +2d^3 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.); raised or lowered only in the PDF: +2d^4 (The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017–2018, NEERC, Northern Subregional Contest | St Petersburg, November 4, 2017": "The running header or footer: contest name, problem name and page number.",
+            "raised or lowered only on the page: t2d_1": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only on the page: y2d_2": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only on the page: a2d_3": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only on the page: h2d_4": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only on the page: g2d_1": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only on the page: +2d_2": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only on the page: +2d_3": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only on the page: +2d_4": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: t2d^1": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: y2d^2": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: a2d^3": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: h2d^4": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: g2d^1": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: +2d^2": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: +2d^3": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture.",
+            "raised or lowered only in the PDF: +2d^4": "The index of d stands higher than the text line, because d itself is raised: 2 to the power d with the index 1, 2, 3 or 4. Compared with the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

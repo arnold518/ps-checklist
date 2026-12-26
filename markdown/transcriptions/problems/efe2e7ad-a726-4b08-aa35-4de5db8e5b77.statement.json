@@ -1,0 +1,79 @@
+{
+    "schema_version": 1,
+    "problem_id": "efe2e7ad-a726-4b08-aa35-4de5db8e5b77",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/G_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "20e9ac9b-58e6-4720-bb6a-53c4d6ccbfaa",
+        "source_sha256": "e844af9c2d3fddb46d19c7f0b0c983a13eac65a3f6364ad1090ab31e539e8b82",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "e844af9c2d3fddb46d19c7f0b0c983a13eac65a3f6364ad1090ab31e539e8b82",
+    "markdown_sha256": "c150730a9d6842557e080b955042eb987739e52cd9c241d4d63c2123c38fa354",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b6d582ba838fbd94c0c458500a5d4d63d965666548bc79b607dc57e1d645f67c.png",
+            "sha256": "b6d582ba838fbd94c0c458500a5d4d63d965666548bc79b607dc57e1d645f67c",
+            "source_url": "https://swerc.eu/2022/problemset/G_swerc2022_2023.pdf",
+            "source_sha256": "e844af9c2d3fddb46d19c7f0b0c983a13eac65a3f6364ad1090ab31e539e8b82",
+            "locator": {
+                "page": 2,
+                "box": [
+                    231,
+                    72,
+                    379,
+                    160
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A tree: vertex 1 is connected to vertices 2, 3 and 4. Small pictures show the ingredients: 1 an eggplant, 2 cheese, 3 a fish, 4 a shrimp."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b35ef33b514b5e83e6968a47dc654162f64a6fa793d825f3876eafec7b7fceca.png",
+            "sha256": "b35ef33b514b5e83e6968a47dc654162f64a6fa793d825f3876eafec7b7fceca",
+            "source_url": "https://swerc.eu/2022/problemset/G_swerc2022_2023.pdf",
+            "source_sha256": "e844af9c2d3fddb46d19c7f0b0c983a13eac65a3f6364ad1090ab31e539e8b82",
+            "locator": {
+                "page": 2,
+                "box": [
+                    190.65,
+                    346.95,
+                    418.4,
+                    374.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A path of the vertices 1, 5, 3, 4, 2. Small pictures show the ingredients: 1 an eggplant, 5 a lobster, 3 a fish, 4 a shrimp, 2 cheese."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem G: Parmigiana With Seafood SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"ianaWithSeafood\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem G: Parmigiana With Seafood SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"ianaWithSeafood\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "5a3209fd-c1c1-49b4-8cd6-455d3a56b496",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/D_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "716819d8-640d-452e-90c2-0720054787db",
+        "source_sha256": "9c5070196df8f8ee45d47021621393d020141dce061aca0157aac53cf2479c5e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "9c5070196df8f8ee45d47021621393d020141dce061aca0157aac53cf2479c5e",
+    "markdown_sha256": "c8c1dc75677ccd5eb7c127c25552a809f874c510e40e7f7744d8f2e675da664d",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2a470adc1cacc69a3f701621ef159d9fc63814ac3023b5052b2b71f8fc13ef3d.png",
+            "sha256": "2a470adc1cacc69a3f701621ef159d9fc63814ac3023b5052b2b71f8fc13ef3d",
+            "source_url": "https://swerc.eu/2022/problemset/D_swerc2022_2023.pdf",
+            "source_sha256": "9c5070196df8f8ee45d47021621393d020141dce061aca0157aac53cf2479c5e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    139.95,
+                    497.9,
+                    440.05,
+                    612.9
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four horizontal railways, numbered 1 to 4 from bottom to top, 1 m apart, between two platforms. Isona stands at the lower platform and a green arrow leads straight up to the validating machine at the upper one. A red train on railway 3 crosses the arrow; a red train on railway 1 is to the right of it."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem D: Crossing the Railways SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"singtheRailways\"; at 541,111 after \"Timelimit:4.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem D: Crossing the Railways SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"singtheRailways\"; at 541,111 after \"Timelimit:4.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": []
+    }
+}

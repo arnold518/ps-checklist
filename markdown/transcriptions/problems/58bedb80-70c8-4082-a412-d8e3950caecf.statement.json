@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "58bedb80-70c8-4082-a412-d8e3950caecf",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13114&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c3d9f91f-a306-4bc9-8f12-c9bc90984ec8",
+        "source_sha256": "31220f9945c9b5e422a616fa3b7aa33086cd1b68f9b6977f9f29d4b0e40c3e7f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "776b95c6-a78a-5ae1-95fd-765414e5691e",
+        "locator": null
+    },
+    "pdf_sha256": "31220f9945c9b5e422a616fa3b7aa33086cd1b68f9b6977f9f29d4b0e40c3e7f",
+    "markdown_sha256": "09cea1334eb161852acfa2879f56744aad507fb092e922df922d6bb245fc3122",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/669e6910f5bf332f0edb10ec537b985fa2166c9472d5315848d7949132b62263.png",
+            "sha256": "669e6910f5bf332f0edb10ec537b985fa2166c9472d5315848d7949132b62263",
+            "source_url": "https://qoj.ac/download.php?id=13114&type=statement",
+            "source_sha256": "31220f9945c9b5e422a616fa3b7aa33086cd1b68f9b6977f9f29d4b0e40c3e7f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    141.4,
+                    436.1,
+                    455.05,
+                    497.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "RPS's choices R S P P S S S R R P P R, numbered 1 to 12, and below them your machine's choices R R R R under the positions 4 to 7."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. The PDF prints the title \"Output for the Sample Input 3\" twice. The second one stands beside Sample Input 4, so the page calls it Sample Output 4. Differences explained: margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem H: Rock Paper Scissors (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 55,42 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem H: Rock Paper Scissors": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 55,42": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

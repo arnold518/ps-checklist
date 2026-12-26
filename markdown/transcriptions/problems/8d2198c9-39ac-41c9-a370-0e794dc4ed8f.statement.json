@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "8d2198c9-39ac-41c9-a370-0e794dc4ed8f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11935&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7ef72e6c-1d43-4f70-a2a5-403126e038ef",
+        "source_sha256": "928873746948c4cd2dd8bdf80b415a62cb018d1addb1f9b70e8f4d2aebba4da9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "10f5b01c-c2b6-5a34-b350-e287f7d3c8dc",
+        "locator": null
+    },
+    "pdf_sha256": "928873746948c4cd2dd8bdf80b415a62cb018d1addb1f9b70e8f4d2aebba4da9",
+    "markdown_sha256": "cda11a1e9a677d6b9ed2d24789c8ce9f3b0b19b0dcff377d6aad5d1c5148abdb",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: atticeis[1d+]1Thentho (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.); only in the PDF: atticeis[d+1]1Thentho (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.); only in the PDF: fraction[Sample] (The sample table has the title \"Sample\" and an empty head row; its two columns are written under the headings Sample Input and Sample Output.); margin text that is not on the page: The 2017 ACM-ICPC Asia Shenyang Regional Contest, Onsite (The running header or footer: contest name, problem name and page number.); raised or lowered only in the PDF: d+1_1 (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: atticeis[1d+]1Thentho": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.",
+            "only in the PDF: atticeis[d+1]1Thentho": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.",
+            "only in the PDF: fraction[Sample]": "The sample table has the title \"Sample\" and an empty head row; its two columns are written under the headings Sample Input and Sample Output.",
+            "margin text that is not on the page: The 2017 ACM-ICPC Asia Shenyang Regional Contest, Onsite": "The running header or footer: contest name, problem name and page number.",
+            "raised or lowered only in the PDF: d+1_1": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

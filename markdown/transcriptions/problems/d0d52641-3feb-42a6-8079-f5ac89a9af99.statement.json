@@ -1,0 +1,118 @@
+{
+    "schema_version": 1,
+    "problem_id": "d0d52641-3feb-42a6-8079-f5ac89a9af99",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/J_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9071f626-0570-4cd6-8e78-334d474b337c",
+        "source_sha256": "3cfc606e8bafdbdd95dd979380bda8aea0a90714d71947769979360ad9e8988a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "3cfc606e8bafdbdd95dd979380bda8aea0a90714d71947769979360ad9e8988a",
+    "markdown_sha256": "fddacfc07d6bc5c1b272fa82bdc28954beb568ffee2e814d971247d5b773890c",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/de95528a1ace431646d0cf477f15988cfe85cf564b1d62616a62e89925bcd4e6.png",
+            "sha256": "de95528a1ace431646d0cf477f15988cfe85cf564b1d62616a62e89925bcd4e6",
+            "source_url": "https://swerc.eu/2022/problemset/J_swerc2022_2023.pdf",
+            "source_sha256": "3cfc606e8bafdbdd95dd979380bda8aea0a90714d71947769979360ad9e8988a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    275.85,
+                    241.55,
+                    333.65,
+                    282.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three servers, one green, one white and one red, each connected to the other two."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/172743b3f4d10064d31c7c1058db641857c1b43b05a45684157702b2f2d0d1ef.png",
+            "sha256": "172743b3f4d10064d31c7c1058db641857c1b43b05a45684157702b2f2d0d1ef",
+            "source_url": "https://swerc.eu/2022/problemset/J_swerc2022_2023.pdf",
+            "source_sha256": "3cfc606e8bafdbdd95dd979380bda8aea0a90714d71947769979360ad9e8988a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    245.7,
+                    513.75,
+                    363.7,
+                    589.65
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Six servers: two copies, numbered 1 and 2, of the green, the white and the red server, with the wires between them. Copy 1 of the white and copy 1 of the red server are highlighted."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f3fec4877673c40c0b602a6f76dcbd3acdd2fc60d415e6948c434fb2a4fce270.png",
+            "sha256": "f3fec4877673c40c0b602a6f76dcbd3acdd2fc60d415e6948c434fb2a4fce270",
+            "source_url": "https://swerc.eu/2022/problemset/J_swerc2022_2023.pdf",
+            "source_sha256": "3cfc606e8bafdbdd95dd979380bda8aea0a90714d71947769979360ad9e8988a",
+            "locator": {
+                "page": 3,
+                "box": [
+                    231.75,
+                    118.0,
+                    349.6,
+                    194.15
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Six servers: two copies, numbered 1 and 2, of each of two green servers and one white server, with the wires between them."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f00bca067f33494c6fe68862214b462a2012b086aeb601b8048d6b92df49692d.png",
+            "sha256": "f00bca067f33494c6fe68862214b462a2012b086aeb601b8048d6b92df49692d",
+            "source_url": "https://swerc.eu/2022/problemset/J_swerc2022_2023.pdf",
+            "source_sha256": "3cfc606e8bafdbdd95dd979380bda8aea0a90714d71947769979360ad9e8988a",
+            "locator": {
+                "page": 3,
+                "box": [
+                    203.8,
+                    244.05,
+                    377.3,
+                    393.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Twelve servers, eight green and four white, numbered 1 and 2 in pairs, with the wires between them. One white and one green server, both numbered 2, are highlighted."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem J: Italian Data Centers SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"lianDataCenters\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem J: Italian Data Centers SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"lianDataCenters\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": []
+    }
+}

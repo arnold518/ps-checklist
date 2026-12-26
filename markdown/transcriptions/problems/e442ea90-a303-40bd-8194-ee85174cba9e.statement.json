@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "e442ea90-a303-40bd-8194-ee85174cba9e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11934&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9f06aae8-f85e-44b6-9923-e01aa2658fec",
+        "source_sha256": "b3c004291d1df1f3a8faab51affc341d944d94c978a001a3678759c543f1378f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "10f5b01c-c2b6-5a34-b350-e287f7d3c8dc",
+        "locator": null
+    },
+    "pdf_sha256": "b3c004291d1df1f3a8faab51affc341d944d94c978a001a3678759c543f1378f",
+    "markdown_sha256": "e0821f226a21571e0c80b662a3048125fc5cdbeb42342353c4a8f236fef1e544",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: 1∩E1…∩Ek[Sample] (The sample table has the title \"Sample\" and an empty head row; its two columns are written under the headings Sample Input and Sample Output. The formula before it was compared with the picture.); margin text that is not on the page: The 2017 ACM-ICPC Asia Shenyang Regional Contest, Onsite (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: 1∩E1…∩Ek[Sample]": "The sample table has the title \"Sample\" and an empty head row; its two columns are written under the headings Sample Input and Sample Output. The formula before it was compared with the picture.",
+            "margin text that is not on the page: The 2017 ACM-ICPC Asia Shenyang Regional Contest, Onsite": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

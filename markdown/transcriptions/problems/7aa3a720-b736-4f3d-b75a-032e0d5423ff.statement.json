@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "problem_id": "7aa3a720-b736-4f3d-b75a-032e0d5423ff",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12712&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "acacb6f3-9451-478b-ab7c-7b91056e9d36",
+        "source_sha256": "6796eab260a3375dcd7a743d5878bed9876245430cfaff058e9502fabfa66c49",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "66e67b8d-6ae8-50fe-a393-4fb4f6633192",
+        "locator": null
+    },
+    "pdf_sha256": "6796eab260a3375dcd7a743d5878bed9876245430cfaff058e9502fabfa66c49",
+    "markdown_sha256": "233a49d88e1881682d710d14d7263c3f1d783af593a3750baa56c77c09ab0c99",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dbe7947d71bb50ad92fc4e214ca55e839c7fe5c49cd4193bc835dca84fb1acfd.png",
+            "sha256": "dbe7947d71bb50ad92fc4e214ca55e839c7fe5c49cd4193bc835dca84fb1acfd",
+            "source_url": "https://qoj.ac/download.php?id=12712&type=statement",
+            "source_sha256": "6796eab260a3375dcd7a743d5878bed9876245430cfaff058e9502fabfa66c49",
+            "locator": {
+                "page": 1,
+                "box": [
+                    157.3,
+                    175.0,
+                    432.0,
+                    208.7
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The digits 0 to 9 on seven-segment displays; the lit segments are black."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC 2017–2018, NEERC, Northern Subregional Contest | St Petersburg, November 4, 2017 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017–2018, NEERC, Northern Subregional Contest | St Petersburg, November 4, 2017": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

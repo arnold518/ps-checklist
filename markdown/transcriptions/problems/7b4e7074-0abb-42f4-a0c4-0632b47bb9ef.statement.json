@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "problem_id": "7b4e7074-0abb-42f4-a0c4-0632b47bb9ef",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/102056/attachments/download/8173/20182019-acmicpc-asia-east-continent-finals-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "7b2f7927-a6ea-45b9-9634-a682f0b0d373",
+        "source_sha256": "d61281638153611e8c7bd0baf0a4bf2fdcee280c6fd55038a5dcf908a2bcdd17",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "5069e4dd-7004-5918-9e8f-38c19ddd8978",
+        "locator": {
+            "pages": [
+                32,
+                33
+            ],
+            "heading": "Problem L",
+            "context_pages": [
+                [
+                    1,
+                    2
+                ]
+            ]
+        }
+    },
+    "pdf_sha256": "8b0454652a813f05f07f16759504938bdf0c294457d46c9a0b65f9133bd4527c",
+    "markdown_sha256": "886c12c1f63c83d994ab6e6128070903b01a591a61cda9ffc5c7a6c74e71e0f7",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: ntegeris[Σj=1n]Dijwhere instead of ysOutput[Σn]Outputni | ntegeris[j=1]Dijwhere (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.); margin text that is not on the page: 2018 Asia-East Continent Final (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: ntegeris[Σj=1n]Dijwhere instead of ysOutput[Σn]Outputni | ntegeris[j=1]Dijwhere": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.",
+            "margin text that is not on the page: 2018 Asia-East Continent Final": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "29a0828c-ffee-4b63-b099-26ef9c4750b4",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/F_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7ce9f0fb-570d-4506-acdb-d8956a91ec14",
+        "source_sha256": "d8607b00e25c69c5231d3becc856b2ba72a23fa41be07a07944555fa3419f80c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "d8607b00e25c69c5231d3becc856b2ba72a23fa41be07a07944555fa3419f80c",
+    "markdown_sha256": "7be9f2aeaca0aa0257743a871aa7fc928e7d5e1ed8323c6ec5b31ef5cf033f59",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem F: Beppa and SwerChat SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"eppaandSwerChat\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem F: Beppa and SwerChat SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"eppaandSwerChat\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": []
+    }
+}

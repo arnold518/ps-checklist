@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "1c0b91da-a700-4c0b-9413-3957dccee354",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12722&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8ecba333-cc27-4e38-80de-5b1dbc88eb9e",
+        "source_sha256": "15265e0b2dae3365cf5e24b6176eaf9d04ea5dae418e3201058c30b23f0824c3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "66e67b8d-6ae8-50fe-a393-4fb4f6633192",
+        "locator": null
+    },
+    "pdf_sha256": "15265e0b2dae3365cf5e24b6176eaf9d04ea5dae418e3201058c30b23f0824c3",
+    "markdown_sha256": "b905e6d0a31fcee1523f22a26419b2ea171c528f32380dbf6b4ae77fdb933179",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC 2017–2018, NEERC, Northern Subregional Contest | St Petersburg, November 4, 2017 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017–2018, NEERC, Northern Subregional Contest | St Petersburg, November 4, 2017": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

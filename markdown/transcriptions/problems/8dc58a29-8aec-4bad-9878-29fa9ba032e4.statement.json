@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "8dc58a29-8aec-4bad-9878-29fa9ba032e4",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/E_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c297822a-f008-430a-a408-cb017f4c86ad",
+        "source_sha256": "3fd6b571e3989f3926468392e79dbc91f7ee429ca90c60413e7410ca7d701f0f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "3fd6b571e3989f3926468392e79dbc91f7ee429ca90c60413e7410ca7d701f0f",
+    "markdown_sha256": "28b10efc5a055b3eed96620d9219d6474d258b2d3d6b018f2dfa8637d8397ca6",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/56929f50ee760ce6ffc3a5d17df4c5a0e9f4b07557846ed204b90571646864cb.png",
+            "sha256": "56929f50ee760ce6ffc3a5d17df4c5a0e9f4b07557846ed204b90571646864cb",
+            "source_url": "https://swerc.eu/2022/problemset/E_swerc2022_2023.pdf",
+            "source_sha256": "3fd6b571e3989f3926468392e79dbc91f7ee429ca90c60413e7410ca7d701f0f",
+            "locator": {
+                "page": 2,
+                "box": [
+                    121.8,
+                    406.8,
+                    487.7,
+                    524.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The pizza of sample 1, twice, with vertices 1 to 4. Left: Alberto (A, green) eats triangle 1, 2, 3 and Beatrice (B, orange) eats triangle 1, 3, 4. Right: Alberto eats triangle 2, 3, 4 and Beatrice eats triangle 1, 2, 4."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c7d1a5c61fc86e915331a0768d49a89bf55c2872a3d96ef23bd139f71f0f1114.png",
+            "sha256": "c7d1a5c61fc86e915331a0768d49a89bf55c2872a3d96ef23bd139f71f0f1114",
+            "source_url": "https://swerc.eu/2022/problemset/E_swerc2022_2023.pdf",
+            "source_sha256": "3fd6b571e3989f3926468392e79dbc91f7ee429ca90c60413e7410ca7d701f0f",
+            "locator": {
+                "page": 3,
+                "box": [
+                    63.35,
+                    433.9,
+                    518.0,
+                    668.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Six pictures of the pizza of sample 3 with vertices 1 to 7. In each step a red cross marks the chosen vertex and a dashed red line the cut: first vertex 7, then 2, 5 and 4. The last picture shows all slices, green for Alberto (A) and orange for Beatrice (B)."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem E: Spinach Pizza SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"ESpinachPizza\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem E: Spinach Pizza SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"ESpinachPizza\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": []
+    }
+}

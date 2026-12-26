@@ -1,0 +1,101 @@
+{
+    "schema_version": 1,
+    "problem_id": "b62250f8-cff3-4d4a-a9f9-46e2712c7430",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/A_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2fb8075c-dbde-4ef5-871d-579cff4d1e8f",
+        "source_sha256": "2de7ec3778967bd6382766ac9ff67a5ad9a00e09b84ae2f1713cd90684b37066",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "2de7ec3778967bd6382766ac9ff67a5ad9a00e09b84ae2f1713cd90684b37066",
+    "markdown_sha256": "07b70bfa98a10dace26cb39b02363cf28d302a0c948c63050f7cf3b3df6a3032",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/eed0cb9d6619732a7aebc3a78b237f3f1f8116fe870e9b40e762ba7fd8230676.png",
+            "sha256": "eed0cb9d6619732a7aebc3a78b237f3f1f8116fe870e9b40e762ba7fd8230676",
+            "source_url": "https://swerc.eu/2022/problemset/A_swerc2022_2023.pdf",
+            "source_sha256": "2de7ec3778967bd6382766ac9ff67a5ad9a00e09b84ae2f1713cd90684b37066",
+            "locator": {
+                "page": 1,
+                "box": [
+                    162.0,
+                    229.05,
+                    419.1,
+                    396.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two photos of the white dog Boy with a bow tie, side by side: on the left with a closed mouth, on the right with an open mouth."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/299b6842312240f1ada1d6c317c90dd325bb855643c0db2cc8ff1c1749e3d545.png",
+            "sha256": "299b6842312240f1ada1d6c317c90dd325bb855643c0db2cc8ff1c1749e3d545",
+            "source_url": "https://swerc.eu/2022/problemset/A_swerc2022_2023.pdf",
+            "source_sha256": "2de7ec3778967bd6382766ac9ff67a5ad9a00e09b84ae2f1713cd90684b37066",
+            "locator": {
+                "page": 2,
+                "box": [
+                    77,
+                    530,
+                    532.5,
+                    648
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A time line with the messages of the second test case at 100, 200, 300, 400, 600, 700, 800, 900, 1100, 1200, 1300 and 1400. Green brackets mark the two walks, one between 400 and 600 and one between 900 and 1100."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8c65b3d01c8f1cabb0169d1037faed424e224657fe77c93e5b4ac928dba72c42.png",
+            "sha256": "8c65b3d01c8f1cabb0169d1037faed424e224657fe77c93e5b4ac928dba72c42",
+            "source_url": "https://swerc.eu/2022/problemset/A_swerc2022_2023.pdf",
+            "source_sha256": "2de7ec3778967bd6382766ac9ff67a5ad9a00e09b84ae2f1713cd90684b37066",
+            "locator": {
+                "page": 3,
+                "box": [
+                    63.05,
+                    118.2,
+                    517.9,
+                    225.9
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A time line with the messages of the fourth test case at 101, 189, 272, 356, 463, 563, 659, 739, 979, 1071, 1170, 1274 and 1358. Two green brackets next to each other fill the time between 739 and 979."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem A: Walking Boy SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"AWalkingBoy\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem A: Walking Boy SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"AWalkingBoy\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": [
+            "The first time line was cut into two pictures. Fixed."
+        ]
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "292e6bf0-6726-4469-bbf7-cd1dfa9c54f2",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/H_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "062f1ce3-5afd-42c3-b39b-895bf35b1362",
+        "source_sha256": "28e4233d12f9cf77cc779db4f09b6ac337a744160b5b26712ccfc8b894f3810c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "28e4233d12f9cf77cc779db4f09b6ac337a744160b5b26712ccfc8b894f3810c",
+    "markdown_sha256": "969c6605b58e3ba923dace420968db19a65b8f3fb80498b22a78adadd9fe4317",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem H: Controllers SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"HControllers\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem H: Controllers SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"HControllers\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "schema_version": 1,
+    "problem_id": "3635e11a-79b9-49f4-961e-c58249e12ed1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13112&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d7b47a7f-6907-4d41-bef6-0a0f89468e4c",
+        "source_sha256": "cf7386627ec8f770cd0005137830319c352e3d4babd9007f417869e27e806572",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "776b95c6-a78a-5ae1-95fd-765414e5691e",
+        "locator": null
+    },
+    "pdf_sha256": "cf7386627ec8f770cd0005137830319c352e3d4babd9007f417869e27e806572",
+    "markdown_sha256": "d7ecec9e08dec5c7e9c6670796bf3588135633720657a40fe73030b8a347ebbd",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5df93358b029d87207f3d10c2c5f2cae073431bf65f3502a8582250ac2d6f30a.png",
+            "sha256": "5df93358b029d87207f3d10c2c5f2cae073431bf65f3502a8582250ac2d6f30a",
+            "source_url": "https://qoj.ac/download.php?id=13112&type=statement",
+            "source_sha256": "cf7386627ec8f770cd0005137830319c352e3d4babd9007f417869e27e806572",
+            "locator": {
+                "page": 1,
+                "box": [
+                    420.7,
+                    230.2,
+                    541.15,
+                    306.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Photo of a large hedge maze."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/20ab7c8ca363773d60987691716b811cb8aaed2bf48153cff910c0c486071b19.png",
+            "sha256": "20ab7c8ca363773d60987691716b811cb8aaed2bf48153cff910c0c486071b19",
+            "source_url": "https://qoj.ac/download.php?id=13112&type=statement",
+            "source_sha256": "cf7386627ec8f770cd0005137830319c352e3d4babd9007f417869e27e806572",
+            "locator": {
+                "page": 1,
+                "box": [
+                    53.8,
+                    460.8,
+                    542.4,
+                    694.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three Philosopher's Walks drawn on grids with axes x and y: (a) W1 on a 2 by 2 grid with the steps numbered 1 to 4, (b) W2 on a 4 by 4 grid with the steps numbered 1 to 16, (c) W3 on an 8 by 8 grid. Dashed orange lines split (b) and (c) into four quarters."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem F: Philosopher’s Walk (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 55,42 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem F: Philosopher’s Walk": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 55,42": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "877fb85f-7355-42f1-b3bb-f0d42ed1b148",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13117&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0b0631e6-7e1e-4cb1-9465-aaae5289a56e",
+        "source_sha256": "3dc81c797202abfdfd8c7e64dcb85e457fae4ebe8cd2a46d3b7b45e02df309f6",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "776b95c6-a78a-5ae1-95fd-765414e5691e",
+        "locator": null
+    },
+    "pdf_sha256": "3dc81c797202abfdfd8c7e64dcb85e457fae4ebe8cd2a46d3b7b45e02df309f6",
+    "markdown_sha256": "3231ba21d4833fe410d3013e118bfd1114bb8ab4b8e34e44e6d95397d0e15ef0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ca1272c34451cf63b339b9d70a33641ede2b4fd186e4298a10c084baa9caaa58.png",
+            "sha256": "ca1272c34451cf63b339b9d70a33641ede2b4fd186e4298a10c084baa9caaa58",
+            "source_url": "https://qoj.ac/download.php?id=13117&type=statement",
+            "source_sha256": "3dc81c797202abfdfd8c7e64dcb85e457fae4ebe8cd2a46d3b7b45e02df309f6",
+            "locator": {
+                "page": 1,
+                "box": [
+                    164,
+                    331,
+                    431.4,
+                    465.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two chains on a dashed grid, both starting at (0,0). (a) Right 4, up 5, right 2, down 2, left 4, down 5; the chain crosses itself. (b) Right 4, up 5, right 2, down 2, left 1, down 2; it does not cross itself."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem K: Untangling Chain (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 55,42 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem K: Untangling Chain": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 55,42": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

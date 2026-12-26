@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "3b3d9d61-4dbd-4301-834c-a6166044e77b",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://swerc.eu/2022/problemset/L_swerc2022_2023.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "70eb8a17-51ed-4dff-9774-7d0290a829a4",
+        "source_sha256": "c1d408c4b7a067fa6dbb2455c1c45316069e669aab1f89ee66d51e34a5158143",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5a179734-8c5c-5ac5-8040-27c52b3753e0",
+        "locator": null
+    },
+    "pdf_sha256": "c1d408c4b7a067fa6dbb2455c1c45316069e669aab1f89ee66d51e34a5158143",
+    "markdown_sha256": "2077e032a07873efe96f804d7e7b9c28ceb3e3c5757f585806bc29ded092a8d7",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/a606bd9203dfc34e0f207c1f30e76df1e507fbd9d578b88b9735db0954c69f36.png",
+            "sha256": "a606bd9203dfc34e0f207c1f30e76df1e507fbd9d578b88b9735db0954c69f36",
+            "source_url": "https://swerc.eu/2022/problemset/L_swerc2022_2023.pdf",
+            "source_sha256": "c1d408c4b7a067fa6dbb2455c1c45316069e669aab1f89ee66d51e34a5158143",
+            "locator": {
+                "page": 1,
+                "box": [
+                    87.9,
+                    386.2,
+                    493.1,
+                    614.75
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Photo of a LEGO structure on a red base plate: four purple bricks at the same height, held up by coloured bricks below them."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem L: Vittorio Plays with LEGO Bricks SWERC 2022-2023 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 2, at 520,55 after \"swithLEGOBricks\"; at 541,111 after \"Timelimit:2.0s\" (The coloured balloon beside the title and its string: decoration that every problem of this contest has.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem L: Vittorio Plays with LEGO Bricks SWERC 2022-2023": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 2, at 520,55 after \"swithLEGOBricks\"; at 541,111 after \"Timelimit:2.0s\"": "The coloured balloon beside the title and its string: decoration that every problem of this contest has."
+        },
+        "corrected_in_second_reading": [
+            "The fourth rule was broken in two at a line end. Found by the list check; fixed."
+        ]
+    }
+}

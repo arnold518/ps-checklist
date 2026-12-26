@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "a7b7512e-6a4e-4ad3-8947-b465725e16bf",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13113&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4046720f-ea09-4991-812a-8fd581591fe2",
+        "source_sha256": "804f90b119f1400b6b4807bf9814d03767136315568c3b9ecc143b3769fd0796",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "776b95c6-a78a-5ae1-95fd-765414e5691e",
+        "locator": null
+    },
+    "pdf_sha256": "804f90b119f1400b6b4807bf9814d03767136315568c3b9ecc143b3769fd0796",
+    "markdown_sha256": "822ae40b6a64cb3c66ff3df0504ec3d1615507c9600f75df8e9ebb6fdbf329ce",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/683e89c0a641e6e880e56c72e4ddadcd41f9622f212eb68c9b739e3fbe473ca6.png",
+            "sha256": "683e89c0a641e6e880e56c72e4ddadcd41f9622f212eb68c9b739e3fbe473ca6",
+            "source_url": "https://qoj.ac/download.php?id=13113&type=statement",
+            "source_sha256": "804f90b119f1400b6b4807bf9814d03767136315568c3b9ecc143b3769fd0796",
+            "locator": {
+                "page": 1,
+                "box": [
+                    125.35,
+                    416.0,
+                    443.4,
+                    600.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two staircases that rise from left to right, L in red with 4 steps and U in blue with 3 steps, with their x and y coordinates marked by dashed lines. The two regions with L below and U above are yellow."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. The row of dashes between formula (1) and its number is left out; it only fills the space. Differences explained: the same characters in another order: ngordery[0x1y1x2y2…xny]n1wherex instead of ngordery[xyxy…xy01122n]n1wherex (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.); margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem G: Rectilinear Regions (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 55,42 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: ngordery[0x1y1x2y2…xny]n1wherex instead of ngordery[xyxy…xy01122n]n1wherex": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.",
+            "margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem G: Rectilinear Regions": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 55,42": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": [
+            "The symbols in the caption of Figure G.1 are bold. Found by the separate reader; fixed."
+        ]
+    }
+}

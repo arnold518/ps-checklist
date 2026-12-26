@@ -1,0 +1,56 @@
+{
+    "schema_version": 1,
+    "problem_id": "0e661263-afc2-4eac-af79-b1daae985834",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/102056/attachments/download/8173/20182019-acmicpc-asia-east-continent-finals-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "7b2f7927-a6ea-45b9-9634-a682f0b0d373",
+        "source_sha256": "d61281638153611e8c7bd0baf0a4bf2fdcee280c6fd55038a5dcf908a2bcdd17",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "5069e4dd-7004-5918-9e8f-38c19ddd8978",
+        "locator": {
+            "pages": [
+                28,
+                29
+            ],
+            "heading": "Problem J",
+            "context_pages": [
+                [
+                    1,
+                    2
+                ]
+            ]
+        }
+    },
+    "pdf_sha256": "22577c05edd07b7041e4311ef7f2222443a81f4db0a877fc10b09eda4a78830c",
+    "markdown_sha256": "0798f6a3e1069e7847943eeeca824ccfd821f4349cf577d8fea41154c7cec79b",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: thatpi≥0[Σi=1n]pi=1whic | culateis[maxpiminj=1nΣk=]1npklcps instead of esofreal[Σn]numbersp | thatpi≥0[i=1]pi=1whic | culateis[Σnnmpaxmj=i]1npklcps | klcpsksj[ik=1]wherelcp (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.); margin text that is not on the page: 2018 Asia-East Continent Final (The running header or footer: contest name, problem name and page number.); raised or lowered only on the page: Σk=_1 (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.); raised or lowered only in the PDF: j=i_1 (The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: thatpi≥0[Σi=1n]pi=1whic | culateis[maxpiminj=1nΣk=]1npklcps instead of esofreal[Σn]numbersp | thatpi≥0[i=1]pi=1whic | culateis[Σnnmpaxmj=i]1npklcps | klcpsksj[ik=1]wherelcp": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.",
+            "margin text that is not on the page: 2018 Asia-East Continent Final": "The running header or footer: contest name, problem name and page number.",
+            "raised or lowered only on the page: Σk=_1": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture.",
+            "raised or lowered only in the PDF: j=i_1": "The small signs above and below a large sign, or the parts of a fraction, are read from the PDF in another order; the formula was compared with the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

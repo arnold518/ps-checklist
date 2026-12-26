@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "d9f224d0-0596-483f-b09f-04a994e18877",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13107&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "edc1795b-d44b-48d5-a987-add6af87269b",
+        "source_sha256": "5cd6e1c2f2474ca33da192fa55aea225c250b8bea1324d311c7bc15e42e5bba4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "776b95c6-a78a-5ae1-95fd-765414e5691e",
+        "locator": null
+    },
+    "pdf_sha256": "5cd6e1c2f2474ca33da192fa55aea225c250b8bea1324d311c7bc15e42e5bba4",
+    "markdown_sha256": "7257888be058de9ac5c8d770754c09dbe2844a0cb3263491339b4cdbe76217c1",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/98c6dce6d8493eb0460ec11ceac5a1b5f92ee48a52df201cfe2b8a6dc8720e28.png",
+            "sha256": "98c6dce6d8493eb0460ec11ceac5a1b5f92ee48a52df201cfe2b8a6dc8720e28",
+            "source_url": "https://qoj.ac/download.php?id=13107&type=statement",
+            "source_sha256": "5cd6e1c2f2474ca33da192fa55aea225c250b8bea1324d311c7bc15e42e5bba4",
+            "locator": {
+                "page": 1,
+                "box": [
+                    87.8,
+                    485.5,
+                    507.8,
+                    583.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A tree with 12 vertices, drawn twice. Path 3-6-7-8-9; vertex 3 has the branches 2-1 and 5-4, vertex 9 has the neighbours 10, 11 and 12. (a) p(6) = 4, vertex 6 is red. (b) p(3) = 2, vertex 3 is red, and p(9) = 1, vertex 9 is blue."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem A: Broadcast Stations (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 55,42 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-03",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem A: Broadcast Stations": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 55,42": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}
