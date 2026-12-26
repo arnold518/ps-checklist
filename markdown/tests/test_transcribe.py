@@ -6,7 +6,7 @@ from pathlib import Path
 
 import fitz
 
-from corpus.transcribe import compare_page, listed
+from corpus.transcribe import Names, compare_page, listed
 
 LINES = ['Roads', 'There are 105 towns and 20 roads between them.', 'You must find the length of the shortest path to the last town.',
          'Print one number for every test, or the word none when there is no path.']
@@ -68,6 +68,36 @@ class CompareTest(unittest.TestCase):
 
     def test_title_without_a_sample(self):
         self.assertIn('nothing follows the title "Sample Output 1"', self.found(PAGE.replace('```text\n12\n```\n', '')))
+
+
+class FakePage:
+    """A page of a PDF whose letters have only the numbers that they have in the font."""
+    def __init__(self, chars, font='TimesNewRomanPSMT'):
+        self.trace = [{'font': font, 'chars': [(code, glyph, (10 * i, 0), None) for i, (code, glyph) in enumerate(chars)]}]
+
+    def get_texttrace(self):
+        return self.trace
+
+    def get_fonts(self, full):
+        return []
+
+
+class NamesTest(unittest.TestCase):
+    def read(self, *page):
+        page = FakePage(*page)
+        found = Names([page]).page(page)
+        return [found.get((10 * i, 0)) for i in range(len(page.trace[0]['chars']))]
+
+    def test_letters_without_names(self):
+        self.assertEqual(self.read([(0xFFFD, 55), (0xFFFD, 85), (0xFFFD, 72), (0xFFFD, 72), (0xFFFD, 182)]), list('Tree’'))
+        self.assertEqual(self.read([(0xFFFD, 1866), (0xFFFD, 3409), (0xFFFD, 884)], 'CambriaMath'), list('n≤2'))
+
+    def test_tex_font_under_another_name(self):
+        page = FakePage([(ord(c), 0) for c in '·28A'], "Ribbit's CMSY10")
+        self.assertEqual([Names([page]).page(page).get((10 * i, 0, c)) for i, c in enumerate('·28A')], ['≤', '∈', '∀', None])
+
+    def test_font_with_other_numbers(self):
+        self.assertEqual(self.read([(ord('T'), 7), (0xFFFD, 72)]), [None, None])
 
 
 class ListedTest(unittest.TestCase):

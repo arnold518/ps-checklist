@@ -184,10 +184,73 @@ def inline_text(text):
     return pairs + prose_text(text[at:])
 
 
+def office_letters():
+    """Return what the glyph numbers of the fonts of Microsoft Office stand for.
+
+    Word can save a PDF whose letters have no names, only the numbers that they have in the
+    font. In these fonts the numbers follow the alphabet, so they can be read.
+    """
+    plain = {n: chr(n + 29) for n in range(3, 98)} | dict(zip(range(177, 183), '–—“”‘’'))
+    formula = {4: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 131: 'abcdefghijklmnopqrstuvwxyz', 882: '0123456789',
+               1827: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 1853: 'abcdefghijklmnopqrstuvwxyz',                  # slanted
+               2157: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 2183: 'abcdefghijklmnopqrstuvwxyz', 2777: '0123456789',      # bold
+               2868: '0123456789', 2878: '+−', 3002: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 3028: 'abcdefghijklmnopqrstuvwxyz',  # small
+               3404: '=≠', 3407: '<>≤≥', 3397: '+−', 4666: '(){}[]'}
+    formula = {first + i: c for first, letters in formula.items() for i, c in enumerate(letters)}
+    formula |= {3: ' ', 481: ',', 485: '…', 513: '|', 963: '∑', 1314: '′', 1372: '→', 1488: '∈', 1710: '⋯', 4593: '′'}
+    return {'TimesNewRoman': plain, 'Arial': plain, 'CourierNew': plain, 'Cambria': formula}
+
+
+def tex_codes():
+    """Return what the codes of TeX fonts stand for. Codes 0 to 9 are stored as 161 to 170, codes 10 to 32 as 173 to 195."""
+    low = lambda letters: {chr((161 if i < 10 else 163) + i): c for i, c in enumerate(letters) if c != ' '}
+    capitals, rest = 'ΓΔΘΛΞΠΣΥΦΨΩ', 'αβγδεζηθικλμνξπρστυφχ'
+    return {'CMR': low(capitals) | {'®': 'ff', '¯': 'fi', '°': 'fl', '±': 'ffi', '²': 'ffl', '\\': '“', '"': '”'},
+            'CMMI': low(capitals + rest) | {':': '.', ';': ',', '=': '\u0338'},
+            'CMSY': low('−·×∗÷⋄±∓⊕⊖⊗⊘⊙◯∘•≍≡⊆⊇≤≥') | dict(zip('012689:;[\\^_bcdefghijkp', '′∞∈\u0338∀∃¬∅∪∩∧∨⌊⌋⌈⌉{}⟨⟩|‖√')),
+            'CMEX': {'P': '∑', 'X': '∑', 'Q': '∏', 'Y': '∏', 'Ã': '(', '!': ')', '(': '{'}}
+
+
+class Names(GlyphNames):
+    """The names inside the fonts, the letters of Office fonts that were saved without names,
+    and the signs of TeX fonts that were stored as plain characters under another font name."""
+    TEX = re.compile(r"Ribbit's (CMR|CMMI|CMSY|CMEX|CMBX|CMTI)\d+$")
+    def __init__(self, document):
+        super().__init__(document)
+        known, fits = office_letters(), defaultdict(Counter)
+        self.letters = {}
+        for page in document:
+            for span in page.get_texttrace():
+                font = span['font'].split('+')[-1]
+                table = next((known[k] for k in known if font.startswith(k)), None)
+                for code, glyph, *_ in span['chars'] if table else ():
+                    if code > 32 and code != 0xFFFD:           # letters that do have a name must agree with the table
+                        fits[font][table.get(glyph, '').translate(SAME) == chr(code).translate(SAME)] += 1
+                    self.letters[font] = table
+        for font, seen in fits.items():
+            if seen[False]:
+                del self.letters[font]
+
+    def page(self, page):
+        found = super().page(page)
+        tex = tex_codes()
+        for span in page.get_texttrace():
+            font = span['font'].split('+')[-1]
+            table, kind = self.letters.get(font, {}), self.TEX.match(font)
+            codes = tex.get(kind[1], tex['CMR']) if kind else {}
+            for code, glyph, origin, _ in span['chars']:
+                if chr(code) in codes:
+                    found[round(origin[0], 1), round(origin[1], 1), chr(code)] = codes[chr(code)]
+                if code in (0, 0xFFFD) and glyph in table:
+                    place = round(origin[0], 1), round(origin[1], 1)
+                    found[place] = found[place + ('\ufffd',)] = table[glyph]
+        return found
+
+
 def pdf_text(document, figures, left_out=()):
     """Return the PDF's rows as (space before, character, level) without its figures, its margins,
     and what the comparison of characters cannot see: text inside figures, and pictures left out."""
-    names, every, left_out = GlyphNames(document), [], list(left_out)
+    names, every, left_out = Names(document), [], list(left_out)
     for page in document:
         every.append((page, page_glyphs(page, Counter(), names), page_marks(page)))
     boxes = defaultdict(list)
