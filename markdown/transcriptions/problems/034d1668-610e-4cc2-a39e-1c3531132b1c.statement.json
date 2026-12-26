@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "034d1668-610e-4cc2-a39e-1c3531132b1c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/camp/2022/2022-sp-tasks/contest4/reconstruction-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "de865e65-c969-4c64-aea4-ecb8d7b4742a",
+        "source_sha256": "3a4e47710ae1c19afde809c1dc0fee76febdeff5165206efaaea3432a9847c7f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c1092111-9848-576c-9437-95b4e93052d7",
+        "locator": null
+    },
+    "pdf_sha256": "3a4e47710ae1c19afde809c1dc0fee76febdeff5165206efaaea3432a9847c7f",
+    "markdown_sha256": "add2d6ba45904086a39192a4dbffe55f45b735a710e9318deaf45b61a62d2bfd",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 21st Japanese Olympiad in Informatics (JOI 2021/2022) | Spring Training Camp/Qualifying Trial | March 20–23, 2022 (Komaba, Tokyo) | Contest 4 – Reconstruction Project | Reconstruction Project– 1 / 5 | Reconstruction Project– 2 / 5 | Reconstruction Project– 3 / 5 | Reconstruction Project– 4 / 5 | Reconstruction Project– 5 / 5 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 21st Japanese Olympiad in Informatics (JOI 2021/2022) | Spring Training Camp/Qualifying Trial | March 20–23, 2022 (Komaba, Tokyo) | Contest 4 – Reconstruction Project | Reconstruction Project– 1 / 5 | Reconstruction Project– 2 / 5 | Reconstruction Project– 3 / 5 | Reconstruction Project– 4 / 5 | Reconstruction Project– 5 / 5": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

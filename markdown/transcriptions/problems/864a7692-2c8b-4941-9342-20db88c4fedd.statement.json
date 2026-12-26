@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "864a7692-2c8b-4941-9342-20db88c4fedd",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100867/attachments/download/3998/20042005-acmicpc-neerc-moscow-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "aa858edf-b774-4be7-aa28-4b2dd3b9d8ad",
+        "source_sha256": "4553e6501cdb75c6c29d5f70696215f40cf60455365f469b5cd4d2524299d161",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a9d0fe6e-e9a5-5384-8c88-0cc385d0ca5f",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        612.0,
+                        44.75181198120117
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "column": 1,
+                    "box": [
+                        0.0,
+                        49.046634674072266,
+                        297.33447265625,
+                        533.6823120117188
+                    ]
+                },
+                {
+                    "page": 1,
+                    "column": 3,
+                    "box": [
+                        0,
+                        790.4116821289062,
+                        612.0,
+                        792.0
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem A. Alice’s Certiﬁcation",
+            "edition": "IFMO Training 12, Moscow Subregion, Modified, October 27, 2004",
+            "publication_url": "https://codeforces.com/gym/100867/attachments"
+        }
+    },
+    "pdf_sha256": "c005c74e75c5b9fd1643a5991a61872a8c2490d4c6f291f4b851ca9c662530ed",
+    "markdown_sha256": "2607d19d0c0d721575b806791beb445b7b56adc984dd116502925a49a57214e3",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [IFMOTraining12ACMICPC2004−2005NEERCMoscowSubregionModifiedOctober272004]ProblemA (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [IFMOTraining12ACMICPC2004−2005NEERCMoscowSubregionModifiedOctober272004]ProblemA": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "slanted text was written as code"
+        ]
+    }
+}

@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "46e59d28-4adf-4fd4-aa94-1fbff1ccdbf7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2193&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3ce592cd-86fb-4f9f-9952-749be7d7af6a",
+        "source_sha256": "2d1c2b4d69f0582521c2304a5b89afff5a40d348fc1e2bc8251d8874387d36b1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "43d66922-1c5a-5986-a32e-48fd5316daff",
+        "locator": null
+    },
+    "pdf_sha256": "2d1c2b4d69f0582521c2304a5b89afff5a40d348fc1e2bc8251d8874387d36b1",
+    "markdown_sha256": "3550878fb953548e0cfe743a661072ced830d165d85f589003402920e10b1f63",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c12ead38fabbfb570d5d077185e2e086e41f7714157a33dbbcc67f864214c85a.png",
+            "sha256": "c12ead38fabbfb570d5d077185e2e086e41f7714157a33dbbcc67f864214c85a",
+            "source_url": "https://qoj.ac/download.php?id=2193&type=statement",
+            "source_sha256": "2d1c2b4d69f0582521c2304a5b89afff5a40d348fc1e2bc8251d8874387d36b1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    396,
+                    446,
+                    524,
+                    514
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A cactus: the triangle 1, 2, 3 with the path 3, 4, 5"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/e74adeaf0b08f2064d3b45fab1c497980fe421ca97201ee696b2690be4c6bfd4.png",
+            "sha256": "e74adeaf0b08f2064d3b45fab1c497980fe421ca97201ee696b2690be4c6bfd4",
+            "source_url": "https://qoj.ac/download.php?id=2193&type=statement",
+            "source_sha256": "2d1c2b4d69f0582521c2304a5b89afff5a40d348fc1e2bc8251d8874387d36b1",
+            "locator": {
+                "page": 1,
+                "box": [
+                    400,
+                    586,
+                    525,
+                    720
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A cactus with 15 vertices"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: xampless[tandardinputstandardoutputIllustration]NoteBoth (column titles of the example table; the page writes them as sample headings); margin text that is not on the page: ICPC 2019–2020, NERC – Northern Eurasia Finals | St. Petersburg, Barnaul, Tbilisi, and Almaty, December 1, 2019 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: xampless[tandardinputstandardoutputIllustration]NoteBoth": "column titles of the example table; the page writes them as sample headings",
+            "margin text that is not on the page: ICPC 2019–2020, NERC – Northern Eurasia Finals | St. Petersburg, Barnaul, Tbilisi, and Almaty, December 1, 2019": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

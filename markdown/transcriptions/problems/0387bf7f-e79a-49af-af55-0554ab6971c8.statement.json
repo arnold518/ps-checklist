@@ -1,0 +1,65 @@
+{
+    "schema_version": 1,
+    "problem_id": "0387bf7f-e79a-49af-af55-0554ab6971c8",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/camp/2022/2022-sp-tasks/contest1/jail-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b513e1f8-af96-416c-b0e1-f00bf30e325b",
+        "source_sha256": "0ddfeae797e412c2f58aa356c05467cbb56dbfb51fe036e05107439f1a028875",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "d3425e3a-4e60-52f7-a51b-f901c3166253",
+        "locator": null
+    },
+    "pdf_sha256": "0ddfeae797e412c2f58aa356c05467cbb56dbfb51fe036e05107439f1a028875",
+    "markdown_sha256": "bf633c9d46fe765460c50a1d21a5b90e42ef29ff2e5bee1787a66fcb60546d45",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cb1e0025d173735a04a599501ed005a219f3f2c8ddff4b66e0d724942baf17aa.png",
+            "sha256": "cb1e0025d173735a04a599501ed005a219f3f2c8ddff4b66e0d724942baf17aa",
+            "source_url": "https://www2.ioi-jp.org/camp/2022/2022-sp-tasks/contest1/jail-en.pdf",
+            "source_sha256": "0ddfeae797e412c2f58aa356c05467cbb56dbfb51fe036e05107439f1a028875",
+            "locator": {
+                "page": 4,
+                "box": [
+                    120.0,
+                    625.0,
+                    473.4,
+                    710.7
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The rooms 1 to 8 of the jail in a row, joined by passages"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 21st Japanese Olympiad in Informatics (JOI 2021/2022) | Spring Training Camp/Qualifying Trial | March 20–23, 2022 (Komaba, Tokyo) | Contest 1 – Jail | Jail– 1 / 6 | Jail– 2 / 6 | Jail– 3 / 6 | Jail– 4 / 6 | Jail– 5 / 6 | Jail– 6 / 6 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 21st Japanese Olympiad in Informatics (JOI 2021/2022) | Spring Training Camp/Qualifying Trial | March 20–23, 2022 (Komaba, Tokyo) | Contest 1 – Jail | Jail– 1 / 6 | Jail– 2 / 6 | Jail– 3 / 6 | Jail– 4 / 6 | Jail– 5 / 6 | Jail– 6 / 6": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "the closing sentence at the foot of a page was missing"
+        ]
+    }
+}

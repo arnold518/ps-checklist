@@ -1,0 +1,121 @@
+{
+    "schema_version": 1,
+    "problem_id": "f5456d97-a56e-44f2-9adc-4cdfc02ecf92",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=19843&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8af63a88-9cf2-494d-b00a-2ac15fee1385",
+        "source_sha256": "27bc23de1321356539bdbc0c0e45691bb52189e7a5883e08fa55742a84dc27dc",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7b0e889c-38f8-5db9-be86-b2f5697d82ba",
+        "locator": null
+    },
+    "pdf_sha256": "27bc23de1321356539bdbc0c0e45691bb52189e7a5883e08fa55742a84dc27dc",
+    "markdown_sha256": "e1e944897a149205a6f24682f34b4335aa7149ff378b4908121ea9a6ec35123b",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5fd90da3eb416abd8e4639d4e95ce94394cee58be6e0ff87a5e67064529791da.png",
+            "sha256": "5fd90da3eb416abd8e4639d4e95ce94394cee58be6e0ff87a5e67064529791da",
+            "source_url": "https://qoj.ac/download.php?id=19843&type=statement",
+            "source_sha256": "27bc23de1321356539bdbc0c0e45691bb52189e7a5883e08fa55742a84dc27dc",
+            "locator": {
+                "page": 3,
+                "box": [
+                    108,
+                    86,
+                    488,
+                    462
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four pictures of the 115 cities, each with one of the subnetworks"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/682ee2debc6fda79f8bae8fd9fa80e795d7d250d71b73562207ed93e6d9db8af.png",
+            "sha256": "682ee2debc6fda79f8bae8fd9fa80e795d7d250d71b73562207ed93e6d9db8af",
+            "source_url": "https://qoj.ac/download.php?id=19843&type=statement",
+            "source_sha256": "27bc23de1321356539bdbc0c0e45691bb52189e7a5883e08fa55742a84dc27dc",
+            "locator": {
+                "page": 3,
+                "box": [
+                    210,
+                    478,
+                    386,
+                    652
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The solution: the first and the third subnetwork in thick lines, joined to all other cities by thin edges"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1697ef67544dc040644c26814a1d7da4ba9e2cfd8a06b8fd1b73eeb83776eba7.png",
+            "sha256": "1697ef67544dc040644c26814a1d7da4ba9e2cfd8a06b8fd1b73eeb83776eba7",
+            "source_url": "https://qoj.ac/download.php?id=19843&type=statement",
+            "source_sha256": "27bc23de1321356539bdbc0c0e45691bb52189e7a5883e08fa55742a84dc27dc",
+            "locator": {
+                "page": 4,
+                "box": [
+                    84,
+                    134.5,
+                    516,
+                    261
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Three pictures of the 7 cities: subnetwork 1–2, subnetwork 3–7–6, subnetwork 2–4–5"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/18278e6f39babafada3920b22d5973520fb46d7c6e6508b5ba882f24705d62d6.png",
+            "sha256": "18278e6f39babafada3920b22d5973520fb46d7c6e6508b5ba882f24705d62d6",
+            "source_url": "https://qoj.ac/download.php?id=19843&type=statement",
+            "source_sha256": "27bc23de1321356539bdbc0c0e45691bb52189e7a5883e08fa55742a84dc27dc",
+            "locator": {
+                "page": 4,
+                "box": [
+                    245,
+                    483.9,
+                    355,
+                    608
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Thick edges 1–2, 3–7 and 6–7; thin edges 1–5, 2–3 and 2–4"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Problem D 1/2 | Problem D 2/2 | Problem D 3/2 | Problem D 4/2 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Problem D 1/2 | Problem D 2/2 | Problem D 3/2 | Problem D 4/2": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "the borders of the small pictures were cut off",
+            "a strip of the caption was inside a picture"
+        ]
+    }
+}

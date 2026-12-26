@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "56a48108-2bdd-4c01-b702-66a9ea4b20f7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3586&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e142ead1-b4a9-437a-92c4-b755d3117135",
+        "source_sha256": "44467f07ae236a6aca8e760207ecc873fe97081c8b4cb7c1b1fb583cbf74022b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "2f30e1d1-c81e-5ea8-b6f0-d2ef5c076f18",
+        "locator": null
+    },
+    "pdf_sha256": "44467f07ae236a6aca8e760207ecc873fe97081c8b4cb7c1b1fb583cbf74022b",
+    "markdown_sha256": "6c91023beeaf83ff8c58a2adfbd8d5b04499b01d263b21a109b61da324858a3a",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC Latin American Regional – 2021 10 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC Latin American Regional – 2021 10": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

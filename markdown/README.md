@@ -68,6 +68,9 @@ one folder per page.
 | Second reading | AI or person | Compares the two sides and writes `second.json`. This finds wrong layout, which `compare` cannot see |
 | `accept <batch>` | Program | Copies the pages that passed both checks to `transcriptions/`. The rest stay behind with a reason |
 
+To rewrite chosen pages, such as damaged ones that `audit --converted` found, use
+`prepare <batch> --list <file.json>` with a list of `problem_id` and `faults`.
+
 Then rebuild as above. `audit` runs the same comparison on pages that are already in
 `transcriptions/`, or with `--converted` on the converter's pages, and changes nothing.
 

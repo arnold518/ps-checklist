@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "5bb1c1ad-8eb9-4bb2-9b4f-b3bc23806a19",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=19809&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0fc2fb94-fef7-402b-bf29-f3a4a0e451c9",
+        "source_sha256": "60064c0cbac6da18bc6761123a21496c4f626d61e285877981626bb1937cb5c5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7db7c3e7-9585-5150-81b4-f3cdadd5a399",
+        "locator": null
+    },
+    "pdf_sha256": "60064c0cbac6da18bc6761123a21496c4f626d61e285877981626bb1937cb5c5",
+    "markdown_sha256": "09668dc08519953cf3c8a9afd11a0748d156607fb131130d5579e16859aa8735",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 1, at 67,59 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 67,59": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "a line break in the definition was missing"
+        ]
+    }
+}

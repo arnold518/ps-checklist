@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "c5c4fc95-37d8-4f5b-bbe0-95d14643ee41",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3678&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a497d930-1ad2-446b-a5dd-5626aae3b98f",
+        "source_sha256": "a917afa3262241a5c7b45b8cb199350a3ad5f3575f47fe8963fbd0f655f116a5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5674a498-1fcc-5e85-b421-0baec1816a8f",
+        "locator": null
+    },
+    "pdf_sha256": "a917afa3262241a5c7b45b8cb199350a3ad5f3575f47fe8963fbd0f655f116a5",
+    "markdown_sha256": "84e89b1ce224e7db98006951c74d84a9be1586b0fab0a2d7780e88e236dfa095",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/cc00c3829f783b0a7905df63a56fb80623fc3d3431ed602b8aafad18edadbfd4.png",
+            "sha256": "cc00c3829f783b0a7905df63a56fb80623fc3d3431ed602b8aafad18edadbfd4",
+            "source_url": "https://qoj.ac/download.php?id=3678&type=statement",
+            "source_sha256": "a917afa3262241a5c7b45b8cb199350a3ad5f3575f47fe8963fbd0f655f116a5",
+            "locator": {
+                "page": 1,
+                "box": [
+                    296,
+                    500,
+                    528,
+                    550
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The streets of the example with their colors"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: BExample[standardinputstandardoutputIllustration]NoteInth (column titles of the example table; the page writes them as sample headings); margin text that is not on the page: ICPC 2018-2019, NEERC, Northern Subregional Contest | St Petersburg, October 27, 2018 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: BExample[standardinputstandardoutputIllustration]NoteInth": "column titles of the example table; the page writes them as sample headings",
+            "margin text that is not on the page: ICPC 2018-2019, NEERC, Northern Subregional Contest | St Petersburg, October 27, 2018": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

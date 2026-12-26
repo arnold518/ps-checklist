@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "2effc827-c7b9-420d-adc9-475b340f9dd9",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=19745&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9622ebcb-b716-4781-9c8b-54d6152f115b",
+        "source_sha256": "1afca004d4c2b99d24a2482335c31c9a4430441939008c9bf3b60d02c70f55c2",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "36753872-3cab-5693-a5fc-9485f058a2e1",
+        "locator": null
+    },
+    "pdf_sha256": "1afca004d4c2b99d24a2482335c31c9a4430441939008c9bf3b60d02c70f55c2",
+    "markdown_sha256": "bfab70d07caf5189b87800ee7c0ec6beaa573144560f3bd18ee060ca68217908",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/9bda689c12201a4ae4c0243b331c9e04659cd075774de68f3fe7fa6536fa4ec8.png",
+            "sha256": "9bda689c12201a4ae4c0243b331c9e04659cd075774de68f3fe7fa6536fa4ec8",
+            "source_url": "https://qoj.ac/download.php?id=19745&type=statement",
+            "source_sha256": "1afca004d4c2b99d24a2482335c31c9a4430441939008c9bf3b60d02c70f55c2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    337.5,
+                    134.2,
+                    521.3,
+                    276.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A sudoku puzzle and its solution"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ProblemA:Sudoku 1 | 2 ProblemA:Sudoku (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ProblemA:Sudoku 1 | 2 ProblemA:Sudoku": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

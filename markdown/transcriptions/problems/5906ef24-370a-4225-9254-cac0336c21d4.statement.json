@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "5906ef24-370a-4225-9254-cac0336c21d4",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2006/northern/problems.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "ec9e6729-c880-4bfc-afa4-542f63c0256f",
+        "source_sha256": "b7f376b5cb0f81917b466d71459a7abf4282c2708eb5a0f7a0cefc23241b1e4c",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "d4b22da3-a3c6-5114-a964-ca7df257e3f8",
+        "locator": {
+            "pages": [
+                14,
+                14
+            ],
+            "heading": "Problem J. Japanese Puzzle"
+        }
+    },
+    "pdf_sha256": "8142e02729d209e04521e5b8576d169f72c458141646b0c96b0a6ab064ba5c24",
+    "markdown_sha256": "42c16c3b813f940df2807430195b3f2f0fd52da96d8a95bac51bccf5d9505a06",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC 2006–2007, NEERC, Northern Subregional Contest | St Petersburg, November 5, 2006 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC 2006–2007, NEERC, Northern Subregional Contest | St Petersburg, November 5, 2006": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

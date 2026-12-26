@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "de00d894-e56c-4056-971c-795354842746",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2012/northern/problems.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e9ad1712-486c-4650-86f1-59c733fb7cec",
+        "source_sha256": "e861c9a7288ce2f038158dbb520c043b3ff803ca9100090ad66008b88f775ac2",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "9c7d4577-b222-5665-bcbd-5b28041e98e9",
+        "locator": {
+            "pages": [
+                4,
+                4
+            ],
+            "heading": "Deepest Station"
+        }
+    },
+    "pdf_sha256": "1949b7a7daba2147071047ba595a14ba796e5107206b5efad4a4579dcdd0661d",
+    "markdown_sha256": "c4e4a0e9840ec827251466abf85068c145afa071d574134a0e8cbf788e414d44",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC 2012–2013, NEERC, Northern Subregional Contest | St Petersburg, November 3, 2012 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC 2012–2013, NEERC, Northern Subregional Contest | St Petersburg, November 3, 2012": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

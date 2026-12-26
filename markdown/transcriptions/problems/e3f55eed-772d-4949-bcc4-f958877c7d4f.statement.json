@@ -1,0 +1,113 @@
+{
+    "schema_version": 1,
+    "problem_id": "e3f55eed-772d-4949-bcc4-f958877c7d4f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101463/attachments/download/5777/20092010-acmicpc-southeastern-european-regional-programming-contest-seerc-2009-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "2ee94a9e-38c8-4088-b5b0-b1b797a46620",
+        "source_sha256": "70b32fa7b97fa24983e79572a432e2a815bc97fdd12cca0dea21619afde0b321",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "bf85f94d-ea9f-5fb1-bb3b-153304b87ba7",
+        "locator": {
+            "regions": [
+                {
+                    "page": 2,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        595.27001953125,
+                        53.029998779296875
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "column": 2,
+                    "box": [
+                        301.79998779296875,
+                        285.55816650390625,
+                        595.27001953125,
+                        797.3400268554688
+                    ]
+                },
+                {
+                    "page": 2,
+                    "column": 3,
+                    "box": [
+                        0,
+                        797.3400268554688,
+                        595.27001953125,
+                        841.8200073242188
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        595.27001953125,
+                        53.029998779296875
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "column": 1,
+                    "box": [
+                        0.0,
+                        53.029998779296875,
+                        301.79998779296875,
+                        529.8081665039062
+                    ]
+                },
+                {
+                    "page": 3,
+                    "column": 3,
+                    "box": [
+                        0,
+                        797.3400268554688,
+                        595.27001953125,
+                        841.8200073242188
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem E. Multiprocessor Scheduling"
+        }
+    },
+    "pdf_sha256": "d859e26c7199169a6880ea6a2a4b1348bd4b0823c8fd9020a9e59130ee05c8d0",
+    "markdown_sha256": "69f31e56095ae369c66d546dce85713f293b046d3216637d2aad98ebb653fec4",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [IFMOTraining14SEERC2009]ProblemE (running header, footer or page number of the contest booklet, not part of the statement); only in the PDF: akespanI[FMOTraining14SEERC2009]InputThe (running header, footer or page number of the contest booklet, not part of the statement); margin text that is not on the page: SPb IFMO, October 31, 2009 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [IFMOTraining14SEERC2009]ProblemE": "running header, footer or page number of the contest booklet, not part of the statement",
+            "only in the PDF: akespanI[FMOTraining14SEERC2009]InputThe": "running header, footer or page number of the contest booklet, not part of the statement",
+            "margin text that is not on the page: SPb IFMO, October 31, 2009": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

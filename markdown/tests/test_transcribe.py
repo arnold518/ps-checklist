@@ -1,9 +1,12 @@
 """The comparison must name every fault that the trial of the transcription routine found."""
+import json
+import tempfile
 import unittest
+from pathlib import Path
 
 import fitz
 
-from corpus.transcribe import compare_page
+from corpus.transcribe import compare_page, listed
 
 LINES = ['Roads', 'There are 105 towns and 20 roads between them.', 'You must find the length of the shortest path to the last town.',
          'Print one number for every test, or the word none when there is no path.']
@@ -65,6 +68,15 @@ class CompareTest(unittest.TestCase):
 
     def test_title_without_a_sample(self):
         self.assertIn('nothing follows the title "Sample Output 1"', self.found(PAGE.replace('```text\n12\n```\n', '')))
+
+
+class ListedTest(unittest.TestCase):
+    def test_problems_of_a_list(self):
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            (folder / 'manifest.json').write_text(json.dumps({'problems': {'a': {'n': 1}, 'b': {'n': 2}}}))
+            (folder / 'list.json').write_text(json.dumps([{'problem_id': 'b', 'faults': ['lost sample']}]))
+            self.assertEqual(listed(folder, folder / 'list.json'), [('b', ['lost sample'], {'n': 2})])
 
 
 if __name__ == '__main__':

@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "88e70705-7c86-48a9-ad6d-9e8a0646ca2f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://nerc.itmo.ru/archive/2009/northern/problems.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6e3bba98-240a-4ee9-bfa1-9744bf5ce3ad",
+        "source_sha256": "8cbcdc2e2da52331cc3cc2c1026585cb16181b29567374d69b4aedc37bd62dae",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "73ee046e-80a0-5f5b-b0d7-43b2e7c8847f",
+        "locator": {
+            "pages": [
+                4,
+                4
+            ],
+            "heading": "Dragon’s Question"
+        }
+    },
+    "pdf_sha256": "9f71f830ecb4bbd9d8f17146d54548cf46f5bd50130378379e055ad8fe8a1e12",
+    "markdown_sha256": "5330e2b9eefed896f63ac05b622271e562d9f77d909e5ffd92954287ec877d42",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC 2009–2010, NEERC, Northern Subregional Contest | St Petersburg, October 17, 2009 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC 2009–2010, NEERC, Northern Subregional Contest | St Petersburg, October 17, 2009": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

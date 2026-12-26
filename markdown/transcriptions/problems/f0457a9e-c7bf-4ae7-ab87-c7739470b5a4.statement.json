@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "problem_id": "f0457a9e-c7bf-4ae7-ab87-c7739470b5a4",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/camp/2019/2019-sp-tasks/day1/examination-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "312306a9-3c41-4f8a-9004-ff051ef62e66",
+        "source_sha256": "b6d7a1c32f01b8644c7b3eb3434030de2bdf4d4db33071b47da1d02f8e6d6a68",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "863b68ae-1e75-5a20-88cb-bec6f72ec752",
+        "locator": null
+    },
+    "pdf_sha256": "b6d7a1c32f01b8644c7b3eb3434030de2bdf4d4db33071b47da1d02f8e6d6a68",
+    "markdown_sha256": "6667ab780cbd11a7162bb4a4cd40a75319d7b34e7e97025019350bcf9c208cce",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: dOutputW[henA=20B=5]0andC=12 | 50andC=1[2]0onlythe | lythe1st[and]the2ndst (the sentence runs over a page break, where the PDF text puts the header; compared with the picture of the page); margin text that is not on the page: The 18th Japanese Olympiad in Informatics (JOI 2018/2019) | Spring Training Camp/Qualifying Trial | March 19–25, 2019 (Komaba/Yoyogi, Tokyo) | Contest Day 1 – Examination | Examination– 1 / 3 | • When A = 20, B = 50 and C = 120, only the 1st and the 2nd student can score at least 20 points in | Examination– 2 / 3 | Examination– 3 / 3 (running header, footer or page number of the contest booklet, not part of the statement; the first bullet at the foot of the page is on the page).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: dOutputW[henA=20B=5]0andC=12 | 50andC=1[2]0onlythe | lythe1st[and]the2ndst": "the sentence runs over a page break, where the PDF text puts the header; compared with the picture of the page",
+            "margin text that is not on the page: The 18th Japanese Olympiad in Informatics (JOI 2018/2019) | Spring Training Camp/Qualifying Trial | March 19–25, 2019 (Komaba/Yoyogi, Tokyo) | Contest Day 1 – Examination | Examination– 1 / 3 | • When A = 20, B = 50 and C = 120, only the 1st and the 2nd student can score at least 20 points in | Examination– 2 / 3 | Examination– 3 / 3": "running header, footer or page number of the contest booklet, not part of the statement; the first bullet at the foot of the page is on the page"
+        },
+        "corrected_in_second_reading": [
+            "two paragraphs were run together"
+        ]
+    }
+}

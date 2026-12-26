@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "f64f2198-cbb2-4ec7-92e6-231ae431d466",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15686&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e611f670-4725-47f1-8878-b65f0c3bbcf1",
+        "source_sha256": "6ae8c17c7fde3b85ddbb9ce58ac7536d620b6559db31f6ac8f287d523d7f1f44",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "4dc03d40-c103-5415-bd59-060552bf60ab",
+        "locator": null
+    },
+    "pdf_sha256": "6ae8c17c7fde3b85ddbb9ce58ac7536d620b6559db31f6ac8f287d523d7f1f44",
+    "markdown_sha256": "bac5d5fe458316183ac0d08b9d09379fba5b587b254dcd048fe41c8e2a42f182",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/330d6f7390a36af274752ed5c59da4c40aa048438fd292042abaddeb3a1f1012.png",
+            "sha256": "330d6f7390a36af274752ed5c59da4c40aa048438fd292042abaddeb3a1f1012",
+            "source_url": "https://qoj.ac/download.php?id=15686&type=statement",
+            "source_sha256": "6ae8c17c7fde3b85ddbb9ce58ac7536d620b6559db31f6ac8f287d523d7f1f44",
+            "locator": {
+                "page": 1,
+                "box": [
+                    175.8,
+                    341.5,
+                    419.4,
+                    488.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A cake with five fruits, and the six slices with at most two fruits"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC Latin American Regional – 2019 8 | ICPC Latin American Regional – 2019 9 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC Latin American Regional – 2019 8 | ICPC Latin American Regional – 2019 9": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

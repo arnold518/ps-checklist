@@ -1,0 +1,79 @@
+{
+    "schema_version": 1,
+    "problem_id": "11a093dd-7af6-40f4-918a-c4a064dc199f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1988&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "864de2ac-09db-4731-bbba-96b818ff125a",
+        "source_sha256": "3762f75df52ba42fbd9605b83fb79cd4cc92038fd73c60c27d0ed863076d4f63",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "48a0dd83-d0bf-5b7a-a649-526314211b64",
+        "locator": null
+    },
+    "pdf_sha256": "3762f75df52ba42fbd9605b83fb79cd4cc92038fd73c60c27d0ed863076d4f63",
+    "markdown_sha256": "88b4445a45fb4583e21526dd196fa6b0935db8c7bf838d21b81296ae142ad63c",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c2de6b7e5a4ec1959c1a06a6b671d136bb138be67e257ed404c9f675d9654e30.png",
+            "sha256": "c2de6b7e5a4ec1959c1a06a6b671d136bb138be67e257ed404c9f675d9654e30",
+            "source_url": "https://qoj.ac/download.php?id=1988&type=statement",
+            "source_sha256": "3762f75df52ba42fbd9605b83fb79cd4cc92038fd73c60c27d0ed863076d4f63",
+            "locator": {
+                "page": 1,
+                "box": [
+                    133.9,
+                    114.1,
+                    424.2,
+                    228.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Five closed doors: yellow, orange, blue, green and red"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/83527f37ed17eea1be09410d1a82ccc4ee731c2213641fe990a7e0abfddf94cc.png",
+            "sha256": "83527f37ed17eea1be09410d1a82ccc4ee731c2213641fe990a7e0abfddf94cc",
+            "source_url": "https://qoj.ac/download.php?id=1988&type=statement",
+            "source_sha256": "3762f75df52ba42fbd9605b83fb79cd4cc92038fd73c60c27d0ed863076d4f63",
+            "locator": {
+                "page": 1,
+                "box": [
+                    115.0,
+                    600.9,
+                    440.3,
+                    665.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The maze: red doors from Entry to Room 1 and from Room 1 to Entry, a blue door from Room 1 to Exit"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 2, at 538,72 after \"elimit:3seconds\"; at 521,27 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 2, at 538,72 after \"elimit:3seconds\"; at 521,27": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

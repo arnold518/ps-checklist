@@ -1,0 +1,87 @@
+{
+    "schema_version": 1,
+    "problem_id": "4bd10084-2c62-4177-a516-15eb679162ad",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2658&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8ea8b9b6-4da3-48a7-bbb0-72d5063d78ef",
+        "source_sha256": "dfddca8151e8174cc24330ecdc040dc1175962ead413b6aec5dcb9379adc204f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0b582939-7fdf-50ec-ab4a-835ee9cf3332",
+        "locator": null
+    },
+    "pdf_sha256": "dfddca8151e8174cc24330ecdc040dc1175962ead413b6aec5dcb9379adc204f",
+    "markdown_sha256": "063a4dbf1832ad180f3904e70a8e01f10be9417b52a7ce74ada132dae7595a70",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f91085873a1c21ed93faac7aae019e919f9f79bb55f2bb6dd9c33bd565d1357e.png",
+            "sha256": "f91085873a1c21ed93faac7aae019e919f9f79bb55f2bb6dd9c33bd565d1357e",
+            "source_url": "https://qoj.ac/download.php?id=2658&type=statement",
+            "source_sha256": "dfddca8151e8174cc24330ecdc040dc1175962ead413b6aec5dcb9379adc204f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    133.9,
+                    103.0,
+                    424.1,
+                    266.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A camera on the bank of a river"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5625864dbf5b3f1723ed6255098876125736afe1dbaf6081462c7675bb40617c.png",
+            "sha256": "5625864dbf5b3f1723ed6255098876125736afe1dbaf6081462c7675bb40617c",
+            "source_url": "https://qoj.ac/download.php?id=2658&type=statement",
+            "source_sha256": "dfddca8151e8174cc24330ecdc040dc1175962ead413b6aec5dcb9379adc204f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    69.8,
+                    449.5,
+                    488.2,
+                    601.9
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two 4 by 4 grids, each with two blue squares at distance 3"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: andloses[x………xxx…] (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); pictures that are not figures on page 1: 2, at 538,69 after \"limit:0.5second\"; at 521,23 (contest logo or balloon in the page header, not part of the statement); sample line not in the PDF: *** (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); sample line not in the PDF: ********** (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); sample line not in the PDF: *.x.*..... (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); sample line not in the PDF: *...*..... (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); sample line not in the PDF: *****..... (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); sample line not in the PDF: xx******.. (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); sample line not in the PDF: ***x...*.. (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page); sample line not in the PDF: ..******** (the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: andloses[x………xxx…]": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "pictures that are not figures on page 1: 2, at 538,69 after \"limit:0.5second\"; at 521,23": "contest logo or balloon in the page header, not part of the statement",
+            "sample line not in the PDF: ***": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "sample line not in the PDF: **********": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "sample line not in the PDF: *.x.*.....": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "sample line not in the PDF: *...*.....": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "sample line not in the PDF: *****.....": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "sample line not in the PDF: xx******..": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "sample line not in the PDF: ***x...*..": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page",
+            "sample line not in the PDF: ..********": "the asterisks of the sample are read differently in the PDF text; the sample was compared with the picture of the page"
+        },
+        "corrected_in_second_reading": []
+    }
+}

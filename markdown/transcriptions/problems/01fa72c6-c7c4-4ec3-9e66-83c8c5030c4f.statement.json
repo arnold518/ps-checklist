@@ -1,0 +1,113 @@
+{
+    "schema_version": 1,
+    "problem_id": "01fa72c6-c7c4-4ec3-9e66-83c8c5030c4f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100765/attachments/download/3544/20052006-acmicpc-neerc-southern-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "434906d9-0951-4116-ad7f-f426f6ab93e6",
+        "source_sha256": "20c8906f5468877f379d824c2548234cf5e5efff6c441034c17f0068020d5598",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "60b3abf2-6828-51a1-80f4-fb3d8c84b17c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        595.280029296875,
+                        44.75
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "column": 2,
+                    "box": [
+                        297.3399963378906,
+                        594.476806640625,
+                        595.280029296875,
+                        790.4099731445312
+                    ]
+                },
+                {
+                    "page": 1,
+                    "column": 3,
+                    "box": [
+                        0,
+                        790.4099731445312,
+                        595.280029296875,
+                        841.8900146484375
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        595.280029296875,
+                        44.75
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "column": 1,
+                    "box": [
+                        0.0,
+                        44.75,
+                        297.3399963378906,
+                        210.93678283691406
+                    ]
+                },
+                {
+                    "page": 2,
+                    "column": 3,
+                    "box": [
+                        0,
+                        790.4099731445312,
+                        595.280029296875,
+                        841.8900146484375
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem D. Triangle"
+        }
+    },
+    "pdf_sha256": "be0cc028a35ffb19a6ce46547e68d4b3a9dfbe28dfc4b6b3573c86ef486afba2",
+    "markdown_sha256": "7ce5164acb6a6b9daf994b723cc6e0c05caad28d2ba68287eaf4e41368215e2a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [ACMICPC2005−2006NEERCSouthernSubregionalContest]ProblemD (running header, footer or page number of the contest booklet, not part of the statement); only in the PDF: rofessor[ACMICPC2005−2006NEERCSouthernSubregionalContest]threenum (running header, footer or page number of the contest booklet, not part of the statement); margin text that is not on the page: Saratov, October 13, 2005 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [ACMICPC2005−2006NEERCSouthernSubregionalContest]ProblemD": "running header, footer or page number of the contest booklet, not part of the statement",
+            "only in the PDF: rofessor[ACMICPC2005−2006NEERCSouthernSubregionalContest]threenum": "running header, footer or page number of the contest booklet, not part of the statement",
+            "margin text that is not on the page: Saratov, October 13, 2005": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

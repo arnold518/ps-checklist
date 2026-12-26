@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "d58549d1-93a9-4e3f-9cbb-7ae4fdcc5922",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=35&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9decf867-91e4-4db3-9b18-8a9ccff33bf2",
+        "source_sha256": "ec7dea2196ab0ab23391c2114627de76b05f36d2220a0d4fa10b9f53653a0684",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "153b76c2-650c-50ad-b8cd-1efd639b1d83",
+        "locator": null
+    },
+    "pdf_sha256": "ec7dea2196ab0ab23391c2114627de76b05f36d2220a0d4fa10b9f53653a0684",
+    "markdown_sha256": "7a2aaddb1a3b65b4b300e48979215aa8f0b7aae3ae6b85a460b1c32a8ad28bcd",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ddc72e196776575eb39ef7d4d5663d832d8c5e16c4345daab3f556336496c9cc.png",
+            "sha256": "ddc72e196776575eb39ef7d4d5663d832d8c5e16c4345daab3f556336496c9cc",
+            "source_url": "https://qoj.ac/download.php?id=35&type=statement",
+            "source_sha256": "ec7dea2196ab0ab23391c2114627de76b05f36d2220a0d4fa10b9f53653a0684",
+            "locator": {
+                "page": 1,
+                "box": [
+                    356,
+                    122,
+                    538,
+                    248
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A green plus sign and a red minus sign"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: dsareand[++++] (plus signs of the 2x4 grids, which the page writes in code blocks).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: dsareand[++++]": "plus signs of the 2x4 grids, which the page writes in code blocks"
+        },
+        "corrected_in_second_reading": [
+            "the picture credit was inside the picture"
+        ]
+    }
+}

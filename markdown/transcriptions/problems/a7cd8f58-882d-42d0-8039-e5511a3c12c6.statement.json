@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "a7cd8f58-882d-42d0-8039-e5511a3c12c6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10412&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bc5881f2-2254-4bfd-8f5e-9c09926a5b87",
+        "source_sha256": "7e3c8cbcc71d867520cc4a5102b98e4f2861dfd7d108e585c60b926cdde236b3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c75c309c-4885-5d78-92ed-a8f99cc767ad",
+        "locator": null
+    },
+    "pdf_sha256": "7e3c8cbcc71d867520cc4a5102b98e4f2861dfd7d108e585c60b926cdde236b3",
+    "markdown_sha256": "ea266032118dbf1665669ec2689c9b1dcdf4119bbbe96c9c891eefb08e9735e5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: eraction[1Read]WriteRea | riteRead[Write]SampleIn | raction3[ReadWrite] (the labels Read and Write stand beside the sample in the PDF; the page writes them where the turns change); margin text that is not on the page: 48th ICPC World Championship Problem L: Where Am I Now? © ICPC Foundation 23 | Read Sample Interaction 1 Write | 48th ICPC World Championship Problem L: Where Am I Now? © ICPC Foundation 24 (running header, footer or page number of the contest booklet, not part of the statement; the labels Read and Write are on the page).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: eraction[1Read]WriteRea | riteRead[Write]SampleIn | raction3[ReadWrite]": "the labels Read and Write stand beside the sample in the PDF; the page writes them where the turns change",
+            "margin text that is not on the page: 48th ICPC World Championship Problem L: Where Am I Now? © ICPC Foundation 23 | Read Sample Interaction 1 Write | 48th ICPC World Championship Problem L: Where Am I Now? © ICPC Foundation 24": "running header, footer or page number of the contest booklet, not part of the statement; the labels Read and Write are on the page"
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "9020e980-de4a-4c24-ada1-383e3ab7da0c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://www2.ioi-jp.org/camp/2025/2025-sp-tasks/contest4/uiro-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c1adaed4-3ac9-4a9d-a467-2f7e97c8f97d",
+        "source_sha256": "efba0ce8267635c3052c4e59dc9ef0f07089461a5513dec6cd193a0308126c6b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a174e773-17aa-5de2-9d90-851330103481",
+        "locator": null
+    },
+    "pdf_sha256": "efba0ce8267635c3052c4e59dc9ef0f07089461a5513dec6cd193a0308126c6b",
+    "markdown_sha256": "3cb46aa5944c9711a7a00e57ad68b29ad0b70b856e391d04422e8a324ba888ff",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 24th Japanese Olympiad in Informatics (JOI 2024/2025) | Spring Training/Qualifying Trial | March 20–24, 2025 (Komaba, Tokyo) | Contest 4 – Uiro | Uiro– 1 / 4 | Uiro– 2 / 4 | Uiro– 3 / 4 | Uiro– 4 / 4 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 24th Japanese Olympiad in Informatics (JOI 2024/2025) | Spring Training/Qualifying Trial | March 20–24, 2025 (Komaba, Tokyo) | Contest 4 – Uiro | Uiro– 1 / 4 | Uiro– 2 / 4 | Uiro– 3 / 4 | Uiro– 4 / 4": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

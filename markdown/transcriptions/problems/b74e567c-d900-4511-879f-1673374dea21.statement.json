@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "b74e567c-d900-4511-879f-1673374dea21",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15707&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "42915b75-ee68-4da6-a6cd-67f45204ffa6",
+        "source_sha256": "a1b6cb0f53f7d1542d77e322ac5141d90239d374ef6cf2a146c78eee00669e10",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "271b3864-cfef-53ea-a435-bc62b43e6eb6",
+        "locator": null
+    },
+    "pdf_sha256": "a1b6cb0f53f7d1542d77e322ac5141d90239d374ef6cf2a146c78eee00669e10",
+    "markdown_sha256": "68dde002183dcbdeea9937057ebc14776ff186e589bcda44d409e805490f0365",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/07644fca7796168346a7dddcd43c8a4cea249e43126ef523f8b8d23e85e0c3ba.png",
+            "sha256": "07644fca7796168346a7dddcd43c8a4cea249e43126ef523f8b8d23e85e0c3ba",
+            "source_url": "https://qoj.ac/download.php?id=15707&type=statement",
+            "source_sha256": "a1b6cb0f53f7d1542d77e322ac5141d90239d374ef6cf2a146c78eee00669e10",
+            "locator": {
+                "page": 1,
+                "box": [
+                    209.8,
+                    118.7,
+                    351.5,
+                    260.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A clay tablet with rows of Linear A signs"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 2, at 506,75 after \"limit:0.5second\"; at 490,30 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 2, at 506,75 after \"limit:0.5second\"; at 490,30": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "the picture had no description"
+        ]
+    }
+}

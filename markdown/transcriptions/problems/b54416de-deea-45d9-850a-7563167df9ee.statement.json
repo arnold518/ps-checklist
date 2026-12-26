@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "b54416de-deea-45d9-850a-7563167df9ee",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5201&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a7efdadf-ef82-442d-9715-b37c4362b2c3",
+        "source_sha256": "28de15806aa2ffebf90bb436320fff1854075a9c36d3fbe7e0fe0638833d3b3a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a6196ef2-173d-518b-93fe-464bb9248258",
+        "locator": null
+    },
+    "pdf_sha256": "28de15806aa2ffebf90bb436320fff1854075a9c36d3fbe7e0fe0638833d3b3a",
+    "markdown_sha256": "eda60a22b0691f909eba1da021c9ea943e5da97cc1dbd36f3336b9994f47058d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/20c6e4199ea9b1b4bc4d2d6cb8a1c6609ebc3a7f3c3e7aad131fdcc311233342.png",
+            "sha256": "20c6e4199ea9b1b4bc4d2d6cb8a1c6609ebc3a7f3c3e7aad131fdcc311233342",
+            "source_url": "https://qoj.ac/download.php?id=5201&type=statement",
+            "source_sha256": "28de15806aa2ffebf90bb436320fff1854075a9c36d3fbe7e0fe0638833d3b3a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    373,
+                    635,
+                    488,
+                    722.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The first cactus on a torus sheet: edge 1–4 in the middle, the edges 2–3 and 5–6 cross the top and bottom of the sheet"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: eExample[standardinputstandardoutput]pictureN (column titles of the example table; the page writes them as sample headings); margin text that is not on the page: ICPC 2022–2023, NERC – Northern Eurasia Finals | St. Petersburg, Barnaul, Kutaisi, Almaty, December 7th, 2022 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: eExample[standardinputstandardoutput]pictureN": "column titles of the example table; the page writes them as sample headings",
+            "margin text that is not on the page: ICPC 2022–2023, NERC – Northern Eurasia Finals | St. Petersburg, Barnaul, Kutaisi, Almaty, December 7th, 2022": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "the left border was cut off the picture"
+        ]
+    }
+}

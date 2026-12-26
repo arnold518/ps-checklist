@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "fc6b3cb6-c049-4166-81bd-6352afb625bd",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=2635&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c6e9ae5f-689d-43a6-bb7c-b12292b4ada7",
+        "source_sha256": "6fa29cf4bb0720d23fd0fbeebe3e859cf75052263dad816ef93d1643b09614d7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "4ca03168-801d-5df9-9459-38477044527e",
+        "locator": null
+    },
+    "pdf_sha256": "6fa29cf4bb0720d23fd0fbeebe3e859cf75052263dad816ef93d1643b09614d7",
+    "markdown_sha256": "d1f89cd9f8c350c747c690456412441c3bf3c538c8e5f73f21b29115d2223586",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4d9fa67f5953fdf2394b07167e53173c98832c3033124ccf33a75f70845aa520.png",
+            "sha256": "4d9fa67f5953fdf2394b07167e53173c98832c3033124ccf33a75f70845aa520",
+            "source_url": "https://qoj.ac/download.php?id=2635&type=statement",
+            "source_sha256": "6fa29cf4bb0720d23fd0fbeebe3e859cf75052263dad816ef93d1643b09614d7",
+            "locator": {
+                "page": 1,
+                "box": [
+                    383.4,
+                    145.8,
+                    523.3,
+                    239.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A battle scene of people in historical armor on a meadow"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: NWERC 2017 | NWERC 2017 Problem D: Dunglish 7 | NWERC 2017 Problem D: Dunglish 8 (running header, footer or page number of the contest booklet, not part of the statement); raised or lowered only on the page: ect^1 (the footnote mark; it is raised in the picture of the page).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: NWERC 2017 | NWERC 2017 Problem D: Dunglish 7 | NWERC 2017 Problem D: Dunglish 8": "running header, footer or page number of the contest booklet, not part of the statement",
+            "raised or lowered only on the page: ect^1": "the footnote mark; it is raised in the picture of the page"
+        },
+        "corrected_in_second_reading": []
+    }
+}

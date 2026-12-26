@@ -1,0 +1,89 @@
+{
+    "schema_version": 1,
+    "problem_id": "f36701f0-d67d-4613-91c3-00cde0916ed7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101461/attachments/download/5775/20042005-acmicpc-southeastern-european-regional-programming-contest-seerc-2004-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e45e5c03-9c69-4d5e-a62a-30a929b4a482",
+        "source_sha256": "ddb274e8cce8f13e51fac04e8ae61dc9579282f2a68694c50ddb8e878837e617",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "01cbc152-55bc-5835-8d0d-2e642c5a68d8",
+        "locator": {
+            "regions": [
+                {
+                    "page": 3,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        612.0,
+                        61.5365104675293
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 3,
+                    "column": 2,
+                    "box": [
+                        297.33447265625,
+                        564.04931640625,
+                        612.0,
+                        792.0
+                    ]
+                },
+                {
+                    "page": 4,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        612.0,
+                        61.5365104675293
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 4,
+                    "column": 1,
+                    "box": [
+                        0.0,
+                        61.5365104675293,
+                        297.33447265625,
+                        456.4491882324219
+                    ]
+                }
+            ],
+            "heading": "Problem G. Alibaba"
+        }
+    },
+    "pdf_sha256": "1621a4ff6868363cbfbbf79d8c84a3a41262b4bf0b08914daad6e7eff9fceda5",
+    "markdown_sha256": "64a8cbc76f866eb12e3b53748ac2ea63013f19d93301edfcdae7681b695ea5f1",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [IFMOTraining14ACMICPC2004−2005SEERC]ProblemG (running header, footer or page number of the contest booklet, not part of the statement); only in the PDF: ebywhich[IFMOTraining14ACMICPC2004−2005SEERC]hecantak (running header, footer or page number of the contest booklet, not part of the statement); margin text that is not on the page: November 13, 2004 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [IFMOTraining14ACMICPC2004−2005SEERC]ProblemG": "running header, footer or page number of the contest booklet, not part of the statement",
+            "only in the PDF: ebywhich[IFMOTraining14ACMICPC2004−2005SEERC]hecantak": "running header, footer or page number of the contest booklet, not part of the statement",
+            "margin text that is not on the page: November 13, 2004": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

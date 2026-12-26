@@ -1,0 +1,114 @@
+{
+    "schema_version": 1,
+    "problem_id": "ca8a4366-03fb-47f7-be49-a4422480acb1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100864/attachments/download/3993/20092010-acmicpc-neerc-moscow-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "92dbc22d-50a1-41d7-ace1-3fa3ab329e4f",
+        "source_sha256": "2caa2338d71bf476e9edf43ae1dbb408a1ee6146b0999c17030546d1bad49329",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "0c03a3e6-c1ef-5142-939d-89426c198f2c",
+        "locator": {
+            "regions": [
+                {
+                    "page": 1,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        50.57204055786133
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 1,
+                    "column": 2,
+                    "box": [
+                        301.4798889160156,
+                        363.43603515625,
+                        595.0,
+                        795.7319946289062
+                    ]
+                },
+                {
+                    "page": 1,
+                    "column": 3,
+                    "box": [
+                        0,
+                        795.7319946289062,
+                        595.0,
+                        842.0
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        595.0,
+                        50.57204055786133
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 2,
+                    "column": 1,
+                    "box": [
+                        0.0,
+                        50.57204055786133,
+                        301.4798889160156,
+                        145.15623474121094
+                    ]
+                },
+                {
+                    "page": 2,
+                    "column": 3,
+                    "box": [
+                        0,
+                        795.7319946289062,
+                        595.0,
+                        842.0
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem B. Blackboard"
+        }
+    },
+    "pdf_sha256": "de56273a543bfe43600570f6b7ebe664c6ac6e60511661fc298d3bb81dcf53b9",
+    "markdown_sha256": "6ca689efa5eb6887da168a9dc083e40e39f620b2fdfefd8576e91af70a4905c7",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: t1second[A]newelect (the drop capital A is missing from the PDF text; the sentence needs it); only in the PDF: [IFMOTraining12NEERCMoscowSubregionalContest2009]ProblemB (running header, footer or page number of the contest booklet, not part of the statement); only in the PDF: npresses[IFMOTraining12NEERCMoscowSubregionalContest2009]Example (running header, footer or page number of the contest booklet, not part of the statement); margin text that is not on the page: SPb IFMO, October 24, 2009 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: t1second[A]newelect": "the drop capital A is missing from the PDF text; the sentence needs it",
+            "only in the PDF: [IFMOTraining12NEERCMoscowSubregionalContest2009]ProblemB": "running header, footer or page number of the contest booklet, not part of the statement",
+            "only in the PDF: npresses[IFMOTraining12NEERCMoscowSubregionalContest2009]Example": "running header, footer or page number of the contest booklet, not part of the statement",
+            "margin text that is not on the page: SPb IFMO, October 24, 2009": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

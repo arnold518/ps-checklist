@@ -1,0 +1,87 @@
+{
+    "schema_version": 1,
+    "problem_id": "d240a28a-24f0-42dd-832e-5223df91a987",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101463/attachments/download/5777/20092010-acmicpc-southeastern-european-regional-programming-contest-seerc-2009-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "2ee94a9e-38c8-4088-b5b0-b1b797a46620",
+        "source_sha256": "70b32fa7b97fa24983e79572a432e2a815bc97fdd12cca0dea21619afde0b321",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "bf85f94d-ea9f-5fb1-bb3b-153304b87ba7",
+        "locator": {
+            "regions": [
+                {
+                    "page": 4,
+                    "column": 0,
+                    "box": [
+                        0,
+                        0,
+                        595.27001953125,
+                        53.029998779296875
+                    ],
+                    "context": true
+                },
+                {
+                    "page": 4,
+                    "column": 1,
+                    "box": [
+                        0.0,
+                        616.1581420898438,
+                        301.79998779296875,
+                        797.3400268554688
+                    ]
+                },
+                {
+                    "page": 4,
+                    "column": 2,
+                    "box": [
+                        301.79998779296875,
+                        53.029998779296875,
+                        595.27001953125,
+                        406.9381408691406
+                    ]
+                },
+                {
+                    "page": 4,
+                    "column": 3,
+                    "box": [
+                        0,
+                        797.3400268554688,
+                        595.27001953125,
+                        841.8200073242188
+                    ],
+                    "context": true
+                }
+            ],
+            "heading": "Problem H. The Lucky Numbers"
+        }
+    },
+    "pdf_sha256": "9b4dc27a2b2723204a48a7481a9a52a7c8bf37eb599162e624c176f6a05bf9e8",
+    "markdown_sha256": "fd611c983a5cfc0a9e2b5d17b884868bf14bee6a7f7d6c4a6b9c92552342eef9",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [IFMOTraining14SEERC2009SPbIFMOOctober312009]ProblemH (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [IFMOTraining14SEERC2009SPbIFMOOctober312009]ProblemH": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

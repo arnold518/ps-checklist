@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "b4ecec6d-e84a-4fe0-b39e-bef0aacd3226",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/data.cms.ioi-jp.org/open-2018/2018-open-collapse-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9adfb9c6-cad3-4d4e-8362-48ed2c72fc7f",
+        "source_sha256": "d32503713305dccee22270b20fc6f134d2893c56840aa5bd7850ce4bfd554b75",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9e138770-6606-5c3b-bd20-6a729abec3fa",
+        "locator": null
+    },
+    "pdf_sha256": "d32503713305dccee22270b20fc6f134d2893c56840aa5bd7850ce4bfd554b75",
+    "markdown_sha256": "c62b0d3e3ca1669f356ab06217e294aa94aa534f0dd7c5399463980b9a103578",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Japanese Olympiad in Informatics 2017/2018 | JOI Open Contest | July 8, 2018 | Collapse– 1 / 2 | Collapse– 2 / 2 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Japanese Olympiad in Informatics 2017/2018 | JOI Open Contest | July 8, 2018 | Collapse– 1 / 2 | Collapse– 2 / 2": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

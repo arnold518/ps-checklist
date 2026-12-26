@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "96f8cef2-9159-417e-8122-1f6d8c348170",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=14796&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b8f7a3c4-00fc-4f2d-ab6e-f8567d54092a",
+        "source_sha256": "00c272ab4d1ee114e5a443bdf19782a4eb7d9f3472b10dd5d6542426ab5bc5f0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "16ac1ee6-b427-5642-b7be-a5ef857be666",
+        "locator": null
+    },
+    "pdf_sha256": "00c272ab4d1ee114e5a443bdf19782a4eb7d9f3472b10dd5d6542426ab5bc5f0",
+    "markdown_sha256": "5f84d80c4c325d3585f76c0b7c0160ea860611054e81f464f4712e42fe980d77",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ba56a60cfb17a260c32c76a45cb6ca3fbf17b197fa14bfde3697a177a3b9ab90.png",
+            "sha256": "ba56a60cfb17a260c32c76a45cb6ca3fbf17b197fa14bfde3697a177a3b9ab90",
+            "source_url": "https://qoj.ac/download.php?id=14796&type=statement",
+            "source_sha256": "00c272ab4d1ee114e5a443bdf19782a4eb7d9f3472b10dd5d6542426ab5bc5f0",
+            "locator": {
+                "page": 2,
+                "box": [
+                    95,
+                    48,
+                    500,
+                    130
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two trees. Left: 2 at the top, below it 6 and 7, below 7 are 4 and 4. Right: 1 at the top, below it 1 and 2, below 2 are 2 and 1"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: AMPPZ-2015 | MIPT-2015 ACM-ICPC Workshop, Round 1, Wednesday, November 12, 2015 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: AMPPZ-2015 | MIPT-2015 ACM-ICPC Workshop, Round 1, Wednesday, November 12, 2015": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

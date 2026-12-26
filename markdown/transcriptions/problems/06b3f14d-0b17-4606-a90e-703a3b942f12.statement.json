@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "06b3f14d-0b17-4606-a90e-703a3b942f12",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3589&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e108741a-4f4d-4fbf-8c9d-1f2d3b403f5c",
+        "source_sha256": "9287fd75976879890c4faab47d6e11f9dd0e887f449fd138e6e24fa590fad4c1",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "2f30e1d1-c81e-5ea8-b6f0-d2ef5c076f18",
+        "locator": null
+    },
+    "pdf_sha256": "9287fd75976879890c4faab47d6e11f9dd0e887f449fd138e6e24fa590fad4c1",
+    "markdown_sha256": "e7616437c77d7bfc8e2806be19893b90a0f760c880d65e4518448029bf31b0ab",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ICPC Latin American Regional – 2021 14 | ICPC Latin American Regional – 2021 15 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ICPC Latin American Regional – 2021 14 | ICPC Latin American Regional – 2021 15": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

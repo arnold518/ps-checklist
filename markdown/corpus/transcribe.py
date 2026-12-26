@@ -398,6 +398,12 @@ def open_items(batch):
         yield path.parent, read_json(path)
 
 
+def listed(corpus, path):
+    """Take the sections of a list, such as pages of the converter that turned out to be damaged."""
+    problems = read_json(corpus / 'manifest.json')['problems']
+    return [(item['problem_id'], item['faults'], problems[item['problem_id']]) for item in read_json(path)]
+
+
 def pick(corpus, transcriptions, role, count, seed):
     """Choose sections spread over every kind of rejection and length."""
     problems = read_json(corpus / 'manifest.json')['problems']
@@ -424,7 +430,9 @@ def prepare(args):
         raise SystemExit(f'{batch} exists already.')
     words = Counter({w: int(n) for w, n in (line.split() for line in WORDS.read_text(encoding='utf-8').splitlines())})
     signal.signal(signal.SIGALRM, too_late)
-    for number, (pid, reasons, problem) in enumerate(pick(args.output, args.transcriptions, args.role, args.count, args.seed), 1):
+    chosen = listed(args.output, args.list) if args.list else \
+        pick(args.output, args.transcriptions, args.role, args.count, args.seed)
+    for number, (pid, reasons, problem) in enumerate(chosen, 1):
         pdf = problem['materials'][args.role]['pdf']
         folder = batch / f'{number:03}-{pid[:8]}'
         folder.mkdir(parents=True)
@@ -635,6 +643,7 @@ def main():
     parser.add_argument('--role', choices=('statement', 'editorial'), default='statement')
     parser.add_argument('--converted', action='store_true', help='Audit the converter\'s pages instead of transcriptions/.')
     parser.add_argument('--count', type=int, default=50)
+    parser.add_argument('--list', type=Path, help='Prepare the problems of this JSON list (problem_id, faults) instead of choosing.')
     parser.add_argument('--seed', type=int, default=1)
     parser.add_argument('--dpi', type=int, default=110)
     parser.add_argument('--show', type=int, default=12, help='Differences to print per page.')

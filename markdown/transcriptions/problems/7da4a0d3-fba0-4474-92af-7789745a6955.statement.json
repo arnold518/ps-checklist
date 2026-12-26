@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "7da4a0d3-fba0-4474-92af-7789745a6955",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=3676&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f197b025-4ad5-47f7-a5c6-83e4227ff9c3",
+        "source_sha256": "9114c9ce4369790372cea7dbdb678905c18daba52a19d3b5c6bb1835531bb6ea",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "5674a498-1fcc-5e85-b421-0baec1816a8f",
+        "locator": null
+    },
+    "pdf_sha256": "9114c9ce4369790372cea7dbdb678905c18daba52a19d3b5c6bb1835531bb6ea",
+    "markdown_sha256": "b3d89f6c1470fbcef80c6d097282302c5258666d237425fa1eedb2b02598213c",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/2d0d586fb55880bc04c5ae588bec9190271744af23c42a78c6eba36a180b2167.png",
+            "sha256": "2d0d586fb55880bc04c5ae588bec9190271744af23c42a78c6eba36a180b2167",
+            "source_url": "https://qoj.ac/download.php?id=3676&type=statement",
+            "source_sha256": "9114c9ce4369790372cea7dbdb678905c18daba52a19d3b5c6bb1835531bb6ea",
+            "locator": {
+                "page": 1,
+                "box": [
+                    330,
+                    561,
+                    488,
+                    768
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Water levels in the six vessels at the end of each of the four experiments"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: sExample[standardinputstandardoutputIllustration] (column titles of the example table; the page writes them as sample headings); margin text that is not on the page: ICPC 2018-2019, NEERC, Northern Subregional Contest | St Petersburg, October 27, 2018 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: sExample[standardinputstandardoutputIllustration]": "column titles of the example table; the page writes them as sample headings",
+            "margin text that is not on the page: ICPC 2018-2019, NEERC, Northern Subregional Contest | St Petersburg, October 27, 2018": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "the left wall was cut off the picture"
+        ]
+    }
+}

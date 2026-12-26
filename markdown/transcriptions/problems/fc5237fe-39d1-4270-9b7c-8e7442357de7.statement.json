@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "fc5237fe-39d1-4270-9b7c-8e7442357de7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20125&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "17f34b84-d8d3-44a4-a9ed-1bb9e531fae8",
+        "source_sha256": "7706fd50690a017d142bfcde0ebe1bba3d8426787d18cd8d865e724ecb959ee5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ce120123-8a59-5924-b9d6-5a718f13f08a",
+        "locator": null
+    },
+    "pdf_sha256": "7706fd50690a017d142bfcde0ebe1bba3d8426787d18cd8d865e724ecb959ee5",
+    "markdown_sha256": "d912dafc46cd94d18c9f6e9748938b4612c52d5fc28fbeeb3c3d95aa49717650",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/dbbfdadc45af0104ff4e80fed78de88d984f317835b17f4572fa0cb587acfb61.png",
+            "sha256": "dbbfdadc45af0104ff4e80fed78de88d984f317835b17f4572fa0cb587acfb61",
+            "source_url": "https://qoj.ac/download.php?id=20125&type=statement",
+            "source_sha256": "7706fd50690a017d142bfcde0ebe1bba3d8426787d18cd8d865e724ecb959ee5",
+            "locator": {
+                "page": 2,
+                "box": [
+                    94.6,
+                    300.6,
+                    500.7,
+                    409.1
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The grids of the three test cases with the cells B, C, G and U, and the shortest paths of the first and the third"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Hanoi Regional 2018 Problem A: Amazing Adventures 1 | Hanoi Regional 2018 Problem A: Amazing Adventures 2 (running header, footer or page number of the contest booklet, not part of the statement); pictures that are not figures on page 1: 1, at 72,35 (contest logo or balloon in the page header, not part of the statement); pictures that are not figures on page 2: 1, at 72,35 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Hanoi Regional 2018 Problem A: Amazing Adventures 1 | Hanoi Regional 2018 Problem A: Amazing Adventures 2": "running header, footer or page number of the contest booklet, not part of the statement",
+            "pictures that are not figures on page 1: 1, at 72,35": "contest logo or balloon in the page header, not part of the statement",
+            "pictures that are not figures on page 2: 1, at 72,35": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

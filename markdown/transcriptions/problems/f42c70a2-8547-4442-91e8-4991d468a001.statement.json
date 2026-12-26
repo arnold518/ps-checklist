@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "f42c70a2-8547-4442-91e8-4991d468a001",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/data.cms.ioi-jp.org/open-2018/2018-open-catdog-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e621dbcd-6e82-4190-aefa-2a2faca3d5db",
+        "source_sha256": "9623fae05a520456956df6224d90de941ab1df5536caf1438a7b5f3f0f2ca295",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9e138770-6606-5c3b-bd20-6a729abec3fa",
+        "locator": null
+    },
+    "pdf_sha256": "9623fae05a520456956df6224d90de941ab1df5536caf1438a7b5f3f0f2ca295",
+    "markdown_sha256": "3907e553a408889d730c4670efeb2bb7a6b26d4689303936f3dca404e80d8067",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Japanese Olympiad in Informatics 2017/2018 | JOI Open Contest | July 8, 2018 | catdog | Cats or Dogs– 1 / 3 | Cats or Dogs– 2 / 3 | Cats or Dogs– 3 / 3 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Japanese Olympiad in Informatics 2017/2018 | JOI Open Contest | July 8, 2018 | catdog | Cats or Dogs– 1 / 3 | Cats or Dogs– 2 / 3 | Cats or Dogs– 3 / 3": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

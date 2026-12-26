@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "3826c123-f0a4-4b1b-a308-6ea7b4099f98",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1984&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d303b840-4f52-44fe-bc55-005d3869c409",
+        "source_sha256": "83b7760bc8ff3f22a0d81db3a0c7a45841902381fa55d890d5b4fd012675b31a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "48a0dd83-d0bf-5b7a-a649-526314211b64",
+        "locator": null
+    },
+    "pdf_sha256": "83b7760bc8ff3f22a0d81db3a0c7a45841902381fa55d890d5b4fd012675b31a",
+    "markdown_sha256": "35991273ef02b03f3ea1bd606fa7964ff8d262220b4ee17560073ab78c2b84f7",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c5a6ea6cfb9e8d85ce1036ed894cf39dded9693227e064827f1b87779bc04bb3.png",
+            "sha256": "c5a6ea6cfb9e8d85ce1036ed894cf39dded9693227e064827f1b87779bc04bb3",
+            "source_url": "https://qoj.ac/download.php?id=1984&type=statement",
+            "source_sha256": "83b7760bc8ff3f22a0d81db3a0c7a45841902381fa55d890d5b4fd012675b31a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    206.5,
+                    110.8,
+                    351.6,
+                    255.9
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A group of Happy Tree Friends"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/ab4381d1536d47db54ca2acf56b492fc2294e81d9cad61d7a200c9d6d44ac51a.png",
+            "sha256": "ab4381d1536d47db54ca2acf56b492fc2294e81d9cad61d7a200c9d6d44ac51a",
+            "source_url": "https://qoj.ac/download.php?id=1984&type=statement",
+            "source_sha256": "83b7760bc8ff3f22a0d81db3a0c7a45841902381fa55d890d5b4fd012675b31a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    137.7,
+                    196.3,
+                    494.8,
+                    298.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The five possible trees on the ranks 1 to 4"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 2, at 538,71 after \"elimit:3seconds\"; at 521,26 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 2, at 538,71 after \"elimit:3seconds\"; at 521,26": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "a paragraph was split in two"
+        ]
+    }
+}

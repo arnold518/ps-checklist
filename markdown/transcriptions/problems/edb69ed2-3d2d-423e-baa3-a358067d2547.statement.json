@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "edb69ed2-3d2d-423e-baa3-a358067d2547",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1187&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d77f75f7-32b0-4e8e-972a-d091405a260b",
+        "source_sha256": "46f4bd7e6758c7b849e5089720ac0750337a956f556ba92215dc8d39b113ea58",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "2555e682-78fa-5676-bbd1-85c80537e53d",
+        "locator": null
+    },
+    "pdf_sha256": "46f4bd7e6758c7b849e5089720ac0750337a956f556ba92215dc8d39b113ea58",
+    "markdown_sha256": "960aa5c6501320c8125c786b699dc9a587ff4ab2c95c09bf65ca009aa27d86d5",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/54cf0ec72bd755c400544c965082a29625bb20f5d0c4fe7da8ff67db0ea9faa5.png",
+            "sha256": "54cf0ec72bd755c400544c965082a29625bb20f5d0c4fe7da8ff67db0ea9faa5",
+            "source_url": "https://qoj.ac/download.php?id=1187&type=statement",
+            "source_sha256": "46f4bd7e6758c7b849e5089720ac0750337a956f556ba92215dc8d39b113ea58",
+            "locator": {
+                "page": 1,
+                "box": [
+                    85.1,
+                    335.1,
+                    510.3,
+                    433.7
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Time line of the playback: 3x at seconds 1 and 2, 1/3x at seconds 3 and 5; scene second 19 is reached at second 5"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: 38th Petrozavodsk Programming Camp, Winter 2020 | Day 2: Japanese Contest, Wednesday, January 29, 2020 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: 38th Petrozavodsk Programming Camp, Winter 2020 | Day 2: Japanese Contest, Wednesday, January 29, 2020": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "slanted text was written as code"
+        ]
+    }
+}

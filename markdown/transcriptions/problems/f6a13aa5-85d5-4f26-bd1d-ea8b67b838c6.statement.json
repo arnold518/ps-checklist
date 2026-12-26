@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "problem_id": "f6a13aa5-85d5-4f26-bd1d-ea8b67b838c6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10118&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "84a24466-55ed-48c1-b56a-5406e67de9ab",
+        "source_sha256": "1c6b2b6d1ae009b1211d28176fd212f1cc3e8b53ec54b58888fcc6baea5b905b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a4488b89-8ae3-5e8a-be96-c5f912ff9482",
+        "locator": null
+    },
+    "pdf_sha256": "1c6b2b6d1ae009b1211d28176fd212f1cc3e8b53ec54b58888fcc6baea5b905b",
+    "markdown_sha256": "5b844016300c0700cbcae86fd390a65dea4a76c79d84acaaf56c69316faf6c63",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude.",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {},
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "a32749bf-2a08-478d-87d6-639f0c30f7ea",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/data.cms.ioi-jp.org/open-2018/2018-open-bubblesort2-en.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3a9ac713-ba6a-41e0-a830-dd9e04a46394",
+        "source_sha256": "0f5fd495b5ff8605952781cc628f2a14c89e6124e21f7da176670f7a9c688e85",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "9e138770-6606-5c3b-bd20-6a729abec3fa",
+        "locator": null
+    },
+    "pdf_sha256": "0f5fd495b5ff8605952781cc628f2a14c89e6124e21f7da176670f7a9c688e85",
+    "markdown_sha256": "f48caeb8b14cc921a6ba3c40996cf4fcaa9679a1e9b4a6090d1f071d43df2983",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Japanese Olympiad in Informatics 2017/2018 | JOI Open Contest | July 8, 2018 | bubblesort2 | Bubble Sort 2– 1 / 2 | Bubble Sort 2– 2 / 2 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Japanese Olympiad in Informatics 2017/2018 | JOI Open Contest | July 8, 2018 | bubblesort2 | Bubble Sort 2– 1 / 2 | Bubble Sort 2– 2 / 2": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

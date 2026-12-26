@@ -1,0 +1,65 @@
+{
+    "schema_version": 1,
+    "problem_id": "1780652d-336c-4941-a121-b10431b8a0fe",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15700&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8a710b75-ebb3-4a37-934a-89af8fad2524",
+        "source_sha256": "545eb8e788a793c7f1d714711183ea3b532b488089624ac50d9caacc92140e67",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "271b3864-cfef-53ea-a435-bc62b43e6eb6",
+        "locator": null
+    },
+    "pdf_sha256": "545eb8e788a793c7f1d714711183ea3b532b488089624ac50d9caacc92140e67",
+    "markdown_sha256": "0ac61a074f3a919384b6b7f0256516e25159cd25c624567ed22f2df1fb86e7a6",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/afd958958fce0f930c4c92a3e2d717d5e4c6cef60034af797d106c858e4e7167.png",
+            "sha256": "afd958958fce0f930c4c92a3e2d717d5e4c6cef60034af797d106c858e4e7167",
+            "source_url": "https://qoj.ac/download.php?id=15700&type=statement",
+            "source_sha256": "545eb8e788a793c7f1d714711183ea3b532b488089624ac50d9caacc92140e67",
+            "locator": {
+                "page": 1,
+                "box": [
+                    153.2,
+                    89.9,
+                    408.1,
+                    186.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Six pages of a Maya codex"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 2, at 506,75 after \"elimit:5seconds\"; at 490,29 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 2, at 506,75 after \"elimit:5seconds\"; at 490,29": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "a paragraph was split in two",
+            "five paragraphs of an explanation were run together",
+            "the picture had no description"
+        ]
+    }
+}

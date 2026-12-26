@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "problem_id": "5710ec7d-bb83-4758-9574-94d68b153177",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10676&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3811b743-432e-4116-85ec-5a305d24fcd9",
+        "source_sha256": "30d376c782b3d185febbfdf4ac0642cfa12462f89282dee09bf21aae93e8920d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f242e618-5daa-5bab-af1e-c8de78f7607e",
+        "locator": null
+    },
+    "pdf_sha256": "30d376c782b3d185febbfdf4ac0642cfa12462f89282dee09bf21aae93e8920d",
+    "markdown_sha256": "aec41a64614698b179225cc48a8947f9e2d1aa07838a8d36f8d2c1d3bbeff70a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5352eb6ce81b5256929af7bdcc244ddb120a844f56438022fc577f62d8f2ae72.png",
+            "sha256": "5352eb6ce81b5256929af7bdcc244ddb120a844f56438022fc577f62d8f2ae72",
+            "source_url": "https://qoj.ac/download.php?id=10676&type=statement",
+            "source_sha256": "30d376c782b3d185febbfdf4ac0642cfa12462f89282dee09bf21aae93e8920d",
+            "locator": {
+                "page": 1,
+                "box": [
+                    227.1,
+                    127.3,
+                    368.2,
+                    316.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A smiling girl with flags painted on her cheeks and arms and a pin that says GERMANY"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 2, at 520,79 after \"imit:0.25second\"; at 504,33 after \"portingeveryone\" (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 2, at 520,79 after \"imit:0.25second\"; at 504,33 after \"portingeveryone\"": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

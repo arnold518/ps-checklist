@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "c72657a9-46d3-4065-9a7d-77892a18f1b2",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=10678&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a1494457-3f4e-47a1-9697-3c3058c9abb1",
+        "source_sha256": "bf135fa43caeb8f963ffcffbc62aa54203e1351a11eaea3dab9371a5d996125e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f242e618-5daa-5bab-af1e-c8de78f7607e",
+        "locator": null
+    },
+    "pdf_sha256": "bf135fa43caeb8f963ffcffbc62aa54203e1351a11eaea3dab9371a5d996125e",
+    "markdown_sha256": "070c8461ecbc501b945a8f56c3a989903042958190ee382cd46fe8cbfbfb719e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c025fd76c8efba7245d4a95895de7066704e00196192786a8d47ca8277e10fc5.png",
+            "sha256": "c025fd76c8efba7245d4a95895de7066704e00196192786a8d47ca8277e10fc5",
+            "source_url": "https://qoj.ac/download.php?id=10678&type=statement",
+            "source_sha256": "bf135fa43caeb8f963ffcffbc62aa54203e1351a11eaea3dab9371a5d996125e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    243.8,
+                    109.7,
+                    351.5,
+                    206.1
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A hand holding up a white flag"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 2, at 520,73; at 504,28 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 2, at 520,73; at 504,28": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": [
+            "the picture had no description"
+        ]
+    }
+}

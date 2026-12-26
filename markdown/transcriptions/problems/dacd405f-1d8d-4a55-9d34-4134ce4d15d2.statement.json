@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "dacd405f-1d8d-4a55-9d34-4134ce4d15d2",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=17339&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "dd977f60-c68f-4c27-8fdc-6fb0f10e3fbe",
+        "source_sha256": "b3366b8087b204ad2d38d654a636a6bdca40600f11c81f5a9578c0d0fc501541",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "c777b7b5-cede-5651-9c59-6987983b1041",
+        "locator": null
+    },
+    "pdf_sha256": "b3366b8087b204ad2d38d654a636a6bdca40600f11c81f5a9578c0d0fc501541",
+    "markdown_sha256": "1fc854fe5eaae2e3598980fccbd473b139f7fe241b4b1a6bd1e1d11e15aa9b0d",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM International Collegiate Programming Contest | Asia Regional Contest, Tokyo, 2012–11–18 | • X2 ⊆ X1 (running header, footer or page number of the contest booklet, not part of the statement; the first bullet at the foot of the page is on the page); raised or lowered only on the page: X1X_3 (the letters X1, X2, X3 are cut in different places by the comparison; the subscripts were compared with the picture of the page); raised or lowered only in the PDF: utX_3 (the letters X1, X2, X3 are cut in different places by the comparison; the subscripts were compared with the picture of the page).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM International Collegiate Programming Contest | Asia Regional Contest, Tokyo, 2012–11–18 | • X2 ⊆ X1": "running header, footer or page number of the contest booklet, not part of the statement; the first bullet at the foot of the page is on the page",
+            "raised or lowered only on the page: X1X_3": "the letters X1, X2, X3 are cut in different places by the comparison; the subscripts were compared with the picture of the page",
+            "raised or lowered only in the PDF: utX_3": "the letters X1, X2, X3 are cut in different places by the comparison; the subscripts were compared with the picture of the page"
+        },
+        "corrected_in_second_reading": []
+    }
+}

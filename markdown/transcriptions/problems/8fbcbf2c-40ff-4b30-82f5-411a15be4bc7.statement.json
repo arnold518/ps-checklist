@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "8fbcbf2c-40ff-4b30-82f5-411a15be4bc7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=1981&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "fbc347dd-66dc-499d-980e-f35483283b5b",
+        "source_sha256": "a74c19fefb1549dca8ca1dfe0e89108f7129d9ad5fefbc6dffc791f3a6d5d68e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "48a0dd83-d0bf-5b7a-a649-526314211b64",
+        "locator": null
+    },
+    "pdf_sha256": "a74c19fefb1549dca8ca1dfe0e89108f7129d9ad5fefbc6dffc791f3a6d5d68e",
+    "markdown_sha256": "491c04d8680f51915777555936aed098dec6cecbea0aeecac30149239af4c23d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/1a36d86b5d8037dbf1c3604904d41be34a96e19cfb4139eb710c6a0f6b7dd5a3.png",
+            "sha256": "1a36d86b5d8037dbf1c3604904d41be34a96e19cfb4139eb710c6a0f6b7dd5a3",
+            "source_url": "https://qoj.ac/download.php?id=1981&type=statement",
+            "source_sha256": "a74c19fefb1549dca8ca1dfe0e89108f7129d9ad5fefbc6dffc791f3a6d5d68e",
+            "locator": {
+                "page": 1,
+                "box": [
+                    230.7,
+                    103.5,
+                    327.4,
+                    200.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Blue sign: keep safe distance"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e7ba8f75636025874e988bbb17c2a7a58fc90268dce0b57f4f4b6954e69a8ed.png",
+            "sha256": "4e7ba8f75636025874e988bbb17c2a7a58fc90268dce0b57f4f4b6954e69a8ed",
+            "source_url": "https://qoj.ac/download.php?id=1981&type=statement",
+            "source_sha256": "a74c19fefb1549dca8ca1dfe0e89108f7129d9ad5fefbc6dffc791f3a6d5d68e",
+            "locator": {
+                "page": 2,
+                "box": [
+                    157.8,
+                    114.8,
+                    474.7,
+                    358.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A path from S to F on the grid that stays away from the three people P"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 2, at 538,69 after \"melimit:1second\"; at 521,24 (contest logo or balloon in the page header, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 2, at 538,69 after \"melimit:1second\"; at 521,24": "contest logo or balloon in the page header, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}

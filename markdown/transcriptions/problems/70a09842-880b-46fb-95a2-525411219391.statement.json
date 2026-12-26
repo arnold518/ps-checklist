@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "70a09842-880b-46fb-95a2-525411219391",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100860/attachments/download/3975/20072008-acmicpc-neerc-moscow-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "bdbc53b3-4902-4ebb-9729-e946d2f1967e",
+        "source_sha256": "51a38bc8102f61a3fbe878a5824b241011aceacb893e9d94d3c77671375c4343",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "43ec5bcb-75f0-547d-a9e8-9fb0075a60e5",
+        "locator": {
+            "pages": [
+                5,
+                5
+            ],
+            "heading": "Driver"
+        }
+    },
+    "pdf_sha256": "cc65aa5d0b50172ea2975dde1c5dab12ef6ee24aca3fd6cefd9965dcda5de103",
+    "markdown_sha256": "820447e6ffd9b48907d456ec5150d47bb0310a9f767e051b3af730122339d9d3",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC 2007–2008, NEERC, Moscow Subregional Contest Moscow, October 21, 2007 (running header, footer or page number of the contest booklet, not part of the statement).",
+    "transcribed": {
+        "batch": "damaged-1",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC 2007–2008, NEERC, Moscow Subregional Contest Moscow, October 21, 2007": "running header, footer or page number of the contest booklet, not part of the statement"
+        },
+        "corrected_in_second_reading": []
+    }
+}
