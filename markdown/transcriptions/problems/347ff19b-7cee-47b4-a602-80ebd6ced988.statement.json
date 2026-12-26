@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "347ff19b-7cee-47b4-a602-80ebd6ced988",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4580&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7d559154-0bd3-4618-a5f5-740face87481",
+        "source_sha256": "1c3a2e47963e7c6a51e57374455f84eb8f64861243e63e03f79c1341b2816ca3",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "42218192-e8ee-5b51-9d0f-59726f3f18dd",
+        "locator": null
+    },
+    "pdf_sha256": "1c3a2e47963e7c6a51e57374455f84eb8f64861243e63e03f79c1341b2816ca3",
+    "markdown_sha256": "b9c6d960c7dd08a60ce8322f08620a8b753554dceee4fa4db64bf8366ae9d01e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/0023699b90da35d271c307bd2305413c97aec1f17b87ff84145c90f08a034e9a.png",
+            "sha256": "0023699b90da35d271c307bd2305413c97aec1f17b87ff84145c90f08a034e9a",
+            "source_url": "https://qoj.ac/download.php?id=4580&type=statement",
+            "source_sha256": "1c3a2e47963e7c6a51e57374455f84eb8f64861243e63e03f79c1341b2816ca3",
+            "locator": {
+                "page": 1,
+                "box": [
+                    153.05,
+                    466.6,
+                    458.95,
+                    559.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The example graph with 8 junctions; each road is labelled with its required power"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem B. Bicycle Tour (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem B. Bicycle Tour": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": [
+            "separate reader: the figure was cut through the outline of its outer circles"
+        ]
+    }
+}

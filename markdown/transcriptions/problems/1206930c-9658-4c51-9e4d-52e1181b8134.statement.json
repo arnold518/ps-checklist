@@ -1,0 +1,100 @@
+{
+    "schema_version": 1,
+    "problem_id": "1206930c-9658-4c51-9e4d-52e1181b8134",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20095&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4046d0f0-3ae6-4e88-a7f0-818024f040ba",
+        "source_sha256": "78ec3381c42b6ae6c6e5ddfb4fca220a6be6606fece0021425638a9aa056d528",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "78ec3381c42b6ae6c6e5ddfb4fca220a6be6606fece0021425638a9aa056d528",
+    "markdown_sha256": "6cd6662919557ed978a98b4c2b6d177dc520cb5f945153c83b444491a404bc5d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/34a24370eb51ae4d923af1422815ea35a7d5d9811e302f1e514b4279ef62b5a5.png",
+            "sha256": "34a24370eb51ae4d923af1422815ea35a7d5d9811e302f1e514b4279ef62b5a5",
+            "source_url": "https://qoj.ac/download.php?id=20095&type=statement",
+            "source_sha256": "78ec3381c42b6ae6c6e5ddfb4fca220a6be6606fece0021425638a9aa056d528",
+            "locator": {
+                "page": 1,
+                "box": [
+                    207.4,
+                    256.7,
+                    387.9,
+                    439.7
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A solved Hanjie puzzle of 8 rows and 8 columns with the numbers at its sides"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7f2ac150572877f8ea452750b267b5cd515ae513263df98e83542b212fe7e008.png",
+            "sha256": "7f2ac150572877f8ea452750b267b5cd515ae513263df98e83542b212fe7e008",
+            "source_url": "https://qoj.ac/download.php?id=20095&type=statement",
+            "source_sha256": "78ec3381c42b6ae6c6e5ddfb4fca220a6be6606fece0021425638a9aa056d528",
+            "locator": {
+                "page": 2,
+                "box": [
+                    241.2,
+                    131.7,
+                    354.1,
+                    166.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A row of 7 cells: cells 2, 6 and 7 are black"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/81251e77497601f46759c16b6b65a5c1e65e20ecfc239e3e0f43b8854c3cfdec.png",
+            "sha256": "81251e77497601f46759c16b6b65a5c1e65e20ecfc239e3e0f43b8854c3cfdec",
+            "source_url": "https://qoj.ac/download.php?id=20095&type=statement",
+            "source_sha256": "78ec3381c42b6ae6c6e5ddfb4fca220a6be6606fece0021425638a9aa056d528",
+            "locator": {
+                "page": 2,
+                "box": [
+                    241.2,
+                    210.4,
+                    354.1,
+                    294.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two rows of 7 cells: in the first, cells 1, 2, 6 and 7 are black; in the second, cells 5, 6 and 7 are black"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: satisfyΣ[i=1k]ai+k−1≤c | satisfyΣ[i=1k]ai+k−1≤r instead of satisfyΣ[ki=1]ai+k−1≤c | satisfyΣ[ki=1]ai+k−1≤r (The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.); margin text that is not on the page: Da Nang Regional 2019 Problem H: Hanjie 15 | Da Nang Regional 2019 Problem H: Hanjie 16 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: satisfyΣ[i=1k]ai+k−1≤c | satisfyΣ[i=1k]ai+k−1≤r instead of satisfyΣ[ki=1]ai+k−1≤c | satisfyΣ[ki=1]ai+k−1≤r": "The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.",
+            "margin text that is not on the page: Da Nang Regional 2019 Problem H: Hanjie 15 | Da Nang Regional 2019 Problem H: Hanjie 16": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

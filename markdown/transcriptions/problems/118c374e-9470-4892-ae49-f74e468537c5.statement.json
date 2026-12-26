@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "118c374e-9470-4892-ae49-f74e468537c5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4587&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "20a31028-648e-4525-bbb5-ff19b6c2fdb9",
+        "source_sha256": "3cc80e0329cbe404befebc73866eed70914f701c0e85535dde382c8afe60b6ab",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "42218192-e8ee-5b51-9d0f-59726f3f18dd",
+        "locator": null
+    },
+    "pdf_sha256": "3cc80e0329cbe404befebc73866eed70914f701c0e85535dde382c8afe60b6ab",
+    "markdown_sha256": "a6b0606d9ce3ed4630607a1ae1037f8b8aacd6e0d6219bacbb189243f48a268c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5dc9bfc6aa7eac5f62d8bc1b9073dac2418635f8bbeb73cfc06268b546549bf2.png",
+            "sha256": "5dc9bfc6aa7eac5f62d8bc1b9073dac2418635f8bbeb73cfc06268b546549bf2",
+            "source_url": "https://qoj.ac/download.php?id=4587&type=statement",
+            "source_sha256": "3cc80e0329cbe404befebc73866eed70914f701c0e85535dde382c8afe60b6ab",
+            "locator": {
+                "page": 2,
+                "box": [
+                    131.7,
+                    457.35,
+                    240.3,
+                    554.15
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The star in the middle and three planets on their orbits: P1 at the upper right, P2 at the left, P3 at the right"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/aae93e3b60ccb58ab465daa0223191ba3844bf9e9be6944931676934b3a7ed65.png",
+            "sha256": "aae93e3b60ccb58ab465daa0223191ba3844bf9e9be6944931676934b3a7ed65",
+            "source_url": "https://qoj.ac/download.php?id=4587&type=statement",
+            "source_sha256": "3cc80e0329cbe404befebc73866eed70914f701c0e85535dde382c8afe60b6ab",
+            "locator": {
+                "page": 2,
+                "box": [
+                    131.7,
+                    605.2,
+                    240.3,
+                    702.45
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The same system: P1 at the lower left, P2 and P3 both at the right"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem I. Stable Planetary System (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem I. Stable Planetary System": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

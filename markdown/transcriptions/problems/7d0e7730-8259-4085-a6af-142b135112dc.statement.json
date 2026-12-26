@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "7d0e7730-8259-4085-a6af-142b135112dc",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4427&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "780980f5-582d-43b8-b498-d129e9c00d2e",
+        "source_sha256": "8710b01d840fca357df75f0d00d786c71b45c57a63670d707c66ea9edaf4dee6",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "8710b01d840fca357df75f0d00d786c71b45c57a63670d707c66ea9edaf4dee6",
+    "markdown_sha256": "1d932768bf4464a3628dea1f7891475d23b767768601860e0208d1cb8c8c402e",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem E: Epidemic 1/4 | Problem E: Epidemic 2/4 | Problem E: Epidemic 3/4 | Problem E: Epidemic 4/4 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem E: Epidemic 1/4 | Problem E: Epidemic 2/4 | Problem E: Epidemic 3/4 | Problem E: Epidemic 4/4": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": [
+            "a sentence was broken into a false list item",
+            "a dash in a sentence was turned into a sub-bullet"
+        ]
+    }
+}

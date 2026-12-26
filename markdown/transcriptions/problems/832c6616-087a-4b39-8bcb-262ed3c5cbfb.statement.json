@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "832c6616-087a-4b39-8bcb-262ed3c5cbfb",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4433&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8629a289-8356-4ebc-b9e8-0a7835473375",
+        "source_sha256": "26ee6430b5d6faa49baf29c5f681bc8b81f0a05b01a7b956eb27a9ab492242d2",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "26ee6430b5d6faa49baf29c5f681bc8b81f0a05b01a7b956eb27a9ab492242d2",
+    "markdown_sha256": "829d623ebebada2956e33678f4f11535f7f1201c26373ea36564cc73b9dbba92",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: ceptedif[a−b]max1b≤10 instead of henyoura[−b]answerwi (The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.); margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem K: Kitten and Roomba 1/2 | Problem K: Kitten and Roomba 2/2 (The running header or footer: contest name, problem name and page number.); raised or lowered only in the PDF: max_1 (The 1 is an argument of max inside the denominator, not an index.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: ceptedif[a−b]max1b≤10 instead of henyoura[−b]answerwi": "The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.",
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem K: Kitten and Roomba 1/2 | Problem K: Kitten and Roomba 2/2": "The running header or footer: contest name, problem name and page number.",
+            "raised or lowered only in the PDF: max_1": "The 1 is an argument of max inside the denominator, not an index."
+        },
+        "corrected_in_second_reading": []
+    }
+}

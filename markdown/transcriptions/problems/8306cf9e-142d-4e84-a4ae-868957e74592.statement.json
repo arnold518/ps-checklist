@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "problem_id": "8306cf9e-142d-4e84-a4ae-868957e74592",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4591&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "85687fcd-64a0-4975-b393-69e3c30faf74",
+        "source_sha256": "976f72c3f87d52d3fd583b02c64012cd126d4b684ca135900c4e2f9c73e7d479",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "42218192-e8ee-5b51-9d0f-59726f3f18dd",
+        "locator": null
+    },
+    "pdf_sha256": "976f72c3f87d52d3fd583b02c64012cd126d4b684ca135900c4e2f9c73e7d479",
+    "markdown_sha256": "f41f20b7898d307836add4ca0c25ea0fd9c89868781d65efd8859a2aa517213c",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: aluesare[·]diff12=c (The small dots in front of the inner lines are bullets; the page has a nested list.); only in the PDF: −−30=130[·]diff23=c (The small dots in front of the inner lines are bullets; the page has a nested list.); only in the PDF: 20=10and[·]diff34=c (The small dots in front of the inner lines are bullets; the page has a nested list.); only in the PDF: 0=150and[·]diff23=c (The small dots in front of the inner lines are bullets; the page has a nested list.); margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem M. Maxdifficent Group (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: aluesare[·]diff12=c": "The small dots in front of the inner lines are bullets; the page has a nested list.",
+            "only in the PDF: −−30=130[·]diff23=c": "The small dots in front of the inner lines are bullets; the page has a nested list.",
+            "only in the PDF: 20=10and[·]diff34=c": "The small dots in front of the inner lines are bullets; the page has a nested list.",
+            "only in the PDF: 0=150and[·]diff23=c": "The small dots in front of the inner lines are bullets; the page has a nested list.",
+            "margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem M. Maxdifficent Group": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

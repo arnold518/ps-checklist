@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "50398694-d9fd-4938-8de3-43378f331ac5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20088&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b9522366-f28c-40e7-b6c9-c5e9a9cc2608",
+        "source_sha256": "e073d5d6b8a6ef9715f9779193f52462b7a053bad11eb4d58f6f1b316288cd44",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "e073d5d6b8a6ef9715f9779193f52462b7a053bad11eb4d58f6f1b316288cd44",
+    "markdown_sha256": "60d18001179dd528827ca71d8b1e9542407d1ab3a6629fed90ed76951293bae8",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/67c192d678704872ee4e7f636f4475c06f2a3f29e7612932ae57834118725dec.png",
+            "sha256": "67c192d678704872ee4e7f636f4475c06f2a3f29e7612932ae57834118725dec",
+            "source_url": "https://qoj.ac/download.php?id=20088&type=statement",
+            "source_sha256": "e073d5d6b8a6ef9715f9779193f52462b7a053bad11eb4d58f6f1b316288cd44",
+            "locator": {
+                "page": 1,
+                "box": [
+                    409.5,
+                    245.7,
+                    524.3,
+                    360.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "An abstract painting: a circle in two halves on a red background"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/df54574248c16eb01463469f312a8b93269366bc4aae2d9fde6b6f3da2e68d4f.png",
+            "sha256": "df54574248c16eb01463469f312a8b93269366bc4aae2d9fde6b6f3da2e68d4f",
+            "source_url": "https://qoj.ac/download.php?id=20088&type=statement",
+            "source_sha256": "e073d5d6b8a6ef9715f9779193f52462b7a053bad11eb4d58f6f1b316288cd44",
+            "locator": {
+                "page": 1,
+                "box": [
+                    184.8,
+                    568.5,
+                    410.5,
+                    636.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two grids of 2 rows and 3 columns with red, green and blue edges"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Da Nang Regional 2019 Problem A: Abstract Painting 1 | Da Nang Regional 2019 Problem A: Abstract Painting 2 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Da Nang Regional 2019 Problem A: Abstract Painting 1 | Da Nang Regional 2019 Problem A: Abstract Painting 2": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

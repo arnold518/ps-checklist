@@ -18,7 +18,7 @@
         "locator": null
     },
     "pdf_sha256": "a784fc5401620d11e6e766cadc997962df23f5cc924c930611f452e7025b58f5",
-    "markdown_sha256": "9bf8ec6733d62b2c7b0812ef616b5bcb0becae0c9f1fac9bd98c4330f8744b7a",
+    "markdown_sha256": "9c825ec6c356f3666530a58a82064cc1b93e126c5d43a2c72870eac7d888e5b6",
     "reviewed_pdf_pages": [
         1,
         2
@@ -26,17 +26,17 @@
     "assets": [
         {
             "kind": "pdf_figure",
-            "path": "../assets/20e6f419eb99bb01d2a3b5b89cb36adca4ac0cd1bc5fbd951c5fc384228d0ab5.png",
-            "sha256": "20e6f419eb99bb01d2a3b5b89cb36adca4ac0cd1bc5fbd951c5fc384228d0ab5",
+            "path": "../assets/0dc8dfd654db8d1bd46a28eb7f73db9ec173f208c4bc39d83902451327138e47.png",
+            "sha256": "0dc8dfd654db8d1bd46a28eb7f73db9ec173f208c4bc39d83902451327138e47",
             "source_url": "https://qoj.ac/download.php?id=9819&type=statement",
             "source_sha256": "a784fc5401620d11e6e766cadc997962df23f5cc924c930611f452e7025b58f5",
             "locator": {
                 "page": 1,
                 "box": [
-                    387.9,
-                    146.1,
-                    523.3,
-                    222.3
+                    386.9,
+                    145.35,
+                    524.3,
+                    223.3
                 ],
                 "archive_member": null,
                 "xref": null

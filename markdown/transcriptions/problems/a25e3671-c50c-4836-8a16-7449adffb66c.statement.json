@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "a25e3671-c50c-4836-8a16-7449adffb66c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4424&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "c038a12f-413b-427f-844d-8ac9ad1e030f",
+        "source_sha256": "2607dac0c67291b8195f5388ab7041ae95dc31458a3b51a4141ffa12b79b911c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "2607dac0c67291b8195f5388ab7041ae95dc31458a3b51a4141ffa12b79b911c",
+    "markdown_sha256": "ba6ef2f90e58c615f505051dc518019c7bc9a9156c235c192411d2617218b332",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem B: Babushka and her pierogi 1/2 | Problem B: Babushka and her pierogi 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem B: Babushka and her pierogi 1/2 | Problem B: Babushka and her pierogi 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

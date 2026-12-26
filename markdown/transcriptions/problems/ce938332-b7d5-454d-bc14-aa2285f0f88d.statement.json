@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "problem_id": "ce938332-b7d5-454d-bc14-aa2285f0f88d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100253/attachments/download/1971/20132014-acmicpc-neerc-southern-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e68a2cda-5be0-413e-ad0b-7ca4b9ed90b4",
+        "source_sha256": "2f91dd14fcd6bd0ede71a68fb4bd8ab77411e5cb6403a34e9c8446de99e3f93a",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "2e6180f8-6097-57bd-a46d-d0a4b7287217",
+        "locator": {
+            "pages": [
+                18,
+                18
+            ],
+            "heading": "Problem L. Stock Trading Robot"
+        }
+    },
+    "pdf_sha256": "4eff0666ad6796a40ac618e5713bcf1e6952617c93ac521501c3c633c5f801f2",
+    "markdown_sha256": "108b612635e575a3fd3e6b3c76c7ac67c90feca6a1de549dc7c39179cebb0e81",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 11 characters without a name; written there: botInput[fi]lestdinO | inOutput[fi]lestdout | iourisde[fi]nedbytwo | =aforthe[fi]rstincre | =bforthe[fi]rstdecre | InputThe[fi]rstlineo | benoover[fl]owofthe3 | oteInthe[fi]rsttestt (The PDF gives no name for its ligatures, dashes and curly quotes. Each word was completed (fi, fl, ff, ffi, em dash, “ ”) and compared with the picture.); margin text that is not on the page: ACM ICPC 2013-2014, NEERC, Southern Subregional Contest | Russia, Saratov, Saratov State University, October 18, 2013 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 11 characters without a name; written there: botInput[fi]lestdinO | inOutput[fi]lestdout | iourisde[fi]nedbytwo | =aforthe[fi]rstincre | =bforthe[fi]rstdecre | InputThe[fi]rstlineo | benoover[fl]owofthe3 | oteInthe[fi]rsttestt": "The PDF gives no name for its ligatures, dashes and curly quotes. Each word was completed (fi, fl, ff, ffi, em dash, “ ”) and compared with the picture.",
+            "margin text that is not on the page: ACM ICPC 2013-2014, NEERC, Southern Subregional Contest | Russia, Saratov, Saratov State University, October 18, 2013": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

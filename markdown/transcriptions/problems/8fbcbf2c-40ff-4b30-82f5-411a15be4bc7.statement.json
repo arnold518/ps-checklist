@@ -18,7 +18,7 @@
         "locator": null
     },
     "pdf_sha256": "a74c19fefb1549dca8ca1dfe0e89108f7129d9ad5fefbc6dffc791f3a6d5d68e",
-    "markdown_sha256": "491c04d8680f51915777555936aed098dec6cecbea0aeecac30149239af4c23d",
+    "markdown_sha256": "c92cd9c2d72345c720da3a9a131c99fee98ca8418a545c381af54096f8d8afa7",
     "reviewed_pdf_pages": [
         1,
         2
@@ -26,17 +26,17 @@
     "assets": [
         {
             "kind": "pdf_figure",
-            "path": "../assets/1a36d86b5d8037dbf1c3604904d41be34a96e19cfb4139eb710c6a0f6b7dd5a3.png",
-            "sha256": "1a36d86b5d8037dbf1c3604904d41be34a96e19cfb4139eb710c6a0f6b7dd5a3",
+            "path": "../assets/263d14695018c64a6a3f9d594b6e10a4f17a09e55b9d867d8854748c4ab83255.png",
+            "sha256": "263d14695018c64a6a3f9d594b6e10a4f17a09e55b9d867d8854748c4ab83255",
             "source_url": "https://qoj.ac/download.php?id=1981&type=statement",
             "source_sha256": "a74c19fefb1549dca8ca1dfe0e89108f7129d9ad5fefbc6dffc791f3a6d5d68e",
             "locator": {
                 "page": 1,
                 "box": [
-                    230.7,
+                    229.7,
                     103.5,
                     327.4,
-                    200.2
+                    201.2
                 ],
                 "archive_member": null,
                 "xref": null
@@ -45,17 +45,17 @@
         },
         {
             "kind": "pdf_figure",
-            "path": "../assets/4e7ba8f75636025874e988bbb17c2a7a58fc90268dce0b57f4f4b6954e69a8ed.png",
-            "sha256": "4e7ba8f75636025874e988bbb17c2a7a58fc90268dce0b57f4f4b6954e69a8ed",
+            "path": "../assets/d6a9169309163caa56d6bd50e4c21e5bae94858f8a3d8a22cbac7bbbf786da49.png",
+            "sha256": "d6a9169309163caa56d6bd50e4c21e5bae94858f8a3d8a22cbac7bbbf786da49",
             "source_url": "https://qoj.ac/download.php?id=1981&type=statement",
             "source_sha256": "a74c19fefb1549dca8ca1dfe0e89108f7129d9ad5fefbc6dffc791f3a6d5d68e",
             "locator": {
                 "page": 2,
                 "box": [
-                    157.8,
-                    114.8,
-                    474.7,
-                    358.0
+                    156.55,
+                    113.55,
+                    475.95,
+                    359.25
                 ],
                 "archive_member": null,
                 "xref": null

@@ -1,0 +1,46 @@
+{
+    "schema_version": 1,
+    "problem_id": "3ef40d15-99bb-4f48-ad01-a780b8b43ea6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100253/attachments/download/1971/20132014-acmicpc-neerc-southern-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e68a2cda-5be0-413e-ad0b-7ca4b9ed90b4",
+        "source_sha256": "2f91dd14fcd6bd0ede71a68fb4bd8ab77411e5cb6403a34e9c8446de99e3f93a",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "2e6180f8-6097-57bd-a46d-d0a4b7287217",
+        "locator": {
+            "pages": [
+                8,
+                9
+            ],
+            "heading": "Problem E. Scienti\u001cc Battalion"
+        }
+    },
+    "pdf_sha256": "831c59e2d1ea5c7502f042d341734171cdb8723d7392036df7c239d450c90299",
+    "markdown_sha256": "049ffbf1c6cf16b37af67f1b371114a3a47ffe2abc9d591351809c38b0fd78b3",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 19 characters without a name; written there: EScienti[fi]cBattali | ionInput[fi]lestdinO | inOutput[fi]lestdout | escienti[fi]cbattali | endoneto[fi]ndthebes | ascienti[fi]cbattali | notsatis[fi]edwithth | escienti[fi]cbattali | ouldwork[fi]neforare | escienti[fi]cbattali | ouneedto[fi]ndoutthe | InputThe[fi]rstlinec | intinthe[fi]rstlinet | uringthe[fi]rstwalkt (The PDF gives no name for its ligatures, dashes and curly quotes. Each word was completed (fi, fl, ff, ffi, em dash, “ ”) and compared with the picture.); margin text that is not on the page: ACM ICPC 2013-2014, NEERC, Southern Subregional Contest | Russia, Saratov, Saratov State University, October 18, 2013 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 19 characters without a name; written there: EScienti[fi]cBattali | ionInput[fi]lestdinO | inOutput[fi]lestdout | escienti[fi]cbattali | endoneto[fi]ndthebes | ascienti[fi]cbattali | notsatis[fi]edwithth | escienti[fi]cbattali | ouldwork[fi]neforare | escienti[fi]cbattali | ouneedto[fi]ndoutthe | InputThe[fi]rstlinec | intinthe[fi]rstlinet | uringthe[fi]rstwalkt": "The PDF gives no name for its ligatures, dashes and curly quotes. Each word was completed (fi, fl, ff, ffi, em dash, “ ”) and compared with the picture.",
+            "margin text that is not on the page: ACM ICPC 2013-2014, NEERC, Southern Subregional Contest | Russia, Saratov, Saratov State University, October 18, 2013": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

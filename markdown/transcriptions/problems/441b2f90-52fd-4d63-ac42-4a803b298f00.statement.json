@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "441b2f90-52fd-4d63-ac42-4a803b298f00",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4423&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "69ca7e27-d6a5-489d-84e3-2d9d9dc6691e",
+        "source_sha256": "c4ad33f8fad3f0cdec53475ac85370cf040c65dac13cf42ff301423f1d66ec65",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "c4ad33f8fad3f0cdec53475ac85370cf040c65dac13cf42ff301423f1d66ec65",
+    "markdown_sha256": "387510f58991753ef2f6399de5c10e3711d7c6cc02ab35fbb4fb6fff007251c2",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/614c21247dd8e5e4d1437ff11e0c844031b11a8e342366f28900927bc76dc67a.png",
+            "sha256": "614c21247dd8e5e4d1437ff11e0c844031b11a8e342366f28900927bc76dc67a",
+            "source_url": "https://qoj.ac/download.php?id=4423&type=statement",
+            "source_sha256": "c4ad33f8fad3f0cdec53475ac85370cf040c65dac13cf42ff301423f1d66ec65",
+            "locator": {
+                "page": 2,
+                "box": [
+                    179.1,
+                    545.8,
+                    433.1,
+                    755.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The three sample test cases as points on a grid; the students of each university are framed in one colour"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem A: AMPPZ in the times of disease 1/2 | Problem A: AMPPZ in the times of disease 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem A: AMPPZ in the times of disease 1/2 | Problem A: AMPPZ in the times of disease 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

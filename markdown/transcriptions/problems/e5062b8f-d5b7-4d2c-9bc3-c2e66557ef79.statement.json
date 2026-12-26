@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "e5062b8f-d5b7-4d2c-9bc3-c2e66557ef79",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20091&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "765467ac-5849-4011-84bc-5d3d987cd4ba",
+        "source_sha256": "4565f4d118c77db7d5bfca254f4375f5a8eb3427a3841c59f458104fbafb649c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "4565f4d118c77db7d5bfca254f4375f5a8eb3427a3841c59f458104fbafb649c",
+    "markdown_sha256": "a49f3ca23e03695cda4d0ead294805b4d30ec3504288a8659937147ce042d9f8",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa863438ba5f31920b2f528480c0ae274c092fee838d8f3190d66c6eb92e7afc.png",
+            "sha256": "fa863438ba5f31920b2f528480c0ae274c092fee838d8f3190d66c6eb92e7afc",
+            "source_url": "https://qoj.ac/download.php?id=20091&type=statement",
+            "source_sha256": "4565f4d118c77db7d5bfca254f4375f5a8eb3427a3841c59f458104fbafb649c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    342.8,
+                    232.4,
+                    523.3,
+                    398.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A clock face with the hands at 12:14"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Da Nang Regional 2019 Problem D: Dating time 7 | Da Nang Regional 2019 Problem D: Dating time 8 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Da Nang Regional 2019 Problem D: Dating time 7 | Da Nang Regional 2019 Problem D: Dating time 8": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

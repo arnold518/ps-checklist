@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "17aeefd2-a438-4518-9185-cdb04dcf85f7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20090&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "769a40a1-87f5-45b4-8f74-e05759f4e04b",
+        "source_sha256": "fd4f53bee4522f047d51c293bfabcd8ab48d1a8610bfae3b9c636387d418bebc",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "fd4f53bee4522f047d51c293bfabcd8ab48d1a8610bfae3b9c636387d418bebc",
+    "markdown_sha256": "d7ce8fdf759846d69f4804e8eb4fdb9c1329b29c5418d6d54ba1d7e7780df225",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Da Nang Regional 2019 Problem C: Counting Palindromes 6 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Da Nang Regional 2019 Problem C: Counting Palindromes 6": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

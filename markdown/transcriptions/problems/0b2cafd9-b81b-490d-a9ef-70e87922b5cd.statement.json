@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "0b2cafd9-b81b-490d-a9ef-70e87922b5cd",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20098&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "635d73f1-60fe-45ef-a7d5-df20b3477440",
+        "source_sha256": "e7246bcb81f6f4a53500e74da98ea37fef74739e1464484f3a0fb68becab10ce",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "e7246bcb81f6f4a53500e74da98ea37fef74739e1464484f3a0fb68becab10ce",
+    "markdown_sha256": "41368217707199a767a3cdd6f864eedfde25cae9017c24d9f89054e9812e1362",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: nyofthem[Thispageisintentionallyleftblank] (The empty last page says only \"This page is intentionally left blank.\"); margin text that is not on the page: Problem : Keep It Sorted 1 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: nyofthem[Thispageisintentionallyleftblank]": "The empty last page says only \"This page is intentionally left blank.\"",
+            "margin text that is not on the page: Problem : Keep It Sorted 1": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

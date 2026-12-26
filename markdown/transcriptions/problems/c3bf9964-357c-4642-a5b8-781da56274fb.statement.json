@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "c3bf9964-357c-4642-a5b8-781da56274fb",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4428&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "5c109467-40a9-49f9-86ff-de4273db075d",
+        "source_sha256": "5be6ec987a077d0ab7f9f761c137b36f629837e755afe344f7802717a8f603eb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "5be6ec987a077d0ab7f9f761c137b36f629837e755afe344f7802717a8f603eb",
+    "markdown_sha256": "0983f8ccc5eb0df509ac664566c341d1a5fcd8de7cff08f2000fa2b5750d9121",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: 1000000Σ[i=1n]ai≤10000 instead of 1000000Σ[ni=1]ai≤10000 (The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.); margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem F: Fence 1/2 | Problem F: Fence 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: 1000000Σ[i=1n]ai≤10000 instead of 1000000Σ[ni=1]ai≤10000": "The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.",
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem F: Fence 1/2 | Problem F: Fence 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

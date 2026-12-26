@@ -1,0 +1,66 @@
+{
+    "schema_version": 1,
+    "problem_id": "05ee11ab-8523-480e-96e3-64fc0ce81adb",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/100253/attachments/download/1971/20132014-acmicpc-neerc-southern-subregional-contest-en.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e68a2cda-5be0-413e-ad0b-7ca4b9ed90b4",
+        "source_sha256": "2f91dd14fcd6bd0ede71a68fb4bd8ab77411e5cb6403a34e9c8446de99e3f93a",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "2e6180f8-6097-57bd-a46d-d0a4b7287217",
+        "locator": {
+            "pages": [
+                2,
+                3
+            ],
+            "heading": "Problem B. Travelling Camera Problem"
+        }
+    },
+    "pdf_sha256": "3a7e97f3577d4cde1fd4b591cfd313f0ac4fedef0928219c457f6e45a62e8081",
+    "markdown_sha256": "cec5e0eba62e4389a9d2c4c9be0afbbe77cb43a264ea32c7a8375b33135fa7d5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b8088575d9fc3755346b50b940a4ec07d689fa63d51511add98402e17d83f4b8.png",
+            "sha256": "b8088575d9fc3755346b50b940a4ec07d689fa63d51511add98402e17d83f4b8",
+            "source_url": "https://codeforces.com/gym/100253/attachments/download/1971/20132014-acmicpc-neerc-southern-subregional-contest-en.pdf",
+            "source_sha256": "2f91dd14fcd6bd0ede71a68fb4bd8ab77411e5cb6403a34e9c8446de99e3f93a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    95.0,
+                    456.2,
+                    498.45,
+                    648.2
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A camera on a rail follows the moving reporter"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 11 characters without a name; written there: lemInput[fi]lestdinO | inOutput[fi]lestdout | tionisde[fi]nedbyasi | cenesThe[fi]rstscene | rogramto[fi]ndthemin | InputThe[fi]rstlineo | ssibleto[fi]ndatleas | oteInthe[fi]rstexamp | shootthe[fi]rstscene (The PDF gives no name for its ligatures, dashes and curly quotes. Each word was completed (fi, fl, ff, ffi, em dash, “ ”) and compared with the picture.); margin text that is not on the page: ACM ICPC 2013-2014, NEERC, Southern Subregional Contest | Russia, Saratov, Saratov State University, October 18, 2013 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 11 characters without a name; written there: lemInput[fi]lestdinO | inOutput[fi]lestdout | tionisde[fi]nedbyasi | cenesThe[fi]rstscene | rogramto[fi]ndthemin | InputThe[fi]rstlineo | ssibleto[fi]ndatleas | oteInthe[fi]rstexamp | shootthe[fi]rstscene": "The PDF gives no name for its ligatures, dashes and curly quotes. Each word was completed (fi, fl, ff, ffi, em dash, “ ”) and compared with the picture.",
+            "margin text that is not on the page: ACM ICPC 2013-2014, NEERC, Southern Subregional Contest | Russia, Saratov, Saratov State University, October 18, 2013": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

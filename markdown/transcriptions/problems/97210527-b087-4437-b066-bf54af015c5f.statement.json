@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "97210527-b087-4437-b066-bf54af015c5f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4432&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "5656c657-8d82-43c5-a657-b7fff4c97605",
+        "source_sha256": "46d6015862b8e926c4dfabefd78091590e25bfd782e007649416cd61b1711986",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "46d6015862b8e926c4dfabefd78091590e25bfd782e007649416cd61b1711986",
+    "markdown_sha256": "625efdc1a6dc21e159d6f9f173b599fa4548832f813bf12dba224a5d823cc5b4",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem J: Jungle Trail 1/2 | Problem J: Jungle Trail 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem J: Jungle Trail 1/2 | Problem J: Jungle Trail 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

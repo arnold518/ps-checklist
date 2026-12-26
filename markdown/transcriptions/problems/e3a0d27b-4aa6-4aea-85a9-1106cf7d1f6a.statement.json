@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "e3a0d27b-4aa6-4aea-85a9-1106cf7d1f6a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20097&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0a7e8e72-845a-44f4-82fc-9c9f01226fb8",
+        "source_sha256": "6245ba858f3eacf0535a7e89c1c667de0acb41abd198ccf141fbf68c05d9a1ca",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "6245ba858f3eacf0535a7e89c1c667de0acb41abd198ccf141fbf68c05d9a1ca",
+    "markdown_sha256": "eaf706f680d35a1d8e33f84c96fa3fe3d6af73254ec413f7b026ab9f8b21f64b",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Da Nang Regional 2019 Problem J: Justice for Ants 19 | Da Nang Regional 2019 Problem J: Justice for Ants 20 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Da Nang Regional 2019 Problem J: Justice for Ants 19 | Da Nang Regional 2019 Problem J: Justice for Ants 20": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "b851fd21-dade-4f66-b53c-1f74421392cd",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4426&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2a57ab34-7215-4f22-bbcd-752d8a5573e3",
+        "source_sha256": "ba6c0ab3c591b744b0d0e5b12dcace9a912cce9558b33ed02fdfb09576ab7212",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "ba6c0ab3c591b744b0d0e5b12dcace9a912cce9558b33ed02fdfb09576ab7212",
+    "markdown_sha256": "d0d2b5723f3a20599063f71bd72c3ee850e5006d4e50af64565e444e5ccd70f9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: aseareBB[…BBAA…]BBAAABAA (The dots stand in separate table cells; the page has the same table.); only in the PDF: BBAAABAA[…]AAAAAAAA (The dots stand in separate table cells; the page has the same table.); margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem D: Divided mechanism 1/2 | Problem D: Divided mechanism 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: aseareBB[…BBAA…]BBAAABAA": "The dots stand in separate table cells; the page has the same table.",
+            "only in the PDF: BBAAABAA[…]AAAAAAAA": "The dots stand in separate table cells; the page has the same table.",
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem D: Divided mechanism 1/2 | Problem D: Divided mechanism 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

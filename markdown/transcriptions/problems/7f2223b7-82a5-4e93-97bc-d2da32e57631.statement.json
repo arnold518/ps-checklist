@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "7f2223b7-82a5-4e93-97bc-d2da32e57631",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4430&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "18447098-366b-422a-8dbd-934aec37ef18",
+        "source_sha256": "4f2e00e750769414b09bae183e795287e2321b96add62b509b05580997d50ad0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "4f2e00e750769414b09bae183e795287e2321b96add62b509b05580997d50ad0",
+    "markdown_sha256": "0e29a02e2571e7851f453d295e0e71c4e813256365ec362529ef3e083316f2b6",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem H: Hidden password 1/1 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem H: Hidden password 1/1": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "e6ec588e-12c6-4e2e-a76e-930789e2b651",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20093&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0df961ba-e743-41c8-9eaa-aa616fa0589a",
+        "source_sha256": "bcbfbc6138907ae6c82519209a3062bc3dbea4df88cfd0e9edf17f22fc8d5a7a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "bcbfbc6138907ae6c82519209a3062bc3dbea4df88cfd0e9edf17f22fc8d5a7a",
+    "markdown_sha256": "32c7cc40fec3240b61e89930b027a2f0dab33420dbe56b3def95cf37fdae0a1f",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8ba04a8aa225cd7980668f1a88155f321eb18def50d9b6d60c18d95dcd4ae307.png",
+            "sha256": "8ba04a8aa225cd7980668f1a88155f321eb18def50d9b6d60c18d95dcd4ae307",
+            "source_url": "https://qoj.ac/download.php?id=20093&type=statement",
+            "source_sha256": "bcbfbc6138907ae6c82519209a3062bc3dbea4df88cfd0e9edf17f22fc8d5a7a",
+            "locator": {
+                "page": 1,
+                "box": [
+                    409.5,
+                    232.55,
+                    524.3,
+                    384.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A sitting orange tabby cat"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: rshareof[diΣj=1n]djfracti | i≤xi≤biΣ[i=1n]xi=tLety | tyi=t·di[Σj=1nd]jyiisthe | hevalueΣ[i=1n]xi−yi2yi | ndonlyif[a−b]max1b≤10 instead of rshareof[Σnjd=i1]djfracti | i≤xi≤biΣ[ni=1]xi=tLety | tyi=t·di[ndΣj=1]jyiisthe | hevalueΣ[ni=1]xi−yi2yi | nswerisa[−b]accepted (The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.); margin text that is not on the page: Da Nang Regional 2019 Problem F: Fair Bandwidth Sharing 11 | Da Nang Regional 2019 Problem F: Fair Bandwidth Sharing 12 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); raised or lowered only in the PDF: max_1 (The 1 is an argument of max inside the denominator, not an index.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: rshareof[diΣj=1n]djfracti | i≤xi≤biΣ[i=1n]xi=tLety | tyi=t·di[Σj=1nd]jyiisthe | hevalueΣ[i=1n]xi−yi2yi | ndonlyif[a−b]max1b≤10 instead of rshareof[Σnjd=i1]djfracti | i≤xi≤biΣ[ni=1]xi=tLety | tyi=t·di[ndΣj=1]jyiisthe | hevalueΣ[ni=1]xi−yi2yi | nswerisa[−b]accepted": "The limits of the sums or the parts of a fraction are read from the PDF in another order; the formula was compared with the picture.",
+            "margin text that is not on the page: Da Nang Regional 2019 Problem F: Fair Bandwidth Sharing 11 | Da Nang Regional 2019 Problem F: Fair Bandwidth Sharing 12": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "raised or lowered only in the PDF: max_1": "The 1 is an argument of max inside the denominator, not an index."
+        },
+        "corrected_in_second_reading": []
+    }
+}

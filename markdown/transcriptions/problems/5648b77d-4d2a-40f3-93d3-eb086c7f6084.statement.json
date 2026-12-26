@@ -1,0 +1,82 @@
+{
+    "schema_version": 1,
+    "problem_id": "5648b77d-4d2a-40f3-93d3-eb086c7f6084",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4581&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "187af6f6-4bd7-478c-83e3-31e2e430e514",
+        "source_sha256": "40e2d027fbd5909b1bbe8b0401d85078c0a1b0c8c2db143e07861a96b7c80f28",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "42218192-e8ee-5b51-9d0f-59726f3f18dd",
+        "locator": null
+    },
+    "pdf_sha256": "40e2d027fbd5909b1bbe8b0401d85078c0a1b0c8c2db143e07861a96b7c80f28",
+    "markdown_sha256": "62dede5cdc88490158cb3fde16f4fe2c76fc42466e419b2663db94cee4c7e96a",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/89e580069b896e7b6bab197c06b1cfd16f95e7080fbc965187c9781e606d28d8.png",
+            "sha256": "89e580069b896e7b6bab197c06b1cfd16f95e7080fbc965187c9781e606d28d8",
+            "source_url": "https://qoj.ac/download.php?id=4581&type=statement",
+            "source_sha256": "40e2d027fbd5909b1bbe8b0401d85078c0a1b0c8c2db143e07861a96b7c80f28",
+            "locator": {
+                "page": 1,
+                "box": [
+                    397.4,
+                    277.85,
+                    540,
+                    427
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A tower and its circle of radius R: particle A in the upper right quarter, B in the lower right, C in the lower left, D in the upper left"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c043ec15c3846401a4c278c6d890c96b93c15b1fbc56df0592d3c06e3c3f8972.png",
+            "sha256": "c043ec15c3846401a4c278c6d890c96b93c15b1fbc56df0592d3c06e3c3f8972",
+            "source_url": "https://qoj.ac/download.php?id=4581&type=statement",
+            "source_sha256": "40e2d027fbd5909b1bbe8b0401d85078c0a1b0c8c2db143e07861a96b7c80f28",
+            "locator": {
+                "page": 2,
+                "box": [
+                    107.6,
+                    150.1,
+                    504.4,
+                    268.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four pairs of towers: radiating A and C, each generates +G energy; D and D, each generates -G energy; B and C, no interaction; X1 = X2, no interesting phenomenon"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem C. Energy Generation (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 3: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem C. Energy Generation": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 3: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

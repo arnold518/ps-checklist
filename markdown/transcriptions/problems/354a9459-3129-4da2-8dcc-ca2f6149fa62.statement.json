@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "354a9459-3129-4da2-8dcc-ca2f6149fa62",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20094&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "853f7252-19c6-4c78-a5e2-86617d06ce53",
+        "source_sha256": "78a54ebfa5da103ab8449f01562d07c98451ca14f4910cc03f5d8ec808351c29",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "78a54ebfa5da103ab8449f01562d07c98451ca14f4910cc03f5d8ec808351c29",
+    "markdown_sha256": "fd4397f4b39e2d50b1fae76feeecbf232d29c23f1fe808e90bf052ff9806726e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Da Nang Regional 2019 Problem G: Generating Numbers 13 | Da Nang Regional 2019 Problem G: Generating Numbers 14 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Da Nang Regional 2019 Problem G: Generating Numbers 13 | Da Nang Regional 2019 Problem G: Generating Numbers 14": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

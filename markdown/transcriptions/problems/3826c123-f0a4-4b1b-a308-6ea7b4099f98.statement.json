@@ -18,7 +18,7 @@
         "locator": null
     },
     "pdf_sha256": "83b7760bc8ff3f22a0d81db3a0c7a45841902381fa55d890d5b4fd012675b31a",
-    "markdown_sha256": "35991273ef02b03f3ea1bd606fa7964ff8d262220b4ee17560073ab78c2b84f7",
+    "markdown_sha256": "00712942b7e0867ab9a629026fa6388f8d54b3e6ec3f0d4f72210a2384b1bdf7",
     "reviewed_pdf_pages": [
         1,
         2
@@ -26,17 +26,17 @@
     "assets": [
         {
             "kind": "pdf_figure",
-            "path": "../assets/c5a6ea6cfb9e8d85ce1036ed894cf39dded9693227e064827f1b87779bc04bb3.png",
-            "sha256": "c5a6ea6cfb9e8d85ce1036ed894cf39dded9693227e064827f1b87779bc04bb3",
+            "path": "../assets/19e5438646e25c10c9877a1109fd4b067f46312c509b91b1472403af3c464a1e.png",
+            "sha256": "19e5438646e25c10c9877a1109fd4b067f46312c509b91b1472403af3c464a1e",
             "source_url": "https://qoj.ac/download.php?id=1984&type=statement",
             "source_sha256": "83b7760bc8ff3f22a0d81db3a0c7a45841902381fa55d890d5b4fd012675b31a",
             "locator": {
                 "page": 1,
                 "box": [
-                    206.5,
-                    110.8,
-                    351.6,
-                    255.9
+                    205.5,
+                    110.05,
+                    352.6,
+                    256.65
                 ],
                 "archive_member": null,
                 "xref": null
@@ -45,17 +45,17 @@
         },
         {
             "kind": "pdf_figure",
-            "path": "../assets/ab4381d1536d47db54ca2acf56b492fc2294e81d9cad61d7a200c9d6d44ac51a.png",
-            "sha256": "ab4381d1536d47db54ca2acf56b492fc2294e81d9cad61d7a200c9d6d44ac51a",
+            "path": "../assets/9782a8876010eeb23971b66bf876ae61ccafcdf1ea0ab59110a04f5b9fc2eb20.png",
+            "sha256": "9782a8876010eeb23971b66bf876ae61ccafcdf1ea0ab59110a04f5b9fc2eb20",
             "source_url": "https://qoj.ac/download.php?id=1984&type=statement",
             "source_sha256": "83b7760bc8ff3f22a0d81db3a0c7a45841902381fa55d890d5b4fd012675b31a",
             "locator": {
                 "page": 2,
                 "box": [
-                    137.7,
-                    196.3,
-                    494.8,
-                    298.3
+                    136.7,
+                    195.3,
+                    495.8,
+                    299.3
                 ],
                 "archive_member": null,
                 "xref": null

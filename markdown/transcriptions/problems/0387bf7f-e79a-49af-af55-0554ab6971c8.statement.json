@@ -18,7 +18,7 @@
         "locator": null
     },
     "pdf_sha256": "0ddfeae797e412c2f58aa356c05467cbb56dbfb51fe036e05107439f1a028875",
-    "markdown_sha256": "bf633c9d46fe765460c50a1d21a5b90e42ef29ff2e5bee1787a66fcb60546d45",
+    "markdown_sha256": "1f399cfba4150059f41100c03a8e76d8b2863d73ac4cdcfd485762118cf92ca2",
     "reviewed_pdf_pages": [
         1,
         2,
@@ -30,17 +30,17 @@
     "assets": [
         {
             "kind": "pdf_figure",
-            "path": "../assets/cb1e0025d173735a04a599501ed005a219f3f2c8ddff4b66e0d724942baf17aa.png",
-            "sha256": "cb1e0025d173735a04a599501ed005a219f3f2c8ddff4b66e0d724942baf17aa",
+            "path": "../assets/4a24d203942e5a4c2d9dc52f9fcc67c995afbbad334f1fffc1f36620f6ba5a4b.png",
+            "sha256": "4a24d203942e5a4c2d9dc52f9fcc67c995afbbad334f1fffc1f36620f6ba5a4b",
             "source_url": "https://www2.ioi-jp.org/camp/2022/2022-sp-tasks/contest1/jail-en.pdf",
             "source_sha256": "0ddfeae797e412c2f58aa356c05467cbb56dbfb51fe036e05107439f1a028875",
             "locator": {
                 "page": 4,
                 "box": [
-                    120.0,
-                    625.0,
-                    473.4,
-                    710.7
+                    119.0,
+                    624.0,
+                    474.4,
+                    711.7
                 ],
                 "archive_member": null,
                 "xref": null

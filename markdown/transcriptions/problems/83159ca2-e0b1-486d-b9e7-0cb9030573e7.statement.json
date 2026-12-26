@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "83159ca2-e0b1-486d-b9e7-0cb9030573e7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4590&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "45c3e043-fb2f-4e51-bc1d-afae3e2f04a5",
+        "source_sha256": "6555c71bc892f7c1cfeab63a27e4f546123f743b45fc97d12d133ad030d9d309",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "42218192-e8ee-5b51-9d0f-59726f3f18dd",
+        "locator": null
+    },
+    "pdf_sha256": "6555c71bc892f7c1cfeab63a27e4f546123f743b45fc97d12d133ad030d9d309",
+    "markdown_sha256": "0b61e30af2d8423fe03495ce2178e0e62917cce963dd186a2959dc944c82e8d4",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem L. Happy Travelling (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem L. Happy Travelling": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

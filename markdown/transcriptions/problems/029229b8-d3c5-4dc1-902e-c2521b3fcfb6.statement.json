@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "problem_id": "029229b8-d3c5-4dc1-902e-c2521b3fcfb6",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=20089&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b5a90056-1340-40a9-95f9-68382fe98972",
+        "source_sha256": "f38a512fac18f9757fc2afe24fd4cf45fcc790bccecd55f663a1c9bbc831a35e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "0c10f0c8-9415-5c8a-b326-822845be91e3",
+        "locator": null
+    },
+    "pdf_sha256": "f38a512fac18f9757fc2afe24fd4cf45fcc790bccecd55f663a1c9bbc831a35e",
+    "markdown_sha256": "57d99a1f73b949a7942c5492df1b2419874872d8922530024279ce607c9f25e7",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Da Nang Regional 2019 Problem B: Banana Problem 3 | Da Nang Regional 2019 Problem B: Banana Problem 4 | Da Nang Regional 2019 Problem B: Banana Problem 5 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 3: 1, at 72,35 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Da Nang Regional 2019 Problem B: Banana Problem 3 | Da Nang Regional 2019 Problem B: Banana Problem 4 | Da Nang Regional 2019 Problem B: Banana Problem 5": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 3: 1, at 72,35": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": [
+            "a paragraph had fallen out of its list item"
+        ]
+    }
+}

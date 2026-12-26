@@ -18,7 +18,7 @@
         "locator": null
     },
     "pdf_sha256": "40b8313ba9bfba2de97e9d6eb3b39e0e46effcd5ff919eeefb3975b90f82c27b",
-    "markdown_sha256": "58fae05166a3b3b64174b1183bc400aa6c7e6ae460489e55374e36a03baa5abd",
+    "markdown_sha256": "4b586411d07bbea3c221f4abd90e2af9e799695d66baa18f412e866494ebd820",
     "reviewed_pdf_pages": [
         1,
         2,
@@ -30,17 +30,17 @@
     "assets": [
         {
             "kind": "pdf_figure",
-            "path": "../assets/5b4c4fcef24d9e0c871bd13e588517a648b399d52ad382b70bd538a368c043c3.png",
-            "sha256": "5b4c4fcef24d9e0c871bd13e588517a648b399d52ad382b70bd538a368c043c3",
+            "path": "../assets/bb58ef6eecdcde7d9abc1abc23095aade2c95d1e2287fdf602d249464e434b32.png",
+            "sha256": "bb58ef6eecdcde7d9abc1abc23095aade2c95d1e2287fdf602d249464e434b32",
             "source_url": "https://www2.ioi-jp.org/camp/2021/2021-sp-tasks/day1/fever-en.pdf",
             "source_sha256": "40b8313ba9bfba2de97e9d6eb3b39e0e46effcd5ff919eeefb3975b90f82c27b",
             "locator": {
                 "page": 3,
                 "box": [
-                    156.5,
-                    312.9,
-                    432.4,
-                    530.7
+                    155.75,
+                    312.15,
+                    433.15,
+                    531.45
                 ],
                 "archive_member": null,
                 "xref": null
@@ -49,17 +49,17 @@
         },
         {
             "kind": "pdf_figure",
-            "path": "../assets/495b5b70e5649c6770d083ade54977b770c56ca535c855067e9be61ec9b1105a.png",
-            "sha256": "495b5b70e5649c6770d083ade54977b770c56ca535c855067e9be61ec9b1105a",
+            "path": "../assets/730ac3de301355c36d4d816866379165fd4317abe5757807ed16ea58607e2678.png",
+            "sha256": "730ac3de301355c36d4d816866379165fd4317abe5757807ed16ea58607e2678",
             "source_url": "https://www2.ioi-jp.org/camp/2021/2021-sp-tasks/day1/fever-en.pdf",
             "source_sha256": "40b8313ba9bfba2de97e9d6eb3b39e0e46effcd5ff919eeefb3975b90f82c27b",
             "locator": {
                 "page": 4,
                 "box": [
-                    156.5,
+                    155.75,
                     280.6,
-                    432.4,
-                    498.4
+                    433.15,
+                    499.15
                 ],
                 "archive_member": null,
                 "xref": null

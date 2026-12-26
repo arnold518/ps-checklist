@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "problem_id": "f71ec015-836a-47eb-8202-abf599d004eb",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4579&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "df1eac79-9d17-4559-928a-6b457ccdf2f1",
+        "source_sha256": "b2e099fdde1a64acc6917ac14c9dc07ec7da35e5c5b1caff9a53b00a48f4dab9",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "42218192-e8ee-5b51-9d0f-59726f3f18dd",
+        "locator": null
+    },
+    "pdf_sha256": "b2e099fdde1a64acc6917ac14c9dc07ec7da35e5c5b1caff9a53b00a48f4dab9",
+    "markdown_sha256": "df6021d0f9aeb26b8284bf4a8187036d2f4a4ccc599bc45b6bf863d2ae3affe7",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: ≤NandA⊕B[∉]SForexam (The PDF prints ∉ as ∈ with a stroke over it.); only on the page: ≤NandA⊕B[∉]S1MExpla (The PDF prints ∉ as ∈ with a stroke over it.); only in the PDF: ≤NandA⊕B[∈/]SForexam (The PDF prints ∉ as ∈ with a stroke over it.); only in the PDF: ≤NandA⊕B[∈/]S1MExpla (The PDF prints ∉ as ∈ with a stroke over it.); only in the PDF: 16→1⊕6=7[·]35→3⊕5=6 (The bullets of the three printed columns; the page has one list in the same order.); only in the PDF: 35→3⊕5=6[·]53→5⊕3=6 (The bullets of the three printed columns; the page has one list in the same order.); only in the PDF: 24→2⊕4=6[·]42→4⊕2=6 (The bullets of the three printed columns; the page has one list in the same order.); only in the PDF: 25→2⊕5=7[·]43→4⊕3=7 (The bullets of the three printed columns; the page has one list in the same order.); only in the PDF: 34→3⊕4=7[·]52→5⊕2=7 (The bullets of the three printed columns; the page has one list in the same order.); margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem A. XOR Pairs (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); raised or lowered only on the page: B∉S_1 (The PDF prints ∉ as ∈ with a stroke over it.); raised or lowered only in the PDF: ∈/S_1 (The PDF prints ∉ as ∈ with a stroke over it.).",
+    "transcribed": {
+        "batch": "statements-01",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ≤NandA⊕B[∉]SForexam": "The PDF prints ∉ as ∈ with a stroke over it.",
+            "only on the page: ≤NandA⊕B[∉]S1MExpla": "The PDF prints ∉ as ∈ with a stroke over it.",
+            "only in the PDF: ≤NandA⊕B[∈/]SForexam": "The PDF prints ∉ as ∈ with a stroke over it.",
+            "only in the PDF: ≤NandA⊕B[∈/]S1MExpla": "The PDF prints ∉ as ∈ with a stroke over it.",
+            "only in the PDF: 16→1⊕6=7[·]35→3⊕5=6": "The bullets of the three printed columns; the page has one list in the same order.",
+            "only in the PDF: 35→3⊕5=6[·]53→5⊕3=6": "The bullets of the three printed columns; the page has one list in the same order.",
+            "only in the PDF: 24→2⊕4=6[·]42→4⊕2=6": "The bullets of the three printed columns; the page has one list in the same order.",
+            "only in the PDF: 25→2⊕5=7[·]43→4⊕3=7": "The bullets of the three printed columns; the page has one list in the same order.",
+            "only in the PDF: 34→3⊕4=7[·]52→5⊕2=7": "The bullets of the three printed columns; the page has one list in the same order.",
+            "margin text that is not on the page: The 2021 ICPC Asia Jakarta Regional Contest Problem A. XOR Pairs": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "raised or lowered only on the page: B∉S_1": "The PDF prints ∉ as ∈ with a stroke over it.",
+            "raised or lowered only in the PDF: ∈/S_1": "The PDF prints ∉ as ∈ with a stroke over it."
+        },
+        "corrected_in_second_reading": []
+    }
+}
