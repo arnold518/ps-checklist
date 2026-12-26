@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "13ecf747-9f7d-41d8-be67-fb00ad8131ad",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11932&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4d348cb6-2346-4b9b-81ad-c54ee1bac32e",
+        "source_sha256": "8fa82c0659f12a01ef4ac2eda0d88608ba81e49f430b60a9298ead9ea3ec110b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "10f5b01c-c2b6-5a34-b350-e287f7d3c8dc",
+        "locator": null
+    },
+    "pdf_sha256": "8fa82c0659f12a01ef4ac2eda0d88608ba81e49f430b60a9298ead9ea3ec110b",
+    "markdown_sha256": "4caee24dbeda0f2b5093332a66730335944c93a3691a0977ea3a2120144a5510",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: actvalue[Sample] (The sample table has the title \"Sample\" and an empty head row; its two columns are written under the headings Sample Input and Sample Output.); margin text that is not on the page: The 2017 ACM-ICPC Asia Shenyang Regional Contest, Onsite (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: actvalue[Sample]": "The sample table has the title \"Sample\" and an empty head row; its two columns are written under the headings Sample Input and Sample Output.",
+            "margin text that is not on the page: The 2017 ACM-ICPC Asia Shenyang Regional Contest, Onsite": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "problem_id": "46ead69b-9793-46ca-afd4-efe8238b72a2",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5549&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "eb1bdac5-8118-4a76-a40e-22b37d324c7e",
+        "source_sha256": "107776d29a56a32fc87683334e28077654443ce8d7e635ed990d5fa4b44c1262",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f8b221d8-bdcc-5a97-9ed1-68dd91020b1e",
+        "locator": null
+    },
+    "pdf_sha256": "107776d29a56a32fc87683334e28077654443ce8d7e635ed990d5fa4b44c1262",
+    "markdown_sha256": "c012a41ba5bad46a72ef42316cc17b6a1775794033ef17f1ffe229b71f7067e9",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: altyof−1[flaw]edflawed (Our reader program puts a false gap after fl and fi in this code font (\"fl awed\", \"fi rst\"). The text stored in the PDF has no gap, and the picture shows none.); margin text that is not on the page: The 2022 ICPC Asia Jakarta Regional Contest Problem M. Game Show (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); sample line not in the PDF: flawed (Our reader program puts a false gap after fl and fi in this code font (\"fl awed\", \"fi rst\"). The text stored in the PDF has no gap, and the picture shows none.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: altyof−1[flaw]edflawed": "Our reader program puts a false gap after fl and fi in this code font (\"fl awed\", \"fi rst\"). The text stored in the PDF has no gap, and the picture shows none.",
+            "margin text that is not on the page: The 2022 ICPC Asia Jakarta Regional Contest Problem M. Game Show": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "sample line not in the PDF: flawed": "Our reader program puts a false gap after fl and fi in this code font (\"fl awed\", \"fi rst\"). The text stored in the PDF has no gap, and the picture shows none."
+        },
+        "corrected_in_second_reading": []
+    }
+}

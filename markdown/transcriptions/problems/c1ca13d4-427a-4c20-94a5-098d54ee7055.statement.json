@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "c1ca13d4-427a-4c20-94a5-098d54ee7055",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5545&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7e929bca-f3e9-4e6d-ac66-559ee6044855",
+        "source_sha256": "ee4578b90d99ac0bdd1c953e1950a61e0e7df1fd85dc123010b4ccb40fec4efe",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f8b221d8-bdcc-5a97-9ed1-68dd91020b1e",
+        "locator": null
+    },
+    "pdf_sha256": "ee4578b90d99ac0bdd1c953e1950a61e0e7df1fd85dc123010b4ccb40fec4efe",
+    "markdown_sha256": "ca260024f60bd260819afe4330d68fa0855eaf4d49bb9d87a51e65793874667d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/969a306417c8352850c1367e5698562920fa1dd8cf36bb0f5af8057a9807b677.png",
+            "sha256": "969a306417c8352850c1367e5698562920fa1dd8cf36bb0f5af8057a9807b677",
+            "source_url": "https://qoj.ac/download.php?id=5545&type=statement",
+            "source_sha256": "ee4578b90d99ac0bdd1c953e1950a61e0e7df1fd85dc123010b4ccb40fec4efe",
+            "locator": {
+                "page": 2,
+                "box": [
+                    120.8,
+                    301.5,
+                    491.3,
+                    537.95
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The existing network of 7 computers and the networks at disaster levels 1 to 6; red dashed lines are the deployed backup cables"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 2022 ICPC Asia Jakarta Regional Contest Problem I. Contingency Plan (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 2022 ICPC Asia Jakarta Regional Contest Problem I. Contingency Plan": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "de7398b1-bfd2-40ba-b5a1-3145fc8dd473",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15786&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "28691883-5692-459a-a5fb-d9ea93251482",
+        "source_sha256": "93d98d4b04fe45a118f90fdf0240a3e00861f5590db0d81edcbdcaca28d5dbe7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f9ebc39c-9be2-5ad6-b302-b3ada9e6cea3",
+        "locator": null
+    },
+    "pdf_sha256": "93d98d4b04fe45a118f90fdf0240a3e00861f5590db0d81edcbdcaca28d5dbe7",
+    "markdown_sha256": "f9ba7c080aae89277bbd091452b6a6932d0997d4fb075e2d0b57ec1e2c63901d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: output−1[Thispageisintentionallyleftblank] (The empty last page says only \"This page is intentionally left blank.\"); margin text that is not on the page: The 2025 ICPC Asia Jakarta Regional Contest Problem C. Binary Grid (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 76,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 76,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: output−1[Thispageisintentionallyleftblank]": "The empty last page says only \"This page is intentionally left blank.\"",
+            "margin text that is not on the page: The 2025 ICPC Asia Jakarta Regional Contest Problem C. Binary Grid": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 76,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 76,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": [
+            "The characters 0 and 1 of the output were not shown as code. Fixed."
+        ]
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "2ebda875-8f62-4b68-90fe-5146933fb844",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=4434&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7ebc356d-faf0-4b9d-8b11-0b011c472038",
+        "source_sha256": "fcbfb7ebbd26a3d093f974440001fa1e586b23f11380d915b1a4136a41f590aa",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "68ebb293-0f2b-5f79-8535-cb6f6b0f31c7",
+        "locator": null
+    },
+    "pdf_sha256": "fcbfb7ebbd26a3d093f974440001fa1e586b23f11380d915b1a4136a41f590aa",
+    "markdown_sha256": "d444e521cf87f9e401b3a8914ec1b72c133ff7caff47ff41527944ee71a134cc",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem L: Lemurs 1/2 | Problem L: Lemurs 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: Akademickie Mistrzostwa Polski | Kraków | w Programowaniu Zespołowym | 2021-11-07 | Problem L: Lemurs 1/2 | Problem L: Lemurs 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": [
+            "separate reader: the space before the footnote mark was missing"
+        ]
+    }
+}

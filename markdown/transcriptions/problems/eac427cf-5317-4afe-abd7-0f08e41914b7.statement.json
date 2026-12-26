@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "problem_id": "eac427cf-5317-4afe-abd7-0f08e41914b7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15788&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "0a5dba7f-df48-49e8-abb5-2d47be578c66",
+        "source_sha256": "ecece9fc3edbe357bb397ed332ee57af3ba5ee816d107b7c092eb90670283c9c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f9ebc39c-9be2-5ad6-b302-b3ada9e6cea3",
+        "locator": null
+    },
+    "pdf_sha256": "ecece9fc3edbe357bb397ed332ee57af3ba5ee816d107b7c092eb90670283c9c",
+    "markdown_sha256": "6b0f9e30b0f23dadd0624e2f5faacff134dd008f3449d857fdf4b0264c0f37a4",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: oventhat[limn→]∞fnexist (The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"); only on the page: hownthat[limn→∞fn=14]Explanat (The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"); only on the page: ofSample[2]Itcanbes (Our checking program takes the last line of the page, \"Explanation of Sample 2: ...\", for a footer and leaves it out of the PDF text. The line is part of the statement, stands on the page and was compared with the picture.); only on the page: hownthat[limn→∞fn=1] (Our checking program takes the last line of the page, \"Explanation of Sample 2: ...\", for a footer and leaves it out of the PDF text. The line is part of the statement, stands on the page and was compared with the picture.); only in the PDF: oventhat[nl→im]∞fnexist (The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"); only in the PDF: hownthat[nl→im∞fn=14Thispageisintentionallyleftblank] (The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"); margin text that is not on the page: Explanation of Sample 2: It can be shown that nl→im∞ f(n) = 1. | The 2025 ICPC Asia Jakarta Regional Contest Problem E. Mugen E (The running header or footer: contest name, problem name and page number. The line \"Explanation of Sample 2\" is no footer: it is part of the statement and stands on the page.); pictures that are not figures on page 1: 1, at 76,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 76,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: oventhat[limn→]∞fnexist": "The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"",
+            "only on the page: hownthat[limn→∞fn=14]Explanat": "The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"",
+            "only on the page: ofSample[2]Itcanbes": "Our checking program takes the last line of the page, \"Explanation of Sample 2: ...\", for a footer and leaves it out of the PDF text. The line is part of the statement, stands on the page and was compared with the picture.",
+            "only on the page: hownthat[limn→∞fn=1]": "Our checking program takes the last line of the page, \"Explanation of Sample 2: ...\", for a footer and leaves it out of the PDF text. The line is part of the statement, stands on the page and was compared with the picture.",
+            "only in the PDF: oventhat[nl→im]∞fnexist": "The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"",
+            "only in the PDF: hownthat[nl→im∞fn=14Thispageisintentionallyleftblank]": "The parts of the limit are read from the PDF in another order; the formula was compared with the picture. The empty last page says only \"This page is intentionally left blank.\"",
+            "margin text that is not on the page: Explanation of Sample 2: It can be shown that nl→im∞ f(n) = 1. | The 2025 ICPC Asia Jakarta Regional Contest Problem E. Mugen E": "The running header or footer: contest name, problem name and page number. The line \"Explanation of Sample 2\" is no footer: it is part of the statement and stands on the page.",
+            "pictures that are not figures on page 1: 1, at 76,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 76,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": [
+            "separate reader: one reason in the notes did not fit the difference it explained"
+        ]
+    }
+}

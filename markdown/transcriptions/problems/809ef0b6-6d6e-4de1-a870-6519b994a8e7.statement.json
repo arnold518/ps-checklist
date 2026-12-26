@@ -1,0 +1,98 @@
+{
+    "schema_version": 1,
+    "problem_id": "809ef0b6-6d6e-4de1-a870-6519b994a8e7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101889/attachments/download/7471/statements-2017-latam-regional.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e9c1118e-38a7-43f9-af2f-bcb1fc88b2f1",
+        "source_sha256": "b256e21d893d539615b2eee454e9789a6ad39c50288d7d451ad0eeaccb9cb2c3",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a41d00cb-430b-50ff-aa00-244dfc6e4176",
+        "locator": {
+            "pages": [
+                3,
+                4
+            ],
+            "heading": "Arranging tiles",
+            "context_pages": [
+                [
+                    2,
+                    2
+                ]
+            ]
+        }
+    },
+    "pdf_sha256": "def95f00a09f33e5e4aebffb03792813ec96f5da1346b0d19a62be810270b29f",
+    "markdown_sha256": "55446a938ffbbee2b71eaf602bfbe4a849282b53efa78910d1ff035528ccd503",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/952254eed1fe4c0ecf24b513353707fa39f6ed021680e62f54c66978d5408f13.png",
+            "sha256": "952254eed1fe4c0ecf24b513353707fa39f6ed021680e62f54c66978d5408f13",
+            "source_url": "https://codeforces.com/gym/101889/attachments/download/7471/statements-2017-latam-regional.pdf",
+            "source_sha256": "b256e21d893d539615b2eee454e9789a6ad39c50288d7d451ad0eeaccb9cb2c3",
+            "locator": {
+                "page": 3,
+                "box": [
+                    118.2,
+                    238.9,
+                    477.95,
+                    350.15
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two rectangular tiles of height H; below them the same tiles after the cuts, with the corners circled"
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/111550c21e7d23d22999f50698a5170453ab92995797d933727ec8191f98d46b.png",
+            "sha256": "111550c21e7d23d22999f50698a5170453ab92995797d933727ec8191f98d46b",
+            "source_url": "https://codeforces.com/gym/101889/attachments/download/7471/statements-2017-latam-regional.pdf",
+            "source_sha256": "b256e21d893d539615b2eee454e9789a6ad39c50288d7d451ad0eeaccb9cb2c3",
+            "locator": {
+                "page": 3,
+                "box": [
+                    146.8,
+                    450.7,
+                    449.3,
+                    556.4
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The two cut tiles side by side in a frame of height H, in both orders; the second frame is narrower"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: calmarks[ñÃéÌôÜç]etcetera (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only on the page: rsonLesb[ã]oBrasilM (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only on the page: asilMaur[í]cioColla (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: calmarks[nAeIˆoUc]etcetera (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: rsonLesb[a]oBrasilM (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: asilMaur[i]cioColla (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: doBrasil[ICPCLatinAmericanRegional−20171]ProblemA (The running header or footer: contest name, problem name and page number.); only in the PDF: ecessary[2ICPCLatinAmericanRegional−2017] (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: calmarks[ñÃéÌôÜç]etcetera": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only on the page: rsonLesb[ã]oBrasilM": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only on the page: asilMaur[í]cioColla": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: calmarks[nAeIˆoUc]etcetera": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: rsonLesb[a]oBrasilM": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: asilMaur[i]cioColla": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: doBrasil[ICPCLatinAmericanRegional−20171]ProblemA": "The running header or footer: contest name, problem name and page number.",
+            "only in the PDF: ecessary[2ICPCLatinAmericanRegional−2017]": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

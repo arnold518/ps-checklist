@@ -1,0 +1,79 @@
+{
+    "schema_version": 1,
+    "problem_id": "69ab75a8-7029-4788-83dc-10e05b3f43bc",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://codeforces.com/gym/101889/attachments/download/7471/statements-2017-latam-regional.pdf",
+        "language": "en",
+        "material_id": null,
+        "archive_id": "e9c1118e-38a7-43f9-af2f-bcb1fc88b2f1",
+        "source_sha256": "b256e21d893d539615b2eee454e9789a6ad39c50288d7d451ad0eeaccb9cb2c3",
+        "method": null,
+        "scope": "contest",
+        "contest_id": "a41d00cb-430b-50ff-aa00-244dfc6e4176",
+        "locator": {
+            "pages": [
+                23,
+                24
+            ],
+            "heading": "Keep it covered",
+            "context_pages": [
+                [
+                    2,
+                    2
+                ]
+            ]
+        }
+    },
+    "pdf_sha256": "31f5be6a2110fbd501d3c5d157c6f0837f9bfbeeb98f19f26ce1e16bb25ec8a9",
+    "markdown_sha256": "20ad20a43240c97dbb28fa411a03a9158f1f4532981adb41b0e4da2f72deb787",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/45dd4898e2ef2887854ce57897ef31acb9bf9a777570948f3a96d81e5f5d2993.png",
+            "sha256": "45dd4898e2ef2887854ce57897ef31acb9bf9a777570948f3a96d81e5f5d2993",
+            "source_url": "https://codeforces.com/gym/101889/attachments/download/7471/statements-2017-latam-regional.pdf",
+            "source_sha256": "b256e21d893d539615b2eee454e9789a6ad39c50288d7d451ad0eeaccb9cb2c3",
+            "locator": {
+                "page": 23,
+                "box": [
+                    134,
+                    177,
+                    461,
+                    399
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The four types of pieces, numbered 1 to 4; below them a 6 by 6 grid with eight dots, empty and completely covered with pieces"
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: calmarks[ñÃéÌôÜç]etcetera (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only on the page: rsonLesb[ã]oBrasilM (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only on the page: asilMaur[í]cioColla (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: calmarks[nAeIˆoUc]etcetera (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: rsonLesb[a]oBrasilM (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: asilMaur[i]cioColla (The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.); only in the PDF: doBrasil[ICPCLatinAmericanRegional−201721]ProblemK (The running header or footer: contest name, problem name and page number.); only in the PDF: therwise[22ICPCLatinAmericanRegional−2017] (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: calmarks[ñÃéÌôÜç]etcetera": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only on the page: rsonLesb[ã]oBrasilM": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only on the page: asilMaur[í]cioColla": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: calmarks[nAeIˆoUc]etcetera": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: rsonLesb[a]oBrasilM": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: asilMaur[i]cioColla": "The PDF stores the accents as separate signs next to the letters; the words were compared with the picture.",
+            "only in the PDF: doBrasil[ICPCLatinAmericanRegional−201721]ProblemK": "The running header or footer: contest name, problem name and page number.",
+            "only in the PDF: therwise[22ICPCLatinAmericanRegional−2017]": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "problem_id": "3b5d3ce3-9076-499b-9c8e-36fc175b6579",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=5548&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3a9ecb6f-7a61-4d9c-a143-f064282b78fa",
+        "source_sha256": "00002731b836a3061cb355e44d79e1896a930345939ff0d94fe0b6a87308145d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "f8b221d8-bdcc-5a97-9ed1-68dd91020b1e",
+        "locator": null
+    },
+    "pdf_sha256": "00002731b836a3061cb355e44d79e1896a930345939ff0d94fe0b6a87308145d",
+    "markdown_sha256": "11a65be5ed3bb7c59894638b7e1d2f3c7efb6c37cc3ee7048781bdb3904f9c53",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: The 2022 ICPC Asia Jakarta Regional Contest Problem L. Increase the Toll Fees (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 72,32 (The contest banner at the top of every page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-02",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: The 2022 ICPC Asia Jakarta Regional Contest Problem L. Increase the Toll Fees": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 72,32": "The contest banner at the top of every page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": [
+            "The line 3 4 4 of the first sample input, which the PDF carries over to the next page, was missing. Found by the comparison; fixed."
+        ]
+    }
+}
