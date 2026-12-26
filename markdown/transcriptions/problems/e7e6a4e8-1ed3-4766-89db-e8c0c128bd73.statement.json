@@ -1,0 +1,72 @@
+{
+    "schema_version": 1,
+    "problem_id": "e7e6a4e8-1ed3-4766-89db-e8c0c128bd73",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6470&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "355ce0b7-03eb-4ea2-85e0-e28bb181fd96",
+        "source_sha256": "269edee4b8a721fbb085f2e0e4add4f76722496ff1450c23b2d5ff220697e464",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ad9c82a5-6b67-513c-83de-183db180c7c6",
+        "locator": null
+    },
+    "pdf_sha256": "269edee4b8a721fbb085f2e0e4add4f76722496ff1450c23b2d5ff220697e464",
+    "markdown_sha256": "3119c648770225f582e2178d57aa6c72a5751db23d659c8659f163d04d6a71bb",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f5d8dfb8305593025f861c49e62a98dd47c467e5268ac2ffc16c1146976460d1.png",
+            "sha256": "f5d8dfb8305593025f861c49e62a98dd47c467e5268ac2ffc16c1146976460d1",
+            "source_url": "https://qoj.ac/download.php?id=6470&type=statement",
+            "source_sha256": "269edee4b8a721fbb085f2e0e4add4f76722496ff1450c23b2d5ff220697e464",
+            "locator": {
+                "page": 1,
+                "box": [
+                    258,
+                    356,
+                    543,
+                    456
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Piano keys. White keys from left to right: Do Re Mi Fa Sol La Si Do Re Mi Fa Sol La Si Do. Black keys: Do# Re# Fa# Sol# La# Do# Re# Fa# Sol# La#."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: mpleRoot[+0Root+2Root+4Root+5Root+7Root+9Root+11Root]+12Domaj (Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.); only on the page: omajorDo[ReMiFaSolLaSiDo]Do#major (Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.); only on the page: MiFa#Sol[LaSi]Do#ReRe# (Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.); only on the page: a#Sol#La[Si]Do#Re#Mi (Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.); only on the page: o#Re#Mi…[etcetera]…Yourtas (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: mpleRoot[RootRootRootRootRootRootRoot+0+2+4+5+7+9+11]+12Domaj (Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.); only in the PDF: emajorRe[Fa#]Do#ReRe# (Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.); only in the PDF: o#Re#Mi…[t+tr]…Yourtas (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only in the PDF: containM[LaSiDoSiLaSolFaMiMiSiSolDoReFa#FaDoLa]Southeas (The two samples. They are in the code blocks; the letters were compared with the picture.); text inside a figure on page 1: Do# Re# Fa# Sol# La# Do# Re# Fa# Sol# La# (The names of the piano keys. They belong to the picture and are in its description.); text inside a figure on page 1: Do Re Mi Fa Sol La Si Do Re Mi Fa Sol La Si Do (The names of the piano keys. They belong to the picture and are in its description.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: mpleRoot[+0Root+2Root+4Root+5Root+7Root+9Root+11Root]+12Domaj": "Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.",
+            "only on the page: omajorDo[ReMiFaSolLaSiDo]Do#major": "Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.",
+            "only on the page: MiFa#Sol[LaSi]Do#ReRe#": "Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.",
+            "only on the page: a#Sol#La[Si]Do#Re#Mi": "Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.",
+            "only on the page: o#Re#Mi…[etcetera]…Yourtas": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: mpleRoot[RootRootRootRootRootRootRoot+0+2+4+5+7+9+11]+12Domaj": "Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.",
+            "only in the PDF: emajorRe[Fa#]Do#ReRe#": "Cells of the table: the PDF text has the head row and some cells in another order. Compared with the picture cell by cell.",
+            "only in the PDF: o#Re#Mi…[t+tr]…Yourtas": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only in the PDF: containM[LaSiDoSiLaSolFaMiMiSiSolDoReFa#FaDoLa]Southeas": "The two samples. They are in the code blocks; the letters were compared with the picture.",
+            "text inside a figure on page 1: Do# Re# Fa# Sol# La# Do# Re# Fa# Sol# La#": "The names of the piano keys. They belong to the picture and are in its description.",
+            "text inside a figure on page 1: Do Re Mi Fa Sol La Si Do Re Mi Fa Sol La Si Do": "The names of the piano keys. They belong to the picture and are in its description."
+        },
+        "corrected_in_second_reading": [
+            "The written reason for one difference was wrong (a table row was called a sample); the page itself was right. Found by the separate reader; fixed."
+        ]
+    }
+}

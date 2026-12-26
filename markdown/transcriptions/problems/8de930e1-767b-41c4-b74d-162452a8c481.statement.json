@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "problem_id": "8de930e1-767b-41c4-b74d-162452a8c481",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13182&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "845f69cb-0f94-4a93-a2f4-dee125065dd5",
+        "source_sha256": "c219bf107ecf8113d2bc197d3e785b389cf253f201f47e8f773fd1526216b45a",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b1f2e52f-95b3-5d21-a437-a38c2292b4c7",
+        "locator": null
+    },
+    "pdf_sha256": "c219bf107ecf8113d2bc197d3e785b389cf253f201f47e8f773fd1526216b45a",
+    "markdown_sha256": "e286660fe602508077a99791b9a6da9662c4fea37d0ebd6f1e5edbb702a9996b",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f8cbff9441a358c258d1450eae8939c54d0102999167d260cbd4b1b9ea6b3554.png",
+            "sha256": "f8cbff9441a358c258d1450eae8939c54d0102999167d260cbd4b1b9ea6b3554",
+            "source_url": "https://qoj.ac/download.php?id=13182&type=statement",
+            "source_sha256": "c219bf107ecf8113d2bc197d3e785b389cf253f201f47e8f773fd1526216b45a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    72,
+                    299.8,
+                    253,
+                    444.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two trees. Left: root 4 with the children 7 (edge 1) and 8 (edge 2); 7 has the child 2 (edge 4). Right: root 2 with the child 4 (edge 3), which has the child 4 (edge 5)."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/3bff4da2966ed0d12ef78fc3cadd17cf422d0d0edbc3825a59e338f73f0da310.png",
+            "sha256": "3bff4da2966ed0d12ef78fc3cadd17cf422d0d0edbc3825a59e338f73f0da310",
+            "source_url": "https://qoj.ac/download.php?id=13182&type=statement",
+            "source_sha256": "c219bf107ecf8113d2bc197d3e785b389cf253f201f47e8f773fd1526216b45a",
+            "locator": {
+                "page": 2,
+                "box": [
+                    72,
+                    486.8,
+                    229,
+                    676.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "One tree: root 2 (node a) with the child 4 (node b, edge 3). Node b has the children 7 (node c, edge 1), 8 (node d, edge 2) and 4 (edge 5). Node c has the child 2 (edge 4) and node d has the child 5 (edge 6)."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM-ICPC Regional Contest, Jakarta 2017 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 5, at 74,46; at 412,58; at 311,59; at 367,56 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 2: 5, at 74,46; at 412,58; at 311,59; at 367,56 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM-ICPC Regional Contest, Jakarta 2017": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 5, at 74,46; at 412,58; at 311,59; at 367,56": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 5, at 74,46; at 412,58; at 311,59; at 367,56": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

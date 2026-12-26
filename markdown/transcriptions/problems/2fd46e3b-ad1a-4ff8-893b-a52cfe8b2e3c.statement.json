@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "2fd46e3b-ad1a-4ff8-893b-a52cfe8b2e3c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13118&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b7b636f4-563a-46ec-95b2-c077a85c233e",
+        "source_sha256": "e126d8e0baff7bde329a4f3d76f742c8de0aae5bf23fb2c8f0e8db748bdcad18",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "776b95c6-a78a-5ae1-95fd-765414e5691e",
+        "locator": null
+    },
+    "pdf_sha256": "e126d8e0baff7bde329a4f3d76f742c8de0aae5bf23fb2c8f0e8db748bdcad18",
+    "markdown_sha256": "3641a8dec27c53f8db0464b2ae8f205310057af5ecf46f380a303a81a881bf61",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bf7bccaf7854d621f25e96dd0ff75d4752a60ca80a74c41563a323fb0d67266c.png",
+            "sha256": "bf7bccaf7854d621f25e96dd0ff75d4752a60ca80a74c41563a323fb0d67266c",
+            "source_url": "https://qoj.ac/download.php?id=13118&type=statement",
+            "source_sha256": "e126d8e0baff7bde329a4f3d76f742c8de0aae5bf23fb2c8f0e8db748bdcad18",
+            "locator": {
+                "page": 1,
+                "box": [
+                    112,
+                    430,
+                    484,
+                    587.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two directed graphs. Left: city 1 (h = 5) to city 3 with g = 1, city 3 (h = 3) to city 4 with g = 5, city 4 (h = 1) to city 2 with g = 2, city 2 (h = 3) to city 3 with g = 4. Right: city 1 (h = 10) to city 2 with g = 3, city 2 (h = 1) to city 1 with g = 2, city 1 to city 3 (h = 11) with g = 4."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the PDF has 1 characters without a name; written there: nothing (The multiplication sign in 4 * n; its font has no letter names. Read from the picture.); margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem L: Vacation Plans (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 1, at 55,42 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the PDF has 1 characters without a name; written there: nothing": "The multiplication sign in 4 * n; its font has no letter names. Read from the picture.",
+            "margin text that is not on the page: ICPC 2017 Asia Regional – Daejeon Problem L: Vacation Plans": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 1, at 55,42": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

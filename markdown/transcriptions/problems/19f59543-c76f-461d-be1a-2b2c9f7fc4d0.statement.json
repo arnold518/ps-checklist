@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "problem_id": "19f59543-c76f-461d-be1a-2b2c9f7fc4d0",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6467&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d16b972a-8bcc-4e68-b0e1-2eeb175c2c87",
+        "source_sha256": "b29f45e0347b2847d808cfa918381a1eea2278ac288484202090da0b0266796d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ad9c82a5-6b67-513c-83de-183db180c7c6",
+        "locator": null
+    },
+    "pdf_sha256": "b29f45e0347b2847d808cfa918381a1eea2278ac288484202090da0b0266796d",
+    "markdown_sha256": "f2f5ea2c54abe1cfa9066253a5c335a246e3e86c0caceb880d23cc6f74a0e921",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: eMevents[given]inchrono (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only on the page: calorder[Aneventisdescribedbyanumberp]abrickfa (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only on the page: hebrickh[asto]stayther (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only on the page: taythere[Otherwisele]tsconsid (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only on the page: traints1[≤M≤]100.0001 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only on the page: 100.0001[≤M≤N≤]1.000.00 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only on the page: 000.0001[≤p≤]NInputFi (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: NWehaveM[vnts/ivnin+0ronolo/i+lorruPnvntiss+riynumrpMri+klls]tpositio (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only in the PDF: hebrickh[stostyt0ru1t0rwistl]tsconsid (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only in the PDF: traints1[□M□]100.0001 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: 100.0001[□M□N□]1.000.00 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: 000.0001[□p□]NInputFi (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: eMevents[given]inchrono": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only on the page: calorder[Aneventisdescribedbyanumberp]abrickfa": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only on the page: hebrickh[asto]stayther": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only on the page: taythere[Otherwisele]tsconsid": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only on the page: traints1[≤M≤]100.0001": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only on the page: 100.0001[≤M≤N≤]1.000.00": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only on the page: 000.0001[≤p≤]NInputFi": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: NWehaveM[vnts/ivnin+0ronolo/i+lorruPnvntiss+riynumrpMri+klls]tpositio": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only in the PDF: hebrickh[stostyt0ru1t0rwistl]tsconsid": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only in the PDF: traints1[□M□]100.0001": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: 100.0001[□M□N□]1.000.00": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: 000.0001[□p□]NInputFi": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

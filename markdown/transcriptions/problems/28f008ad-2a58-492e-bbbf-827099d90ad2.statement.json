@@ -1,0 +1,99 @@
+{
+    "schema_version": 1,
+    "problem_id": "28f008ad-2a58-492e-bbbf-827099d90ad2",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13186&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "12171e43-79e9-4116-8e15-3745d0545fd7",
+        "source_sha256": "4a93ac49cf8580351c7fb4489e1ac8d9bf00bc9e316ab37cdffd024f3e9f53d7",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b1f2e52f-95b3-5d21-a437-a38c2292b4c7",
+        "locator": null
+    },
+    "pdf_sha256": "4a93ac49cf8580351c7fb4489e1ac8d9bf00bc9e316ab37cdffd024f3e9f53d7",
+    "markdown_sha256": "055178d63298fdd329dc7eb852c6d1dd4c60102a2c4ab90740752fa90b1391a1",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f66bd3989946014b66f55bc560b8aa508b87e93a7a33542ab31940f0603cf740.png",
+            "sha256": "f66bd3989946014b66f55bc560b8aa508b87e93a7a33542ab31940f0603cf740",
+            "source_url": "https://qoj.ac/download.php?id=13186&type=statement",
+            "source_sha256": "4a93ac49cf8580351c7fb4489e1ac8d9bf00bc9e316ab37cdffd024f3e9f53d7",
+            "locator": {
+                "page": 1,
+                "box": [
+                    193,
+                    441.8,
+                    402,
+                    560.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A tree with the warehouses 1 to 10 and the rails 1-3, 1-4, 1-7, 1-6, 6-8, 8-5, 8-9, 8-10 and 10-2."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/506b829474ec76840808c37f5d0fb2c6e63cd664cf2871b41e110ff9438ebc31.png",
+            "sha256": "506b829474ec76840808c37f5d0fb2c6e63cd664cf2871b41e110ff9438ebc31",
+            "source_url": "https://qoj.ac/download.php?id=13186&type=statement",
+            "source_sha256": "4a93ac49cf8580351c7fb4489e1ac8d9bf00bc9e316ab37cdffd024f3e9f53d7",
+            "locator": {
+                "page": 2,
+                "box": [
+                    72,
+                    119,
+                    287,
+                    238.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The same tree with warehouse 3 as the assembly point; 4, 5, 7 and 9 are grey. Red arrows show the robots' moves: one each on 4-1, 7-1, 5-8 and 9-8, two on 8-6, two on 6-1 and four on 1-3."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/5b11d1f797d5be0fd9e8590da1c6fb17f26269693c88af7cdf38224535cca998.png",
+            "sha256": "5b11d1f797d5be0fd9e8590da1c6fb17f26269693c88af7cdf38224535cca998",
+            "source_url": "https://qoj.ac/download.php?id=13186&type=statement",
+            "source_sha256": "4a93ac49cf8580351c7fb4489e1ac8d9bf00bc9e316ab37cdffd024f3e9f53d7",
+            "locator": {
+                "page": 2,
+                "box": [
+                    309,
+                    119,
+                    525,
+                    238.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The same tree with warehouse 6 as the assembly point; 4, 5, 7 and 9 are grey. Red arrows show the robots' moves: one each on 4-1, 7-1, 5-8 and 9-8, two on 1-6 and two on 8-6."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM-ICPC Regional Contest, Jakarta 2017 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 5, at 74,46; at 412,58; at 311,59; at 367,56 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 2: 5, at 74,46; at 412,58; at 311,59; at 367,56 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM-ICPC Regional Contest, Jakarta 2017": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 5, at 74,46; at 412,58; at 311,59; at 367,56": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 5, at 74,46; at 412,58; at 311,59; at 367,56": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

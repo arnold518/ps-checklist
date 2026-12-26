@@ -1,0 +1,46 @@
+{
+    "schema_version": 1,
+    "problem_id": "5688a375-24c8-4f95-9f9b-f19c48b36ff5",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6471&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "fa33403a-95c7-4edc-bb1d-7b94518e43fc",
+        "source_sha256": "c0a245c41c4777d9cb6683cf14cf5a65751097a40fc27dfd7e8a0fed31544ac5",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ad9c82a5-6b67-513c-83de-183db180c7c6",
+        "locator": null
+    },
+    "pdf_sha256": "c0a245c41c4777d9cb6683cf14cf5a65751097a40fc27dfd7e8a0fed31544ac5",
+    "markdown_sha256": "f3d96fa10166208a863db7b43cdbc0ea8cdb77b767c3e78cff500c308159721d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: ntegern1[≤n≤]5x103the (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only on the page: egersci1[≤ci≤]109theco (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: ntegern1[□n□]5x103the (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: egersci1[□ci□]109theco (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); raised or lowered only on the page: ≤10^9 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); raised or lowered only in the PDF: □10^9 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ntegern1[≤n≤]5x103the": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only on the page: egersci1[≤ci≤]109theco": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: ntegern1[□n□]5x103the": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: egersci1[□ci□]109theco": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "raised or lowered only on the page: ≤10^9": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "raised or lowered only in the PDF: □10^9": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture."
+        },
+        "corrected_in_second_reading": [
+            "The \"= 1\" in a_j = 1 is bold in the PDF. Fixed."
+        ]
+    }
+}

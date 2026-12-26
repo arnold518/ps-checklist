@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "problem_id": "6407da4f-43ed-4f3a-9af4-fc96d7a850e1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15828&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "5163c230-40d1-4e4b-8fc8-96b43607f460",
+        "source_sha256": "bfade124a10338be6933171231e8dce3470f00953709e3ceb10a58f988024614",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a892ba16-1091-596f-a34d-ce1f33fa5d0e",
+        "locator": null
+    },
+    "pdf_sha256": "bfade124a10338be6933171231e8dce3470f00953709e3ceb10a58f988024614",
+    "markdown_sha256": "2771a013a27ab5b4d91f6ca06e577fc10bf99909726b2ae99c4a9305789b2ebd",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: the same characters in another order: hereTj=t[0jt1jt2j…tTj−1]jandthet | t0tt1tt2[t…tTt−1t]Theproce | t≤1001≤t[xjtyt≤50] instead of hereTj=t[j0tj1tj2…tjTj−1]andthetr | t0tt1tt2[…ttTt−1]Theproce | t≤1001≤t[jxtty≤50] (The upper and lower signs are read from the PDF in another order; the formula was compared with the picture.); pictures that are not figures on page 1: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 3: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); raised or lowered only on the page: t=t_0 (The upper and lower signs are read from the PDF in another order; the formula was compared with the picture.); raised or lowered only in the PDF: =tt_0 (The upper and lower signs are read from the PDF in another order; the formula was compared with the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "the same characters in another order: hereTj=t[0jt1jt2j…tTj−1]jandthet | t0tt1tt2[t…tTt−1t]Theproce | t≤1001≤t[xjtyt≤50] instead of hereTj=t[j0tj1tj2…tjTj−1]andthetr | t0tt1tt2[…ttTt−1]Theproce | t≤1001≤t[jxtty≤50]": "The upper and lower signs are read from the PDF in another order; the formula was compared with the picture.",
+            "pictures that are not figures on page 1: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 3: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "raised or lowered only on the page: t=t_0": "The upper and lower signs are read from the PDF in another order; the formula was compared with the picture.",
+            "raised or lowered only in the PDF: =tt_0": "The upper and lower signs are read from the PDF in another order; the formula was compared with the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

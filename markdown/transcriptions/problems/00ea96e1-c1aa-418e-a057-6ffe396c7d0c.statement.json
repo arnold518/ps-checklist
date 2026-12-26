@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "00ea96e1-c1aa-418e-a057-6ffe396c7d0c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15822&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8f2b7476-179c-4f30-88b3-16220fca702c",
+        "source_sha256": "f2ab800bf61df2ec5b15a46508dbce3053c40c611bd4aa985bf1cdbaf45841ee",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a892ba16-1091-596f-a34d-ce1f33fa5d0e",
+        "locator": null
+    },
+    "pdf_sha256": "f2ab800bf61df2ec5b15a46508dbce3053c40c611bd4aa985bf1cdbaf45841ee",
+    "markdown_sha256": "57514190d3735517615c63e8a76911c762b6005ad569f49cc0549fe8c7369164",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

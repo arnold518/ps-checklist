@@ -1,0 +1,97 @@
+{
+    "schema_version": 1,
+    "problem_id": "f3e89d4f-0dbe-45c7-a045-7791b3183775",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12578&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "6b76b1d6-e276-4dd4-9998-2c5ad9960e8b",
+        "source_sha256": "ef6ea5bfd92095368e3c4a6da5360bbe3621f75d75fcb59c1336f66fef9d8195",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ce358e94-4407-50e4-8c6c-9b1550d68a39",
+        "locator": null
+    },
+    "pdf_sha256": "ef6ea5bfd92095368e3c4a6da5360bbe3621f75d75fcb59c1336f66fef9d8195",
+    "markdown_sha256": "2cc7ca7a3634a449adc172ccce68617b65a4584b3bc1e28ac96284400b8b15a1",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/abf7e61e0a1d8069d5f7fb392e6d76865976bec885882dd70fa807aaf45ed41e.png",
+            "sha256": "abf7e61e0a1d8069d5f7fb392e6d76865976bec885882dd70fa807aaf45ed41e",
+            "source_url": "https://qoj.ac/download.php?id=12578&type=statement",
+            "source_sha256": "ef6ea5bfd92095368e3c4a6da5360bbe3621f75d75fcb59c1336f66fef9d8195",
+            "locator": {
+                "page": 1,
+                "box": [
+                    248,
+                    218,
+                    364,
+                    312.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A 4 by 4 board with the rows 1 2 15 4, 8 7 11 5, 12 6 10 9 and 13 14 3 16."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/7525b3c380997de8d9f1d7203473591a4bff3dd6e6c9fe12a5e2285d3bdd9bda.png",
+            "sha256": "7525b3c380997de8d9f1d7203473591a4bff3dd6e6c9fe12a5e2285d3bdd9bda",
+            "source_url": "https://qoj.ac/download.php?id=12578&type=statement",
+            "source_sha256": "ef6ea5bfd92095368e3c4a6da5360bbe3621f75d75fcb59c1336f66fef9d8195",
+            "locator": {
+                "page": 1,
+                "box": [
+                    248,
+                    420,
+                    364,
+                    513.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The same board after the third row is flipped: 1 2 15 4, 8 7 11 5, 9 10 6 12 (light blue) and 13 14 3 16."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/4e99a1e64b6a0802b3e2f9010c080dacb8d43bbafd5f6edd8bb93ed8e838bc6d.png",
+            "sha256": "4e99a1e64b6a0802b3e2f9010c080dacb8d43bbafd5f6edd8bb93ed8e838bc6d",
+            "source_url": "https://qoj.ac/download.php?id=12578&type=statement",
+            "source_sha256": "ef6ea5bfd92095368e3c4a6da5360bbe3621f75d75fcb59c1336f66fef9d8195",
+            "locator": {
+                "page": 1,
+                "box": [
+                    248,
+                    621.5,
+                    364,
+                    715.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The sorted board: 1 2 3 4, 5 6 7 8, 9 10 11 12 and 13 14 15 16."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem A: Rubik’s Rectangle 1/2 | Problem A: Rubik’s Rectangle 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem A: Rubik’s Rectangle 1/2 | Problem A: Rubik’s Rectangle 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

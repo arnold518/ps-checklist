@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "c1305ae3-ca76-43dc-9a58-3b7638d03e3c",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12584&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "d0f37f6f-2c2c-4626-bbcd-7839a54d1aa8",
+        "source_sha256": "e00ca2f8e8e77aa5ab4412fde2d39605d6f53e08ce567898e9733fb3be02d83d",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ce358e94-4407-50e4-8c6c-9b1550d68a39",
+        "locator": null
+    },
+    "pdf_sha256": "e00ca2f8e8e77aa5ab4412fde2d39605d6f53e08ce567898e9733fb3be02d83d",
+    "markdown_sha256": "c65264066e95a17e04ea76caf8e32ca8481ca2c648457bdf8cde6cac91e51f29",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem G: History course 1/1 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem G: History course 1/1": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

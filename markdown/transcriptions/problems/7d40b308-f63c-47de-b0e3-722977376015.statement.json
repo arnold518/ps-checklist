@@ -1,0 +1,57 @@
+{
+    "schema_version": 1,
+    "problem_id": "7d40b308-f63c-47de-b0e3-722977376015",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6469&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "eea6e599-8f3e-46e9-bdd0-cebcadc90a54",
+        "source_sha256": "c33cff744394892f2dae9a641b4779f3d86612a8a4ffcd71a94f7de9502cce50",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ad9c82a5-6b67-513c-83de-183db180c7c6",
+        "locator": null
+    },
+    "pdf_sha256": "c33cff744394892f2dae9a641b4779f3d86612a8a4ffcd71a94f7de9502cce50",
+    "markdown_sha256": "325a93bde4d8f4c50beef92711cb28050a740715d6308c20f7097c06b7247e50",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. The PDF has the title Output with nothing below it, then the samples. The page keeps it like that. Differences explained: only on the page: ules+010[011]10010001 (The cells of the tables for + and *. They stand side by side in the PDF, so their text is read in another order. Compared with the picture cell by cell.); only on the page: rsinaset[T=v1v2…vk]aresaidt (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: equation[a1v1+a2v2+…+akvk=0whereai=01fori=1…k]canonlyb (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: isfiedby[ai=0fori=1…k]InputOnt (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: heformat[kic1c2…ckiwhereki]isthenum (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: ntsinrow[i]Thenextk (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: iThenext[ki]numbersa (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: nindexes[1<=cj<=Nj=1…ki]whichare (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: examples[1<=N<=1052<=M<=1050<=ki<=NOutput]Infirste (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: 3vectors[v1=110v2=011v3=101]andthema (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only on the page: matrixis[101110011Butv1+v2+v3=0] (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: equation[wherefor]canonlyb (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only in the PDF: isfiedby[for]InputOnt (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only in the PDF: heformat[where]isthenum (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.); only in the PDF: examples[Output11]Infirste (The title Output and the numbers of the first pair of samples, read in another order; the limits above them are pictures of formulas and were typed from the picture.); only in the PDF: matrixis[But]Southeas (The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ules+010[011]10010001": "The cells of the tables for + and *. They stand side by side in the PDF, so their text is read in another order. Compared with the picture cell by cell.",
+            "only on the page: rsinaset[T=v1v2…vk]aresaidt": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: equation[a1v1+a2v2+…+akvk=0whereai=01fori=1…k]canonlyb": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: isfiedby[ai=0fori=1…k]InputOnt": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: heformat[kic1c2…ckiwhereki]isthenum": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: ntsinrow[i]Thenextk": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: iThenext[ki]numbersa": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: nindexes[1<=cj<=Nj=1…ki]whichare": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: examples[1<=N<=1052<=M<=1050<=ki<=NOutput]Infirste": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: 3vectors[v1=110v2=011v3=101]andthema": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only on the page: matrixis[101110011Butv1+v2+v3=0]": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: equation[wherefor]canonlyb": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only in the PDF: isfiedby[for]InputOnt": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only in the PDF: heformat[where]isthenum": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture.",
+            "only in the PDF: examples[Output11]Infirste": "The title Output and the numbers of the first pair of samples, read in another order; the limits above them are pictures of formulas and were typed from the picture.",
+            "only in the PDF: matrixis[But]Southeas": "The formulas are pictures of letters without readable text in the PDF. They were typed from the picture."
+        },
+        "corrected_in_second_reading": [
+            "The written reasons for two differences were wrong (table cells and the title Output were called formulas); the page itself was right. Found by the separate reader; fixed."
+        ]
+    }
+}

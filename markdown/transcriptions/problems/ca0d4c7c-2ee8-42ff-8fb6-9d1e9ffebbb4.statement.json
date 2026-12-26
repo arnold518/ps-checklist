@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "ca0d4c7c-2ee8-42ff-8fb6-9d1e9ffebbb4",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6474&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "ed22b638-5bec-419f-aa52-acff993e557e",
+        "source_sha256": "43d921cd7c5138c88b65a45dc96cf6c763ff0dd1fdc065394a5e5b23c5ed917b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ad9c82a5-6b67-513c-83de-183db180c7c6",
+        "locator": null
+    },
+    "pdf_sha256": "43d921cd7c5138c88b65a45dc96cf6c763ff0dd1fdc065394a5e5b23c5ed917b",
+    "markdown_sha256": "f479d460e904b0c4441c99dc40a39d57adaae656418fdfc838af05b440ca8a73",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/aac3f62075d4238b3c20bfeffd163305922381f0e14b28f4e335e61f95744b8f.png",
+            "sha256": "aac3f62075d4238b3c20bfeffd163305922381f0e14b28f4e335e61f95744b8f",
+            "source_url": "https://qoj.ac/download.php?id=6474&type=statement",
+            "source_sha256": "43d921cd7c5138c88b65a45dc96cf6c763ff0dd1fdc065394a5e5b23c5ed917b",
+            "locator": {
+                "page": 1,
+                "box": [
+                    95,
+                    392,
+                    518.8,
+                    488.9
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The ten shapes on 3 by 3 squares, rows from top to bottom, X is a filled square. 0: .X. XXX .X.; 1: XXX X.. X..; 2: XX. .XX ..X; 3: .XX .X. XX.; 4: XX. .X. .XX; 5: .X. .X. XXX; 6: .X. XXX .XX; 7: .X. .XX XX.; 8: .XX XXX XX.; 9: ..X XXX XX."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. The line \"The game might also never end. ...\" is on the page; our drafting program had lost it, and it was typed from the picture. Differences explained: only on the page: ntegern1[≤n≤]50thelen (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only on the page: egersai0[≤ai≤]9theelem (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: ntegern1[□n□]50thelen (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: egersai0[□ai□]9theelem (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ntegern1[≤n≤]50thelen": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only on the page: egersai0[≤ai≤]9theelem": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: ntegern1[□n□]50thelen": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: egersai0[□ai□]9theelem": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

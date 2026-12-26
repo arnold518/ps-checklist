@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "720a3012-5dfb-40b4-99ec-e6a210103e99",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12583&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "3bcc1d74-c96b-44b2-b6a5-5d6174fc5e8c",
+        "source_sha256": "eab6833439e5aa23396629cd1551ae677f8ff840121a290b3a9bffd3e66c5821",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ce358e94-4407-50e4-8c6c-9b1550d68a39",
+        "locator": null
+    },
+    "pdf_sha256": "eab6833439e5aa23396629cd1551ae677f8ff840121a290b3a9bffd3e66c5821",
+    "markdown_sha256": "5ebeb2dbf5f6943f6ab3ebbc197b4767161ee02ca772a1ebb571db4b78ceba46",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6cc8257baff2f57d9bff663f04931479cbef1fb436d938daa54f2c5f529fb37e.png",
+            "sha256": "6cc8257baff2f57d9bff663f04931479cbef1fb436d938daa54f2c5f529fb37e",
+            "source_url": "https://qoj.ac/download.php?id=12583&type=statement",
+            "source_sha256": "eab6833439e5aa23396629cd1551ae677f8ff840121a290b3a9bffd3e66c5821",
+            "locator": {
+                "page": 1,
+                "box": [
+                    191,
+                    312.5,
+                    421,
+                    420
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two 10 by 10 draughts boards. Before: dark pieces in row 3 column 6, row 5 column 6 and row 8 column 7, and a light piece in row 6 column 5. After: the light piece is in row 2 column 5, and only the dark piece in row 8 column 7 is left."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem F: Draughts 1/2 | Problem F: Draughts 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem F: Draughts 1/2 | Problem F: Draughts 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

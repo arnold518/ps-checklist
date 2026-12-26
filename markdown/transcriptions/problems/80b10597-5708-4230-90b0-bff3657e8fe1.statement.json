@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "problem_id": "80b10597-5708-4230-90b0-bff3657e8fe1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6468&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b23b85b5-0805-48c5-8e71-8a26391144d4",
+        "source_sha256": "c94669393e2a36b1f79ec609c3a35b0f29cd679ed91d2d67718db526f6ad80b0",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ad9c82a5-6b67-513c-83de-183db180c7c6",
+        "locator": null
+    },
+    "pdf_sha256": "c94669393e2a36b1f79ec609c3a35b0f29cd679ed91d2d67718db526f6ad80b0",
+    "markdown_sha256": "9c95a4bfebb7748b36d4d6458233e1a44eed9036a7aa536e295895aa11df6241",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: tnumberX[befor]eChristm (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only on the page: hristmas[ofcourseitssomeoneelsesgiftandfinds]atriplet (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only on the page: straints[1≤NM≤]100.000T (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: tnumberX[orh0ristmsro+ourstitssomonlss/itFninstripltr]CABinitA (The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.); only in the PDF: straints[□1□NM□]100.000□ (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: □100.000[□]TheChris (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: een1andM[□]Itisguar (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: solution[□]Afterall (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: nceInput[□]Firstlin (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: stlineNM[□]SecondLi (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: xnumberX[□]ThenextN (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: eBOutput[□]MlinesLi (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: tnumberX[befor]eChristm": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only on the page: hristmas[ofcourseitssomeoneelsesgiftandfinds]atriplet": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only on the page: straints[1≤NM≤]100.000T": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: tnumberX[orh0ristmsro+ourstitssomonlss/itFninstripltr]CABinitA": "The PDF text gives wrong letters here, because this font has no readable letter table. The words were typed from the picture.",
+            "only in the PDF: straints[□1□NM□]100.000□": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: □100.000[□]TheChris": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: een1andM[□]Itisguar": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: solution[□]Afterall": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: nceInput[□]Firstlin": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: stlineNM[□]SecondLi": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: xnumberX[□]ThenextN": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: eBOutput[□]MlinesLi": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture."
+        },
+        "corrected_in_second_reading": [
+            "The colon after Warning is bold in the PDF. Fixed."
+        ]
+    }
+}

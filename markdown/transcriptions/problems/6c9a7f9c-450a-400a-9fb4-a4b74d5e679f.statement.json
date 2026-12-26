@@ -1,0 +1,63 @@
+{
+    "schema_version": 1,
+    "problem_id": "6c9a7f9c-450a-400a-9fb4-a4b74d5e679f",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15827&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "76cff3fd-e31a-461e-90ba-470e860e29e4",
+        "source_sha256": "179fa9eea98617329edc27dbb34be16f19b3d46ba5838798b1bebc6efb1beaa2",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a892ba16-1091-596f-a34d-ce1f33fa5d0e",
+        "locator": null
+    },
+    "pdf_sha256": "179fa9eea98617329edc27dbb34be16f19b3d46ba5838798b1bebc6efb1beaa2",
+    "markdown_sha256": "1bac9248ef8c9298512e178164469146033a54a4b8d82def96df91af079b6a84",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/f8f51460f83f2f3c275aae641c6454bbf40fbaa7a84c01c222de00780ede5f99.png",
+            "sha256": "f8f51460f83f2f3c275aae641c6454bbf40fbaa7a84c01c222de00780ede5f99",
+            "source_url": "https://qoj.ac/download.php?id=15827&type=statement",
+            "source_sha256": "179fa9eea98617329edc27dbb34be16f19b3d46ba5838798b1bebc6efb1beaa2",
+            "locator": {
+                "page": 1,
+                "box": [
+                    153.1,
+                    326,
+                    442.2,
+                    498.8
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A pyramid: the nodes a, b, c and d form a square with the edges ab, bc, cd and da, and the node x on top is joined to all four of them."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: pictures that are not figures on page 1: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 3: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); raised or lowered only in the PDF: R=n_3 (A binomial coefficient: the PDF has n above 3 in brackets.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 3: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "raised or lowered only in the PDF: R=n_3": "A binomial coefficient: the PDF has n above 3 in brackets."
+        },
+        "corrected_in_second_reading": []
+    }
+}

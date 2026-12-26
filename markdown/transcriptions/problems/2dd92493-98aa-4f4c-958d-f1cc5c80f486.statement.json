@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "problem_id": "2dd92493-98aa-4f4c-958d-f1cc5c80f486",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=12587&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a2feb883-b534-4750-8635-ec130e5032b1",
+        "source_sha256": "9194e890bf777bf51a8159cda906aefcab84fe86611ba163314fac4a67f3d474",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ce358e94-4407-50e4-8c6c-9b1550d68a39",
+        "locator": null
+    },
+    "pdf_sha256": "9194e890bf777bf51a8159cda906aefcab84fe86611ba163314fac4a67f3d474",
+    "markdown_sha256": "c1bdb2b5cd1733f46e6413ccfde0f5885849d03c47440bcdf1053236590280b7",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem J: Captain Obvious and the Rabbit-Man 1/2 | Problem J: Captain Obvious and the Rabbit-Man 2/2 (The running header or footer: contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2013 | Kraków | Problem J: Captain Obvious and the Rabbit-Man 1/2 | Problem J: Captain Obvious and the Rabbit-Man 2/2": "The running header or footer: contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

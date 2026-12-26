@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "problem_id": "5c8f2da0-6195-460c-be01-ba4954092a76",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13179&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "a41fb9ca-e3e0-4066-994a-ad60e1df50c5",
+        "source_sha256": "9ca180f5f6dcc3a7f38ad85399ee65c554f334e6c026b4359d41c35342389788",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "b1f2e52f-95b3-5d21-a437-a38c2292b4c7",
+        "locator": null
+    },
+    "pdf_sha256": "9ca180f5f6dcc3a7f38ad85399ee65c554f334e6c026b4359d41c35342389788",
+    "markdown_sha256": "e08b888437d024042c64e60164c9ae7e93972ffa58f12184b4698f61eaf3acd5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM-ICPC Regional Contest, Jakarta 2017 (The running header or footer: contest name, problem name and page number.); pictures that are not figures on page 1: 5, at 74,46; at 412,58; at 311,59; at 367,56 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 2: 5, at 74,46; at 412,58; at 311,59; at 367,56 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM-ICPC Regional Contest, Jakarta 2017": "The running header or footer: contest name, problem name and page number.",
+            "pictures that are not figures on page 1: 5, at 74,46; at 412,58; at 311,59; at 367,56": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 5, at 74,46; at 412,58; at 311,59; at 367,56": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

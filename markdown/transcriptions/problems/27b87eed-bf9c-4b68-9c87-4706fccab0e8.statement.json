@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "problem_id": "27b87eed-bf9c-4b68-9c87-4706fccab0e8",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15825&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7af5e53e-2f28-4543-a62e-aec924234aaf",
+        "source_sha256": "d71e40db35457311861922776d88db06c3e60c23455e51e20d799e3c62499db4",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "a892ba16-1091-596f-a34d-ce1f33fa5d0e",
+        "locator": null
+    },
+    "pdf_sha256": "d71e40db35457311861922776d88db06c3e60c23455e51e20d799e3c62499db4",
+    "markdown_sha256": "fe57788a7d972a0f1b47499e942188758248b83d32bf0d6b39372ecc09b54f1c",
+    "reviewed_pdf_pages": [
+        1,
+        2,
+        3
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. The box with LP-(t) stands at the top of page 2, in the middle of a sentence. The page has it after the paragraph that says \"listed below in LP-(t)\". Differences explained: only on the page: Tands1s2[∉]T/43T/4T (The sign \"not in\" is built from two signs in the PDF.); only on the page: ≤i≤mβiLP[−]tΣIj∈Cαj (The label LP-(t) and the limits of the sums; compared with the picture.); only in the PDF: Tands1s2[∈/]T/43T/4T (The sign \"not in\" is built from two signs in the PDF.); only in the PDF: nctionσI[□]→Bsuchth (The arrow of the function has no letter name in the PDF; read from the picture.); pictures that are not figures on page 1: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 2: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); pictures that are not figures on page 3: 1, at 57,34 (The contest banner at the top of the page. It is not part of the problem.); raised or lowered only on the page: edΣ_1 (The label LP-(t) and the limits of the sums; compared with the picture.); raised or lowered only in the PDF: msΣ_1 (The label LP-(t) and the limits of the sums; compared with the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: Tands1s2[∉]T/43T/4T": "The sign \"not in\" is built from two signs in the PDF.",
+            "only on the page: ≤i≤mβiLP[−]tΣIj∈Cαj": "The label LP-(t) and the limits of the sums; compared with the picture.",
+            "only in the PDF: Tands1s2[∈/]T/43T/4T": "The sign \"not in\" is built from two signs in the PDF.",
+            "only in the PDF: nctionσI[□]→Bsuchth": "The arrow of the function has no letter name in the PDF; read from the picture.",
+            "pictures that are not figures on page 1: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 2: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "pictures that are not figures on page 3: 1, at 57,34": "The contest banner at the top of the page. It is not part of the problem.",
+            "raised or lowered only on the page: edΣ_1": "The label LP-(t) and the limits of the sums; compared with the picture.",
+            "raised or lowered only in the PDF: msΣ_1": "The label LP-(t) and the limits of the sums; compared with the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

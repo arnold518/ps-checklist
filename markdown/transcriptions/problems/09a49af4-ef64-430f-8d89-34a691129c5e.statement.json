@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "09a49af4-ef64-430f-8d89-34a691129c5e",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=6476&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "08266b34-1590-4400-b777-7b205ae70b33",
+        "source_sha256": "52a180f5663f04710d8c9aa1898ad311e053e5001fec33f353a9b9af8aba6e58",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ad9c82a5-6b67-513c-83de-183db180c7c6",
+        "locator": null
+    },
+    "pdf_sha256": "52a180f5663f04710d8c9aa1898ad311e053e5001fec33f353a9b9af8aba6e58",
+    "markdown_sha256": "76bf9a497383462489e6f4af12e488a0f49396869fc0fa5c277d43dee112ef0d",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: ntegerN1[≤N≤]105Thene (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only on the page: tegerAi1[≤Ai≤NIt]sguarant (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: ntegerN1[□N□]105Thene (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); only in the PDF: tegerAi1[□Ai□Nkts/urnt]dthatatl (The ≤ sign has no letter name in the PDF, and the letters after it are wrong in the PDF text (\"It's guaranteed\"). Both were typed from the picture.); raised or lowered only on the page: ≤10^5 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.); raised or lowered only in the PDF: □10^5 (A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.).",
+    "transcribed": {
+        "batch": "statements-04",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ntegerN1[≤N≤]105Thene": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only on the page: tegerAi1[≤Ai≤NIt]sguarant": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: ntegerN1[□N□]105Thene": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "only in the PDF: tegerAi1[□Ai□Nkts/urnt]dthatatl": "The ≤ sign has no letter name in the PDF, and the letters after it are wrong in the PDF text (\"It's guaranteed\"). Both were typed from the picture.",
+            "raised or lowered only on the page: ≤10^5": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture.",
+            "raised or lowered only in the PDF: □10^5": "A bullet or ≤ sign from the Symbol font, which has no letter name in the PDF. The page has the list item or the sign as in the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}
