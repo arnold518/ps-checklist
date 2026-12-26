@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "problem_id": "1c0ca633-ba1d-4b1b-94f6-b795e1f6119a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13139&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bdd6af21-1f42-40c9-8a73-441c71b5ceb0",
+        "source_sha256": "b707368e5b75d10b11a999bd5bcf8e98f5b6482ee2d1b59288a8d0d22c0e857c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "b707368e5b75d10b11a999bd5bcf8e98f5b6482ee2d1b59288a8d0d22c0e857c",
+    "markdown_sha256": "480fbb9d438c837ff0f969c5623e473d939a62476631f94c63e4884c0f8d3be6",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/65e629a7ec740a652bdaf0e6151e4f0fed00b5055a9819ba51096c0d1bdba03a.png",
+            "sha256": "65e629a7ec740a652bdaf0e6151e4f0fed00b5055a9819ba51096c0d1bdba03a",
+            "source_url": "https://qoj.ac/download.php?id=13139&type=statement",
+            "source_sha256": "b707368e5b75d10b11a999bd5bcf8e98f5b6482ee2d1b59288a8d0d22c0e857c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    108,
+                    341.5,
+                    507,
+                    413.5
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A chocolate bar of 3 by 4 pieces, and an arrow to its four parts: 2 by 3, 3 by 1, 1 by 2 and 1 by 1 pieces."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: pictures that are not figures on page 1: 9, at 95,35; at 133,35; at 187,35; at 241,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 9, at 95,35; at 133,35; at 187,35; at 241,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

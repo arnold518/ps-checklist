@@ -1,0 +1,67 @@
+{
+    "schema_version": 1,
+    "problem_id": "55e058e1-dc0f-4499-9899-806ca51e683d",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11091&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "1570b179-853d-4729-99f3-41d38eb9a9b8",
+        "source_sha256": "3375824c66246a8fef8dc9f61a7000e6de60ed8e9dc8a81505b3009c95493fee",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ff1dbe2d-6cbf-55c1-b040-3e08df6671a0",
+        "locator": null
+    },
+    "pdf_sha256": "3375824c66246a8fef8dc9f61a7000e6de60ed8e9dc8a81505b3009c95493fee",
+    "markdown_sha256": "c91dc7254ce37935284e91f5f83dc44de9c81347e3cfdac43acc933d3f3bc397",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/fa59ba9b58654aadb6cbe201852beeb7d382dcac7a72520519d615fa4706375c.png",
+            "sha256": "fa59ba9b58654aadb6cbe201852beeb7d382dcac7a72520519d615fa4706375c",
+            "source_url": "https://qoj.ac/download.php?id=11091&type=statement",
+            "source_sha256": "3375824c66246a8fef8dc9f61a7000e6de60ed8e9dc8a81505b3009c95493fee",
+            "locator": {
+                "page": 1,
+                "box": [
+                    146,
+                    252,
+                    448,
+                    322
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Triangle, square, triangle and circle side by side in a grid. On the right, the same shapes with a red line around them."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: ContourT[imelimit1sMemorylimit512MiB]Anumbero (The time and memory limit, whose letters are drawn as shapes in the PDF. Typed from the picture.); only on the page: seletter[SCorT]denoting (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); only in the PDF: seletter[or]denoting (The words around the drawn letters; the page has the letters as well, so the piece is longer there.); pictures that are not figures on page 1: 100, at 359,59; at 365,62; at 370,62; at 375,61 (The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.); sample line not in the PDF: 4 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: TSTC (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 9.088434417 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 3 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: SCT (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 7.50914177324 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ContourT[imelimit1sMemorylimit512MiB]Anumbero": "The time and memory limit, whose letters are drawn as shapes in the PDF. Typed from the picture.",
+            "only on the page: seletter[SCorT]denoting": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "only in the PDF: seletter[or]denoting": "The words around the drawn letters; the page has the letters as well, so the piece is longer there.",
+            "pictures that are not figures on page 1: 100, at 359,59; at 365,62; at 370,62; at 375,61": "The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.",
+            "sample line not in the PDF: 4": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: TSTC": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 9.088434417": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 3": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: SCT": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 7.50914177324": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

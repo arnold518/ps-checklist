@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "e23aba45-188c-4f47-92fa-0884ffa3d4f1",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/k.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4567af03-6eb3-468c-ba4e-5bb525e0c463",
+        "source_sha256": "77d1d42990fdc3be252decc93b164c2c21b0091fc85fd36715c59aa2da1657df",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "77d1d42990fdc3be252decc93b164c2c21b0091fc85fd36715c59aa2da1657df",
+    "markdown_sha256": "d726d4675a00064684f10bdac8e4b41887b0ffd6ec8882b09a73e8424b8fcc40",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem K: The Imp 1/1 (The running header or footer: university, contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem K: The Imp 1/1": "The running header or footer: university, contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

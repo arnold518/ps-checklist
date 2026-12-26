@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "problem_id": "26b348ce-cf5b-441f-b52c-15fad991c3d9",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13131&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "8e0644d7-37d9-4892-ac3e-a08a1d2ab47b",
+        "source_sha256": "cc38a8b50a35a0d7b22da66c76dc14d3e132f3fe2ff59f8025db340f9a3d97cb",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "cc38a8b50a35a0d7b22da66c76dc14d3e132f3fe2ff59f8025db340f9a3d97cb",
+    "markdown_sha256": "db8168b35b5145c0b3ad44bf2b34084bb3fa518b3fafd3d6334f7e1ff8eb19c5",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c0990cf6fc77ee21ed09d5bcd59bf8eb691e82de51ae353b38a40002d88ce460.png",
+            "sha256": "c0990cf6fc77ee21ed09d5bcd59bf8eb691e82de51ae353b38a40002d88ce460",
+            "source_url": "https://qoj.ac/download.php?id=13131&type=statement",
+            "source_sha256": "cc38a8b50a35a0d7b22da66c76dc14d3e132f3fe2ff59f8025db340f9a3d97cb",
+            "locator": {
+                "page": 1,
+                "box": [
+                    407.5,
+                    105.1,
+                    493.9,
+                    128.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A barcode."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. The two formulas for the check characters were typed from the picture. Differences explained: the PDF has 14 characters without a name; written there: racteris[Σi=1n]n−imod10 | imod10+1[×wcimod1]1wherewc | racteris[Σi=1n+1]n−i+1mod | +1mod9+1[×wcimod1]1wherecn | matofthe[sampleoutput] (The two formulas for the check characters use a font without readable letter names. They were typed from the picture. After \"sample output.\" the picture shows nothing more.); margin text that is not on the page: 0 (The 0 is the last line of the sample input, which reaches the foot of the page. The page has it in the sample.); pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "the PDF has 14 characters without a name; written there: racteris[Σi=1n]n−imod10 | imod10+1[×wcimod1]1wherewc | racteris[Σi=1n+1]n−i+1mod | +1mod9+1[×wcimod1]1wherecn | matofthe[sampleoutput]": "The two formulas for the check characters use a font without readable letter names. They were typed from the picture. After \"sample output.\" the picture shows nothing more.",
+            "margin text that is not on the page: 0": "The 0 is the last line of the sample input, which reaches the foot of the page. The page has it in the sample.",
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

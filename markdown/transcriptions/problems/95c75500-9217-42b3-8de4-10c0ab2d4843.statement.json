@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "95c75500-9217-42b3-8de4-10c0ab2d4843",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13140&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "bc110362-cc4c-4dfa-a9dc-34ae542ef3a5",
+        "source_sha256": "76a8a5f04c3e92232b8669887bfcd6c5104a0dc4ee045cf4f8dcfef17ef733df",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "76a8a5f04c3e92232b8669887bfcd6c5104a0dc4ee045cf4f8dcfef17ef733df",
+    "markdown_sha256": "61032f3fef370c4981b932babfb584439d3b55a8a6de38ea62daee1a6f62bb63",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/bd2e288546475bc00b94e729f40f96846cfbba5fce2c463aff582f1c0a94e336.png",
+            "sha256": "bd2e288546475bc00b94e729f40f96846cfbba5fce2c463aff582f1c0a94e336",
+            "source_url": "https://qoj.ac/download.php?id=13140&type=statement",
+            "source_sha256": "76a8a5f04c3e92232b8669887bfcd6c5104a0dc4ee045cf4f8dcfef17ef733df",
+            "locator": {
+                "page": 1,
+                "box": [
+                    90,
+                    277,
+                    304,
+                    462
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A paperweight with the corners A, B, C, D and E: A is the origin, B lies on the x axis, C on the y axis, D on the z axis and E below. The chip F is a red dot close to A."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/6b1786f5da83597d430a2030f894d17b31903fbfb3283511275ed26d413dcec0.png",
+            "sha256": "6b1786f5da83597d430a2030f894d17b31903fbfb3283511275ed26d413dcec0",
+            "source_url": "https://qoj.ac/download.php?id=13140&type=statement",
+            "source_sha256": "76a8a5f04c3e92232b8669887bfcd6c5104a0dc4ee045cf4f8dcfef17ef733df",
+            "locator": {
+                "page": 1,
+                "box": [
+                    307.5,
+                    277,
+                    521.5,
+                    462
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "The same paperweight in two positions. Top: it stands on the grey face BCD. Bottom: it stands on the grey face ACD."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Figures 10 and 11 stand side by side in the PDF; the page has them one after the other. Differences explained: pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

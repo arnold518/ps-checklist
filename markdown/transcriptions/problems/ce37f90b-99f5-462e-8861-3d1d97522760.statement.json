@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "ce37f90b-99f5-462e-8861-3d1d97522760",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13134&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2da2d4e7-43b7-4d61-8614-60bd7d45c23b",
+        "source_sha256": "f3d8a45010d7348942b23fc30f32648b2cebfc592c7231afee2d672744ab9b0e",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "f3d8a45010d7348942b23fc30f32648b2cebfc592c7231afee2d672744ab9b0e",
+    "markdown_sha256": "347679c797777930271e3b8929fc599b9e030f86242ebc8a5f6268dda11d2889",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Figures 3 and 4 stand side by side in the PDF; the page has them one after the other. Differences explained: pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

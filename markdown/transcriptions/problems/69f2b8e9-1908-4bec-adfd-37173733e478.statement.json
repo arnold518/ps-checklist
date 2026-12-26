@@ -1,0 +1,67 @@
+{
+    "schema_version": 1,
+    "problem_id": "69f2b8e9-1908-4bec-adfd-37173733e478",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13138&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "5909b717-63ee-4bd5-a235-aff80df58991",
+        "source_sha256": "c406b7c5f8ab103096faa06f704baa3de32d14786a8ef3977c2c912e43dc4106",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "c406b7c5f8ab103096faa06f704baa3de32d14786a8ef3977c2c912e43dc4106",
+    "markdown_sha256": "573acb4850e7e28bc045d51ba2da1526da84e1612d0d142eedfa7ed283d03c33",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8120afe8c0d4ec5fb89f48107da7ff66efea2891527df3afe519b492dc81785c.png",
+            "sha256": "8120afe8c0d4ec5fb89f48107da7ff66efea2891527df3afe519b492dc81785c",
+            "source_url": "https://qoj.ac/download.php?id=13138&type=statement",
+            "source_sha256": "c406b7c5f8ab103096faa06f704baa3de32d14786a8ef3977c2c912e43dc4106",
+            "locator": {
+                "page": 1,
+                "box": [
+                    113.8,
+                    382.6,
+                    499.7,
+                    486
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two tours of a grid with rows 0 to 2 and columns 0 to 5. The numbers give the steps, rows from top to bottom. Left: 3 4 7 8 9 10; 2 5 6 15 14 11; 1 18 17 16 13 12. Right: 3 4 5 6 9 10; 2 17 16 7 8 11; 1 18 15 14 13 12. The squares with the steps 4, 9 and 13 are grey."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: only on the page: onstep4=[⌊18/4⌋]location (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); only on the page: onstep9=[⌊18/2⌋]andlocat (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); only on the page: nstep13=[⌊3×18/4⌋]Thereare (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); only on the page: ciattime[⌊]i×m×n/4⌋ (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); only on the page: ⌊i×m×n/4[⌋]fori=123 (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); only in the PDF: onstep4=[18/4]location (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); only in the PDF: onstep9=[18/2]andlocat (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); only in the PDF: nstep13=[3×18/4]Thereare (The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.); pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: onstep4=[⌊18/4⌋]location": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "only on the page: onstep9=[⌊18/2⌋]andlocat": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "only on the page: nstep13=[⌊3×18/4⌋]Thereare": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "only on the page: ciattime[⌊]i×m×n/4⌋": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "only on the page: ⌊i×m×n/4[⌋]fori=123": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "only in the PDF: onstep4=[18/4]location": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "only in the PDF: onstep9=[18/2]andlocat": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "only in the PDF: nstep13=[3×18/4]Thereare": "The brackets for rounding down are from the Symbol font and have no letter name in the PDF. Typed from the picture.",
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

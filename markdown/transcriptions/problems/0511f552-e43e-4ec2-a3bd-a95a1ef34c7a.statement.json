@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "problem_id": "0511f552-e43e-4ec2-a3bd-a95a1ef34c7a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/b.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "61ccf50f-8e09-404e-8fd7-6c6f7cfad606",
+        "source_sha256": "78484cc4cab95dcf9b52b2c870ef6c59da666530d977ffd1445ca50cfef89d97",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "78484cc4cab95dcf9b52b2c870ef6c59da666530d977ffd1445ca50cfef89d97",
+    "markdown_sha256": "87d7b8b4052c449af130f3942fdc85b6ec0c4c3707b6941434a4cb45aae8650b",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8711ade3cb09f0e0c4996235eb0c14cd7291ba4269fb111c1b412841e24861c1.png",
+            "sha256": "8711ade3cb09f0e0c4996235eb0c14cd7291ba4269fb111c1b412841e24861c1",
+            "source_url": "https://cerc.tcs.uj.edu.pl/2014/data/b.pdf",
+            "source_sha256": "78484cc4cab95dcf9b52b2c870ef6c59da666530d977ffd1445ca50cfef89d97",
+            "locator": {
+                "page": 1,
+                "box": [
+                    221.1,
+                    194.2,
+                    391.1,
+                    304.0
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A mountain line through the points P1 to P8. A person stands on the segment P3P4; the dashed line of sight goes from the person past P4 to the segment P6P7."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: erayPiPi[→]+1InputT (The arrow of the ray stands above the last letters in the PDF; the page has it above the two points.); margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem B: Mountainous landscape 1/2 | Problem B: Mountainous landscape 2/2 (The running header or footer: university, contest name, problem name and page number.); raised or lowered only on the page: Pi+_1 (The arrow of the ray stands above the last letters in the PDF; the page has it above the two points.); raised or lowered only in the PDF: i→+_1 (The arrow of the ray stands above the last letters in the PDF; the page has it above the two points.). Codex independently checked the rendered page against the PDF.",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: erayPiPi[→]+1InputT": "The arrow of the ray stands above the last letters in the PDF; the page has it above the two points.",
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem B: Mountainous landscape 1/2 | Problem B: Mountainous landscape 2/2": "The running header or footer: university, contest name, problem name and page number.",
+            "raised or lowered only on the page: Pi+_1": "The arrow of the ray stands above the last letters in the PDF; the page has it above the two points.",
+            "raised or lowered only in the PDF: i→+_1": "The arrow of the ray stands above the last letters in the PDF; the page has it above the two points."
+        },
+        "corrected_in_second_reading": []
+    }
+}

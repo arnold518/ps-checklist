@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "56a1c48a-1d47-4d0b-9111-e17fa4d72800",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/d.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "23106e00-d7a3-49d9-8719-68f8b520b69d",
+        "source_sha256": "340240a9d6aa5c12b3c6ebfad56857e44863c1d717d8de5bb7b39947d0c8279b",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "340240a9d6aa5c12b3c6ebfad56857e44863c1d717d8de5bb7b39947d0c8279b",
+    "markdown_sha256": "33ab1cec73d340921a93eb8a2ba4bd3e7dba6d1d14761b8ff175ec761b5d5bbc",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem D: Wheels 1/1 (The running header or footer: university, contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem D: Wheels 1/1": "The running header or footer: university, contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

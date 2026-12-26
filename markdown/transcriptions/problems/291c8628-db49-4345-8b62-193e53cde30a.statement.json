@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "291c8628-db49-4345-8b62-193e53cde30a",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/i.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "7dabdec4-7e08-48cd-a0f2-04e6ab46c489",
+        "source_sha256": "435c64b105667f97a341098cb3160c84a3b9199b77709a29c7d162f404ae1814",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "435c64b105667f97a341098cb3160c84a3b9199b77709a29c7d162f404ae1814",
+    "markdown_sha256": "af4746dcead9e221e151e288797d359073ae4769163be57e4623c2cdafe70e8f",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem I: Bricks 1/1 (The running header or footer: university, contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem I: Bricks 1/1": "The running header or footer: university, contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

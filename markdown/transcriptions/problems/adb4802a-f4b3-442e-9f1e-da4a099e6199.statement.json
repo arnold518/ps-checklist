@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "problem_id": "adb4802a-f4b3-442e-9f1e-da4a099e6199",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/a.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f48e5edc-2b0a-4dae-8ab3-bc7b061246e0",
+        "source_sha256": "ac1c2ddbc2a8134adfb1b86347412a8adb47ffb6981954b8301509adea6c2ebc",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "ac1c2ddbc2a8134adfb1b86347412a8adb47ffb6981954b8301509adea6c2ebc",
+    "markdown_sha256": "ece83c2bf8fd621abf20d433437074a393a52956bdc51d28d963b3f01a3e623a",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem A: Parades 1/2 | Problem A: Parades 2/2 (The running header or footer: university, contest name, problem name and page number.); raised or lowered only in the PDF: m≤n_2 (A binomial coefficient: the PDF has n above 2 in brackets.). Codex independently checked the rendered page against the PDF.",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem A: Parades 1/2 | Problem A: Parades 2/2": "The running header or footer: university, contest name, problem name and page number.",
+            "raised or lowered only in the PDF: m≤n_2": "A binomial coefficient: the PDF has n above 2 in brackets."
+        },
+        "corrected_in_second_reading": []
+    }
+}

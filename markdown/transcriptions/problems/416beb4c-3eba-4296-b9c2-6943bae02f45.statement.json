@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "416beb4c-3eba-4296-b9c2-6943bae02f45",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15569&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "2f0c3627-ac99-4158-b014-9fbe43d8615a",
+        "source_sha256": "d56fb0ea9118d4e0fc627d88b0c5b9e5c6b548732abe9b9981df564287ebdfba",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "472eba8a-6488-503c-92c8-9d8683a8d198",
+        "locator": null
+    },
+    "pdf_sha256": "d56fb0ea9118d4e0fc627d88b0c5b9e5c6b548732abe9b9981df564287ebdfba",
+    "markdown_sha256": "7259bf8feccdf2b2910c395be9a056243f4ac18c3844ad3f69ee7e19a43a5d08",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow."
+        },
+        "corrected_in_second_reading": []
+    }
+}

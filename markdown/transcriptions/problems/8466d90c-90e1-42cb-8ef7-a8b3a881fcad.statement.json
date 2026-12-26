@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "problem_id": "8466d90c-90e1-42cb-8ef7-a8b3a881fcad",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=15562&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "06f13f70-7991-4ba3-9ae6-7f0cee5fada4",
+        "source_sha256": "52c2767c9d08e2e9b4189abee3372fde35a52e7ce47dd0b4efb0c8469991da83",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "472eba8a-6488-503c-92c8-9d8683a8d198",
+        "locator": null
+    },
+    "pdf_sha256": "52c2767c9d08e2e9b4189abee3372fde35a52e7ce47dd0b4efb0c8469991da83",
+    "markdown_sha256": "5cc5f6bde574c452da8f85e1839a7293d9fd38f7a3f5c49ed1441e36b34c85ca",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. The table with the sample has a third column, Explanation. The page has it under its own title after the sample. Differences explained: only in the PDF: [acmacm]Buchares (The letters \"acm\" in the logo, printed twice for a shadow.); only in the PDF: gthegame[□]acharact (A bullet from the Symbol font, which has no letter name in the PDF. The page has the list item.); only in the PDF: engthby1[□]thestrin (A bullet from the Symbol font, which has no letter name in the PDF. The page has the list item.); only in the PDF: othesetT[□]thegamem (A bullet from the Symbol font, which has no letter name in the PDF. The page has the list item.); only in the PDF: edWriter[SampleinputSampl]eoutputE (The three column titles of the sample table; the page has them as three titles.). Codex independently checked the rendered page against the PDF.",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only in the PDF: [acmacm]Buchares": "The letters \"acm\" in the logo, printed twice for a shadow.",
+            "only in the PDF: gthegame[□]acharact": "A bullet from the Symbol font, which has no letter name in the PDF. The page has the list item.",
+            "only in the PDF: engthby1[□]thestrin": "A bullet from the Symbol font, which has no letter name in the PDF. The page has the list item.",
+            "only in the PDF: othesetT[□]thegamem": "A bullet from the Symbol font, which has no letter name in the PDF. The page has the list item.",
+            "only in the PDF: edWriter[SampleinputSampl]eoutputE": "The three column titles of the sample table; the page has them as three titles."
+        },
+        "corrected_in_second_reading": []
+    }
+}

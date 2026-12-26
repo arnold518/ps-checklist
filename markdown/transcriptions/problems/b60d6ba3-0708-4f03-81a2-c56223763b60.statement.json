@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "b60d6ba3-0708-4f03-81a2-c56223763b60",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/g.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "f7481f93-5f70-4e5b-a674-a8c1fe0539ae",
+        "source_sha256": "c706b2b371596f38f8c0bb4e1444f99e56203a977578cff1249895c99cfe99ef",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "c706b2b371596f38f8c0bb4e1444f99e56203a977578cff1249895c99cfe99ef",
+    "markdown_sha256": "28a5f2111b1582685fb2f1879e4a0b3f2df7c987dd5f7e268a25cc2b159483f1",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem G: Virus synthesis 1/1 (The running header or footer: university, contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem G: Virus synthesis 1/1": "The running header or footer: university, contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

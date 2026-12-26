@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "problem_id": "3750bcbb-558f-4fe4-8e69-e0cf252e19d0",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13136&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "979afb0b-b8ab-4613-9d08-120e13126c3f",
+        "source_sha256": "877e48e46b9c3112b79b358a99625c41285c7486b9cba47238398ac30bea239f",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "877e48e46b9c3112b79b358a99625c41285c7486b9cba47238398ac30bea239f",
+    "markdown_sha256": "6881a56d779fef613a1a6e72899a03f7ddf513aef76474692e212ade4eb62ba1",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/39cf8223aa0fb2ae3d0988afa5ea443baebf79214e20a58bf00226a43a3eae34.png",
+            "sha256": "39cf8223aa0fb2ae3d0988afa5ea443baebf79214e20a58bf00226a43a3eae34",
+            "source_url": "https://qoj.ac/download.php?id=13136&type=statement",
+            "source_sha256": "877e48e46b9c3112b79b358a99625c41285c7486b9cba47238398ac30bea239f",
+            "locator": {
+                "page": 1,
+                "box": [
+                    296,
+                    177,
+                    518.6,
+                    326
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Five islands on a grid: 0 at (1, 3), 1 at (3, 4), 2 at (4, 1), 3 at (7, 5) and 4 at (8, 3). Islands 1 and 3 are pink, the others green. Arrows go from 0 to 1, 4, 3, 2 and back to 0."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

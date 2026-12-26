@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "problem_id": "1cd91321-72f3-4ff0-b2d7-e6e13519f0da",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13130&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "81604b2d-0848-484d-bc75-57eeba38f847",
+        "source_sha256": "8d1c3fd495f94648dd231027c10c21b9754911aa713d4424e2ffa2221e0c04dc",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "8d1c3fd495f94648dd231027c10c21b9754911aa713d4424e2ffa2221e0c04dc",
+    "markdown_sha256": "fa7a3fc142ccbf15aa952c858957be6d8008055674b9f987fff29432071010ae",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. The minus sign in one line of the sample input and in one line of the table is a longer dash in the PDF. It is kept. Differences explained: only on the page: variable[var+4]Displayt (Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.); only on the page: modified[/var]Displayt (Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.); only on the page: ehaviors[iota5]Generate (Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.); only in the PDF: svar=123[var+4/variota]522rho12 (Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.); only in the PDF: =5+a+a=6[+] (Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.); pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "only on the page: variable[var+4]Displayt": "Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.",
+            "only on the page: modified[/var]Displayt": "Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.",
+            "only on the page: ehaviors[iota5]Generate": "Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.",
+            "only in the PDF: svar=123[var+4/variota]522rho12": "Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.",
+            "only in the PDF: =5+a+a=6[+]": "Cells of the table with the expressions: the PDF text has both columns in another order. Compared with the picture row by row.",
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

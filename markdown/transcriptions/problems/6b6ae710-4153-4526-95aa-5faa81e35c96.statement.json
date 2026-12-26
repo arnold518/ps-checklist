@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "6b6ae710-4153-4526-95aa-5faa81e35c96",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13132&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4ea25d97-3fd6-4d29-b768-1459d87b41eb",
+        "source_sha256": "f8853f445a152235fcd55de81ab7a2dc16cfcdbb44d570bfd43d445e7f03e3a6",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "f8853f445a152235fcd55de81ab7a2dc16cfcdbb44d570bfd43d445e7f03e3a6",
+    "markdown_sha256": "cdcd8d32cde0d10a9b6a024ae294bca5ca5bb3cdad7102c65114dec85e6f70a7",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/68105c14b443b89b7a2c69d787ff3f7246ce9597a41ab699dc0dedaff903496e.png",
+            "sha256": "68105c14b443b89b7a2c69d787ff3f7246ce9597a41ab699dc0dedaff903496e",
+            "source_url": "https://qoj.ac/download.php?id=13132&type=statement",
+            "source_sha256": "f8853f445a152235fcd55de81ab7a2dc16cfcdbb44d570bfd43d445e7f03e3a6",
+            "locator": {
+                "page": 1,
+                "box": [
+                    95.2,
+                    283.7,
+                    510.6,
+                    544.6
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A room of 8 by 8 squares; columns 0 to 7 from west to east, rows 0 to 7 from south to north. Walls: (1,6) to (3,6), (2,4), and (4,2) to (7,2). The exit is in the northeast corner, and an arrow \"Downward Slope\" points to it. A Bio-bot stands on (3,1), with arrows to the north and to the east. Square (3,0) is marked A and square (4,0) is marked B."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "schema_version": 1,
+    "problem_id": "d84979be-3e43-49f0-bd24-bfb52a065502",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11100&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "b6d3092a-beb4-4df5-968e-5a7ef6324344",
+        "source_sha256": "cf1a670f1089c126e1269c9ea91f0c64f3c7d0688444634f83f16252f18214fc",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ff1dbe2d-6cbf-55c1-b040-3e08df6671a0",
+        "locator": null
+    },
+    "pdf_sha256": "cf1a670f1089c126e1269c9ea91f0c64f3c7d0688444634f83f16252f18214fc",
+    "markdown_sha256": "b4dee035334da9513f40d799e0d03ad6e63cb6899d6843044be03802e52d7c75",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: ostLogic[Timelimit1sMemorylimit512MiB]Gustavis (The time and memory limit, whose letters are drawn as shapes in the PDF. Typed from the picture.); only on the page: v1kv2k…v[nk]whereeac (The upper and lower index of v are read from the PDF in another order.); only on the page: ftheform[x]iwhereii (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); only on the page: theforma[>]bwherebo (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); only on the page: nExample[inputoutputinputoutput] (The titles input and output stand side by side in the PDF and are read in another order.); only in the PDF: v1kv2k…v[kn]whereeac (The upper and lower index of v are read from the PDF in another order.); pictures that are not figures on page 1: 108, at 359,59; at 365,62; at 370,62; at 375,61 (The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.); sample line not in the PDF: 3 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 0 0 0 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 0 1 0 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 1 0 0 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: x1 -> !x2 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: x3 -> x1 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: x3 -> x2 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 4 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 0 0 1 0 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 1 0 0 0 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 1 0 1 1 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: -1 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.). Codex independently checked the rendered page against the PDF.",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ostLogic[Timelimit1sMemorylimit512MiB]Gustavis": "The time and memory limit, whose letters are drawn as shapes in the PDF. Typed from the picture.",
+            "only on the page: v1kv2k…v[nk]whereeac": "The upper and lower index of v are read from the PDF in another order.",
+            "only on the page: ftheform[x]iwhereii": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "only on the page: theforma[>]bwherebo": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "only on the page: nExample[inputoutputinputoutput]": "The titles input and output stand side by side in the PDF and are read in another order.",
+            "only in the PDF: v1kv2k…v[kn]whereeac": "The upper and lower index of v are read from the PDF in another order.",
+            "pictures that are not figures on page 1: 108, at 359,59; at 365,62; at 370,62; at 375,61": "The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.",
+            "sample line not in the PDF: 3": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 0 0 0": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 0 1 0": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 1 0 0": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: x1 -> !x2": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: x3 -> x1": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: x3 -> x2": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 4": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 0 0 1 0": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 1 0 0 0": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 1 0 1 1": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: -1": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

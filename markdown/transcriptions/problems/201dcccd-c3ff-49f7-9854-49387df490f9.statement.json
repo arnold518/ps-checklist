@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "problem_id": "201dcccd-c3ff-49f7-9854-49387df490f9",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/h.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "e185f514-f95e-49c1-a797-ba5cf97f7c0f",
+        "source_sha256": "f4413b8791c800b0b53022b8cb995403a4b88b90a8f4d961cfe940faa0f83f52",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "f4413b8791c800b0b53022b8cb995403a4b88b90a8f4d961cfe940faa0f83f52",
+    "markdown_sha256": "f420973f679f3e2579095d3e33e65449c235688b0c6bd0d5929b658df4db2b0f",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8815e3fa90b4087e2018fead006f57d42a7285f06c254be3740f1950bea4e8be.png",
+            "sha256": "8815e3fa90b4087e2018fead006f57d42a7285f06c254be3740f1950bea4e8be",
+            "source_url": "https://cerc.tcs.uj.edu.pl/2014/data/h.pdf",
+            "source_sha256": "f4413b8791c800b0b53022b8cb995403a4b88b90a8f4d961cfe940faa0f83f52",
+            "locator": {
+                "page": 1,
+                "box": [
+                    214,
+                    260,
+                    371,
+                    340
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two microwave keyboards with the rows 1 2 3, 4 5 6, 7 8 9 and 0 below the 8. On the right one, a red arrow goes from 1 down past 4 to 7, right to 8 and down to 0."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem H: Good morning! 1/1 (The running header or footer: university, contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem H: Good morning! 1/1": "The running header or footer: university, contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

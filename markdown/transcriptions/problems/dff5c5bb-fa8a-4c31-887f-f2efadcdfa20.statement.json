@@ -1,0 +1,76 @@
+{
+    "schema_version": 1,
+    "problem_id": "dff5c5bb-fa8a-4c31-887f-f2efadcdfa20",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=11092&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "5ebe6e23-f8f6-4b2f-89c3-678b97f5b447",
+        "source_sha256": "1040af456a4d5efcc4c3040c125ac1b51322b2de3b360f1fdbbea26767900e32",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "ff1dbe2d-6cbf-55c1-b040-3e08df6671a0",
+        "locator": null
+    },
+    "pdf_sha256": "1040af456a4d5efcc4c3040c125ac1b51322b2de3b360f1fdbbea26767900e32",
+    "markdown_sha256": "88bd88f46c487e1661d52feae3412aeb93f4f552de2265e99e44b8a7a780301d",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/b2430152d152a812cbd6e4a3771349420c86583f88f05432042ddab925013d3c.png",
+            "sha256": "b2430152d152a812cbd6e4a3771349420c86583f88f05432042ddab925013d3c",
+            "source_url": "https://qoj.ac/download.php?id=11092&type=statement",
+            "source_sha256": "1040af456a4d5efcc4c3040c125ac1b51322b2de3b360f1fdbbea26767900e32",
+            "locator": {
+                "page": 1,
+                "box": [
+                    176,
+                    216,
+                    419,
+                    264
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Two rods before and after one step. Before: the left rod holds, from bottom to top, a cyan, a green, a purple and a red disk, the right rod a yellow one. After: the purple and the red disk lie on the yellow disk; the cyan and the green one stay on the left rod."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: only on the page: ingDisks[Timelimit3sMemorylimit512MiB]Lukahasm (The time and memory limit, whose letters are drawn as shapes in the PDF. Typed from the picture.); only on the page: anizedin[6]rowsnumb (The number in the running text is in the PDF text as well; our program took it for the sample line with the same number.); only on the page: seletter[DorR]denoting (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); only in the PDF: seletter[o]rdenotin (The words around the drawn letters; the page has the letters as well, so the piece is longer there.); pictures that are not figures on page 1: 68, at 359,59; at 365,62; at 370,62; at 375,61 (The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.); pictures that are not figures on page 2: 98, at 359,59; at 365,62; at 370,62; at 375,61 (The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.); sample line not in the PDF: 1 6 5 4 3 2 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 1 1 D 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 2 1 D 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 3 1 D 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 4 1 D 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 5 1 D 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 6 1 R 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 6 2 R 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 6 3 R 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 6 4 R 6 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 6 5 R 5 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.); sample line not in the PDF: 6 5 R 1 (The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "only on the page: ingDisks[Timelimit3sMemorylimit512MiB]Lukahasm": "The time and memory limit, whose letters are drawn as shapes in the PDF. Typed from the picture.",
+            "only on the page: anizedin[6]rowsnumb": "The number in the running text is in the PDF text as well; our program took it for the sample line with the same number.",
+            "only on the page: seletter[DorR]denoting": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "only in the PDF: seletter[o]rdenotin": "The words around the drawn letters; the page has the letters as well, so the piece is longer there.",
+            "pictures that are not figures on page 1: 68, at 359,59; at 365,62; at 370,62; at 375,61": "The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.",
+            "pictures that are not figures on page 2: 98, at 359,59; at 365,62; at 370,62; at 375,61": "The contest logo and the lines of the running header and footer, whose letters are drawn as shapes. The letters of the samples are drawn in the same way; they were typed from the picture.",
+            "sample line not in the PDF: 1 6 5 4 3 2": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 1 1 D 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 2 1 D 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 3 1 D 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 4 1 D 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 5 1 D 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 6 1 R 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 6 2 R 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 6 3 R 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 6 4 R 6": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 6 5 R 5": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture.",
+            "sample line not in the PDF: 6 5 R 1": "The typewriter letters of this PDF are drawn as shapes and have no text. They were typed from the picture."
+        },
+        "corrected_in_second_reading": []
+    }
+}

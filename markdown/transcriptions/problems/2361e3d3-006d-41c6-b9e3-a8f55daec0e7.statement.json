@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "problem_id": "2361e3d3-006d-41c6-b9e3-a8f55daec0e7",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13133&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "9d0728ee-4f3c-4e58-8171-00b754d71846",
+        "source_sha256": "132fc9570673d7b33348f015c298e0931f29b112e2dfee66e62772c8aca4cff8",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "132fc9570673d7b33348f015c298e0931f29b112e2dfee66e62772c8aca4cff8",
+    "markdown_sha256": "2fb73e628fa8a5f60071c69f4dbf4491bf00f23aca2131323adc15763fddc8b0",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/d19fafbe99876251ec39501f99f59f051c480ea58ee42a069ae29d5d0aac888b.png",
+            "sha256": "d19fafbe99876251ec39501f99f59f051c480ea58ee42a069ae29d5d0aac888b",
+            "source_url": "https://qoj.ac/download.php?id=13133&type=statement",
+            "source_sha256": "132fc9570673d7b33348f015c298e0931f29b112e2dfee66e62772c8aca4cff8",
+            "locator": {
+                "page": 1,
+                "box": [
+                    178.4,
+                    210.7,
+                    409.1,
+                    348.3
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A map of five castles: 10, 5, 10 is joined to 20, 10, 5, to 5, 5, 5 and to 10, 10, 5; 10, 10, 5 is joined to 20, 0, 10 at the lower right."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Differences explained: pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "problem_id": "5d616ffb-2b3b-4f10-a123-134499c56493",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://cerc.tcs.uj.edu.pl/2014/data/l.pdf",
+        "language": null,
+        "material_id": null,
+        "archive_id": "641e461b-940b-4f4a-973f-8d7ba53015c2",
+        "source_sha256": "fb4a111b7eb4bc6a36d73671ec07e855dfe9cb99710f5f662c6be9bb83216823",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "fd18bd4c-8059-5cf9-92f6-9c62b240dcc2",
+        "locator": null
+    },
+    "pdf_sha256": "fb4a111b7eb4bc6a36d73671ec07e855dfe9cb99710f5f662c6be9bb83216823",
+    "markdown_sha256": "d5fa4ba9e6870caafb31c58af48626ca886b0bf50b562516ca9970936105de1e",
+    "reviewed_pdf_pages": [
+        1
+    ],
+    "assets": [],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Claude. Differences explained: margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem L: Outer space invaders 1/1 (The running header or footer: university, contest name, problem name and page number.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Claude",
+        "differences_explained": {
+            "margin text that is not on the page: ACM ICPC | Jagiellonian University | Central Europe Regional Contest 2014 | Kraków | Problem L: Outer space invaders 1/1": "The running header or footer: university, contest name, problem name and page number."
+        },
+        "corrected_in_second_reading": []
+    }
+}

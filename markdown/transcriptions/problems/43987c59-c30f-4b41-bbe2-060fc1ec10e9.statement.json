@@ -1,0 +1,78 @@
+{
+    "schema_version": 1,
+    "problem_id": "43987c59-c30f-4b41-bbe2-060fc1ec10e9",
+    "role": "statement",
+    "status": "ready",
+    "language": "en",
+    "task_mode": null,
+    "kind": null,
+    "source": {
+        "url": "https://qoj.ac/download.php?id=13135&type=statement",
+        "language": null,
+        "material_id": null,
+        "archive_id": "4a09f5b2-bd75-43a3-8c56-f1290523e77b",
+        "source_sha256": "3639a4129064af0133f6e688d527f9c9074719e0641550adb7689257b4b53d8c",
+        "method": null,
+        "scope": "problem",
+        "contest_id": "7c83c809-5924-5267-9a28-fad26b4115b8",
+        "locator": null
+    },
+    "pdf_sha256": "3639a4129064af0133f6e688d527f9c9074719e0641550adb7689257b4b53d8c",
+    "markdown_sha256": "60a7e9d7af9ba2cbffb0d3c57ac69f385ff7312902d5091517a12924ad6f054e",
+    "reviewed_pdf_pages": [
+        1,
+        2
+    ],
+    "assets": [
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/8609481a3521433ca9c637d80805ecbd446c711c4ab8f92d04b5769f28941060.png",
+            "sha256": "8609481a3521433ca9c637d80805ecbd446c711c4ab8f92d04b5769f28941060",
+            "source_url": "https://qoj.ac/download.php?id=13135&type=statement",
+            "source_sha256": "3639a4129064af0133f6e688d527f9c9074719e0641550adb7689257b4b53d8c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    119.8,
+                    310,
+                    249,
+                    418
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "A hexagon of six points with elevation 1 around a point with elevation 9. The red dashed contour line of elevation 5 is a smaller hexagon around the middle point."
+        },
+        {
+            "kind": "pdf_figure",
+            "path": "../assets/c2bad60b2cfd89cd4d04a25e4adb64ac14bc3cd029246e7456d5f195ca6f97e0.png",
+            "sha256": "c2bad60b2cfd89cd4d04a25e4adb64ac14bc3cd029246e7456d5f195ca6f97e0",
+            "source_url": "https://qoj.ac/download.php?id=13135&type=statement",
+            "source_sha256": "3639a4129064af0133f6e688d527f9c9074719e0641550adb7689257b4b53d8c",
+            "locator": {
+                "page": 1,
+                "box": [
+                    289,
+                    272.9,
+                    518.4,
+                    417
+                ],
+                "archive_member": null,
+                "xref": null
+            },
+            "alt": "Four scan lines of points in a grid of triangles, from top to bottom: 5 7 7 5, 5 9 9 9 5, 9 9 9 9 and 7 9 9 9 7. Red dashed contour lines: elevation 6 cuts off the upper left and the upper right corner; elevation 9 is a closed line around the level region in the middle."
+        }
+    ],
+    "issues": [],
+    "review_notes": "Written by Claude from the converter's draft and the PDF's pages, compared with the PDF's text by corpus/transcribe.py, then read again beside the PDF by Codex. Figures 5 and 6 stand side by side in the PDF; the page has them one after the other. Differences explained: pictures that are not figures on page 1: 1, at 95,35 (The contest banner at the top of the page. It is not part of the problem.).",
+    "transcribed": {
+        "batch": "statements-05",
+        "date": "2026-12-26",
+        "author": "Claude",
+        "second_reader": "Codex",
+        "differences_explained": {
+            "pictures that are not figures on page 1: 1, at 95,35": "The contest banner at the top of the page. It is not part of the problem."
+        },
+        "corrected_in_second_reading": []
+    }
+}
