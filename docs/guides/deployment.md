@@ -43,6 +43,10 @@ New routes shared by hosted/local modes:
 | `POST /api/user/difficulty` | `{problemId, tier}` accepts 1–30 and `null` clears the tier vote. Older clients can still submit a ten-point `value`. |
 | `GET /api/user/note?problemId=UUID` | Own text, saved version, timestamp |
 | `POST /api/user/note?problemId=UUID` | `{text, version}`; empty text deletes |
+| `POST /api/user/solution` | `{problemId, files, contestId?, practiceId?}` adds a version. The same files as the latest version add nothing and return `created: false`. |
+| `GET /api/user/solutions?problemId=UUID` | Own versions, newest first, with file names and sizes |
+| `GET /api/user/solution?id=UUID` | One version with its text |
+| `POST /api/user/solution/delete` | `{id}` |
 
 Notes are plain text/Markdown with a 128 KiB UTF-8 byte limit. New versions use
 immutable object keys and an atomic expected-version check. A stale editor gets

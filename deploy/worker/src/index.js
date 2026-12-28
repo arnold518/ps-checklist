@@ -3,6 +3,7 @@
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const JOB = /^[0-9a-f]{32}$/;
 const MAX_NOTE = 131072;
+const MAX_SOLUTION = 262144;
 const MAX_RESULT = 16 * 1024 * 1024;
 const userCache = new Map();
 const operatorRoutes = new Map([
@@ -313,6 +314,36 @@ async function note(request,env,url,token,user) {
     return ok({text:b.text,version:saved.note?.version||null,updatedAt:saved.note?.updatedAt||null});
 }
 
+// Code is small, so it stays in Postgres with its version. The database checks
+// names, sizes, ownership and unchanged files.
+async function solution(request,env,url,path,token,user) {
+    signed(user);
+    if(request.method==='GET' && path!=='/user/solution/delete') {
+        const [key,name,parameter]=path==='/user/solutions'?['problemId','problem_solutions','p_problem_id']:['id','solution','p_id'];
+        if([...url.searchParams.keys()].join()!==key) fail('Provide one ID.');
+        const value=url.searchParams.get(key);
+        if(!UUID.test(value)) fail('Provide a valid ID.');
+        const found=await db(env,'public',name,{[parameter]:value},{token});
+        if(!found) fail('This solution does not exist.',404,'NOT_FOUND');
+        return ok(found);
+    }
+    if(request.method!=='POST' || path==='/user/solutions') fail('Unsupported solution operation.',405);
+    await rate(request,env,'solutions',300,60);
+    if(path==='/user/solution/delete') {
+        const b=await bodyJson(request,4096); exact(b,['id']);
+        if(typeof b.id!=='string'||!UUID.test(b.id)) fail('Provide a valid ID.');
+        return ok(await db(env,'public','delete_solution',{p_id:b.id},{token}));
+    }
+    const b=await bodyJson(request,MAX_SOLUTION*6+4096); exact(b,['problemId','files'],['contestId','practiceId']);
+    for(const value of [b.problemId,b.contestId??null,b.practiceId??null]) {
+        if(value!==null && (typeof value!=='string'||!UUID.test(value))) fail('Provide a valid ID.');
+    }
+    if(!b.problemId||!Array.isArray(b.files)||b.files.some(file=>typeof file?.text!=='string'||file.text.includes('\0')))
+        fail('Provide a problem and its files as text.');
+    return ok(await db(env,'public','save_solution',{p_problem_id:b.problemId,p_files:b.files,
+        p_contest_id:b.contestId??null,p_practice_id:b.practiceId??null},{token}));
+}
+
 async function route(request,env,url) {
     if(url.pathname.startsWith('/api/agent/')) return agent(request,env,url);
     if(url.pathname.startsWith('/api/archive/') && ['GET','HEAD'].includes(request.method)) return archive(request,env,url.pathname.slice('/api/archive/'.length));
@@ -363,6 +394,7 @@ async function route(request,env,url) {
         return ok(await db(env,'public','judge_sync_overview',{}, {token}));
     }
     if(path==='/user/note') return note(request,env,url,token,user);
+    if(['/user/solution','/user/solutions','/user/solution/delete'].includes(path)) return solution(request,env,url,path,token,user);
     if((path==='/problem/difficulties' || path===difficultyRefresh) && request.method==='POST') {
         const body=await bodyJson(request,8192); exact(body,['problemIds']);
         if(!Array.isArray(body.problemIds) || body.problemIds.length<1 || body.problemIds.length>100)

@@ -244,8 +244,9 @@ export function addPracticeRecord(contestId, date) {
     const parsed = new Date(`${date}T00:00:00Z`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(parsed.getTime())
             || parsed.toISOString().slice(0, 10) !== date) throw new Error('Please choose a valid date.');
-    const existing = [...practiceRecords.values()].find(record => record.contestId === contestId);
-    if (existing) throw new Error(`This contest already has a practice record on ${existing.date}.`);
+    const existing = [...practiceRecords.values()].find(record =>
+        record.contestId === contestId && record.date === date);
+    if (existing) throw new Error('This contest already has a practice record on this date.');
     const record = {id: crypto.randomUUID(), contestId, date};
     practiceRecords.set(record.id, record);
     return record;

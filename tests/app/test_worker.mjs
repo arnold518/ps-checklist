@@ -336,6 +336,37 @@ test('a lost note-save response retains bytes after a committed write',async()=>
     } finally {state.restore();}
 });
 
+test('solutions use the signed-in account and reject malformed requests before storage',async()=>{
+    const state=setup((name,input)=>{
+        if(name==='deployment_rate_limit')return true;
+        if(name==='save_solution')return {id:V,version:1,created:true,input};
+        if(name==='problem_solutions')return [];
+        if(name==='solution')return null;
+        if(name==='delete_solution')return true;
+        throw new Error(name);
+    });
+    const files=[{name:'main.cpp',text:'int main(){}'}];
+    const post=(path,body,token='user-a')=>state.send(path,{method:'POST',body:JSON.stringify(body),
+        headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})}});
+    try {
+        const saved=await (await post('/user/solution',{problemId:P,files})).json();
+        assert.deepEqual(saved.data.input,{p_problem_id:P,p_files:files,p_contest_id:null,p_practice_id:null});
+        assert.equal(state.calls.at(-1).options.headers.Authorization,'Bearer user-a');
+        assert.equal(state.calls.at(-1).options.headers.apikey,'sb_publishable_example');
+        assert.equal((await post('/user/solution',{problemId:P,files},null)).status,401);
+        for(const body of [{files},{problemId:'x',files},{problemId:P,files:'x'},{problemId:P,files:[null]},
+            {problemId:P,files:[{name:'a.cpp',text:'\0'}]},{problemId:P,files,practiceId:1},{problemId:P,files,userId:B}]) {
+            assert.equal((await post('/user/solution',body)).status,400);
+        }
+        const headers={Authorization:'Bearer user-a'};
+        assert.deepEqual((await (await state.send('/user/solutions?problemId='+P,{headers})).json()).data,[]);
+        assert.equal((await state.send('/user/solution?id='+V,{headers})).status,404);
+        assert.equal((await state.send('/user/solution?id=x',{headers})).status,400);
+        assert.equal((await post('/user/solution/delete',{id:V})).status,200);
+        assert.equal((await state.send('/user/solution/delete',{headers})).status,405);
+    } finally {state.restore();}
+});
+
 test('crawler completion acknowledgement can be retried without rewriting results',async()=>{
     const key=`jobs/${J}/${V}.json`;
     const state=setup(name=>{

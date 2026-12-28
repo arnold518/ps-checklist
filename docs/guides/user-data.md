@@ -12,7 +12,7 @@ Google/GitHub providers; see [online setup](setup.md) and [hosted behavior](depl
 |---|---|---|
 | `problem_progress` | Unique `(user_id, problem_id)` | `{"status": 0}` |
 | `saved_contests` | Unique `(user_id, contest_id)` | `{"platforms": ["cf"]}` |
-| `practice_sessions` | UUID, owner, contest; one per owner/contest | `{"date": "2026-10-08"}` |
+| `practice_sessions` | UUID, owner, contest; one per owner/contest/date | `{"date": "2026-10-08"}` |
 | `preferences` | One row per owner | `{"views": {"icpc": {"expandedPaths": [["ICPC"]], "visibleContestIds": ["<uuid>"]}}}` |
 
 Status values match the prototype:
@@ -36,6 +36,11 @@ includes the community mean, rounded to the nearest tier with half tiers rounded
 Earlier ten-point scores are stored separately. The private solution
 note API is documented in [the deployment extension](deployment.md).
 Session-specific results and archive snapshots remain later features.
+
+`solutions` holds solution code, one row per owner, problem and version. `files`
+is a list of `{"name", "text"}`: up to 10 files and 256 KiB together. The contest
+and practice record are optional, and deleting a practice record keeps the code.
+Versions are added or deleted, never changed.
 
 Platforms are `cf`, `atcoder`, and `doj`. One contest may be selected in multiple
 collections without duplicating the shared contest or problems.
@@ -161,7 +166,7 @@ solved.ac v4 app credentials. **Sync now** brings an eligible job forward.
 
 Confirmed contest participation saves the contest to **Platforms** and creates
 a **Practice Records** entry using the UTC date of the run's start. Existing
-practice dates take precedence. Imported contest and practice entries can be
+practice dates take precedence, whatever the date. Imported contest and practice entries can be
 removed without the next sync recreating them. Virtual runs and ordinary
 post-contest submissions remain visible in submission history where the
 provider exposes them. Automatic contest additions use confirmed live runs.

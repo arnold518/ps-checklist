@@ -105,7 +105,9 @@ assert.deepEqual(doj.contest.problems.map(({problemId, index}) => [index, model.
 const record = model.addPracticeRecord(added.contest.id, '2026-10-07');
 assert.equal(record.contestId, added.contest.id);
 assert.equal(record.date, '2026-10-07');
-assert.throws(() => model.addPracticeRecord(added.contest.id, '2026-10-06'), /already has a practice record/);
+assert.throws(() => model.addPracticeRecord(added.contest.id, '2026-10-07'), /already has a practice record/);
+const repeated = model.addPracticeRecord(added.contest.id, '2026-10-06');
+model.practiceRecords.delete(repeated.id);
 assert.throws(() => model.addPracticeRecord(contests[0].id, '2026-02-29'), /valid date/);
 assert.throws(() => model.addPracticeRecord('missing', '2026-10-07'), /select a contest/);
 model.practiceRecords.delete(record.id);

@@ -71,7 +71,7 @@ class StorageApp:
             if code == '23505':
                 if schema == 'catalog':
                     raise StorageError('A judge link already belongs to another catalog record. Select that existing record or correct the link.',409,'IDENTITY_CONFLICT')
-                raise StorageError('This contest already has a practice record.', 409, 'ALREADY_EXISTS')
+                raise StorageError('This contest already has a practice record on this date.', 409, 'ALREADY_EXISTS')
             if code in ('PT409', '40001'):
                 if '/admin_workspace_' in path:
                     raise StorageError('The workspace changed in another request. Reload it before continuing.',409,'WORKSPACE_CHANGED')
@@ -165,7 +165,7 @@ class StorageApp:
             return True
         if route not in judge_activity.ROUTES and route not in {'/catalog','/auth/session','/auth/login','/auth/signup','/auth/logout',
                          '/problem/difficulty','/problem/difficulties',difficulty_refresh_route,'/operation/result',
-                         '/user/difficulty','/user/note',
+                         '/user/difficulty','/user/note','/user/solution','/user/solutions','/user/solution/delete',
                          '/user/state','/user/progress','/user/view','/user/practice','/user/practice/delete',
                          '/user/import','/user/saved/remove','/admin/catalog','/admin/derive',
                          '/admin/category','/admin/category/result','/admin/raw-imports','/admin/raw-imports/row',
@@ -180,7 +180,8 @@ class StorageApp:
                 if handler.headers.get('X-PS-Checklist') != '1' or handler.headers.get('Content-Type','').split(';')[0] != 'application/json':
                     raise StorageError('Use the application JSON interface.',403,'FORBIDDEN')
                 size = int(handler.headers.get('Content-Length','0'))
-                limit = 131072 * 6 + 1024 if route == '/user/note' else (1048576 if route.startswith('/admin/') else 65536)
+                limit = (131072 * 6 + 1024 if route == '/user/note' else 262144 * 6 + 4096 if route == '/user/solution'
+                         else 1048576 if route.startswith('/admin/') else 65536)
                 if not 0 < size <= limit:
                     raise StorageError('Invalid request size.')
                 body = json.loads(handler.rfile.read(size))
@@ -207,6 +208,9 @@ class StorageApp:
                 return True
             if route in ('/problem/difficulty','/problem/difficulties','/user/difficulty','/user/note'):
                 from .problem_extras import dispatch
+                result = dispatch(self,handler,method,route,body)
+            elif route in ('/user/solution','/user/solutions','/user/solution/delete'):
+                from .solutions import dispatch
                 result = dispatch(self,handler,method,route,body)
             elif route == '/catalog' and method == 'GET':
                 result = self.rpc('catalog','read_catalog',{'curated_only':True}) if self.enabled else {
