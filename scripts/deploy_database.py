@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -84,9 +85,11 @@ def schema(config):
             continue
         content = path.read_text()
         # Insert the receipt in the migration's own transaction, not after it.
-        position = content.upper().rfind('COMMIT;')
-        if position < 0:
+        # Search the text itself: upper() turns the ligature ﬁ into FI and shifts the position.
+        commits = list(re.finditer(r'COMMIT;',content,re.IGNORECASE))
+        if not commits:
             raise ValueError(f'Migration {path.name} has no explicit COMMIT.')
+        position = commits[-1].start()
         receipt = f"INSERT INTO supabase_migrations.schema_migrations(version,name) VALUES('{version}','{name}');\n"
         psql(config,content[:position]+receipt+content[position:])
         print('Applied ' + path.name)
