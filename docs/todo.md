@@ -2,16 +2,11 @@
 
 Open work that has been decided or proposed. Remove an item when it is done.
 
-## Finish releasing solutions, notes and repeated practice
+## Move the online crawler
 
-Done on 2026-12-29: the online database was backed up, and
-`20261228000000_solutions.sql` and `20261228010000_repeated_practice.sql` were applied to
-it. The problem panel has **Show note** and **Show solutions**.
-
-- **Deploy the API**, as in the [data guide](guides/data.md#release-code). Until then the
-  online API does not know the solution routes, so do not publish the site before it. The
-  private settings list fewer admins than `.env.deployment`; compare with the live Worker first.
-- **Publish the site** by pushing `beta`, then try `psh login` and `psh push`.
+It still runs on the old computer. This one has the needed keys and logins. Stop it
+there first, then install `deploy/systemd/ps-checklist-crawler.service` here as in the
+[setup guide](guides/setup.md#5-run-your-crawler).
 
 ## Decide on 541 title changes
 
