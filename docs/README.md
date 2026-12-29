@@ -5,6 +5,7 @@
 **Guides**: how to do something
 
 - [Put the site online](guides/setup.md) and [how the deployment works](guides/deployment.md)
+- [Move to another computer](guides/moving.md)
 - [Manage contests as an admin](guides/admin.md)
 - [Run the fetch APIs](guides/fetch-api.md) and [QOJ access](guides/qoj-access.md)
 - [Local database](guides/storage.md) and [accounts and user data](guides/user-data.md)
