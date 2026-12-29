@@ -6,6 +6,7 @@ import * as store from './userStore.js';
 import * as ui from './ui.js';
 import {addDifficultyControls} from './problemExtras.js';
 import {addSubmissionHistory} from './judgeSync.js';
+import {addNotebook} from './notebook.js';
 
 function addProblemLinks(panel, problem, materials) {
     const links = document.createElement('div');
@@ -122,6 +123,7 @@ export function handleProblemClick(problemCell) {
     const materials = (contest.data.problemMaterials || []).filter(item => item.problemId === problem.id);
     addProblemLinks(problemInfo, problem, materials);
     addDifficultyControls(difficulty, problem.id);
+    addNotebook(problemInfo, problem.id);
     addSubmissionHistory(problemInfo,{problemId:problem.id});
 
     problemInfo.classList.add('active');

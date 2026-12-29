@@ -1552,6 +1552,96 @@ body {
     display: none;
 }
 
+.note-text {
+    max-width: 75ch;
+    margin: 0 0 10px;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.note-text > * {
+    margin: 0 0 8px;
+}
+
+.note-text p,
+.note-text blockquote {
+    white-space: pre-line;
+}
+
+.note-text :is(ul, ol) {
+    padding-left: 1.5em;
+}
+
+.note-text blockquote {
+    padding-left: 10px;
+    border-left: 3px solid #d6e1ee;
+    color: #4e5d73;
+}
+
+.notebook-panel pre {
+    max-height: 60vh;
+    margin: 0 0 10px;
+    padding: 10px 12px;
+    overflow: auto;
+    border: 1px solid #dce3ef;
+    border-radius: 9px;
+    background: #f8fafd;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    tab-size: 4;
+}
+
+.note-input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 220px;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    border: 1px solid #b9c7da;
+    border-radius: 9px;
+    font: 0.88rem/1.5 ui-monospace, monospace;
+    resize: vertical;
+}
+
+.notebook-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.notebook-panel .primary-btn {
+    padding: 7px 14px;
+    min-height: 36px;
+    font-size: 0.85rem;
+}
+
+.solution-version {
+    margin-bottom: 8px;
+    font-size: 0.88rem;
+}
+
+.solution-version summary {
+    padding: 6px 0;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.solution-facts {
+    margin-left: 10px;
+    color: #4e5d73;
+    font-weight: 400;
+    overflow-wrap: anywhere;
+}
+
+.solution-file {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 6px 0;
+}
+
 .submission-scroll {
     max-width: 100%;
     overflow-x: auto;

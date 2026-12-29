@@ -42,16 +42,21 @@ def private_output():
     OUTPUT.chmod(0o700)
 
 
-def psql(config, sql):
+def connection(config):
+    """PostgreSQL client variables for the hosted database. Never accepts a local one."""
     parsed = urlsplit(config.get('SUPABASE_DB_URL', ''))
     if (parsed.scheme not in ('postgres','postgresql') or not parsed.hostname
             or parsed.hostname in ('127.0.0.1','localhost','::1') or not parsed.path.strip('/')):
         raise ValueError('Set SUPABASE_DB_URL to the hosted session-pooler/direct PostgreSQL URI.')
     query = parse_qs(parsed.query)
-    values = {'PGHOST':parsed.hostname,'PGPORT':str(parsed.port or 5432),
+    return {'PGHOST':parsed.hostname,'PGPORT':str(parsed.port or 5432),
         'PGDATABASE':unquote(parsed.path.lstrip('/')),'PGUSER':unquote(parsed.username or 'postgres'),
         'PGPASSWORD':unquote(parsed.password or ''),'PGSSLMODE':query.get('sslmode',['require'])[0],
         'PGCONNECT_TIMEOUT':'15'}
+
+
+def psql(config, sql):
+    values = connection(config)
     env = {**os.environ, **values}
     command = ['psql','-X','-v','ON_ERROR_STOP=1','-At']
     if not shutil.which('psql'):

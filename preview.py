@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit, parse_qs
 ROOT = Path(__file__).resolve().parent
 PUBLIC_FILES = frozenset({
     "index.html", "config.js", "src/api.js", "src/cloudAuth.js", "src/problemExtras.js", "src/difficulty.js",
-    "src/main.js", "src/state.js", "src/ui.js", "src/tree.js",
+    "src/main.js", "src/markdown.js", "src/notebook.js", "src/state.js", "src/ui.js", "src/tree.js",
     "src/contest.js", "src/problem.js", "src/constants.js", "src/style.css",
     "src/practiceRecords.js", "src/platforms.js", "src/platformCategories.js", "src/fetchClient.js",
     "src/userStore.js", "src/auth.js", "src/judgeSync.js", "src/progressBar.js", "src/admin.js",

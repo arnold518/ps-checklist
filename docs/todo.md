@@ -2,34 +2,24 @@
 
 Open work that has been decided or proposed. Remove an item when it is done.
 
-## Notes and solutions on the site
+## Finish releasing solutions, notes and repeated practice
 
-Both are stored and have an API, but the site does not show them yet. The API is
-in [hosted behavior](guides/deployment.md#api-and-ownership).
+Done on 2026-12-29: the online database was backed up, and
+`20261228000000_solutions.sql` and `20261228010000_repeated_practice.sql` were applied to
+it. The problem panel has **Show note** and **Show solutions**.
 
-- **Solutions:** show the saved versions of a problem's code, read-only. New
-  versions come from `psh push` in ps-helper. Allow deleting a version.
-- **Notes:** show a problem's note as Markdown. Proposed, not decided: write and
-  edit notes on the site too, because the API already protects against
-  overwriting a newer version, and leave notes out of `psh`.
-- Open both from the problem row, in ICPC, Olympiad, Platforms and Practice
-  Records.
+- **Deploy the API**, as in the [data guide](guides/data.md#release-code). Until then the
+  online API does not know the solution routes, so do not publish the site before it. The
+  private settings list fewer admins than `.env.deployment`; compare with the live Worker first.
+- **Publish the site** by pushing `beta`, then try `psh login` and `psh push`.
 
-## Release solutions and repeated practice
+## Decide on 541 title changes
 
-The site's own code allows a second practice record for a contest since
-2026-12-29, but the public database and API do not have these changes yet: until
-they do, the server still refuses a second record. Back up the public database, apply
-`20261228000000_solutions.sql` and `20261228010000_repeated_practice.sql` with any
-earlier missing migrations, deploy the Worker, then publish the site.
-
-The existing local database must be sorted out first: `supabase migration up`
-refuses to run there, because its history lists `20261121140000`,
-`20261121150000` and `20261121170000`, which are not in the repository.
-
-Not checked yet: which migrations the public database has, and whether it holds
-the practice records made on the local database after its last export on
-2026-11-21.
+`20261128010000_restore_catfish_farm_title.sql` and
+`20261128020000_restore_qoj_title_priority.sql` were never applied online. On a restored
+backup they changed 541 problem titles from the BOJ form to the QOJ form, such as
+"Hoof, Paper, Scissors (Bronze)" to "Hoof, Paper, Scissors", and nothing else. The next
+`deploy_database.py schema` applies them, so decide before running it.
 
 ## Move to another computer
 

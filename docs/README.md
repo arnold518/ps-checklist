@@ -4,6 +4,7 @@
 
 **Guides**: how to do something
 
+- [Where data lives and how to change it](guides/data.md): start here
 - [Put the site online](guides/setup.md) and [how the deployment works](guides/deployment.md)
 - [Move to another computer](guides/moving.md)
 - [Manage contests as an admin](guides/admin.md)

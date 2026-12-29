@@ -77,6 +77,9 @@ npm exec -- wrangler secret put CRAWLER_TOKEN --config deploy/worker/wrangler.js
 npm run worker:deploy
 ```
 
+Keep your real settings out of Git. For later releases, use a private copy of this file, as
+in the [data guide](data.md#release-code).
+
 Enter each value when prompted. Set `DEPLOYMENT_API_URL` in `.env.deployment`
 to the deployed Worker URL with `/api` appended. Use the same crawler token
 and admin UUIDs on your machine and the Worker.
