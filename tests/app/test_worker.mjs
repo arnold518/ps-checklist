@@ -2,6 +2,7 @@
 // against PostgreSQL by test_deployment_storage.py.
 import assert from 'node:assert/strict';
 import {webcrypto} from 'node:crypto';
+import {readFile} from 'node:fs/promises';
 import {test} from 'node:test';
 import worker from '../../deploy/worker/src/index.js';
 
@@ -200,6 +201,163 @@ test('DOJ fetches normalize public URLs and a signed import uses the finished co
         assert.equal((await post('/enqueue/fetch/doj/contest',{url:contest})).status,202);
         assert.deepEqual((await (await post('/user/import',{source:'doj',jobId:J})).json()).data.saved.platforms,['doj']);
     } finally {state.restore();}
+});
+
+test('stored testing data needs a sign-in and is read with the user token',async()=>{
+    const row={samples:{data:[{input:'1',output:'2'}],source:'collected'},type:{data:{kind:'batch'},source:'collected'}};
+    const state=setup((name,input,options)=>{
+        assert.equal(name,'problem_testing');
+        assert.equal(options.headers.Authorization,'Bearer user-a');
+        return {[input.p_problem_ids[0]]:row};
+    });
+    try {
+        const post=(body,headers)=>state.send('/problem/testing',{method:'POST',headers:{'Content-Type':'application/json',...headers},body:JSON.stringify(body)});
+        assert.equal((await post({problemIds:[P]})).status,401);
+        const headers={Authorization:'Bearer user-a'};
+        assert.deepEqual((await (await post({problemIds:[P]},headers)).json()).data,{[P]:row});
+        for(const problemIds of [[],['x'],Array(101).fill(P),P]) assert.equal((await post({problemIds},headers)).status,400);
+        assert.equal((await state.send('/problem/testing',{headers})).status,405);
+    } finally {state.restore();}
+});
+
+// test_problem_testing.py checks that the crawler parses the same requests from the same links.
+const pages=JSON.parse(await readFile(new URL('../fixtures/sample_pages.json',import.meta.url),'utf8'))
+    .map(({links,requests})=>[links,...requests]);
+
+function testingServer(links) {
+    const world={saved:null,job:null,online:true,queued:0};
+    world.state=setup((name,input)=>{
+        if(name==='problem_testing') return world.saved?{[P]:world.saved}:{};
+        if(name==='problem_judge_links') return links;
+        if(name==='deployment_rate_limit') return true;
+        if(name==='deployment_status') return {online:world.online};
+        if(name==='deployment_enqueue') {
+            world.queued++;
+            if(!world.job || world.job.request.url!==input.p_payload.url) world.job={id:J,kind:input.p_kind,source:input.p_source,request:input.p_payload,status:'QUEUED',
+                attempts:0,resultKey:null,createdAt:1700000000,updatedAt:1700000000};
+            world.owner=input.p_owner;
+            return world.job;
+        }
+        if(name==='deployment_job') return input.p_owner===world.owner?world.job:null;
+        if(name==='save_problem_testing') {
+            (world.saved||={})[input.p_part]={data:input.p_data,source:input.p_source,sourceUrl:input.p_source_url};
+            return true;
+        }
+        throw new Error(name);
+    });
+    world.post=async(body,user='user-a')=>{
+        const response=await world.state.send('/problem/testing/fetch',{method:'POST',
+            headers:{'Content-Type':'application/json',Authorization:'Bearer '+user},body:JSON.stringify(body)});
+        return [response.status,await response.json()];
+    };
+    world.finish=async(result,status='DONE')=>{
+        Object.assign(world.job,{status,resultKey:'result'});
+        await world.state.env.ARCHIVES.put('result',JSON.stringify(result));
+    };
+    return world;
+}
+
+test('missing samples are read from the problem\'s own judge page, stored and returned',async()=>{
+    for(const [links,expected] of pages) {
+        const world=testingServer(links);
+        try {
+            let [status,body]=await world.post({problemId:P});
+            assert.equal(status,202);
+            assert.equal(body.job.jobId,J);
+            assert.deepEqual(world.job.request,expected);
+            world.online=false;
+            [status,body]=await world.post({problemId:P,jobId:J});
+            assert.equal(status,202);
+            assert.match(body.job.message,/offline/);
+            assert.equal((await world.post({problemId:P,jobId:J},'user-b'))[0],404);
+            const native={source:expected.source,url:expected.url,taskMode:'batch',
+                limits:{timeMs:1500,memory:{value:1,unit:'GiB'}},samples:[
+                {kind:'standard',input:'\n1\n',output:'2'},{kind:'grader',input:'3',output:null},{kind:'standard',input:null,output:'4'}]};
+            await world.finish({ok:true,data:native});
+            [status,body]=await world.post({problemId:P,jobId:J});
+            assert.equal(status,200);
+            const from={source:'judge',sourceUrl:expected.url};
+            assert.deepEqual(body.data,{type:{data:{kind:'batch',timeMs:1500,memoryMb:1024},...from},
+                samples:{data:[{input:'1\n',output:'2\n'},{input:'3\n',output:null}],...from}});
+            assert.equal((await world.post({problemId:P}))[0],200);
+            assert.equal(world.queued,1);
+        } finally {world.state.restore();}
+    }
+});
+
+test('each judge of a problem is tried until one has samples',async()=>{
+    const [links,...requests]=pages.at(-1);
+    assert.deepEqual(requests.map(page=>page.source),['qoj','ojuz','doj','cf']);
+    const failures=[page=>({ok:true,data:{source:page.source,url:page.url,taskMode:null,limits:{timeMs:2000,memory:null},samples:null}}),
+        ()=>({ok:false,error:{code:'UPSTREAM_BLOCKED',message:'Blocked.'}}),
+        page=>({ok:true,data:{source:page.source,url:page.url,taskMode:null,limits:null,samples:[]}})];
+    for(const works of [true,false]) {
+        const world=testingServer(links);
+        try {
+            let [status,body]=await world.post({problemId:P});
+            for(const [n,page] of requests.entries()) {
+                assert.equal(status,202);
+                assert.deepEqual(world.job.request,page);
+                await world.finish(n<3?failures[n](page):works
+                    ?{ok:true,data:{source:'cf',url:page.url,taskMode:'batch',limits:null,samples:[{kind:'standard',input:'1',output:'2'}]}}
+                    :{ok:false,error:{code:'UPSTREAM_PARSE_ERROR',message:'Codeforces redirected.'}});
+                [status,body]=await world.post({problemId:P,jobId:J});
+            }
+            assert.equal(world.queued,4);
+            if(works) assert.equal(body.data.samples.data[0].output,'2\n');
+            else {
+                assert.deepEqual([status,body.error.code],[404,'SAMPLES_UNAVAILABLE']);
+                assert.match(body.error.message,/PDF/);
+                assert.equal(world.saved.type.data.timeMs,2000);
+            }
+        } finally {world.state.restore();}
+    }
+});
+
+test('an interactive problem gives its type without samples',async()=>{
+    const [links,request]=pages[0], world=testingServer(links);
+    try {
+        await world.post({problemId:P});
+        await world.finish({ok:true,data:{source:'cf',url:request.url,taskMode:'interactive',limits:null,samples:[{kind:'standard',input:'1',output:'2'}]}});
+        const [status,body]=await world.post({problemId:P,jobId:J});
+        assert.equal(status,200);
+        assert.deepEqual(body.data,{type:{data:{kind:'interactive'},source:'judge',sourceUrl:request.url}});
+        assert.equal((await world.post({problemId:P}))[0],200);
+        assert.equal(world.queued,1);
+    } finally {world.state.restore();}
+});
+
+test('unusable judge pages store no samples',async()=>{
+    const [{cf},request]=pages[0], links={cf};
+    const native={source:'cf',url:request.url,taskMode:'batch',samples:[{kind:'standard',input:'1',output:'2'}]};
+    for(const [result,code,status,job] of [
+        [{ok:true,data:{...native,samples:null}},'SAMPLES_UNAVAILABLE',404],
+        [{ok:true,data:{...native,url:'https://codeforces.com/contest/1/problem/A'}},'UPSTREAM_PARSE_ERROR',502],
+        [{ok:false,error:{code:'UPSTREAM_BLOCKED',message:'Blocked.'}},'UPSTREAM_BLOCKED',502,'FAILED'],
+    ]) {
+        const world=testingServer(links);
+        try {
+            await world.post({problemId:P});
+            await world.finish(result,job);
+            const [found,body]=await world.post({problemId:P,jobId:J});
+            assert.deepEqual([found,body.error.code],[status,code]);
+            assert.equal(world.saved?.samples,undefined);
+        } finally {world.state.restore();}
+    }
+    const world=testingServer(links);
+    try {
+        await world.post({problemId:P});
+        world.job.request={...world.job.request,url:'https://codeforces.com/contest/1/problem/A'};
+        await world.finish({ok:true,data:native});
+        assert.equal((await world.post({problemId:P,jobId:J}))[0],400);
+        assert.equal((await world.post({problemId:P,url:'https://codeforces.com/contest/1/problem/A'}))[0],400);
+        assert.equal(world.saved,null);
+    } finally {world.state.restore();}
+    for(const none of [{boj:'https://acmicpc.net/problem/1000'},{qoj:'https://qoj.ac/contest/1/problem/2'},{ojuz:'https://oj.uz/problem/view/../x'},{cf:'http://127.0.0.1/contest/1/problem/A'}]) {
+        const other=testingServer(none);
+        try { assert.equal((await other.post({problemId:P}))[0],404); assert.equal(other.queued,0); }
+        finally {other.state.restore();}
+    }
 });
 
 test('ordinary accounts cannot enqueue administrative operations',async()=>{

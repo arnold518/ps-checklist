@@ -2,6 +2,8 @@
 import copy
 import unittest
 from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup
+from crawler.sources.ojuz import parse_samples
 from crawler.contracts import FetchContext, FetchError, FetchRequest, validate_response
 from crawler.sources.ojuz import parse_category, parse_contest, parse_problem
 from crawler.transport import Page
@@ -59,6 +61,14 @@ class OjuzTests(unittest.TestCase):
         data=parse_category(p,'ioi')
         self.assertEqual(data['sections'][0]['entries'][0]['type'],'source')
         self.assertIsNone(data['counts']['directContests'])
+
+    def test_samples_under_headings(self):
+        one = '<h4>입력</h4><pre><code>1\n</code></pre><h4>출력</h4><pre><code>2\n</code></pre><p>x</p>'
+        def read(text):
+            found = parse_samples(BeautifulSoup(text, 'html.parser'))
+            return [(item['input'], item['output']) for item in found]
+        self.assertEqual(read('<h2>입력</h2><p>N</p><h4>입력</h4><p>N</p><h2>예제</h2>' + one * 2), [('1\n', '2\n')] * 2)
+        self.assertEqual(read('<h4>Output</h4><pre>1</pre>' + one), [])
 
     def test_html_library_scoring_samples_and_sanitization(self):
         body='<div id="statement"><div id="markdown-a"><h2>Implementation Details</h2><p>Implement the following procedure.</p><h2>Subtasks</h2><table><tr><th>Subtask</th><th>Score</th><th>Constraint</th></tr><tr><td>1</td><td>$10$</td><td>N &lt; 5</td></tr><tr><td>2</td><td>$90 X$</td><td>Otherwise</td></tr></table><h3>Samples</h3><table><tr><th>입력 1</th><th>출력 1</th></tr><tr><td>2 3<br/>\n4 5</td><td>9</td></tr></table><script>bad()</script><img src="https://static.oj.uz/figure.png" onerror="bad()"/></div></div>'

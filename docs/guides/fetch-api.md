@@ -89,6 +89,7 @@ including category recursion parameters, are rejected.
 
 DOJ contest ordering and slot labels come from the finished public contest
 page. Running and upcoming contests return metadata with a partial result.
+DOJ problem pages give samples only when DOJ shows the statement itself, not a PDF.
 DOJ problem lookups resolve numeric IDs and exact slugs to a canonical numeric
 URL. Native difficulty is available in `details.difficulty`. The fetch result
 includes public problem downloads, direct contest files, and files from any

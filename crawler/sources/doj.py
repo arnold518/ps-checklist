@@ -198,6 +198,17 @@ def public_problem_files(page, identifier, context):
     return unique_materials(files), leaves
 
 
+def inline_samples(soup):
+    """Read the examples that DOJ shows beside its own statements, or None."""
+    found = []
+    for pair in soup.select('.sample-block .sample-pair'):
+        texts = [block.get_text().replace('\r\n', '\n') for block in pair.select('.code-block')]
+        if len(texts) != 2:
+            raise parse_error('A DOJ sample has no single input and output.')
+        found.append({'kind': 'standard', 'input': texts[0], 'output': texts[1]})
+    return found or None
+
+
 def primary_statement(files):
     return next((entry for entry in files if entry['role']=='statement' and entry['type']=='pdf'), None)
 
@@ -366,12 +377,17 @@ class DojSource:
             raise parse_error('The DOJ problem slug changed during lookup.')
         data = problem_data(raw, request.lang, identifier)
         try:
-            files, _ = self.files(identifier, request.lang, context)
+            page = self.read(f'{DOJ_BASE}/{request.lang}/problems/{identifier}', context)
+            files, _ = public_problem_files(page, identifier, context)
         except FetchError as error:
             context.warn('MATERIALS_UNAVAILABLE', 'data.materials',
                          f'DOJ problem materials could not be checked ({error.code}).')
         else:
             data['materials'] = files
+            try:
+                data['samples'] = inline_samples(page.soup())
+            except FetchError as error:
+                context.warn('SAMPLES_UNAVAILABLE', 'data.samples', str(error))
             found = primary_statement(files)
             if found:
                 data['statement'] = document_statement([found['key']], found['language'])

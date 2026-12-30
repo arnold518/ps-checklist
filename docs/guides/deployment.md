@@ -47,6 +47,17 @@ New routes shared by hosted/local modes:
 | `GET /api/user/solutions?problemId=UUID` | Own versions, newest first, with file names and sizes |
 | `GET /api/user/solution?id=UUID` | One version with its text |
 | `POST /api/user/solution/delete` | `{id}` |
+| `POST /api/problem/testing` | `{problemIds}`, up to 100. Stored `samples`, `type` and `grader` by problem ID, each with its source; what is missing is left out |
+| `POST /api/problem/testing/fetch` | `{problemId}` returns the stored parts of one problem, or a job that reads the judge page. Repeat with `{problemId, jobId}` until it returns them or an error |
+
+Both testing routes need a sign-in. The fetch route reads a page only when there are no samples and the
+type does not explain why. It takes pages from the problem's own links, never from the caller, and tries
+the next one when a page has no samples: Codeforces contest, AtCoder, QOJ, oj.uz, DOJ, Codeforces gym.
+BOJ is left out on purpose, because its terms limit copies of its content. A client repeats the
+request with the newest `jobId`. What was read is stored, so the next request needs no crawler. An
+interactive problem returns its type without samples. Other errors are `SAMPLES_UNAVAILABLE` (no such
+link, or a page without readable samples, such as a PDF statement) and the crawler's own codes. It
+allows 120 new pages an hour.
 
 Notes are plain text/Markdown with a 128 KiB UTF-8 byte limit. New versions use
 immutable object keys and an atomic expected-version check. A stale editor gets

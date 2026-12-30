@@ -130,6 +130,25 @@ class DojFetchTests(TestCase):
         self.assertEqual(data['statement']['documentMaterialKeys'], [data['materials'][0]['key']])
         self.assertEqual(data['materials'][0]['url'], DOJ_BASE + '/api/problem-attachments/statement')
 
+    def test_problem_reads_the_samples_beside_an_inline_statement(self):
+        def block(label, text):
+            return (f'<div class="copyable-code-block"><span class="code-label">{label}</span><button>Copy</button>'
+                    f'<div class="code-block">{text}</div></div>')
+        request = self.request('problem', 'problems/862')
+        pair = f'<div class="sample-block"><div class="sample-pair">{block("Input", "1&lt;2\n")}{block("Output", "3")}</div></div>'
+        transport = FakeTransport({
+            DOJ_BASE + '/api/v1/problems/862': json.dumps({'problem': {'displayId': 862, 'titles': {'en': 'MAXOR'}}}),
+            request.url: problem_page(862) + pair * 2,
+        })
+        service = FetchService(transport)
+        self.assertEqual(service.fetch(request)['data']['samples'], [{'kind': 'standard', 'input': '1<2\n', 'output': '3'}] * 2)
+        transport.pages[request.url] = problem_page(862)
+        self.assertIsNone(service.fetch(request)['data']['samples'])
+        transport.pages[request.url] = problem_page(862) + f'<div class="sample-block"><div class="sample-pair">{block("Input", "1")}</div></div>'
+        result = service.fetch(request)
+        self.assertIsNone(result['data']['samples'])
+        self.assertEqual(result['meta']['warnings'][0]['code'], 'SAMPLES_UNAVAILABLE')
+
     def test_category_and_finished_contest_find_public_editorials(self):
         root = self.request('category', 'categories')
         category = self.request('category', 'categories/doj/md1')

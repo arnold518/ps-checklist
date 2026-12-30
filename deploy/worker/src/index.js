@@ -344,6 +344,111 @@ async function solution(request,env,url,path,token,user) {
         p_contest_id:b.contestId??null,p_practice_id:b.practiceId??null},{token}));
 }
 
+// The judge pages to try for a problem, from its own links in the catalog, best first.
+// BOJ is left out on purpose: only its links and labels are stored. Gym statements are mostly PDFs.
+function judgePages(links) {
+    const cf=links.cf?.match(/^https:\/\/codeforces\.com\/(contest|gym)\/([1-9]\d*)\/problem\/([A-Za-z0-9_]+)$/);
+    const task=links.atcoder?.match(/^https:\/\/atcoder\.jp\/contests\/([A-Za-z0-9][A-Za-z0-9_-]*)\/tasks\/([A-Za-z0-9][A-Za-z0-9_-]*)$/);
+    const page={entity:'problem',contest_id:null,lang:'en',external:false};
+    const qoj=links.qoj?.match(/^https:\/\/qoj\.ac\/problem\/([1-9]\d*)$/);
+    const ojuz=links.ojuz?.match(/^https:\/\/oj\.uz\/problem\/view\/([A-Za-z0-9][A-Za-z0-9_-]*)$/);
+    const codeforces=cf&&{...page,source:'cf',url:cf[0],native_id:Number(cf[2]),category:cf[1],index:cf[3]};
+    const pages=[cf?.[1]==='contest'&&codeforces,
+        task&&{...page,source:'atcoder',url:task[0],native_id:task[1],category:'contest',index:task[2]},
+        qoj&&{...page,source:'qoj',url:qoj[0],native_id:Number(qoj[1]),category:'contest',index:null},
+        ojuz&&{...page,source:'ojuz',url:ojuz[0],native_id:ojuz[1],category:'source',index:null,lang:'default'},
+        links.doj&&dojPayload('problem',{url:links.doj}),
+        cf?.[1]==='gym'&&codeforces].filter(Boolean);
+    if(!pages.length) fail('ps-checklist has no samples for this problem and cannot read its judge.',404,'SAMPLES_UNAVAILABLE');
+    return pages;
+}
+
+// Browsers do not show a line break right after <pre>, and files end with one.
+function sampleText(text) { return text.replace(/^\n/,'').replace(/\n?$/,'\n'); }
+
+const problemKinds={batch:'batch',library:'grader',interactive:'interactive',communication:'communication',
+    two_steps:'communication',output_only:'output_only'};
+const megabytes={KB:1/1024,KiB:1/1024,MB:1,MiB:1,GB:1024,GiB:1024};
+function problemType(native) {
+    const kind=problemKinds[native.taskMode], timeMs=Math.round(native.limits?.timeMs);
+    const memoryMb=Math.round(native.limits?.memory?.value*megabytes[native.limits?.memory?.unit]);
+    return {...(kind&&{kind}),...(timeMs>=1&&timeMs<=1e7&&{timeMs}),...(memoryMb>=1&&memoryMb<=1e7&&{memoryMb})};
+}
+// Samples, or a type that has none to read.
+function testable(parts) {
+    return parts?.samples || ['interactive','communication','output_only'].includes(parts?.type?.data.kind);
+}
+
+async function testing(request,env,path,token,user) {
+    signed(user);
+    if(request.method!=='POST') fail('Unsupported testing operation.',405);
+    const b=await bodyJson(request,8192);
+    if(path==='/problem/testing') {
+        exact(b,['problemIds']);
+        if(!Array.isArray(b.problemIds) || b.problemIds.length<1 || b.problemIds.length>100)
+            fail('Provide one to one hundred problem IDs.');
+        return wrapped(await db(env,'public','problem_testing',{p_problem_ids:b.problemIds.map(id)},{token,stream:true}));
+    }
+    // Call this until it returns the data, first without a job and then with the job it gave.
+    exact(b,['problemId'],['jobId']);
+    const problemId=id(b.problemId).toLowerCase(), ownerKey=`user:${user.id}`;
+    const stored=async()=>(await db(env,'public','problem_testing',{p_problem_ids:[problemId]},{token}))[problemId];
+    const start=async page=>{
+        await rate(request,env,'testing',120,3600);
+        return enqueue(env,ownerKey,'fetch',page.source,page);
+    };
+    const waiting=async job=>{
+        const envelope=jobEnvelope(job);
+        const status=await rpc(env,'deployment_status',{}, {timeout:2500}).catch(()=>null);
+        if(status?.online===false) envelope.job.message='The crawler is offline. Your request is saved and will resume when it reconnects.';
+        return json(envelope,202);
+    };
+    let job=b.jobId===undefined?null:await getJob(env,b.jobId,ownerKey);
+    if(job && !['DONE','FAILED'].includes(job.status)) return waiting(job);
+    let found=await stored();
+    if(testable(found)) return ok(found);
+    const links=await rpc(env,'problem_judge_links',{p_problem_id:problemId});
+    if(!links) fail('This problem does not exist.',404,'NOT_FOUND');
+    const pages=judgePages(links);
+    if(!job) {
+        job=await start(pages[0]);
+        if(!['DONE','FAILED'].includes(job.status)) return waiting(job);
+    }
+    // A page without samples leads to the problem's next judge.
+    for(;;) {
+        const position=pages.findIndex(page=>page.url===job.request?.url);
+        if(job.kind!=='fetch' || job.request?.entity!=='problem' || position<0) fail('This job is not for this problem.');
+        const problem=await keepJudged(env,job,problemId);
+        found=await stored();
+        if(testable(found)) return ok(found);
+        if(position+1===pages.length) fail(...problem);
+        job=await start(pages[position+1]);
+        if(!['DONE','FAILED'].includes(job.status)) return waiting(job);
+    }
+}
+
+// Store what a finished job read. Return the error to give if that is not enough.
+async function keepJudged(env,job,problemId) {
+    const fetched=job.resultKey?await (await resultObject(env,job)).json():null;
+    const unreadable=['The judge page has no readable samples. The statement is probably a PDF.',404,'SAMPLES_UNAVAILABLE'];
+    // Codeforces sends a gym statement that is a PDF to another address.
+    if(fetched?.error?.code==='UPSTREAM_PARSE_ERROR') return unreadable;
+    if(job.status==='FAILED' || fetched?.ok!==true)
+        return [fetched?.error?.message||'The crawler could not read this problem. Try again.',502,fetched?.error?.code||'JOB_INTERRUPTED'];
+    const native=fetched.data;
+    if(native?.source!==job.source || native.url!==job.request.url) return ['The judge returned another problem.',502,'UPSTREAM_PARSE_ERROR'];
+    const save=(part,data)=>rpc(env,'save_problem_testing',
+        {p_problem_id:problemId,p_part:part,p_data:data,p_source:'judge',p_source_url:native.url});
+    const type=problemType(native);
+    if(Object.keys(type).length) await save('type',type);
+    // What an interactive problem shows is a conversation, not an input file.
+    const samples=type.kind==='interactive'?[]:(native.samples||[])
+        .filter(sample=>sample.kind!=='interaction' && typeof sample.input==='string' && sample.input.trim())
+        .map(sample=>({input:sampleText(sample.input),output:typeof sample.output==='string'?sampleText(sample.output):null}));
+    if(samples.length) await save('samples',samples);
+    return unreadable;
+}
+
 async function route(request,env,url) {
     if(url.pathname.startsWith('/api/agent/')) return agent(request,env,url);
     if(url.pathname.startsWith('/api/archive/') && ['GET','HEAD'].includes(request.method)) return archive(request,env,url.pathname.slice('/api/archive/'.length));
@@ -408,6 +513,7 @@ async function route(request,env,url) {
         }
         return ok(await db(env,'public','problem_difficulty_batch',{p_problem_ids:problemIds}));
     }
+    if(['/problem/testing','/problem/testing/fetch'].includes(path)) return testing(request,env,path,token,user);
     if(path==='/problem/difficulty' && request.method==='GET') {
         const pairs=[...url.searchParams];
         if(new Set(pairs.map(([key])=>key)).size!==pairs.length ||

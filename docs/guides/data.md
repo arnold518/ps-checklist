@@ -15,6 +15,7 @@
 | Solutions | `psh push`, from ps-helper |
 | A few contests | The [admin page](admin.md) of the online site |
 | Many contests | The import scripts, below |
+| Samples, problem types and graders | `scripts/upload_testing.py`, below |
 | Database structure or code | A release, below |
 
 All commands run from the repository root and read the online keys from `.env.deployment`.
@@ -47,6 +48,44 @@ online database has not been tried.
 6. Refresh each local copy: `scripts/pull_hosted_catalog.py --apply`. This replaces local
    contest edits. It stops, changing nothing, if a local practice record refers to a
    contest that is not online.
+
+## Update samples, types and graders
+
+`psh` reads these from the online database. They come from the Markdown library, and from pages
+that a second script saves in `local/testing/`: the labels of BOJ contests, and the type, limits
+and package of oj.uz problems.
+
+```bash
+.venv/bin/python catalog/collect_testing.py                 # only pages it does not have yet
+.venv/bin/python scripts/upload_testing.py online           # compare only
+.venv/bin/python scripts/upload_testing.py online --apply   # back up first
+```
+
+[Rebuild the library](../../markdown/README.md) first if it changed. Delete a file in
+`local/testing/` to read its page again.
+
+- **Samples** are used only when every sample has a clear input. An oj.uz package comes before the
+  library when it has answers, or a grader, which can have its own input format.
+- **Types** come from the labels of BOJ and oj.uz, then from clear wording in the statement. What
+  is unclear is left out.
+- **Graders** come from oj.uz packages: the C++ grader, its headers and the example solution. They
+  belong to the contests, so they stay in the database and out of Git.
+
+Packages name the same things in many ways, so files are recognized by what they contain and stored
+under fixed names. Samples have no names at all; `psh` numbers them.
+
+| File | Stored as |
+| --- | --- |
+| Program with `main()` that calls the solution, such as `stub.cpp` or `sample_grader.c` | `grader.cpp` |
+| Example solution, such as `art_sample.cpp` | `art.cpp`; `Alice.cpp` and `Bob.cpp` stay |
+| Library for a solution with its own `main()`, such as `huntlib-public.cpp` | The name of its header, `huntlib.cpp` |
+| Headers and included files | Unchanged, because the code names them |
+
+Every grader is compiled with its example solution, which needs `g++`. One that fails or is unclear is
+left out, and the script lists it.
+
+This data replaces data read from a judge page. Data with the source `manual` is never replaced;
+there is no page to edit it yet. Collected data that is no longer found is removed.
 
 ## Release code
 

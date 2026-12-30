@@ -171,6 +171,20 @@ def parse_samples(node):
             cells = row.find_all(['td','th'], recursive=False)
             if len(cells)==2:
                 found.append({'kind':'standard','input':sample_text(cells[0]),'output':sample_text(cells[1])})
+    if found:
+        return found
+    # Other statements have a heading for each side, right before its block.
+    for heading in node.find_all(['h3','h4','h5']):
+        match = re.fullmatch(r'(?:(?:Sample|Example) )?(?:(Input|입력)|Output|출력)\s*\d*',clean(heading),re.I)
+        block = heading.find_next_sibling()
+        if not match or block is None or block.name!='pre':
+            continue
+        if match[1]:
+            found.append({'kind':'standard','input':pre_text(block),'output':None})
+        elif not found or found[-1]['output'] is not None:
+            return []
+        else:
+            found[-1]['output'] = pre_text(block)
     return found
 
 

@@ -28,7 +28,7 @@ IMAGE = 'postgres:17-alpine'
 # Shared catalog data only. Add a table here only if it holds no user data.
 TABLES = (
     'catalog.contests', 'catalog.problems', 'catalog.categories', 'catalog.contest_problems',
-    'catalog.category_entries', 'catalog.statement_variants', 'catalog.materials', 'archive.objects',
+    'catalog.category_entries', 'catalog.statement_variants', 'catalog.materials', 'catalog.problem_testing', 'archive.objects',
     'app_private.boj_contest_sources', 'app_private.boj_problems', 'app_private.boj_contest_slots',
     'app_private.boj_edition_pages', 'app_private.catalog_boj_contests', 'app_private.catalog_boj_problems',
     'app_private.solvedac_difficulty', 'app_private.boj_solvedac_links', 'app_private.doj_solvedac_links',

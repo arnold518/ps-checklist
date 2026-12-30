@@ -42,6 +42,17 @@ is a list of `{"name", "text"}`: up to 10 files and 256 KiB together. The contes
 and practice record are optional, and deleting a practice record keeps the code.
 Versions are added or deleted, never changed.
 
+`catalog.problem_testing` belongs to no user. A problem has up to three rows, one per part:
+
+| Part | Data |
+| --- | --- |
+| `samples` | List of `{"input", "output"}`, up to 50 and 1 MiB together. `output` is null when only an input is published |
+| `type` | `kind` (`batch`, `grader`, `interactive`, `communication`, `output_only`), `specialJudge`, `tolerance`, `timeMs`, `memoryMb`. Unknown fields are left out |
+| `grader` | List of `{"name", "text"}`, with the limits of `solutions` |
+
+Sources from most to least trusted are `manual`, `collected` and `judge`, and a less trusted one
+never replaces a more trusted one. Signed-in users read it; only the server writes it.
+
 Platforms are `cf`, `atcoder`, and `doj`. One contest may be selected in multiple
 collections without duplicating the shared contest or problems.
 Practice dates are validated calendar dates, stored as `YYYY-MM-DD`, and sorted

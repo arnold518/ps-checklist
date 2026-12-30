@@ -154,6 +154,20 @@ class MarkupTests(unittest.TestCase):
         self.assertEqual(data[0], {"kind": "standard", "input": "2\n 3\n", "output": "5\n"})
         self.assertEqual(data[1], {"kind": "grader", "input": "7\n", "output": None})
 
+    def test_repeated_headings_do_not_hide_a_sample(self):
+        # The headings called Note are equal to Beautiful Soup, but not the same.
+        one = '<h4>Input {0}</h4><pre>{0}</pre><h4>Output {0}</h4><pre>{0}{0}</pre><h4>Note</h4><p>x</p>'
+        node = BeautifulSoup('<article>' + one.format(1) + one.format(2) + '<h4>Input 3</h4><h4>Output 3</h4><pre>9</pre></article>', 'html.parser')
+        self.assertEqual([(item['input'], item['output']) for item in samples(node.article, 'qoj')], [('1', '11'), ('2', '22'), (None, '9')])
+
+    def test_qoj_samples_marked_by_class(self):
+        node = BeautifulSoup('<article><h3>Examples</h3><pre><code class="sh_input1">1\n2</code></pre>'
+                             '<pre><code class="sh_output1">3</code></pre><pre><code class="sh_cpp">x</code></pre></article>', 'html.parser')
+        self.assertEqual(samples(node.article, 'qoj'), [{'kind': 'standard', 'input': '1\n2', 'output': '3'}])
+
+    def test_removed_tags_with_children(self):
+        self.assertEqual(sanitize('<div><button><font>x</font></button>y</div>', 'https://qoj.ac/')[0], '<div>y</div>')
+
     def test_codeforces_sample_line_divs(self):
         node = BeautifulSoup('<div class="sample-test"><div class="input"><pre><div class="test-example-line">1</div><div class="test-example-line">2 3</div></pre></div><div class="output"><pre>5<br/>6</pre></div></div>', "html.parser")
         self.assertEqual(samples(node, "cf")[0], {"kind": "standard", "input": "1\n2 3\n", "output": "5\n6"})

@@ -124,7 +124,8 @@ def sanitize(node, base):
     for comment in fragment.find_all(string=lambda text: isinstance(text, Comment)):
         comment.extract()
     for tag in list(fragment.find_all(True)):
-        if tag.name is None:
+        # Removing a tag also detaches the ones inside it.
+        if tag.name is None or tag.decomposed or tag.parent is None:
             continue
         if tag.name in DROP_TAGS:
             tag.decompose()
@@ -181,10 +182,9 @@ def samples(node, source):
         if not (text.startswith(("Sample", "入力例", "出力例", "Input", "Output", "输入", "输出", "样例"))):
             continue
         pre = heading.find_next("pre")
-        if pre is None or pre not in node.descendants:
-            continue
-        next_heading = heading.find_next(["h3", "h4", "h5"])
-        if next_heading and next_heading in heading.find_all_next() and next_heading in pre.find_all_previous():
+        # Compare identity: Beautiful Soup calls two headings with the same text equal.
+        if pre is None or not any(parent is node for parent in pre.parents) \
+                or pre.find_previous(["h3", "h4", "h5"]) is not heading:
             continue
         index = match.group(3)
         kind = "grader" if "grader" in text.lower() else "standard"
@@ -193,6 +193,13 @@ def samples(node, source):
         if kind == "grader":
             item["kind"] = kind
         item[side] = pre_text(pre)
+    if not found:
+        # Some QOJ statements mark the sides only by class, under one heading.
+        for code in node.select('pre > code[class*="sh_"]'):
+            match = re.search(r"(?:^| )sh_(input|output)(\d+)(?: |$)", " ".join(code.get("class", [])))
+            if match:
+                item = found.setdefault(match[2], {"kind": "standard", "input": None, "output": None})
+                item[match[1]] = pre_text(code)
     return list(found.values())
 
 
