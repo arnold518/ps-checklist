@@ -47,7 +47,7 @@ Versions are added or deleted, never changed.
 | Part | Data |
 | --- | --- |
 | `samples` | List of `{"input", "output"}`, up to 50 and 1 MiB together. `output` is null when only an input is published |
-| `type` | `kind` (`batch`, `grader`, `interactive`, `communication`, `output_only`), `specialJudge`, `tolerance`, `timeMs`, `memoryMb`. Unknown fields are left out |
+| `type` | `kind` (`batch`, `grader`, `interactive`, `communication`, `output_only`), `specialJudge`, `tolerance`. Unknown fields are left out. Time and memory limits are not stored: `psh` runs with its own |
 | `grader` | List of `{"name", "text"}`, with the limits of `solutions` |
 
 Sources from most to least trusted are `manual`, `collected` and `judge`, and a less trusted one

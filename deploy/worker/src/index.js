@@ -368,11 +368,9 @@ function sampleText(text) { return text.replace(/^\n/,'').replace(/\n?$/,'\n'); 
 
 const problemKinds={batch:'batch',library:'grader',interactive:'interactive',communication:'communication',
     two_steps:'communication',output_only:'output_only'};
-const megabytes={KB:1/1024,KiB:1/1024,MB:1,MiB:1,GB:1024,GiB:1024};
 function problemType(native) {
-    const kind=problemKinds[native.taskMode], timeMs=Math.round(native.limits?.timeMs);
-    const memoryMb=Math.round(native.limits?.memory?.value*megabytes[native.limits?.memory?.unit]);
-    return {...(kind&&{kind}),...(timeMs>=1&&timeMs<=1e7&&{timeMs}),...(memoryMb>=1&&memoryMb<=1e7&&{memoryMb})};
+    const kind=problemKinds[native.taskMode];
+    return kind?{kind}:{};
 }
 // Samples, or a type that has none to read.
 function testable(parts) {

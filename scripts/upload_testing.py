@@ -61,8 +61,6 @@ OJUZ_KINDS = {'interactive': 'interactive', 'two_steps': 'communication', 'outpu
 ANY_ANSWER = re.compile(r'\bif there (are|is|exist)\b[^.]{0,40}\b(multiple|several|many|more than one)\b[^.]{0,120}\b(any|arbitrary)\b'
                         r'|\b(print|output|find|report) any (one )?of them\b|\bany (valid|correct|optimal) (answer|solution|output)\b', re.I)
 TOLERANCE = re.compile(r'10\s*\^\s*\{?\s*[-−–]\s*(\d{1,2})\b|\b1e\s*[-−–]\s*(\d{1,2})\b|\b0?\.(0{1,11})1\b')
-TIME = re.compile(r'\btime limit\W{0,12}(\d+(?:\.\d+)?)\s*(ms|milliseconds?|s|secs?|seconds?)\b', re.I)
-MEMORY = re.compile(r'\bmemory limit\W{0,12}(\d+)\s*(kb|kib|kilobytes?|mb|mib|megabytes?|mebibytes?|gb|gib|gigabytes?|gibibytes?)\b', re.I)
 INPUT_NAME = re.compile(r'(?<![a-z])(in|input)(?![a-z])', re.I)
 OUTPUT_NAMES = ('out', 'output', 'expect', 'ans', 'answer', 'a')
 MAIN = re.compile(r'\bmain\s*\(')
@@ -196,14 +194,6 @@ def text_type(text):
             errors |= {int(power or short or len(zeros or '') + 1) for power, short, zeros in TOLERANCE.findall(sentence)}
     if len(errors) == 1 and 1 <= (power := errors.pop()) <= 12:
         found['tolerance'] = float(f'1e-{power}')
-    plain_text = re.sub(r'[*`|]|<[^>]+>', ' ', text)
-    if times := {round(float(value) * (1 if unit.lower().startswith('m') else 1000)) for value, unit in TIME.findall(plain_text)}:
-        if len(times) == 1:
-            found['timeMs'] = times.pop()
-    sizes = {'k': 1 / 1024, 'm': 1, 'g': 1024}
-    if memory := {round(int(value) * sizes[unit[0].lower()]) for value, unit in MEMORY.findall(plain_text)}:
-        if len(memory) == 1 and min(memory) >= 1:
-            found['memoryMb'] = memory.pop()
     return found
 
 
@@ -336,13 +326,6 @@ def check_graders(problems, unclear):
                 unclear.append((key, error))
 
 
-def judge_limits(limits):
-    memory = (limits or {}).get('memory') or {}
-    found = {'timeMs': (limits or {}).get('timeMs'),
-             'memoryMb': memory.get('value') and round(memory['value'] * {'GB': 1024, 'GiB': 1024}.get(memory['unit'], 1))}
-    return {key: round(value) for key, value in found.items() if value and value >= 1}
-
-
 def boj_labels(folder):
     """The labels of each BOJ problem, by its link."""
     labels = {}
@@ -368,7 +351,6 @@ def one_problem(text, labels, page, folder, unclear=lambda reason: None):
         if kinds := [kind for label, kind in BOJ_KINDS.items() if label in labels]:
             info['kind'] = kinds[0]
     if page:
-        info.update(judge_limits(page.get('limits')))
         for package in page['packages']:
             if 'file' not in package:
                 continue

@@ -277,7 +277,7 @@ test('missing samples are read from the problem\'s own judge page, stored and re
             [status,body]=await world.post({problemId:P,jobId:J});
             assert.equal(status,200);
             const from={source:'judge',sourceUrl:expected.url};
-            assert.deepEqual(body.data,{type:{data:{kind:'batch',timeMs:1500,memoryMb:1024},...from},
+            assert.deepEqual(body.data,{type:{data:{kind:'batch'},...from},
                 samples:{data:[{input:'1\n',output:'2\n'},{input:'3\n',output:null}],...from}});
             assert.equal((await world.post({problemId:P}))[0],200);
             assert.equal(world.queued,1);
@@ -288,7 +288,7 @@ test('missing samples are read from the problem\'s own judge page, stored and re
 test('each judge of a problem is tried until one has samples',async()=>{
     const [links,...requests]=pages.at(-1);
     assert.deepEqual(requests.map(page=>page.source),['qoj','ojuz','doj','cf']);
-    const failures=[page=>({ok:true,data:{source:page.source,url:page.url,taskMode:null,limits:{timeMs:2000,memory:null},samples:null}}),
+    const failures=[page=>({ok:true,data:{source:page.source,url:page.url,taskMode:'batch',limits:{timeMs:2000,memory:null},samples:null}}),
         ()=>({ok:false,error:{code:'UPSTREAM_BLOCKED',message:'Blocked.'}}),
         page=>({ok:true,data:{source:page.source,url:page.url,taskMode:null,limits:null,samples:[]}})];
     for(const works of [true,false]) {
@@ -308,7 +308,7 @@ test('each judge of a problem is tried until one has samples',async()=>{
             else {
                 assert.deepEqual([status,body.error.code],[404,'SAMPLES_UNAVAILABLE']);
                 assert.match(body.error.message,/PDF/);
-                assert.equal(world.saved.type.data.timeMs,2000);
+                assert.deepEqual(world.saved.type.data,{kind:'batch'});
             }
         } finally {world.state.restore();}
     }

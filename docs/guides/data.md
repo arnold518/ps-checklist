@@ -52,7 +52,7 @@ online database has not been tried.
 ## Update samples, types and graders
 
 `psh` reads these from the online database. They come from the Markdown library, and from pages
-that a second script saves in `local/testing/`: the labels of BOJ contests, and the type, limits
+that a second script saves in `local/testing/`: the labels of BOJ contests, and the type
 and package of oj.uz problems.
 
 ```bash

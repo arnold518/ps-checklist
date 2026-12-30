@@ -73,13 +73,13 @@ class SampleStorageTests(unittest.TestCase):
     def test_type_and_grader_rules(self):
         def text(data):
             return f"'{json.dumps(data)}'::jsonb"
-        whole = {'kind': 'grader', 'specialJudge': True, 'tolerance': 1e-9, 'timeMs': 1000, 'memoryMb': 256}
+        whole = {'kind': 'grader', 'specialJudge': True, 'tolerance': 1e-9}
         files = [{'name': 'grader.cpp', 'text': 'int main() {}\n'}, {'name': 'fish.h', 'text': '\n'}]
         lines = self.lines(save(text(whole), part='type') + save(text(files), 'collected', part='grader') + AS_USER + READ)
         found = json.loads(lines[-1])[P]
         self.assertEqual((found['type']['data'], found['grader']['data'], 'samples' in found), (whole, files, False))
         for bad in ({}, [], {'kind': 'other'}, {'kind': None}, {'specialJudge': 'yes'}, {'tolerance': 2}, {'tolerance': 0},
-                    {'timeMs': 0}, {'timeMs': 1.5}, {'memoryMb': '256'}, {'more': 1}):
+                    {'kind': 'batch', 'timeMs': 1000}, {'more': 1}):
             self.denied(save(text(bad), part='type'))
         for bad in ([], [{'name': '../grader.cpp', 'text': 'x'}], {'name': 'a.cpp', 'text': 'x'}):
             self.denied(save(text(bad), part='grader'))
@@ -199,9 +199,7 @@ class TypeTests(unittest.TestCase):
             'The error is at most $10^{-6}$ in part 1.\n\nThe error is at most $10^{-9}$ in part 2.': {},
             'The margin error $L$ ($0 \\leq L \\leq 10^9$) is given.': {},
             'Flush the output after each query.': {'kind': 'interactive'},
-            '**Time limit:** 2.5 seconds  \n**Memory limit:** 1 GB': {'timeMs': 2500, 'memoryMb': 1024},
-            '| Time limit: | 500 ms |': {'timeMs': 500},
-            'Time limit: 1 second (C++)\n\nTime limit: 2 seconds (Java)': {},
+            '**Time limit:** 2.5 seconds': {},
         }.items():
             self.assertEqual(upload_testing.text_type(text), expected, text)
 
@@ -217,9 +215,8 @@ class TypeTests(unittest.TestCase):
         self.assertEqual(kind('', {'스페셜 저지'}), {'kind': 'batch', 'specialJudge': True})
         self.assertEqual(kind('', {'채점 준비 중'}), {'kind': 'batch'})
         self.assertEqual(kind('If there are many answers, print any of them.', {'다국어'}), {'kind': 'batch', 'specialJudge': True})
-        page = {'packages': [], 'taskMode': 'batch', 'sourceFlags': ['Batch'],
-                'limits': {'timeMs': 2000, 'memory': {'value': 1, 'unit': 'GiB'}}}
-        self.assertEqual(kind('', None, page), {'kind': 'batch', 'timeMs': 2000, 'memoryMb': 1024})
+        page = {'packages': [], 'taskMode': 'batch', 'sourceFlags': ['Batch'], 'limits': {'timeMs': 2000}}
+        self.assertEqual(kind('', None, page), {'kind': 'batch'})
         self.assertEqual(kind('The sample grader reads the input.', None, page)['kind'], 'grader')
         command = {'compilationCommands': [{'command': 'g++ -o fish fish.cpp grader.cpp fish.h'}]}
         self.assertEqual(kind('', None, {**page, 'submission': command})['kind'], 'grader')
